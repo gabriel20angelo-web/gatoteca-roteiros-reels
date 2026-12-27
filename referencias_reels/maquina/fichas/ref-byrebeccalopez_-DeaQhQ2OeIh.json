@@ -1,0 +1,147 @@
+{
+ "id": "ref-byrebeccalopez_-DeaQhQ2OeIh",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DeaQhQ2OeIh",
+ "url": "https://www.instagram.com/reel/DeaQhQ2OeIh/",
+ "data": "2026-10-12",
+ "duracao_s": 58.2,
+ "palavras": 227,
+ "visualizacoes": 3056,
+ "curtidas": 3,
+ "comentarios": 4,
+ "seguidores_perfil": 271,
+ "razao": 1.5867,
+ "alcance": 11.2768,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "comparacao-e-felicidade",
+  "funcionamento-da-mente",
+  "amor-e-paixao"
+ ],
+ "abordagens": [
+  "psicologia-positiva"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica por que a gente enjoa do que tanto quis, usando o namoro como exemplo, e dá o nome do fenômeno: adaptação hedônica.",
+ "tese": "O que desejamos perde o brilho quando é conquistado porque a mente normaliza o novo, e isso não é defeito seu.",
+ "crenca_contestada": "Que perder o encanto com o que se conquistou significa que há algo errado comigo ou com o meu sentimento.",
+ "virada": "Passa de 'o que há de errado comigo?' para 'isso tem nome e é como o cérebro funciona'.",
+ "exemplo_central": "as borboletas do começo do namoro que somem depois de um ou dois anos",
+ "forma_central": "TEM-4 | O que era novo e intenso vira normal e sem graça com o passar do tempo.",
+ "conceitos": [
+  "adaptação-hedônica",
+  "normalização"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 7.5,
+   "texto": "A ansia de ter e o tédio de possuir Por que que essa frase é violentamente real? A",
+   "resumo": "Abre com uma frase sobre a ânsia de querer e o tédio de ter, apresentando o tema.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 7.5,
+   "fim": 29.5,
+   "texto": "gente passa tanto tempo desejando desesperadamente alguma coisa E quando essa coisa finalmente acontece Parece que aquilo perdeu um pouco da graça A gente pode chegar a pensar O que que tem de errado comigo? Por que que eu nunca tô satisfeita? Nossa mente, ela vai sempre se adaptar",
+   "resumo": "Descreve a experiência de desejar muito algo e sentir menos graça ao obtê-lo, com a dúvida sobre ser sempre insatisfeita.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 29.5,
+   "fim": 52.0,
+   "texto": "Vou dar exemplo Um pouquinho antes de você namorar Ou no comecinho do namoro Você vê que é um trubilhão de emoções Depois de um tempo Passa um ano, dois anos Parece que já não há aquelas borboletas mais E você começa a achar que é por causa do seu sentimento Mas",
+   "resumo": "Ilustra com o início de um namoro, em que as emoções são fortes, e o desgaste dessa intensidade com os anos.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CONC",
+   "ini": 52.0,
+   "fim": 70.5,
+   "texto": "na verdade isso tem um nome, sabia? Chama adaptação hedônica Que é quando aquilo que inicialmente Me causava uma resposta emocional muito grande Por ser algo novo Aos poucos vai se incorporando na minha vida E vai se tornando algo normal Nosso",
+   "resumo": "Nomeia o fenômeno como adaptação hedônica e define como o que era novo se incorpora ao cotidiano.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 70.5,
+   "fim": 77.5,
+   "texto": "cérebro ele sempre vai normalizar coisas novas Uma coisa nova sempre vai virar algo velho",
+   "resumo": "Generaliza: o cérebro torna comum tudo o que é novo.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "VALID",
+   "ini": 77.5,
+   "fim": 100.0,
+   "texto": "Saber disso te conforta Por saber que não é uma coisa exclusivamente sua Ou na verdade isso meio que te atinge Por saber que talvez você vai ter que lidar com esse sentimento o resto da vida O que você vai ter que lidar com esse sentimento o resto da vida",
+   "resumo": "Fecha deixando aberto se saber disso consola ou pesa, já que o sentimento acompanha a vida toda.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "Notes",
+ "gancho_fala": "A ansia de ter e o tédio de possuir Por que que essa frase é violentamente real?",
+ "legenda": {
+  "texto": "acontece muito né? \n#psicologia#reflexão#curiosidade#estudos",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "acontece muito né?"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicologia#reflexão#curiosidade#estudos"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

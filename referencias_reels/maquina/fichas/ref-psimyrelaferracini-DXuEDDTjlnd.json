@@ -1,0 +1,99 @@
+{
+ "id": "ref-psimyrelaferracini-DXuEDDTjlnd",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DXuEDDTjlnd",
+ "url": "https://www.instagram.com/reel/DXuEDDTjlnd/",
+ "data": "2026-04-29",
+ "duracao_s": 50.3,
+ "palavras": 110,
+ "visualizacoes": 17395,
+ "curtidas": 894,
+ "comentarios": 9,
+ "seguidores_perfil": 55000,
+ "razao": 0.7456,
+ "alcance": 0.3163,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "arte-literatura-e-cinema",
+  "autoestima"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "elisama-santos",
+   "papel": "base",
+   "trecho": "Marília nunca soube o que era plenamente ser ouvida",
+   "nome": "Elisama Santos"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Lê um trecho do livro Mesmo Rio, de Elisama Santos, sobre uma personagem que desistiu de ser amada porque nunca teve a escuta de ninguém.",
+ "tese": "Quem nunca foi ouvido ou amado tem dificuldade de acreditar que merece amor e cuidado.",
+ "crenca_contestada": null,
+ "virada": "Anuncia uma frase genérica que a autora poderia ter dito e a troca pelo trecho literário real.",
+ "exemplo_central": "a personagem Marília, que desistiu de ser amada",
+ "forma_central": "UNI | Leitura de um trecho literário, sem argumento em etapas.",
+ "conceitos": [
+  "merecimento-de-amor",
+  "escuta"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 100.0,
+   "texto": "Elisama Santos poderia ter dito Talvez te fizeram acreditar que você não merece ser amada e ouvida Mas ao invés disso, ela disse Embora fosse persistente e teimosa Marília havia desistido de ser amada havia muito tempo Mas afinal, quem consegue alimentar a certeza de que merece receber amor Quando a vida insiste em provar o contrário É difícil acreditar que nossas dores merecem ser cuidadas e acolhidas Se as pessoas ao redor ignoraram nossos sentimentos desde sempre Marília nunca soube o que era plenamente ser ouvida Porque nunca encontrou quem lhe dissesse que a escuta era possível Esse é um dos trechos do livro Mesmo Rio, da Elisama Santos",
+   "resumo": "Contrapõe uma frase genérica sobre não merecer amor ao trecho do livro, em que a personagem Marília desistiu de ser amada por nunca ter sido ouvida, e identifica a obra.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Elisama Santos / poderia ter dito:",
+ "gancho_fala": "Elisama Santos poderia ter dito Talvez te fizeram acreditar que você não merece ser amada e ouvida Mas ao invés disso, ela disse Embora fosse persistente e teimosa Marília havia desistido de ser amada havia muito tempo Mas afinal, quem consegue alimentar a certeza de que merece receber amor Quando a vida insiste em provar o contrário É difícil acreditar que nossas dores merecem ser cuidadas e acolhidas Se as pessoas ao redor ignoraram nossos sentimentos desde sempre Marília nunca soube o que era plenamente ser ouvida Porque nunca encontrou quem lhe dissesse que a escuta era possível Esse é um dos trechos do livro Mesmo Rio, da Elisama Santos",
+ "legenda": {
+  "texto": "indico demais essa leitura, que se tornou uma das minhas favoritas — “mesmo rio” da @elisamasantosc 💌",
+  "blocos": [
+   {
+    "b": "FONTE",
+    "texto": "indico demais essa leitura, que se tornou uma das minhas favoritas — “mesmo rio” da @elisamasantosc 💌"
+   }
+  ],
+  "acrescenta": "Indica o livro como uma das leituras favoritas da autora do perfil e marca a escritora.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

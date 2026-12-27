@@ -1,0 +1,149 @@
+{
+ "id": "ref-nathsalgadopsi-DbJlOhfBCoJ",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DbJlOhfBCoJ",
+ "url": "https://www.instagram.com/reel/DbJlOhfBCoJ/",
+ "data": "2026-07-23",
+ "duracao_s": 126.3,
+ "palavras": 361,
+ "visualizacoes": 11307,
+ "curtidas": 519,
+ "comentarios": 20,
+ "seguidores_perfil": 28000,
+ "razao": 0.9431,
+ "alcance": 0.4038,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "arte-literatura-e-cinema",
+  "profissao-do-psicologo",
+  "sentido-da-vida"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "LIS",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 2
+ },
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [
+  {
+   "slug": "filme-soul",
+   "tipo": "filme",
+   "titulo": "Soul"
+  }
+ ],
+ "em_uma_frase": "Uma psicóloga indica quatro filmes que podem ajudar pacientes a refletir sobre fracasso, escolhas do passado, sucesso e sentido de vida.",
+ "tese": "Quatro filmes fora do óbvio rendem boas indicações para pacientes, porque tocam em fracasso, luto das possibilidades, sucesso e propósito.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "os quatro filmes indicados (Pequena Miss Sunshine, Vidas Passadas, Capitão Fantástico e Soul)",
+ "forma_central": "COM-1 | uma lista de quatro filmes, cada um útil para um sofrimento diferente",
+ "conceitos": [
+  "luto-das-possibilidades",
+  "propósito-e-sentido"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 3.9,
+   "texto": "Quatro filmes não óbvios pra você indicar pro seu paciente se você é psicólogo. Começando",
+   "resumo": "Abre anunciando uma lista de filmes menos óbvios para psicólogos recomendarem.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ITEM",
+   "ini": 3.9,
+   "fim": 15.5,
+   "texto": "com Pequena Miss Sunshine, que é um filme lindo, sensível, leve, divertido. E ele fala sobre fracasso, expectativas familiares, de uma maneira muito inteligente e bem descontraída assim, sabe? É o tipo de filme que você assiste e nunca mais esquece.",
+   "resumo": "Apresenta o primeiro título como leve e sensível, ligado a fracasso e cobranças da família.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 15.5,
+   "fim": 38.5,
+   "texto": "Vidas Passadas, que muita gente até brinca que é um filme de terror, porque é aquele filme que aluga um triplex na tua cabeça e você fica dias com aquilo ali ecoando. E ele é basicamente pra quem sofre com decisões do passado, com a vida que você poderia ter vivido. Ele é um filme muito sensível, que fala sobre o luto das possibilidades, a beleza da vida que nós não vivemos, mas também a beleza da vida que a gente construiu agora.",
+   "resumo": "Indica o segundo filme para quem se prende a decisões antigas, tratando da perda das vidas não vividas e do valor da vida atual.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 38.5,
+   "fim": 65.9,
+   "texto": "Capitão Fantástico, que é um filme assim, inesquecível, divertido, lindo. Eu gosto muito desse filme porque ele confronta muito a ideia de sucesso que a sociedade nos impõe. Carreira, status, dinheiro, consumo, enfim. O protagonista faz escolhas muito coerentes com o que ele acredita, então ele constrói toda uma família, uma vida com base nos valores dele, mas mesmo assim a gente vê que isso ainda gera sofrimento, dilemas, perdas, conflitos, como qualquer outra vida. E acho que uma mensagem importante é que viver uma vida que é significativa pra você não significa necessariamente viver uma vida sem dor.",
+   "resumo": "Traz o terceiro filme, que questiona o modelo social de sucesso e mostra que uma vida coerente com valores também traz dor.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ITEM",
+   "ini": 65.9,
+   "fim": 90.6,
+   "texto": "E por último, Soul, que é uma animação da Pixar. E é um clichêzão, vai, mas é um clichêzão que vale muito a indicação, porque é uma reflexão muito valiosa, principalmente pra aquela pessoa que vincula o próprio valor, a própria identidade, o seu sucesso profissional, desempenho, performance. Pra quem acha que pra sua vida ter sentido e valer a pena, tem que estar atrelado a um grande propósito, sabe? Então é o tipo de filme que te ajuda a entender que propósito e sentido são coisas diferentes, sabe? E",
+   "resumo": "Fecha a lista com uma animação útil para quem mede o próprio valor pelo desempenho e confunde propósito com sentido.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "CTA",
+   "ini": 90.6,
+   "fim": 100.0,
+   "texto": "se você, assim como eu, adora indicar filmes, livros, séries pros seus pacientes e deixar esse tipo de conteúdo fazer parte da tua prática clínica, fica por aqui, porque... Por aqui nós amamos.",
+   "resumo": "Convida quem gosta de usar filmes e livros na clínica a continuar acompanhando o perfil.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "4filmes",
+ "gancho_fala": "Quatro filmes não óbvios pra você indicar pro seu paciente se você é psicólogo.",
+ "legenda": {
+  "texto": "Já viu algum desses filmes por aí? Acrescentaria algum outro a essa lista? Me conta nos comentários 🎬🤸‍♀️✨🧶",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Já viu algum desses filmes por aí? Acrescentaria algum outro a essa lista? Me conta nos comentários 🎬🤸‍♀️✨🧶"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

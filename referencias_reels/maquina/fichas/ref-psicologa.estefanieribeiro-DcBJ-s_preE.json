@@ -1,0 +1,144 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DcBJ-s_preE",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DcBJ-s_preE",
+ "url": "https://www.instagram.com/reel/DcBJ-s_preE/",
+ "data": "2026-08-14",
+ "duracao_s": 157.5,
+ "palavras": 457,
+ "visualizacoes": 7714,
+ "curtidas": 255,
+ "comentarios": 6,
+ "seguidores_perfil": 55000,
+ "razao": 0.3396,
+ "alcance": 0.1403,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "tecnologia-e-vida-digital",
+  "conversa-dificil-no-casal",
+  "termino-e-separacao",
+  "defesas-psiquicas"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Ela argumenta que terminar ou pedir desculpas por mensagem muitas vezes é fuga do confronto e da coragem que as relações exigem.",
+ "tese": "A tecnologia vem sendo usada como esconderijo para fugir do desconforto de encarar o outro e de se responsabilizar emocionalmente.",
+ "crenca_contestada": "Que resolver conflitos por mensagem é só uma forma prática de se comunicar.",
+ "virada": "Ela ressalva que nem todo diálogo precisa ser presencial, mas a escolha sistemática da tela indica dificuldade em sustentar o encontro.",
+ "exemplo_central": "o término de relacionamento por WhatsApp",
+ "forma_central": "LIG-5 | A pessoa escolhe a tela para se proteger do desconforto e do imprevisto do outro.",
+ "conceitos": [
+  "evitação",
+  "responsabilidade-emocional"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 20.8,
+   "texto": "Recentemente eu tenho refletido muito sobre como que a tecnologia passou a mediar as relações. A gente tem visto relatos cada vez mais frequentes, tem sido cada vez mais comum, pessoas que terminam relacionamentos por WhatsApp ou foram terminadas, pedidos de desculpas que vêm por mensagem também porque a pessoa não consegue sustentar o desconforto de olhar nos olhos, resolver um conflito cara a cara, parece algo quase que insuportável. E a gente sabe que a tecnologia está aí para facilitar muita coisa, mas às vezes ela também pode estar cumprindo a função de esconderijo. Por",
+   "resumo": "Traz exemplos de términos e desculpas por mensagem e propõe que a tecnologia funciona como esconderijo.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 20.8,
+   "fim": 38.1,
+   "texto": "quê? Porque atrás de uma tela a gente consegue editar o que a gente vai falar, a gente consegue pensar antes de responder, a gente consegue até interromper a conversa quando ela fica desconfortável, é só o bloquear ou ignorar e principalmente a gente consegue evitar ter que lidar com as reações do outro. Então em muitos casos isso é uma forma de fuga, uma maneira muito conveniente de evitar esses enfrentamentos que exigiriam coragem e responsabilidade emocional. Conversar",
+   "resumo": "Explica o que a tela permite: editar, adiar, bloquear e evitar a reação do outro, o que configura fuga.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 38.1,
+   "fim": 58.4,
+   "texto": "olhando nos olhos significa o quê? Que a gente tem que sustentar o que a gente tem a dizer, mas também sustentar aquilo que o outro pode sentir, aquilo que o outro pode perguntar, aquilo que o outro pode responder. E a gente não tem o mesmo controle que a gente tem quando a gente está atrás de uma tela. E talvez seja justamente por isso que algumas pessoas prefiram a mensagem, não porque é a melhor forma de se comunicar, mas porque é a forma mais fácil de fugir desse desconforto.",
+   "resumo": "Diz que conversar de frente exige sustentar o que se diz e o que o outro sente, sem o controle da tela.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "RESS",
+   "ini": 58.4,
+   "fim": 70.7,
+   "texto": "Nem todo diálogo, obviamente, precisa acontecer presencialmente, mas quando a pessoa escolhe sistematicamente, frequentemente, a tela para fazer esse tipo de comunicação e para ter essas trocas, talvez isso indique que existe ali uma dificuldade de sustentar aquilo que vai acontecer quando a gente está diante do outro. Isso que é da ordem do imprevisível, né? E",
+   "resumo": "Faz uma ressalva sobre diálogos à distância e aponta o uso sistemático como sinal de dificuldade.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 70.7,
+   "fim": 92.1,
+   "texto": "é importante lembrar que relações exigem coragem para conversar, para discordar, para se frustrar ou frustrar o outro, para colocar limite, né? E quando necessário até, por que não, também encerrar ciclos. E então a gente sabe que a tecnologia, ela pode sim aproximar pessoas, mas o que a gente tem visto hoje é que ela está sendo usada para proteger a gente daquilo que justamente torna as relações, relações humanas, que é a troca, a presença e até o confronto, né? Até essa responsabilidade pela forma como a gente vai se comunicar ali com o outro.",
+   "resumo": "Lembra que relações pedem coragem para discordar, frustrar, limitar e encerrar, e que a tela protege disso.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "REFL",
+   "ini": 92.1,
+   "fim": 100.0,
+   "texto": "Fica essa reflexão para a gente não perder de vista esse ponto também, né? Do quanto que a tecnologia pode estar vindo como uma forma de fuga desse desconforto de ter que lidar com o outro.",
+   "resumo": "Encerra convidando a pensar na tecnologia como fuga do desconforto com o outro.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Recentemente eu tenho refletido muito sobre como que a tecnologia passou a mediar as relações.",
+ "legenda": {
+  "texto": "O que você pensa sobre isso? Me conta aqui, vou adorar ler 🤎",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "O que você pensa sobre isso? Me conta aqui, vou adorar ler 🤎"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

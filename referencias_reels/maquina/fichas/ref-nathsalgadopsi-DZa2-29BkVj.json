@@ -1,0 +1,152 @@
+{
+ "id": "ref-nathsalgadopsi-DZa2-29BkVj",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DZa2-29BkVj",
+ "url": "https://www.instagram.com/reel/DZa2-29BkVj/",
+ "data": "2026-06-10",
+ "duracao_s": 136.1,
+ "palavras": 410,
+ "visualizacoes": 5975,
+ "curtidas": 225,
+ "comentarios": 25,
+ "seguidores_perfil": 28000,
+ "razao": 0.4984,
+ "alcance": 0.2134,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "arte-literatura-e-cinema",
+  "sofrimento-emocional",
+  "sentido-da-vida"
+ ],
+ "abordagens": [
+  "contextuais"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [
+  {
+   "slug": "filme-questao-de-tempo",
+   "tipo": "filme",
+   "titulo": "Questão de tempo"
+  }
+ ],
+ "em_uma_frase": "Usa o filme Questão de Tempo para explicar, pela ACT, como a esquiva experiencial empobrece a vida e como a aceitação a expande.",
+ "tese": "Tentar controlar tudo e evitar todo desconforto nos torna menos sensíveis ao que é bom; a aceitação permite focar no que importa.",
+ "crenca_contestada": "Que dá para ter uma vida boa evitando todo sofrimento e corrigindo cada erro.",
+ "virada": "O personagem passa a voltar menos no tempo ao perceber que, ao evitar o difícil, também perdia coisas boas.",
+ "exemplo_central": "Tim, que volta no tempo para evitar sentimentos difíceis",
+ "forma_central": "TEM-4 | Tim passa de evitar todo desconforto a aceitá-lo e viver com mais amplitude.",
+ "conceitos": [
+  "esquiva-experiencial",
+  "aceitação",
+  "act"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 3.2,
+   "texto": "Se você pudesse voltar no tempo, você mudaria alguma coisa na sua vida? Essa",
+   "resumo": "Abre perguntando se o espectador mudaria algo do passado se pudesse.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CASO",
+   "ini": 3.2,
+   "fim": 41.2,
+   "texto": "é a história do filme Questão de Tempo, que é o meu filme favorito da vida. E nele a gente acompanha a história do Tim, que é o nosso protagonista. E ao completar 21 anos, o pai dele divide um segredo de família. Que é, todos os homens dessa família têm o poder, a habilidade de voltar no tempo, no passado, pra qualquer período das suas próprias vidas e mudar o que quiser. E aí o Tim, sendo gente como a gente, começa a evitar erros, a voltar no tempo pra corrigir, mudar escolhas. A gente percebe que ele vai fazendo isso principalmente pra evitar sentimentos difíceis, pra evitar qualquer tipo de sofrimento. Porém, o que a gente percebe é que por mais que ele tente controlar as circunstâncias e tente consertar as coisas, tanto na vida dele quanto na vida das pessoas que ele ama, alguns desfechos dolorosos e alguns desconfortos simplesmente são inevitáveis.",
+   "resumo": "Apresenta o filme e o protagonista, que volta no tempo para evitar sofrimento, mas vê que certas dores são inevitáveis.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 41.2,
+   "fim": 51.0,
+   "texto": "A esquiva experiencial é um comportamento muito presente ali no repertório do Tim. Porque todas as vezes que ele sente tristeza, vergonha, raiva, qualquer tipo de desconforto, ele fica voltando no tempo pra tentar evitar esses sentimentos de alguma maneira. Mas",
+   "resumo": "Nomeia o comportamento de Tim como esquiva experiencial diante de tristeza, vergonha e raiva.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "VIRA",
+   "ini": 51.0,
+   "fim": 71.5,
+   "texto": "uma coisa muito curiosa que acontece no filme é, conforme ele vai vivendo, amadurecendo, criando laços significativos, ele vai sentindo cada vez menos vontade, cada vez menos necessidade de ficar voltando no tempo. As emoções difíceis não deixam de aparecer na trama, o Tim passa por um luto e por outras situações desconfortáveis. Mas ele vai deixando de voltar no tempo justamente porque ele percebe que todas as vezes que ele evitava esses sentimentos difíceis, ele também acabava perdendo algo bom no processo. Porque",
+   "resumo": "Aponta que, com a maturidade e os laços, ele deixa de voltar, mesmo com luto e desconforto, ao perceber o que perdia.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 71.5,
+   "fim": 88.5,
+   "texto": "quando a gente tá muito atento em tentar controlar tudo e evitar qualquer tipo de desconforto, desconforto, é verdade que a gente fica menos sensível às coisas boas que estão acontecendo também na nossa vida. E dessa maneira a vida do Tim meio que se expande, porque ele entende que é possível se aproximar de coisas que são importantes pra ele, mesmo na presença de sentimentos que são desagradáveis.",
+   "resumo": "Explica que o controle excessivo reduz a sensibilidade ao bom, enquanto aproximar-se do importante com desconforto expande a vida.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "PONTE",
+   "ini": 88.5,
+   "fim": 100.0,
+   "texto": "Então, puxando um pouquinho aqui pra psicologia, a gente percebe como a aceitação permitiu com que o personagem de fato conseguisse se concentrar no que é importante pra ele a partir do momento que ele fica parando de tentar evitar ou controlar o sofrimento o tempo todo.",
+   "resumo": "Traduz o caso para a psicologia: a aceitação permitiu que ele focasse no que importa em vez de controlar o sofrimento.",
+   "funcao": "virar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Se você pudesse voltar no tempo, você mudaria alguma coisa na sua vida?",
+ "legenda": {
+  "texto": "Questão de tempo na perspectiva da Terapia de Aceitação e Compromisso (act) 💌 🧶",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Questão de tempo na perspectiva da Terapia de Aceitação e Compromisso (act) 💌 🧶"
+   }
+  ],
+  "acrescenta": "Nomeia a abordagem usada, a Terapia de Aceitação e Compromisso (ACT).",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "contextuais"
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "id": "ref-psimyrelaferracini-DRUoQs4Dh0C",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DRUoQs4Dh0C",
+ "url": "https://www.instagram.com/reel/DRUoQs4Dh0C/",
+ "data": "2025-11-21",
+ "duracao_s": 86.0,
+ "palavras": 225,
+ "visualizacoes": 102394,
+ "curtidas": 1952,
+ "comentarios": 18,
+ "seguidores_perfil": 55000,
+ "razao": 4.3891,
+ "alcance": 1.8617,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "conversa-dificil-no-casal",
+  "relacionamento-amoroso",
+  "ressentimento-e-perdao"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Defende que casais que dialogam sobre o que incomoda tendem a ter relações melhores do que os que evitam discutir.",
+ "tese": "A quantidade de conflitos respeitosos numa relação está ligada diretamente à qualidade dela.",
+ "crenca_contestada": "Que quanto menos conflito, melhor é a relação.",
+ "virada": "Conclui que conflitos respeitosos se relacionam diretamente com a qualidade, invertendo a ideia inicial.",
+ "exemplo_central": "o casal que nunca discute",
+ "forma_central": "OPO-1 | Não é a ausência de conflito que indica saúde, e sim o diálogo sobre o que incomoda.",
+ "conceitos": [
+  "ressentimento"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CREN",
+   "ini": 0.0,
+   "fim": 9.3,
+   "texto": "Ainda existe uma falsa ideia que a quantidade de conflitos dentro de uma relação é sempre inversamente proporcional à qualidade dela.",
+   "resumo": "Apresenta a ideia de que mais conflito significa pior relação.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PERG",
+   "ini": 9.3,
+   "fim": 21.8,
+   "texto": "Mas será que isso é real? Será mesmo que casais que nunca discutem têm relações mais saudáveis do que aqueles que têm discussões mais presentes dentro dessa relação? E",
+   "resumo": "Questiona se casais que nunca discutem são mesmo mais saudáveis.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "RESS",
+   "ini": 21.8,
+   "fim": 35.6,
+   "texto": "deixando claro aqui que quando falamos sobre discussões, nós estamos falando sobre dialogar a respeito daquilo que incomoda, a respeito daquilo que você sente dentro dessa relação com o outro. E",
+   "resumo": "Esclarece que discutir aqui é dialogar sobre o que incomoda.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "PUBLI",
+   "ini": 35.6,
+   "fim": 46.7,
+   "texto": "o que a gente para para refletir com o curso Como Fazer o Amor Ser Possível Hoje, lá da Casa do Saber, é que quando",
+   "resumo": "Menciona o curso da Casa do Saber que motivou a reflexão.",
+   "funcao": "vender",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 46.7,
+   "fim": 88.9,
+   "texto": "não existem essas discussões, esses conflitos dentro dessa relação, você acaba não comunicando ao outro aquilo que você sente. E aí ou você comunica a outras pessoas, ou pior, fica guardando para si mesma e com o tempo vai guardando o ressentimento desse outro, dessa relação. E quando vai ver, essa relação já se desgastou tanto, que acaba ficando muito mais difícil você e esse outro lidar com aquilo que antes era algo pontual, que antes por muitas vezes era até algo pequeno, mas acabou se tornando gigantesco por conta dessa falta de diálogo. Então",
+   "resumo": "Explica que sem conflito o sentimento é calado, vira ressentimento e pequenos problemas crescem.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "VIRA",
+   "ini": 88.9,
+   "fim": 100.0,
+   "texto": "se a gente para para pensar, na verdade, a quantidade de conflitos respeitosos dentro de uma relação está relacionada diretamente com a qualidade dela.",
+   "resumo": "Conclui que conflitos respeitosos acompanham a qualidade da relação.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Ainda existe",
+ "gancho_fala": "Ainda existe uma falsa ideia que a quantidade de conflitos dentro de uma relação é sempre inversamente proporcional à qualidade dela.",
+ "legenda": {
+  "texto": "Será que casais que nunca discutem tem relações mais saudáveis? \n\nEssa e outras reflexões se fizeram presentes e possíveis por aqui a partir do curso “Como fazer o amor ser possível hoje?” da @caroltilkian_amorespossiveis disponível la na @casadosaber !!!\n\n🏷️MYRELAOFF — te da 10% de desconto na assinatura anual",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Será que casais que nunca discutem tem relações mais saudáveis?"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Essa e outras reflexões se fizeram presentes e possíveis por aqui a partir do curso “Como fazer o amor ser possível hoje?” da @caroltilkian_amorespossiveis disponível la na @casadosaber !!!"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "🏷️MYRELAOFF — te da 10% de desconto na assinatura anual"
+   }
+  ],
+  "acrescenta": "Indica o curso patrocinado e traz um cupom de desconto.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

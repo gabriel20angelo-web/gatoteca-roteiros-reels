@@ -1,0 +1,256 @@
+{
+ "id": "ref-felipetelespsi-DfQW_2kMJu_",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DfQW_2kMJu_",
+ "url": "https://www.instagram.com/reel/DfQW_2kMJu_/",
+ "data": "2026-11-02",
+ "duracao_s": 179.1,
+ "palavras": 590,
+ "visualizacoes": 8333,
+ "curtidas": 575,
+ "comentarios": 36,
+ "seguidores_perfil": 24000,
+ "razao": 0.8127,
+ "alcance": 0.3472,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "psicanalise"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Explica a frase de Lacan sobre o significante com uma história de estrada e o exemplo da tradução de bombom.",
+ "tese": "Um significante remete sempre a outro significante, nunca a um sentido final, e o sujeito aparece nesse desencontro.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o homem que procura a praia misteriosa e sempre encontra o posto",
+ "forma_central": "SEN-2 | O significante é como o viajante que, ao seguir a instrução, só encontra o posto e nunca a praia.",
+ "conceitos": [
+  "significante",
+  "sujeito-barrado",
+  "desencontro"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 8.0,
+   "texto": "O canalista francês Jacques Lacan diz uma frase famosa, né, que é O significante é o que representa o sujeito pra outro significante Bonito, ele disse isso por vários anos, muitas décadas Mas o que exatamente isso quer dizer? O que isso significa? Vamos lá, vamos tentar Pensa",
+   "resumo": "Cita a frase de Lacan sobre o significante e o sujeito e promete decifrá-la.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ANAL",
+   "ini": 8.0,
+   "fim": 42.5,
+   "texto": "na seguinte história, tá? Um homem tá viajando, de repente ele para e pergunta pra um outro homem que tá parado no meio da estrada Dizendo, eu ouvi falar que existe uma praia misteriosa, será que ele existe? Você sabe onde tá? E aí o rapaz diz, bom, é só seguir Mas se você chegar num posto, isso quer dizer que você já passou Então, aí você volta Beleza, obrigado, tá, tá, tá, boa viagem E aí, esse segue reto e ele segue procurando a tal da praia Tem um determinado objetivo Mas de repente ele chega no tal do posto Ele fala, putz, cheguei no posto e agora? Isso quer dizer que eu passei Então, é só eu voltar Eu devo ter deixado passar Só que quando ele tá voltando Ele, de repente, depara com o rapaz que deu a instrução pra ele Ele fala, ué, eu voltei pro mesmo lugar de saída Eu passei de novo pela praia E aí ele continua, volta pra lá Mas ele vê o posto de novo E dá a volta e isso continua Isso quer dizer o quê? Que ele tá sempre encontrando o posto E, consequentemente, se desencontrando com a tal da praia misteriosa",
+   "resumo": "Conta a parábola do viajante que procura uma praia e, seguindo a orientação, fica indo e voltando ao posto.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 42.5,
+   "fim": 54.9,
+   "texto": "Então, um exemplo que eu vou mostrar pra vocês Imaginem a mesma lógica Quando eu tô falando de um significante E um outro significante Quando os dois aparecem Um significante tá procurando o significado exato Que o signifique E a partir do momento que não existe um significado único pra alguma coisa Eu vou chegar num outro significante Encontrar outro significante Significa que eu não encontrei um conteúdo Então, ele destaca um desencontro",
+   "resumo": "Faz a ponte: o significante busca um significado exato, mas só alcança outro significante, o que marca um desencontro.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "EXEM",
+   "ini": 54.9,
+   "fim": 81.7,
+   "texto": "Pensa num outro exemplo Imagina o seguinte Quando eu vou falar bombom em português Eu falo bombom escrito dessa forma Aí eu penso Bom, pra eu falar inglês, então eu tenho que falar good, good Certo? Bom, good, good, good Não, porque a tradução não é direto Não é da palavra Isso quer dizer que bombom É alguma coisa em português Que eu vou chamar de X E esse X em inglês Significa candy A tradução não é direta Passa por um outro lugar Ah, mas como que eu digo X? Bom, em português Usando a linguagem Em português eu vou usar bombom Ah, mas eu quero saber X Em inglês, candy Mas o X mesmo Não tem como dizer É a mesma coisa Quando a gente tá falando Do tal do sujeito Sujeito é esse tema E ele tem essa barra Justamente porque ele não tem uma significação O que eu vou chamar de barra De significação Então",
+   "resumo": "Reforça com a tradução de uma palavra, que passa por um X impossível de dizer, e liga isso ao sujeito barrado.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "PONTE",
+   "ini": 81.7,
+   "fim": 91.4,
+   "texto": "o significante Aponta pra outro significante E essa ida e volta Que se chama Antecipação e retroação Que a gente vai deixar Pra um outro vídeo Ela só destaca Que tem alguma coisa Que não foi encontrada Todos os exemplos Marcam a mesma coisa Que é Alguma coisa que nunca foi encontrada E sim Sempre desencontrada Bom",
+   "resumo": "Retoma que a ida e volta entre significantes revela algo nunca encontrado e adia o tema da antecipação e retroação.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "PUBLI",
+   "ini": 91.4,
+   "fim": 100.0,
+   "texto": "Mais exemplos desse E outros comentários E etc A gente vai falar Lá no novo curso De introdução Que vai começar Na próxima quarta Dia 4 Tá aí todo o conteúdo programático São sete encontros Ele vai estar ao vivo E gravado Vejo vocês lá Um abraço Até a próxima",
+   "resumo": "Anuncia o curso introdutório com data, formato e conteúdo.",
+   "funcao": "vender",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "LACANIANDO·@felipetelespsi",
+ "gancho_fala": "O canalista francês Jacques Lacan diz uma frase famosa, né, que é O significante é o que representa o sujeito pra outro significante Bonito, ele disse isso por vários anos, muitas décadas Mas o que exatamente isso quer dizer?",
+ "legenda": {
+  "texto": "“O significante é o que representa o sujeito para outro significante.” Jacques Lacan\n\nO que essa frase quer dizer? No vídeo eu explico com uma história e um exemplo:\n\n🚐 A estrada\n• Um homem procura uma praia misteriosa e pede informação.\n• A resposta: “Só seguir. Se chegar no posto, é que já passou, aí volta.”\n• Ele vai até o posto, volta, encontra de novo o rapaz que deu a instrução, segue e chega outra vez ao posto.\n• Ele está sempre encontrando o posto e, por isso mesmo, sempre se desencontrando da praia.\n\n🔁 O significante\n• O rapaz é o S1, o posto é o S2.\n• Um significante procura o significado exato que o defina. Como não existe um significado único, ele chega a outro significante.\n• Encontrar outro significante quer dizer não ter encontrado o conteúdo. O que aparece é um desencontro.\n\n🍬 O exemplo do bombom\n• Para dizer “bombom” em inglês, eu não posso traduzir palavra por palavra: não vira “goodgood”.\n• A tradução passa por um outro lugar, um X: em português eu digo bombom, em inglês digo candy.\n• Já o X em si não tem como ser dito.\n\n$ O sujeito\n• Por isso o sujeito é barrado: ele não tem uma significação própria.\n• Ele aparece entre um significante e outro, no movimento de ida e volta. Esse movimento se chama antecipação e retroação, e fica para outro vídeo.\n\n✨ Em resumo: é algo nunca encontrado, sempre desencontrado.\n\n📚 Mais disso no novo curso\n(De)formação em psicanálise lacaniana: Introdução à teoria de Jacques Lacan\n\n🗓️ Começa nesta quarta, 04/11, e vai até 16/12\n🕖 Quartas, às 19h\n⏱️ 7 encontros de 2h (14h no total)\n💻 Ao vivo, com gravação\n📖 18 temas: do Retorno a Freud às estruturas clínicas, passando por sujeito, outro e Outro, desejo, sintoma, angústia e o lugar do analista\n💰 R$ 150,00 à vista ou parcelado\n\nInscrições: www.lacaniando.com.br (link na bio)",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "“O significante é o que representa o sujeito para outro significante.” Jacques Lacan"
+   },
+   {
+    "b": "ABRE",
+    "texto": "O que essa frase quer dizer? No vídeo eu explico com uma história e um exemplo:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "🚐 A estrada"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "• Um homem procura uma praia misteriosa e pede informação."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "• A resposta: “Só seguir. Se chegar no posto, é que já passou, aí volta.”"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "• Ele vai até o posto, volta, encontra de novo o rapaz que deu a instrução, segue e chega outra vez ao posto."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "• Ele está sempre encontrando o posto e, por isso mesmo, sempre se desencontrando da praia."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "🔁 O significante"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "• O rapaz é o S1, o posto é o S2."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "• Um significante procura o significado exato que o defina. Como não existe um significado único, ele chega a outro significante."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "• Encontrar outro significante quer dizer não ter encontrado o conteúdo. O que aparece é um desencontro."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "🍬 O exemplo do bombom"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "• Para dizer “bombom” em inglês, eu não posso traduzir palavra por palavra: não vira “goodgood”."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "• A tradução passa por um outro lugar, um X: em português eu digo bombom, em inglês digo candy."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "• Já o X em si não tem como ser dito."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "$ O sujeito"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "• Por isso o sujeito é barrado: ele não tem uma significação própria."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "• Ele aparece entre um significante e outro, no movimento de ida e volta. Esse movimento se chama antecipação e retroação, e fica para outro vídeo."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "✨ Em resumo: é algo nunca encontrado, sempre desencontrado."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "📚 Mais disso no novo curso"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "(De)formação em psicanálise lacaniana: Introdução à teoria de Jacques Lacan"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "🗓️ Começa nesta quarta, 04/11, e vai até 16/12"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "🕖 Quartas, às 19h"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "⏱️ 7 encontros de 2h (14h no total)"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "💻 Ao vivo, com gravação"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "📖 18 temas: do Retorno a Freud às estruturas clínicas, passando por sujeito, outro e Outro, desejo, sintoma, angústia e o lugar do analista"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "💰 R$ 150,00 à vista ou parcelado"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Inscrições: www.lacaniando.com.br (link na bio)"
+   }
+  ],
+  "acrescenta": "Identifica na história o rapaz como S1 e o posto como S2 e detalha o curso pago (datas, preço, conteúdo).",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

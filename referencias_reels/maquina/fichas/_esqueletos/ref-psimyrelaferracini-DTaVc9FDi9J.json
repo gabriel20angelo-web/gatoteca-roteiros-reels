@@ -1,0 +1,108 @@
+{
+ "id": "ref-psimyrelaferracini-DTaVc9FDi9J",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DTaVc9FDi9J",
+ "url": "https://www.instagram.com/reel/DTaVc9FDi9J/",
+ "data": "2026-01-12",
+ "duracao_s": 69.1,
+ "palavras": 222,
+ "visualizacoes": 54937,
+ "curtidas": 3898,
+ "comentarios": 21,
+ "seguidores_perfil": 55000,
+ "razao": 2.3549,
+ "alcance": 0.9989,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "REF",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 3.2,
+   "texto": "sentimentos devem ser comunicados e não defendidos. Esses",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 3.2,
+   "fim": 55.0,
+   "texto": "dias eu vi essa frase em um dos vídeos do Pedro, o perfil dele é arrobatintimpedro, eu vou deixar marcado aqui na legenda e acredito que vale muito a pena vocês acompanharem, e me fez refletir sobre como muitas vezes, dentro de algumas relações, nós sentíssemos como se precisássemos defender os nossos sentimentos para que aí sim eles tenham valor. Como se diante de algum desconforto, algum sentimento que surgiu ali a partir de uma situação, a partir de um comportamento desse outro, nós precisássemos provar a ele que o que a gente sente tem valor, que o que a gente sente é válido, sendo que todo sentimento deveria ser válido apenas por existir. É",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "RESS",
+   "ini": 55.0,
+   "fim": 85.1,
+   "texto": "claro que dentro de uma relação existem no mínimo dois lados, duas perspectivas, dois pontos de vista, e é muito importante que a gente ouça o que o outro tem a dizer, o que o outro sentiu, qual foi a real intenção desse outro, que por muitas vezes pode ser diferente daquilo que a gente interpretou e que também faz parte daquilo que a gente sentiu.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 85.1,
+   "fim": 100.0,
+   "texto": "Mas você comunicar para que aí sim abra espaço para um diálogo, uma comunicação, um acolhimento, é completamente diferente de você ter que defender um sentimento para que aí sim ele tenha valor.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Sentimentos",
+ "gancho_fala": "sentimentos devem ser comunicados e não defendidos.",
+ "legenda": {
+  "texto": "Quantas vezes você sentiu que precisava defender o que sentia para que assim passasse a ter valor? \n\n— Sigam o @tintimpedro porque o conteúdo é bom demais!!! ❤️",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "— Sigam o @tintimpedro porque o conteúdo é bom demais!!! ❤️"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

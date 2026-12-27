@@ -1,0 +1,166 @@
+{
+ "id": "ref-felipetelespsi-DKZ3RQdOpB0",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DKZ3RQdOpB0",
+ "url": "https://www.instagram.com/reel/DKZ3RQdOpB0/",
+ "data": "2025-06-02",
+ "duracao_s": 99.6,
+ "palavras": 253,
+ "visualizacoes": 25434,
+ "curtidas": 1154,
+ "comentarios": 22,
+ "seguidores_perfil": 24000,
+ "razao": 2.4806,
+ "alcance": 1.0597,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "tecnica-clinica",
+  "inconsciente"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [
+  {
+   "slug": "lacan-seminario-11",
+   "tipo": "livro",
+   "titulo": "Seminário 11 (Os quatro conceitos fundamentais)"
+  },
+  {
+   "slug": "lacan-escritos",
+   "tipo": "livro",
+   "titulo": "Escritos"
+  }
+ ],
+ "em_uma_frase": "Um psicanalista explica que a queixa de nunca ser escolhido não conta um fato do passado, mas cria na fala um jeito de existir, e que o analista deve escutar isso.",
+ "tese": "Dizer 'sou não escolhido' cria um ser na fala, diferente de relatar que 'não sou escolhido'.",
+ "crenca_contestada": "Que a queixa do paciente descreva uma história vivida e que o objetivo da sessão seja ajudá-lo a ser escolhido.",
+ "virada": "Quando a diferença entre os dois modos de dizer mostra que o sujeito é criado no presente da fala.",
+ "exemplo_central": "o paciente que nunca é escolhido nas relações",
+ "forma_central": "OPO-4 | 'Não sou escolhido' parece igual a 'sou não escolhido', mas o primeiro relata um fato e o segundo cria um lugar de ser.",
+ "conceitos": [
+  "fala-ser",
+  "enunciação",
+  "escuta-do-analista",
+  "repetição"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 10.7,
+   "texto": "Um paciente chegar para você e dizer assim, eu não aguento mais não ser escolhido. Toda vez que eu estou em uma relação, eu não sou escolhido. Se",
+   "resumo": "Apresenta a queixa de um paciente que nunca é escolhido nas relações.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 10.7,
+   "fim": 44.3,
+   "texto": "o analista toma isso como queixa, ele vai achar que o objetivo de uma sessão é ajudar esse paciente a ser escolhido. Ou ele pode achar que o objetivo é que o paciente passe a conseguir entender como ele pode ser escolhido. Uma direção do tratamento. Mas o Felipe acabou de dizer para vocês que o sujeito é um efeito da linguagem que é criado no tempo presente da análise, não é uma lembrança. Neste ponto de vista, qual é o escuta do analista? Olha",
+   "resumo": "Mostra que tomar a queixa como meta de ajuda ignora que o sujeito se forma como efeito da linguagem no presente da análise.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "DIST",
+   "ini": 44.3,
+   "fim": 53.0,
+   "texto": "que diferença importante entre eu não sou escolhido ou eu sou não escolhido. Sou não escolhido é existir em algum lugar. esse",
+   "resumo": "Destaca a diferença sutil entre duas ordens de palavras da mesma queixa.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CONC",
+   "ini": 53.0,
+   "fim": 94.1,
+   "texto": "ser, que não é um ser biológico, não é um ser carne e osso, não é um ser da lembrança, não é nem um ser histórico. É um fala-ser. Um ser que acabou de ser criado na fala. E eu estou criando qual ser na fala? Um ser que não é escolhido. Isso cria um ser. É muito diferente eu pensar, putz, que barra, não sou escolhido. Parece que eu estou contando uma relação histórica. Mas o que eu estou querendo dizer é, sou constantemente não escolhido. Porque não escolhido é o meu lugar, é a minha resposta, é a minha repetição. Me",
+   "resumo": "Define o ser criado na fala, nem biológico nem histórico, e liga o lugar de não escolhido à repetição do paciente.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 94.1,
+   "fim": 100.0,
+   "texto": "digam se fez sentido essa diferença de sou não escolhido e não sou escolhido.",
+   "resumo": "Pede ao público que diga se a distinção fez sentido.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / Um paciente chega pra voce e diz assim",
+ "gancho_fala": "Um paciente chegar para você e dizer assim, eu não aguento mais não ser escolhido.",
+ "legenda": {
+  "texto": "Tem uma diferença entre \"é que não sou escolhido\" e \"é que sou não escolhido\" na escura do analista.\n\nO sujeito como efeito da linguagem deve ser percebido com uma criação (em tempo presente e na enunciação) e não como uma lembrança.\n\nA escuta do analista cria esse efeito,  até porque o inconsciente não está ou é DO analisante ou DO analista, ele acontece no efeito de troca durante a sessão.\n\nE como toda produção ele não está dado e é acessado, ele é construído,  produzido...\n\nSeminário 11 e o texto \"Posição do Insconsciente\" nos escritos são ótimas referências para isso.\n\nTrecho do grupo Fundamentos Odisséia, de toda sexta às 14h. Vagas abertas\n\n🎥 @fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Tem uma diferença entre \"é que não sou escolhido\" e \"é que sou não escolhido\" na escura do analista."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "O sujeito como efeito da linguagem deve ser percebido com uma criação (em tempo presente e na enunciação) e não como uma lembrança."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "A escuta do analista cria esse efeito,  até porque o inconsciente não está ou é DO analisante ou DO analista, ele acontece no efeito de troca durante a sessão."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "E como toda produção ele não está dado e é acessado, ele é construído,  produzido..."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Seminário 11 e o texto \"Posição do Insconsciente\" nos escritos são ótimas referências para isso."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Trecho do grupo Fundamentos Odisséia, de toda sexta às 14h. Vagas abertas"
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥 @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Soma que o inconsciente se dá na troca entre analista e analisante, é produzido e não encontrado, e indica leituras.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,170 @@
+{
+ "id": "ref-nataliadadaltopsi-DXHcX1JkfKX",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DXHcX1JkfKX",
+ "url": "https://www.instagram.com/reel/DXHcX1JkfKX/",
+ "data": "2026-04-14",
+ "duracao_s": 72.4,
+ "palavras": 218,
+ "visualizacoes": 128843,
+ "curtidas": 2319,
+ "comentarios": 216,
+ "seguidores_perfil": 457000,
+ "razao": 3.0327,
+ "alcance": 0.2819,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "traicao-e-infidelidade",
+  "relacionamento-amoroso",
+  "desejo-no-casal"
+ ],
+ "abordagens": [
+  "psicologia-social"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga contesta a explicação fácil de que quem trai não presta e propõe olhar a dinâmica emocional por trás, sem justificar a traição.",
+ "tese": "Traição não é falta de caráter: costuma nascer de desejo por novidade e imaturidade emocional.",
+ "crenca_contestada": "Quem trai é pessoa sem caráter e só isso.",
+ "virada": "Quando admite que a traição não se explica por caráter, mas ressalva que isso não a torna justificável nem menos dolorosa.",
+ "exemplo_central": "a infidelidade lida pelas pesquisas de Goldenberg como busca por novidade e validação",
+ "forma_central": "OPO-1 | Não é maldade de caráter, é uma escolha vinda de imaturidade e desejo por novidade mal manejados.",
+ "conceitos": [
+  "infidelidade",
+  "desejo-por-novidade",
+  "imaturidade-emocional"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 6.0,
+   "texto": "Traição não é falta de caráter e eu vou te explicar o porquê. Sei",
+   "resumo": "Abre negando que a traição se explique por defeito de caráter e promete justificar.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CREN",
+   "ini": 6.0,
+   "fim": 21.6,
+   "texto": "que é difícil ouvir isso porque a gente foi ensinada a resumir qualquer infidelidade em Ah, ele traiu porque não presta. Isso é muito simples, confortável de dizer, mas também é bem raso. Porque",
+   "resumo": "Reconhece o desconforto da ideia e critica a resposta simplista e cômoda de que o traidor é mau.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "DADO",
+   "ini": 21.6,
+   "fim": 36.2,
+   "texto": "segundo a psicologia, os estudos como o de Goldenberg, a infidelidade ela nasce muitas vezes de uma coisa bem menos dramática e muito mais comum, que é o desejo por novidade.",
+   "resumo": "Apoia-se em pesquisa citada para dizer que a infidelidade vem com frequência de um desejo comum por novidade.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 36.2,
+   "fim": 49.1,
+   "texto": "Então existe algo ali naquela relação, tédio, necessidade de validação, curiosidade, que a pessoa não soube lidar de forma madura e aí ela vai buscar fora do relacionamento. Mas",
+   "resumo": "Aponta tédio, busca de validação e curiosidade mal manejados como o que empurra a pessoa para fora da relação.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "RESS",
+   "ini": 49.1,
+   "fim": 66.1,
+   "texto": "presta atenção, não ser falta de caráter não torna a traição menos dolorosa e muito menos justificável. Trair é sim uma escolha, mas é uma escolha que geralmente vem de imaturidade emocional e não de maldade. Porque",
+   "resumo": "Ressalva que isso não alivia a dor nem desculpa, e que trair é escolha ligada à imaturidade, não à maldade.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "ARG",
+   "ini": 66.1,
+   "fim": 86.7,
+   "texto": "se a gente reduz tudo a caráter, a gente não entende o problema. Se você não entende o problema, você continua repetindo ele. Porque é muito fácil a gente assumir que todas as infidelidades que tanto acontecem nas relações é todo mundo sem caráter. Então",
+   "resumo": "Argumenta que reduzir tudo a caráter impede entender o problema e leva a repeti-lo.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "CTA",
+   "ini": 86.7,
+   "fim": 100.0,
+   "texto": "se você quer começar a olhar de fato para a dinâmica da relação e entender como funciona o relacionamento com confiança, segurança e saudável, já me segue aqui.",
+   "resumo": "Convida a seguir o perfil para olhar a dinâmica do casal e construir confiança e segurança.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Todo mundo que trai / é sem carater? / *nao estou falando de quem / trai repetidas vezes*",
+ "gancho_fala": "Traição não é falta de caráter e eu vou te explicar o porquê.",
+ "legenda": {
+  "texto": "Com base nas pesquisas da antropóloga\nMirian Goldenberg, (livro Por que Homens e Mulheres Traem? 2011), a infidelidade não é motivada principalmente pelo s3x0, mas sim por questões emocionais como a busca por novidade, valorização e cuidados que não tem na relação.\n\nNão estou justificando, muito menos dizendo que é correto, apenas expondo o contexto por trás dessa escolha que dói tanto em SSO quem foi traído.\n\nTer sido infiel uma vez na vida não te torna um monstro, é possível ressignificar, se arrepender de fato e não repetir aquele comportamento. \n\nTerapia com meu time de confiança e valores variados na bio! @nataliadadaltopsi ✅",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Com base nas pesquisas da antropóloga"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Mirian Goldenberg, (livro Por que Homens e Mulheres Traem? 2011), a infidelidade não é motivada principalmente pelo s3x0, mas sim por questões emocionais como a busca por novidade, valorização e cuidados que não tem na relação."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Não estou justificando, muito menos dizendo que é correto, apenas expondo o contexto por trás dessa escolha que dói tanto em SSO quem foi traído."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Ter sido infiel uma vez na vida não te torna um monstro, é possível ressignificar, se arrepender de fato e não repetir aquele comportamento."
+   },
+   {
+    "b": "CTA",
+    "texto": "Terapia com meu time de confiança e valores variados na bio! @nataliadadaltopsi ✅"
+   }
+  ],
+  "acrescenta": "Cita a fonte (pesquisa e livro de Mirian Goldenberg) e ressalva que o ato não é justificado, além de admitir que quem foi infiel pode se arrepender e mudar.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Terapia com meu time de confiança e valores variados na bio! @nataliadadaltopsi ✅"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,157 @@
+{
+ "id": "ref-rafaelcenson-DYUqq0PMFIU",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DYUqq0PMFIU",
+ "url": "https://www.instagram.com/reel/DYUqq0PMFIU/",
+ "data": "2026-05-14",
+ "duracao_s": 149.3,
+ "palavras": 557,
+ "visualizacoes": 19027,
+ "curtidas": 1787,
+ "comentarios": 165,
+ "seguidores_perfil": 192000,
+ "razao": 1.2266,
+ "alcance": 0.0991,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "funcionamento-da-mente",
+  "autoestima"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "ANA",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Usa a ideia de ver uma série pela metade para mostrar as três fases do aprendizado segundo Bloom e por que pular uma delas faz a pessoa se sentir incapaz.",
+ "tese": "O talento passa por três fases e quem pula a fase de fundação se sente burro por falta de habilidade, não de inteligência.",
+ "crenca_contestada": "Que sentir dificuldade para aprender significa ser burro.",
+ "virada": "Depois de descrever as três fases, aponta que o erro típico é saltar da diversão direto para o estilo pessoal.",
+ "exemplo_central": "ver Breaking Bad começando pela metade",
+ "forma_central": "TEM-1 | O aprendizado tem três etapas em ordem, e pular a do meio trava o avanço.",
+ "conceitos": [
+  "fases-do-talento",
+  "fundação",
+  "prática-com-feedback"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 2.2,
+   "texto": "Será que você é burro ou você só não tem os requisitos? Imagine",
+   "resumo": "Abre com a pergunta provocadora se a dificuldade vem de burrice ou de falta de requisitos.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ANAL",
+   "ini": 2.2,
+   "fim": 18.9,
+   "texto": "que você comece a ver uma série pela metade. Vamos pensar em Friends. Será que você consegue entender a série começando na metade dessa série? Bom, no caso de Friends, talvez sim, porque é uma série ruim. Mas pense numa série boa, como Breaking Bad. Se você começar a ver a série pela metade, você provavelmente não vai entender a motivação dos personagens, você não vai entender o que está acontecendo ali e a série vai parecer um pouco chata e vai parecer um pouco arrastada e muito difícil de você compreender. Porque",
+   "resumo": "Compara o aprendizado a assistir uma boa série a partir do meio, quando nada faz sentido.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "DADO",
+   "ini": 18.9,
+   "fim": 31.6,
+   "texto": "o processo de aprendizado, o processo de entendimento tem uma sequência muito clara que o Benjamin Bloom, nos anos 80, viu ao analisar mais de 120 profissionais em mais de seis áreas do conhecimento. O Bloom percebeu que o talento tem três fases e segue uma lei mais ou menos clara para você saber em qual fase você está e o que está te impedindo de avançar para a próxima. A",
+   "resumo": "Apresenta o estudo de Bloom com profissionais de várias áreas e sua tese de três fases do talento.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 31.6,
+   "fim": 50.8,
+   "texto": "primeira fase, o Bloom, diz que é quando a pessoa se interessa pelo assunto com uma motivação de curiosidade e divertimento. É quando o aluno começa a gostar daquele assunto e vê como um tipo de hobby, ele tem uma curiosidade. E nessa fase, o professor, o papel do professor, o papel do mentor, se você trabalha com o mercado digital, é motivar o aluno. Você precisa dar uma motivação para ele achar o processo divertido. E nesse processo, nessa fase, o prêmio do aluno é ser motivado. O objetivo aqui é premiar o esforço. O simples fato de a pessoa fazer já é o suficiente.",
+   "resumo": "Descreve a fase inicial: curiosidade e diversão, com o mentor motivando e premiando o esforço.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ITEM",
+   "ini": 50.8,
+   "fim": 77.9,
+   "texto": "Quando a gente passa para a segunda fase, o Bloom diz que é quando as pessoas deixam de ver aquilo como hobby e passam a ver como uma profissão. É o momento em que você decide levar a sério aquilo que você tinha a princípio, apenas uma curiosidade. E nessa fase, o Bloom diz que você precisa de um professor que pegue no seu pé. Alguém que consiga te avaliar pela performance. Então a gente para de ver se você simplesmente fez e começa a ver se você está fazendo bem. Você começa a ter alguém que está te corrigindo e está te corrigindo com muita atenção e com muita violência, muitas vezes, para que você progrida e progrida rápido. O prêmio aqui é performance. A gente não quer apenas que você faça, mas que você faça bem. O esforço é pressuposto. Todo mundo aqui está tentando fazer algo bem feito.",
+   "resumo": "Descreve a fase intermediária: o hobby vira ofício, e o professor exigente cobra desempenho e corrige duro.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "ITEM",
+   "ini": 77.9,
+   "fim": 83.7,
+   "texto": "E a terceira fase é quando você começa a desenvolver um estilo pessoal de fazer as coisas. O seu próprio jeito de adaptar aquelas lições e aqueles conceitos para a sua realidade. E",
+   "resumo": "Descreve a última fase: o aprendiz cria um estilo próprio ao adaptar o que aprendeu.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "PONTE",
+   "ini": 83.7,
+   "fim": 100.0,
+   "texto": "o maior erro dos alunos, segundo o Bloom, é que eles tentam passar da fase 1 para a fase 3. Eles querem sair da fase de diversão para a fase de total liberdade e estilo pessoal, sem antes passar pela fase 2, que é a fase de fundação. A fase em que você desenvolve as habilidades reais. Então quando a pessoa tenta pular essas etapas, ela passa a se sentir muito burra e incapaz porque ela, de fato, não adquiriu as habilidades fundamentais para exercer aquela profissão em alto nível.",
+   "resumo": "Aponta o erro mais comum, saltar da fase um para a três, o que gera sensação de incapacidade por falta de base.",
+   "funcao": "virar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Será que você é burro ou você só não tem os requisitos?",
+ "legenda": {
+  "texto": "Eu escrevi um texto com um bom exercício para você entender isso em detalhes. \nComente “inteligente” para receber. É grátis.",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Eu escrevi um texto com um bom exercício para você entender isso em detalhes."
+   },
+   {
+    "b": "CTA",
+    "texto": "Comente “inteligente” para receber. É grátis."
+   }
+  ],
+  "acrescenta": "Oferece um texto gratuito com exercício para aprofundar o tema.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Comente “inteligente” para receber. É grátis."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

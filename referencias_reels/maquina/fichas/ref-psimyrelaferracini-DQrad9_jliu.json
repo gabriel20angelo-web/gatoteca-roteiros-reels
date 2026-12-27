@@ -1,0 +1,132 @@
+{
+ "id": "ref-psimyrelaferracini-DQrad9_jliu",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DQrad9_jliu",
+ "url": "https://www.instagram.com/reel/DQrad9_jliu/",
+ "data": "2025-11-05",
+ "duracao_s": 62.3,
+ "palavras": 180,
+ "visualizacoes": 22936,
+ "curtidas": 1611,
+ "comentarios": 10,
+ "seguidores_perfil": 55000,
+ "razao": 0.9832,
+ "alcance": 0.417,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "conversa-dificil-no-casal",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "ANA",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga compara o diálogo a uma ponte que desaba se faltar a compreensão como estrutura.",
+ "tese": "Não adianta diálogo numa relação se não houver compreensão.",
+ "crenca_contestada": "Que o diálogo, por si só, basta para uma relação saudável.",
+ "virada": "Depois de reconhecer o diálogo como pilar, diz que sem compreensão ele não adianta.",
+ "exemplo_central": "a ponte que desaba sem estrutura",
+ "forma_central": "SEN-2 | O diálogo é como uma ponte e a compreensão é a estrutura que a segura.",
+ "conceitos": [
+  "compreensão",
+  "escuta"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 7.2,
+   "texto": "Não adianta muito existir diálogo dentro de uma relação se não houver compreensão.",
+   "resumo": "Abre afirmando que diálogo sem compreensão pouco serve.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CREN",
+   "ini": 7.2,
+   "fim": 25.6,
+   "texto": "A gente fala muito sobre a importância do diálogo dentro das relações. E realmente, ele é um pilar para que exista uma relação saudável e sustentável para as pessoas que se relacionam ali. Mas",
+   "resumo": "Reconhece o diálogo como pilar das relações saudáveis.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 25.6,
+   "fim": 48.9,
+   "texto": "não adianta de muita coisa existir o diálogo se não existe uma compreensão ou pelo menos o desejo genuíno de buscar compreender o que o outro está falando, o que o outro está sentindo e tentando te comunicar através do diálogo. O",
+   "resumo": "Vira dizendo que falta valor quando não há desejo de compreender o outro.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 48.9,
+   "fim": 82.8,
+   "texto": "diálogo não adianta se o outro está ali só esperando a vez dele de falar para ele se defender. O diálogo não adianta se o outro está ali só esperando a vez dele de falar o que ele sente dentro dessa relação e não está ouvindo e compreendendo o que o outro está falando, o que o outro está sentindo. É",
+   "resumo": "Exemplifica com quem só espera a vez de se defender ou falar.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "ANAL",
+   "ini": 82.8,
+   "fim": 100.0,
+   "texto": "como se o diálogo fosse a ponte dessa relação e a compreensão fosse a estrutura que mantém essa ponte ali em pé. Se não existe a estrutura, essa ponte desaba.",
+   "resumo": "Fecha com a imagem da ponte e da estrutura que a mantém.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  }
+ ],
+ "gancho_tela": "Nao adianta / existir dialogo / ovitizog",
+ "gancho_fala": "Não adianta muito existir diálogo dentro de uma relação se não houver compreensão.",
+ "legenda": {
+  "texto": "O diálogo dentro de uma relação é como se fosse a ponte e a compreensão como se fosse a estrutura, sem uma boa estrutura uma ponte desaba 🤯",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "O diálogo dentro de uma relação é como se fosse a ponte e a compreensão como se fosse a estrutura, sem uma boa estrutura uma ponte desaba 🤯"
+   }
+  ],
+  "acrescenta": "Reforça a analogia da ponte do vídeo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

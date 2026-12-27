@@ -1,0 +1,135 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DSHufo6DaiB",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DSHufo6DaiB",
+ "url": "https://www.instagram.com/reel/DSHufo6DaiB/",
+ "data": "2025-12-11",
+ "duracao_s": 141.4,
+ "palavras": 394,
+ "visualizacoes": 27623,
+ "curtidas": 853,
+ "comentarios": 20,
+ "seguidores_perfil": 55000,
+ "razao": 1.2161,
+ "alcance": 0.5022,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "vicio-em-telas",
+  "tecnologia-e-vida-digital"
+ ],
+ "abordagens": [
+  "neurociencia"
+ ],
+ "formato": "RES",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Responde se o Kindle conta como tempo de tela e explica por que ele é aceito em detox digital.",
+ "tese": "O Kindle é tecnicamente uma tela, mas funciona como tela neutra e não é o tipo de tela que se quer reduzir no detox digital.",
+ "crenca_contestada": "Que o Kindle atrapalha a redução de tempo de tela como o celular.",
+ "virada": "Admite que é uma tela, mas mostra que na prática ele não age como as telas problemáticas.",
+ "exemplo_central": "o Kindle",
+ "forma_central": "OPO-3 | O Kindle é uma tela, mas suas características pesam mais e o tornam diferente do celular.",
+ "conceitos": [
+  "tela-neutra",
+  "detox-digital",
+  "dopamina"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 6.9,
+   "texto": "Muita gente me pergunta se Kindle conta com o tempo de tela, principalmente quando a gente está falando sobre redução de estímulo, controle do uso do celular, e",
+   "resumo": "Coloca a dúvida frequente sobre o Kindle contar como tempo de tela.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "TESE",
+   "ini": 6.9,
+   "fim": 15.5,
+   "texto": "a resposta é, tecnicamente sim, é uma tela, mas na prática ele não funciona como as telas que a gente está tentando reduzir, quando a gente fala, por exemplo, de um detox digital. Por",
+   "resumo": "Responde que sim, mas que não é igual às telas que se busca reduzir.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 15.5,
+   "fim": 76.6,
+   "texto": "quê? Primeiro, que o Kindle usa tinta eletrônica que imita um papel muito bem, inclusive se eu abrir aqui agora, vocês não vão ver nenhum tipo de reflexo de luz direta no meu rosto, então ele tem essa iluminação diferenciada, ele não tem rolagem infinita, não tem notificações, e até a troca de páginas, quando a gente vai fazer, é um pouco mais lenta, justamente para evitar aquele comportamento mais acelerado de estímulo e recompensa que o celular acaba provocando. Então, quando a gente pensa em foco, ansiedade, hiperestimulação, a questão da dopamina, o Kindle funciona como se fosse uma tela neutra, o que a gente chama de tela neutra. Em relação à leitura, ele vai favorecer um ritmo um pouco mais lento, mais profundo, mais calmo, linear, muito parecido com o ritmo de leitura de um livro físico mesmo, inclusive para a higiene do sono, ele costuma ser muito mais bem aceito, justamente por essa questão da luz frontal, ser mais suave, né, uma luz que ela é mais para dentro, não ativa tanto o nosso cérebro, você consegue ajustar também, né, o brilho, a intensidade, e isso acaba diminuindo o impacto ali no adormecer, né, então se você quiser fazer uma leitura aí antes de dormir, para a cama. Então, mesmo nos detoxes digitais, assim, mais rígidos, o Kindle geralmente é aceito, é permitido, porque ele não compete com essa lógica mais acelerada do celular, da rede social.",
+   "resumo": "Lista as razões: tinta eletrônica, sem rolagem infinita nem notificações, ritmo lento e luz suave para o sono.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 76.6,
+   "fim": 82.2,
+   "texto": "Então, assim, resumindo, sim, o Kindle é uma tela, mas não é o tipo de tela que a gente está tentando reduzir.",
+   "resumo": "Resume que é tela, mas não do tipo que se quer diminuir.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "APLIC",
+   "ini": 82.2,
+   "fim": 100.0,
+   "texto": "Então, se a sua meta é diminuir esses estímulos rápidos, né, essa dopamina rápida, essa distração constante, esses conteúdos mais curtos, pode ficar tranquila que ler no Kindle está liberado, inclusive pode ser uma ótima ferramenta para te ajudar a reduzir o seu tempo de uso de tela, né, do celular, das redes sociais, enfim. Então, pode ser uma ótima forma aí de você cuidar do seu bem-estar digital.",
+   "resumo": "Libera a leitura no Kindle e a sugere como aliada do bem-estar digital.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Muitagente me / pergunta se Kindle conta / comotempo detela / principalmente",
+ "gancho_fala": "Muita gente me pergunta se Kindle conta com o tempo de tela, principalmente quando a gente está falando sobre redução de estímulo, controle do uso do celular, e a resposta é, tecnicamente sim, é uma tela, mas na prática ele não funciona como as telas que a gente está tentando reduzir, quando a gente fala, por exemplo, de um detox digital.",
+ "legenda": {
+  "texto": "Se a meta é menos estímulo, mais presença: Kindle está liberado. ✔️📖",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Se a meta é menos estímulo, mais presença: Kindle está liberado. ✔️📖"
+   }
+  ],
+  "acrescenta": "Condensa a mensagem em um veredito curto de liberação.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "neurociencia"
+ ]
+}

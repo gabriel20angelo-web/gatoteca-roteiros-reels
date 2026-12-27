@@ -1,0 +1,74 @@
+slug	rotulo	tema_macro	sinonimos
+relacionamento-amoroso	relacionamento amoroso	REL	namoro|casamento|casal|relacionamento|relacao amorosa|vida a dois
+ciume	ciúme	REL	ciumes|ciumento|ciumenta|possessividade
+termino-e-separacao	término e separação	REL	termino|fim do namoro|separacao|divorcio|rompimento|ex-namorado|ex-namorada
+traicao-e-infidelidade	traição e infidelidade	REL	traicao|infidelidade|ser traido|corno|trair
+desejo-no-casal	desejo e sexualidade no casal	REL	desejo sexual|vida sexual|libido|sexo no casamento|intimidade
+amor-e-paixao	amor e paixão	REL	paixao|apaixonar|amor romantico|amar|amor
+implorar-amor	implorar ou lutar por amor	REL	implorar amor|correr atras|insistir em quem nao quer|desistir de quem nao ama|mete o pe
+relacao-toxica	relação tóxica e abusiva	REL	relacao toxica|relacionamento abusivo|abuso psicologico|manipulacao|gaslighting|toxico
+apego-e-dependencia-afetiva	apego e dependência afetiva	REL	estilo de apego|apego ansioso|apego evitativo|dependencia emocional|dependencia afetiva|carencia afetiva
+homens-e-mulheres-no-amor	homens e mulheres no amor	REL	o que os homens querem|o que as mulheres querem|comportamento masculino|comportamento feminino|homem emocionalmente indisponivel
+conversa-dificil-no-casal	comunicação e conflito no casal	REL	discutir a relacao|brigas de casal|conversa dificil|comunicacao nao violenta|briga
+autoestima	autoestima, autocrítica e amor-próprio	AUT	amor-proprio|amor proprio|autoimagem|autovalor|se valorizar|autoconfianca
+autocobranca	autocobrança e perfeccionismo	AUT	autocritica|cobranca excessiva|perfeccionismo|autoexigencia|ser dura consigo
+lealdade-a-si	lealdade a si mesmo	AUT	fidelidade a si|ser fiel a si|priorizar a si|colocar-se em primeiro lugar|autorrespeito
+sindrome-do-impostor	síndrome do impostor	AUT	impostor|me sentir uma fraude|inseguranca profissional
+agradar-os-outros	agradar os outros	AUT	fazer o que os outros esperam|aprovacao externa|pessoas que agradam|people pleaser|aceitacao do outro
+sofrimento-emocional	sofrimento emocional	EMO	dor emocional|sofrer|sofrimento psiquico|sofrimento
+ansiedade	ansiedade	EMO	ansioso|crise de ansiedade|preocupacao excessiva|panico
+ressentimento-e-perdao	ressentimento e perdão	EMO	ressentimento|rancor|magoa|perdoar|perdao|mágoa
+luto-e-perda	luto e perda	EMO	luto|perda|saudade|morte de alguem
+tristeza-e-depressao	tristeza e depressão	EMO	depressao|deprimido|tristeza|vazio existencial|desanimo
+raiva-e-agressividade	raiva e agressividade	EMO	raiva|ira|agressividade|explosao emocional|controle da raiva
+culpa-e-vergonha	culpa e vergonha	EMO	culpa|culpado|vergonha|sentimento de culpa
+solidao	solidão	EMO	solidao|sentir-se sozinho|isolamento
+familia	família, pais e filhos	FAM	pais e filhos|relacao com os pais|familia de origem|heranca familiar|laco familiar
+maternidade-e-paternidade	maternidade e paternidade	FAM	maternidade|paternidade|ser mae|ser pai|criar filhos|criacao dos filhos|educar filhos
+trauma-de-infancia	infância e feridas da criança	FAM	infancia|crianca interior|ferida de infancia|trauma de infancia|pais narcisistas|negligencia emocional
+funcionamento-da-mente	funcionamento da mente e comportamento	MEN	mecanismo psicologico|comportamento humano|como a mente funciona|psicologia do comportamento
+autossabotagem	autossabotagem	MEN	se sabotar|sabotar a si mesmo|procrastinacao|procrastinar
+vieses-cognitivos	vieses e pensamento automático	MEN	vies cognitivo|vies de confirmacao|pensamento automatico|distorcao cognitiva|racionalizacao
+habitos-e-repeticao	hábitos e compulsão à repetição	MEN	habito|padrao de repeticao|compulsao a repeticao|repetir os mesmos erros|ciclo|voltar ao que faz mal
+defesas-psiquicas	defesas psíquicas	MEN	mecanismo de defesa|negacao|projecao|recalque|repressao|introjecao|esquiva
+inconsciente	inconsciente	MEN	inconsciente pessoal|ato falho|lapso|nao consciente|inconsciente coletivo
+emocoes-e-corpo	emoções e corpo	MEN	somatizacao|psicossomatica|corpo e emocao|sistema nervoso|estresse|cerebro
+sonhos	sonhos	PSI	sonho|sonhar|interpretacao dos sonhos|pesadelo|sono rem
+psicanalise	psicanálise	PSI	sonhos e teoria psicanalítica|teoria psicanalitica|psicanalitico|freudiano|psicanalista|escola freudiana|historia da psicanalise
+lacan-e-conceitos-lacanianos	Lacan e conceitos lacanianos	PSI	lacaniano|objeto a|grafo do desejo|sujeito suposto saber|significante|gozo|fantasma|real simbolico imaginario|quatro discursos
+complexo-de-edipo	Édipo e complexos	PSI	edipo|complexo de edipo|complexo materno|complexo
+psicologia-analitica-junguiana	psicologia analítica (Jung)	PSI	junguiano|psicologia analitica|arquetipo|sombra|persona|individuacao|anima|animus|si-mesmo
+psicologia-comportamental-e-cognitiva	TCC e análise do comportamento	PSI	terapia cognitivo-comportamental|tcc|analise do comportamento|behaviorismo|esquema terapia|terapia do esquema
+fenomenologia-e-existencialismo	fenomenologia e existencialismo	PSI	fenomenologia|existencialismo|existencial|angustia existencial|ser-no-mundo
+sentido-da-vida	sentido da vida	VID	sentido da vida, amadurecimento e bem-estar|proposito de vida|propósito|para que viver|razao de viver|existir
+desejo-e-escolhas	desejo e escolhas	VID	desejo|escolher|escolhas|renuncia|querer|o que eu quero da vida
+tempo-e-envelhecimento	tempo e envelhecimento	VID	tempo|passagem do tempo|envelhecer|idade|maturidade|amadurecer|amadurecimento
+comparacao-e-felicidade	comparação e felicidade	VID	comparacao social|comparar a vida|felicidade|bem-estar|inveja|sucesso
+mudanca-de-vida	mudança e recomeço	VID	mudar de vida|recomeco|mudanca|ano novo|virada de ano|resolucao de ano novo
+limites	limites e conflito	LIM	relações em geral, limites e conflito|colocar limites|impor limites|dizer nao|relacoes em geral|conflito|pessoas que fazem mal
+amizade	amizade	LIM	amigos|amiga|amigo falso|amizade toxica|cortar amizade
+narcisismo	narcisismo	LIM	narcisista|pervertido narcisista|egocentrico|narcisismo
+manipulacao-e-poder	manipulação e poder	LIM	manipulador|manipulacao emocional|jogo de poder|controle do outro
+profissao-do-psicologo	profissão e clínica do psicólogo	CLI	psicologo|formacao do psicologo|carreira do psicologo|ser psicologo|consultorio|clinica|psicologa
+etica-do-psicologo	ética profissional	CLI	etica profissional|sigilo profissional|sigilo|codigo de etica|cfp
+divulgacao-do-psicologo	divulgação e marketing do psicólogo	CLI	marketing para psicologos|divulgar trabalho|redes sociais do psicologo|captar pacientes|posicionamento
+supervisao-e-pratica-deliberada	supervisão e prática deliberada	CLI	supervisao|supervisao clinica|pratica deliberada|expertise clinica|roleplay|intervisao
+estudo-de-caso-clinico	caso e formulação clínica	CLI	formulacao de caso|hipotese clinica|diagnostico diferencial|anamnese|psicodiagnostico|caso clinico
+tecnica-clinica	técnica e intervenção clínica	CLI	intervencao|interpretacao clinica|escuta clinica|escuta|atencao flutuante|associacao livre|silencio terapeutico|confronto terapeutico|psicoeducacao|enquadre|setting|manejo
+relacao-terapeutica	relação terapêutica	CLI	alianca terapeutica|transferencia|contratransferencia|vinculo|ruptura e reparo|fatores comuns|empatia|autenticidade do terapeuta
+terapia-para-o-paciente	terapia para o paciente	TER	fazer terapia|o que esperar da terapia|como a terapia funciona|ir ao psicologo|terapia|psicoterapia|primeira sessao
+terapia-e-resistencia	resistência e abandono da terapia	TER	resistencia|abandono do tratamento|evasao|desistir da terapia
+transtornos-e-diagnosticos	transtornos e diagnósticos	TRA	transtorno|diagnostico|sintoma|tdah|bipolar|borderline|toc|autismo|psicose|neurose|dsm
+tecnologia-e-vida-digital	tecnologia, redes sociais e vida digital	TEC	redes sociais|internet|vida digital|tecnologia|celular|instagram|tiktok|digital
+inteligencia-artificial	inteligência artificial	TEC	ia|chatgpt|inteligencia artificial|robo|algoritmo
+criacao-de-conteudo	criação de conteúdo	TEC	criar conteudo|criador de conteudo|conteudo viral|engajamento|viralizar
+vicio-em-telas	vício em telas e atenção	TEC	vicio em celular|excesso de tela|doomscrolling|atencao fragmentada|dopamina
+sociedade-e-cultura	sociedade, política, gênero e cultura	SOC	sociedade|cultura|politica|fenomeno social|capitalismo|geracao
+genero-e-feminismo	gênero e feminismo	SOC	genero|feminismo|machismo|patriarcado|mulher na sociedade|masculinidade
+consumo-e-propaganda	consumo e propaganda	SOC	consumo|consumismo|propaganda|publicidade|marca|perfume|anuncio|gosto e classe
+classe-e-desigualdade	classe e desigualdade	SOC	classe social|desigualdade|pobreza|bourdieu|capital cultural
+arte-literatura-e-cinema	arte, literatura e cinema	SOC	literatura|filme|serie|poema|romance|obra de arte|cinema|poesia
+mitologia-e-tragedia	mitologia e tragédia	SOC	mito|mitologia|odisseia|iliada|tragedia grega|antigona|edipo rei
+religiao-e-espiritualidade	religião e espiritualidade	SOC	religiao|deus|espiritualidade|fe|ritual
+outros-assuntos	outro	OUT	outro|vlog|publi|divulgacao de curso|trend|bastidores
+escrita-e-oficio-do-conteudo	ofício de escrita e marketing	OUT	escrita|escrever bem|copywriting|ofício|marketing de conteudo

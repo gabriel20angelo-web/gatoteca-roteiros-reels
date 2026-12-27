@@ -1,0 +1,154 @@
+{
+ "id": "ref-_edfran-DdnAKFmBUWb",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "_edfran",
+ "codigo": "DdnAKFmBUWb",
+ "url": "https://www.instagram.com/reel/DdnAKFmBUWb/",
+ "data": "2026-09-22",
+ "duracao_s": 72.0,
+ "palavras": 214,
+ "visualizacoes": 32391,
+ "curtidas": 5223,
+ "comentarios": 28,
+ "seguidores_perfil": 2406,
+ "razao": 11.7231,
+ "alcance": 13.4626,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "PSI",
+ "temas": [
+  "sonhos",
+  "psicanalise",
+  "inconsciente",
+  "sofrimento-emocional"
+ ],
+ "abordagens": [
+  "psicanalise"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 4,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "sigmund-freud",
+   "papel": "base",
+   "obra": "interpretacao-dos-sonhos",
+   "nome": "Sigmund Freud"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "interpretacao-dos-sonhos",
+   "tipo": "livro",
+   "titulo": "A interpretação dos sonhos"
+  }
+ ],
+ "em_uma_frase": "O vídeo mostra como Freud explica que um sonho com angústia pode, mesmo assim, realizar um desejo disfarçado.",
+ "tese": "O pesadelo não derruba a teoria do sonho como desejo; é um problema que a própria teoria precisa explicar.",
+ "crenca_contestada": "A crença de que os pesadelos refutam a ideia de que sonhos realizam desejos.",
+ "virada": "Em vez de ver o pesadelo como contradição, Freud o trata como algo a explicar, e a pergunta passa a ser o que se transforma em nós.",
+ "exemplo_central": "o pesadelo",
+ "forma_central": "OPO-3 | O pesadelo parece contradizer o desejo, mas a teoria o explica como desejo transformado.",
+ "conceitos": [
+  "realizacao-de-desejo",
+  "pesadelo",
+  "desejo-de-punicao"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CREN",
+   "ini": 0.0,
+   "fim": 6.5,
+   "texto": "Freud dizia que os sonhos eram realizações de desejos, mas tem um problema nisso.",
+   "resumo": "Apresenta a objeção de que a teoria do desejo parece falhar diante dos pesadelos.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PERG",
+   "ini": 6.5,
+   "fim": 22.4,
+   "texto": "E os pesadelos? Os pesadelos são o quê? Porque se o sonho é a realização de um desejo reprimido, como explicar sonhar que alguém morreu? Sonhar que está sendo perseguido, sentir medo no sonho?",
+   "resumo": "Pergunta como o medo e a perseguição cabem num sonho que realiza desejo reprimido.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 22.4,
+   "fim": 68.2,
+   "texto": "Freud não ignorou essa contradição, muito pelo contrário. Em A Interpretação dos Sonhos, ele busca explicar como é possível um sonho te gerar angústia, mesmo que lá na base dele tenha a realização de um desejo. Uma das possibilidades é que a realização do desejo seja acompanhada com uma transformação que impede que ela seja reconhecida diretamente. Em outros casos, Freud também considera a possibilidade de um desejo de punição estar envolvido. Ele também discute os chamados sonhos de advertência, e a relação entre o sonho e a tentativa de lidar com aquilo que provoca a tensão psíquica.",
+   "resumo": "Mostra que Freud encara a contradição, com desejo transformado, desejo de punição e sonhos de advertência.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "PONTE",
+   "ini": 68.2,
+   "fim": 79.9,
+   "texto": "Ou seja, para ele, o pesadelo não derruba a teoria da realização do desejo. Ele é apenas um problema que a própria teoria precisa explicar.",
+   "resumo": "Conclui que o pesadelo é questão a explicar, não prova contra a teoria.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 79.9,
+   "fim": 100.0,
+   "texto": "E é aí que estudar o sonho se torna interessante. Porque a pergunta que você tem a se fazer não é o porquê eu tive esse pesadelo, mas o que está sendo transformado dentro de mim nessa experiência que eu tive enquanto dormia.",
+   "resumo": "Troca a pergunta do porquê do pesadelo por o que se transforma em nós durante ele.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Freud dizia que os sonhos eram realizações de desejos, mas tem um problema nisso.",
+ "legenda": {
+  "texto": "Para Freud, mesmo um pesadelo poderia estar relacionado a um desejo, ainda que esse desejo apareça transformado e acompanhado de angústia.\n\nPor isso, entender um sonho não é olhar apenas para o que aconteceu nele, mas tentar compreender o que pode estar por trás daquela experiência.",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Para Freud, mesmo um pesadelo poderia estar relacionado a um desejo, ainda que esse desejo apareça transformado e acompanhado de angústia."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Por isso, entender um sonho não é olhar apenas para o que aconteceu nele, mas tentar compreender o que pode estar por trás daquela experiência."
+   }
+  ],
+  "acrescenta": "Retoma a ideia do desejo transformado e propõe olhar o que está por trás da experiência.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise"
+ ]
+}

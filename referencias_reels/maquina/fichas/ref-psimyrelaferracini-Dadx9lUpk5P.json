@@ -1,0 +1,124 @@
+{
+ "id": "ref-psimyrelaferracini-Dadx9lUpk5P",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "Dadx9lUpk5P",
+ "url": "https://www.instagram.com/reel/Dadx9lUpk5P/",
+ "data": "2026-07-06",
+ "duracao_s": 56.7,
+ "palavras": 148,
+ "visualizacoes": 354457,
+ "curtidas": 28938,
+ "comentarios": 74,
+ "seguidores_perfil": 55000,
+ "razao": 15.1938,
+ "alcance": 6.4447,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "LIM",
+ "temas": [
+  "limites",
+  "culpa-e-vergonha",
+  "agradar-os-outros",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "ordem_alerta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Responde a comentários dizendo que, ao pôr limites ou se priorizar, é normal incomodar o outro, e que isso não é algo a evitar.",
+ "tese": "Talvez você precise aprender a sustentar o desconforto de ter causado desconforto ao outro.",
+ "crenca_contestada": "Que causar desconforto ao outro é algo que se deve evitar a todo custo.",
+ "virada": null,
+ "exemplo_central": "o limite ou o não que incomoda o outro",
+ "forma_central": "OPO-1 | Não se trata de evitar o desconforto do outro, e sim de suportar o seu e deixar o outro suportar o dele.",
+ "conceitos": [
+  "tolerância-ao-desconforto",
+  "culpa"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 10.8,
+   "texto": "Talvez você precise aprender a sustentar o desconforto em saber que causou um desconforto ao outro.",
+   "resumo": "Propõe que é preciso aprender a suportar o mal-estar de ter incomodado alguém.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "RELATO",
+   "ini": 10.8,
+   "fim": 58.8,
+   "texto": "Fiz um outro vídeo falando sobre não ser a sua responsabilidade ter que fazer o outro se sentir melhor depois de te magoar e recebi vários comentários de pessoas dizendo que é muito difícil lidar com a culpa e com o desconforto que sentem ao saber que causaram o desconforto ao outro. E por isso eu acho muito importante nós falarmos sobre a importância então de aprender a sustentar esse desconforto. Porque",
+   "resumo": "Conta que um vídeo anterior gerou comentários sobre a dificuldade com a culpa, e por isso volta ao tema.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 58.8,
+   "fim": 84.5,
+   "texto": "muitas vezes quando estabelecemos um limite, quando dizemos não, quando escolhemos nos priorizar, sermos honestas ou por muitas vezes escolher diferente daquilo que o outro acha melhor para nós, podemos sim causar um desconforto a esse outro. Mas",
+   "resumo": "Explica que limites, recusas e escolhas próprias podem incomodar o outro.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 84.5,
+   "fim": 100.0,
+   "texto": "não é sua responsabilidade ter que evitar isso, até porque esse outro também tem que ser capaz de sustentar o próprio desconforto.",
+   "resumo": "Conclui que evitar isso não é seu dever, pois o outro também deve suportar o próprio desconforto.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Talvezvoce / precise aprender",
+ "gancho_fala": "Talvez você precise aprender a sustentar o desconforto em saber que causou um desconforto ao outro.",
+ "legenda": {
+  "texto": "Ao nos posicionarmos dentro de uma relação podemos sim causar um desconforto ao outro e diante disso, muitas vezes, sentimos culpa, vontade de voltar atrás, de fazer o outro se sentir melhor, mas corremos o risco de minimizarmos o que sentimos apenas para que o outro deixe de se sentir desconfortável. E o quanto isso é justo com o que você sente?",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Ao nos posicionarmos dentro de uma relação podemos sim causar um desconforto ao outro e diante disso, muitas vezes, sentimos culpa, vontade de voltar atrás, de fazer o outro se sentir melhor, mas corremos o risco de minimizarmos o que sentimos apenas para que o outro deixe de se sentir desconfortável. E o quanto isso é justo com o que você sente?"
+   }
+  ],
+  "acrescenta": "Descreve o risco de minimizar o que se sente por culpa e termina com uma pergunta sobre justiça consigo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

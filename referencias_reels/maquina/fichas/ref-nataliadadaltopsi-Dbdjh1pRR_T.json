@@ -1,0 +1,156 @@
+{
+ "id": "ref-nataliadadaltopsi-Dbdjh1pRR_T",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "Dbdjh1pRR_T",
+ "url": "https://www.instagram.com/reel/Dbdjh1pRR_T/",
+ "data": "2026-07-31",
+ "duracao_s": 112.5,
+ "palavras": 327,
+ "visualizacoes": 75507,
+ "curtidas": 1068,
+ "comentarios": 35,
+ "seguidores_perfil": 457000,
+ "razao": 1.7773,
+ "alcance": 0.1652,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "religiao-e-espiritualidade",
+  "sociedade-e-cultura"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga defende que morar junto antes do casamento ajuda a conhecer o parceiro de verdade, desde que o casal esteja pronto.",
+ "tese": "Morar junto antes de casar é um caminho possível e saudável quando há conversa, intenção de casar e autonomia financeira.",
+ "crenca_contestada": "Morar junto antes de casar é errado, deixa a mulher esperando e vai contra a religião.",
+ "virada": null,
+ "exemplo_central": "ver como o namorado acorda e trata você no pior dia dele na rotina da casa",
+ "forma_central": "ESC-1 | Se o casal quer casar, conversou e tem autonomia, morar junto antes é saudável.",
+ "conceitos": [
+  "autonomia-financeira"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 2.8,
+   "texto": "Minha opinião polêmica sobre morar junto antes de casar. Fiz",
+   "resumo": "Anuncia uma opinião polêmica sobre coabitar antes do casamento.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "RELATO",
+   "ini": 2.8,
+   "fim": 16.2,
+   "texto": "um post sobre isso lá na outra rede e levei algum hate porque diziam que eu estava incentivando mulheres a ficar nessa espera, né? Nessa expectativa de ser pedido em casamento e de estar sendo enrolada ali pelo namorado, pelo noivo e etc.",
+   "resumo": "Conta que um post anterior gerou críticas de que incentivaria mulheres a esperar pedido de casamento.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 16.2,
+   "fim": 40.4,
+   "texto": "Mas eu acho que se você tem a intenção de casar, se vocês dois já sentaram, conversaram sobre isso e estão vendo ali que não faz mais sentido morar com os pais, né? Que vocês estão prontos para dar esse passo. Você já tem autonomia financeira e tal da família de origem e vocês querem construir uma vida juntos? É um caminho possível e saudável, sim, vocês morarem juntos antes de assinar ali o casamento, de fazer a cerimônia. Aí",
+   "resumo": "Defende que, havendo conversa, prontidão e independência financeira, coabitar é opção viável e saudável.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "CREN",
+   "ini": 40.4,
+   "fim": 44.6,
+   "texto": "muita gente falou sobre ser cristão, né? E que isso não é permitido.",
+   "resumo": "Registra que muitos comentaristas apontaram a proibição pela fé cristã.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "ARG",
+   "ini": 44.6,
+   "fim": 79.8,
+   "texto": "Só que assim, como psicóloga, eu acabo falando de várias formas possíveis de se relacionar não baseado ali na Bíblia e em religiões. Muitas pessoas que eu conheço também moraram junto antes de casar e conseguem ver uma vantagem nisso, porque é só na prática, no dia a dia que você vê quem é esse cara, quem é esse seu namorado, no pior dia dele. Como que ele acorda todos os dias? Como que ele te trata quando você está mal, quando você está para baixo? Há dias, né? Como que é essa fase ruim do relacionamento ali, na prática, se ele é um adulto funcional, se ele te ajuda mesmo com as tarefas domésticas?",
+   "resumo": "Responde como psicóloga que há outros modos de se relacionar e que só a convivência revela o parceiro nos dias ruins e nas tarefas domésticas.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "RESS",
+   "ini": 79.8,
+   "fim": 96.9,
+   "texto": "Gente, eu sei que dá para ter uma percepção boa de você namorando, né? Tipo, em casas diferentes e se encontrando às vezes. Mas você morar junto, acordar e ir dormir todo dia do lado da pessoa por um tempo, você acaba tendo mais segurança de onde você está pisando e com quem você vai casar.",
+   "resumo": "Admite que namorar em casas separadas dá boa impressão, mas a convivência diária traz mais segurança na escolha.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "CTA",
+   "ini": 96.9,
+   "fim": 100.0,
+   "texto": "Mas me diz aí o que você acha sobre isso.",
+   "resumo": "Convida o público a opinar.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Morar junto ANTES de / casar nao é certo?",
+ "gancho_fala": "Minha opinião polêmica sobre morar junto antes de casar.",
+ "legenda": {
+  "texto": "Seja qual for sua escolha, ela será acompanhada de algum risco! Que seja o menor possível quando se trata de algo tão sério como o casamento ❤️‍🩹\n\nPara mais reflexões sobre relacionamentos @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Seja qual for sua escolha, ela será acompanhada de algum risco! Que seja o menor possível quando se trata de algo tão sério como o casamento ❤️‍🩹"
+   },
+   {
+    "b": "CTA",
+    "texto": "Para mais reflexões sobre relacionamentos @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": "Reforça que toda escolha traz risco e que o objetivo é minimizá-lo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Para mais reflexões sobre relacionamentos @nataliadadaltopsi"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

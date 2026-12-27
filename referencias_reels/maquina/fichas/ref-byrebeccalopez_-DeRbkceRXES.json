@@ -1,0 +1,145 @@
+{
+ "id": "ref-byrebeccalopez_-DeRbkceRXES",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DeRbkceRXES",
+ "url": "https://www.instagram.com/reel/DeRbkceRXES/",
+ "data": "2026-10-09",
+ "duracao_s": 45.7,
+ "palavras": 174,
+ "visualizacoes": 1589,
+ "curtidas": 3,
+ "comentarios": 0,
+ "seguidores_perfil": 271,
+ "razao": 0.825,
+ "alcance": 5.8635,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "MEN",
+ "temas": [
+  "autossabotagem",
+  "autoestima"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica por que dá vontade de desistir justo quando as coisas vão bem.",
+ "tese": "A autossabotagem aparece também quando as coisas dão certo, por causa da distância entre o querer consciente e o que se acredita por dentro.",
+ "crenca_contestada": "Que a autossabotagem só aparece quando as coisas dão errado.",
+ "virada": null,
+ "exemplo_central": "a vontade de desistir quando se está evoluindo",
+ "forma_central": "OPO-2 | O que se quer conscientemente de um lado e o que se acredita por dentro do outro.",
+ "conceitos": [
+  "autossabotagem"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 9.8,
+   "texto": "Por que é que surge uma vontade estranha de desistir quando as coisas finalmente estão dando certo? Você",
+   "resumo": "Pergunta por que surge vontade de desistir quando tudo finalmente dá certo.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 9.8,
+   "fim": 23.0,
+   "texto": "percebe que você tá conseguindo, você tá evoluindo e aí entra aquele pensamento. Mas será que eu realmente vou conseguir sustentar isso? É",
+   "resumo": "Descreve o pensamento de dúvida sobre sustentar a evolução.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 23.0,
+   "fim": 28.7,
+   "texto": "aí que entra nossa querida inimiga, a maldita autossabotagem.",
+   "resumo": "Nomeia o fenômeno como autossabotagem.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 28.7,
+   "fim": 68.4,
+   "texto": "A autossabotagem pode muito bem aparecer, não só quando as coisas estão dando errado, mas quando estão dando certo. Porque aí isso vai exigir de você agora uma confiança em sustentar o que você tá fazendo. E aí você fica sem entender porque na verdade você quer fazer aquilo. Você não quer parar, só quer uma diferença entre o seu querer consciente e no que você tem acreditado interiormente. Eu",
+   "resumo": "Explica que ela surge no sucesso, onde há conflito entre querer consciente e crença interna.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CENA",
+   "ini": 68.4,
+   "fim": 91.4,
+   "texto": "quero continuar, eu quero ser uma pessoa que não vai parar, mas no meu pensamento eu sei que eu não vou conseguir, que eu não vou continuar e que eu sou uma pessoa que já tem tendência a falhar. Mas",
+   "resumo": "Dá a voz interior de quem quer continuar mas acredita que vai falhar.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 6,
+   "b": "CTA",
+   "ini": 91.4,
+   "fim": 100.0,
+   "texto": "como é que vence essa autossabotagem? Isso aí vai ficar pra algum outro vídeo.",
+   "resumo": "Deixa a pergunta de como vencê-la para outro vídeo.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "por que / surge / uma / vontade",
+ "gancho_fala": "Por que é que surge uma vontade estranha de desistir quando as coisas finalmente estão dando certo?",
+ "legenda": {
+  "texto": "na parte 2 falo de estratégias pra lutar contra essa praga hahaha \n\n#psicologia#curisidade#conhecimento#motivação#explore",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "na parte 2 falo de estratégias pra lutar contra essa praga hahaha"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicologia#curisidade#conhecimento#motivação#explore"
+   }
+  ],
+  "acrescenta": "Avisa que a parte 2 traz estratégias contra a autossabotagem.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "na parte 2 falo de estratégias pra lutar contra essa praga hahaha"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

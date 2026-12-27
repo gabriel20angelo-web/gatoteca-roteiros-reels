@@ -1,0 +1,128 @@
+{
+ "id": "ref-rafaelcenson-C36QRBJtj26",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C36QRBJtj26",
+ "url": "https://www.instagram.com/reel/C36QRBJtj26/",
+ "data": "2024-02-28",
+ "duracao_s": 90.0,
+ "palavras": 206,
+ "visualizacoes": 24947,
+ "curtidas": 837,
+ "comentarios": 21,
+ "seguidores_perfil": 192000,
+ "razao": 1.6082,
+ "alcance": 0.1299,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "criacao-de-conteudo",
+  "tecnologia-e-vida-digital",
+  "divulgacao-do-psicologo"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "emocional",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 1,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Satiriza os textos padronizados do Instagram e pergunta onde foi parar a criatividade de quem a vende.",
+ "tese": "Os textos do Instagram estão todos iguais e faltam originalidade, técnica e pessoa por trás.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o post de antes e depois com foto antiga e foto de estúdio",
+ "forma_central": "SEN-4 | Os textos do Instagram seguem o mesmo molde repetido.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 5.3,
+   "texto": "Você já sentiu que todos os textos no Instagram estão iguais?",
+   "resumo": "Abre perguntando se o leitor já notou que os textos do Instagram são todos iguais.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 5.3,
+   "fim": 49.0,
+   "texto": "Começam com uma frase curta e moralizante de impacto, uma rápida historinha de como o sujeito era pobre, egoísta, imaturo, preguiçoso e imaturo de novo. Palavras-chave, humildade, sacrifício, serviço e sofrimento. Uma foto do passado com baixa qualidade, um ar de pobre levemente repulsivo, mas só de leve, pra não escandalizar. Intensificado pelo contraste com a foto nova posta ao seu lado, feita num estúdio com o fulano lançando um olhar empresarial e contemplativo para o horizonte. Uma expressão insondável de não quero só dinheiro, mas tenho muito dinheiro.",
+   "resumo": "Pinta a cena típica do post de superação, com historinha de pobreza e fotos de antes e depois.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 49.0,
+   "fim": 74.8,
+   "texto": "Ou o texto é um reforço tribal pra mostrar como o outro lado é mau e unir os seguidores pela raiva espumante, ou é uma boutique meio brega vendendo virtudes com sorrisos açucarados. Também pode ser um sermão, claro, escrito no Monte Olimpo do Instagram e despachado aos meros seguidores mortais e imperfeitos. Cadê",
+   "resumo": "Lista outros moldes repetidos: o reforço tribal, a boutique de virtudes e o sermão.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "REFL",
+   "ini": 74.8,
+   "fim": 100.0,
+   "texto": "as campanhas inovadoras e criativas da nova geração de cópia? Onde estão os textos profundos rasgando a alma de tantos formados em psicoterapia e psicologia? Cadê a criatividade nos textos de quem vende justamente a criatividade nos textos? Cadê a personalidade nos textos de quem exalta a personalidade? Cadê as pessoas?",
+   "resumo": "Fecha cobrando criatividade, profundidade e personalidade de quem vende exatamente isso.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "voce ja sentiu que todos os textos",
+ "gancho_fala": "Você já sentiu que todos os textos no Instagram estão iguais?",
+ "legenda": {
+  "texto": "Cadê a originalidade e a técnica nos textos? Cadê a individualidade? A sinceridade real, que não é só uma cópia mal feita deste ou daquele influenciador?\n\nCadê os BONS textos?\n\nCadê… você?",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Cadê a originalidade e a técnica nos textos? Cadê a individualidade? A sinceridade real, que não é só uma cópia mal feita deste ou daquele influenciador?"
+   },
+   {
+    "b": "PERG",
+    "texto": "Cadê os BONS textos?"
+   },
+   {
+    "b": "PERG",
+    "texto": "Cadê… você?"
+   }
+  ],
+  "acrescenta": "Repete a cobrança em perguntas e termina apontando para o próprio leitor.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,123 @@
+{
+ "id": "ref-psimyrelaferracini-DPwHW4yjmqZ",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DPwHW4yjmqZ",
+ "url": "https://www.instagram.com/reel/DPwHW4yjmqZ/",
+ "data": "2025-10-13",
+ "duracao_s": 51.9,
+ "palavras": 137,
+ "visualizacoes": 6203,
+ "curtidas": 287,
+ "comentarios": 6,
+ "seguidores_perfil": 55000,
+ "razao": 0.2659,
+ "alcance": 0.1128,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "EMO",
+ "temas": [
+  "ressentimento-e-perdao",
+  "culpa-e-vergonha",
+  "autoestima"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga, a partir de uma frase, diz que não perdoar é possível e que a autoculpa por isso aumenta o sofrimento.",
+ "tese": "Às vezes o melhor é perdoar-se por não conseguir perdoar.",
+ "crenca_contestada": "Que se deve perdoar por obrigação, como muitos dizem.",
+ "virada": "Passa da dificuldade de perdoar para a crítica ao discurso do que devemos fazer.",
+ "exemplo_central": "a situação que não se consegue perdoar",
+ "forma_central": "OPO-1 | Em vez de forçar o perdão, perdoa-se por não poder perdoar agora.",
+ "conceitos": [
+  "perdão",
+  "autoculpa"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 10.2,
+   "texto": "Às vezes, o melhor que podemos fazer é nos perdoarmos por não poder perdoar.",
+   "resumo": "Abre com uma citação sobre perdoar-se por não perdoar.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 10.2,
+   "fim": 51.8,
+   "texto": "Essa frase da Ana Sui traz a importante reflexão de que podemos sim nos depararmos ao longo da vida com situações que não conseguimos perdoar, que nos ferem de maneiras e em lugares que a gente fica perdido, que a gente não sabe muito bem o que fazer, e a gente até tenta, mas não consegue perdoar.",
+   "resumo": "Comenta que há feridas que não se consegue perdoar, apesar da tentativa.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 51.8,
+   "fim": 83.9,
+   "texto": "E eu acredito que falar sobre isso hoje é muito importante, porque vivemos um movimento de pessoas nos dizendo o que devemos ou não fazer, e perdoar é uma dessas coisas. Mas existem situações que por mais que a gente tente, não conseguimos perdoar.",
+   "resumo": "Critica a pressão social sobre o que devemos fazer, incluindo perdoar.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 83.9,
+   "fim": 100.0,
+   "texto": "E diante disso, o melhor que podemos fazer então é nos perdoarmos por não poder perdoar naquele momento, hoje. Amanhã, quem sabe?",
+   "resumo": "Conclui que cabe se perdoar por ora, deixando o amanhã aberto.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "ovitizogD / \"Asvezes, 0 / melhorque / podemosfazer",
+ "gancho_fala": "Às vezes, o melhor que podemos fazer é nos perdoarmos por não poder perdoar.",
+ "legenda": {
+  "texto": "Podemos nos deparar ao longo da vida com situações que por mais que a gente tente não conseguimos perdoar. E se não olhamos com cuidado para isso, podemos passar a nos culpar e sofrer ainda mais por conta de não conseguir. Por isso, as vezes o melhor que podemos fazer é sim nos perdoarmos por não poder perdoar, hoje. Amanhã, quem sabe! ❤️‍🩹",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Podemos nos deparar ao longo da vida com situações que por mais que a gente tente não conseguimos perdoar. E se não olhamos com cuidado para isso, podemos passar a nos culpar e sofrer ainda mais por conta de não conseguir. Por isso, as vezes o melhor que podemos fazer é sim nos perdoarmos por não poder perdoar, hoje. Amanhã, quem sabe! ❤️‍🩹"
+   }
+  ],
+  "acrescenta": "Soma o risco de se culpar e sofrer mais por não conseguir perdoar.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

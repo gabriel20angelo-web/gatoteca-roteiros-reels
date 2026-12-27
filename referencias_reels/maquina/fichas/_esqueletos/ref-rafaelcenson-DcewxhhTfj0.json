@@ -1,0 +1,148 @@
+{
+ "id": "ref-rafaelcenson-DcewxhhTfj0",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DcewxhhTfj0",
+ "url": "https://www.instagram.com/reel/DcewxhhTfj0/",
+ "data": "2026-08-25",
+ "duracao_s": 179.1,
+ "palavras": 587,
+ "visualizacoes": 26768,
+ "curtidas": 1968,
+ "comentarios": 51,
+ "seguidores_perfil": 192000,
+ "razao": 1.7256,
+ "alcance": 0.1394,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [],
+ "abordagens": [],
+ "formato": "POL",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 4
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 10.2,
+   "texto": "Você acorda e vê que o Cristiano Ronaldo respondeu o seu comentário no Instagram. Você não liga tanto porque a Lana Del Rey já te xingou no Twitter e você já encontrou a Emília Clark no Raya, o Tinder dos ricos. A sua mãe pergunta, Emília quem? Não importa. Você está a um post de falar com os seus ídolos.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "PERG",
+   "ini": 10.2,
+   "fim": 12.4,
+   "texto": "Mas isso não significa também que você está competindo com eles? Pensa comigo.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 12.4,
+   "fim": 16.9,
+   "texto": "A aura da celebridade dependia de duas coisas. Ela precisava ser reconhecida por muitas pessoas e conhecida por ser inacessível. Essas circunstâncias desapareceram por dois motivos. Todos",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 16.9,
+   "fim": 43.3,
+   "texto": "os seus amigos assistiam aos mesmos programas, ouviam os mesmos CDs. Você já ouviu falar ou até já viu Titanic? Você sabe quem é o Michael Jackson? Mas o que você acha do The Streamer Awards? Ou porque você deveria ter medo dos fãs de BTS? Isso porque até o começo dos anos 2000 a gente vivia num tipo de monocultura. As celebridades ocupavam os mesmos palcos. Isso era bom porque de um lado nós podíamos conversar mais ou menos sobre as mesmas coisas a respeito da cultura popular. Hoje há muitos palcos e a audiência de um pode ignorar completamente o que está acontecendo em outro palco. O algoritmo criou um mainstream personalizado. Claro que sempre houve uma cultura alternativa. Mas você precisava se esforçar para encontrar o diferente. Saí de casa, visitar uma locadora, perder tempo num sebo. Agora você tem um rodízio de cultura 24 horas por dia na sua mão. O",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ITEM",
+   "ini": 43.3,
+   "fim": 64.6,
+   "texto": "segundo motivo é que as celebridades perderam aura. A aura, ao contrário do que você pensa, não é farmada com malabarismos. A aura, segundo Walter Benjamin, depende da distância. A celebridade estava na TV e você não estava. Elas falavam e você ouvia. Os nossos ídolos eram vistos em condições muito diferentes das nossas. Tela de cinema, revista de gente famosa, entrevista de TV. Agora eles estão no nosso feed. Eles vendem cursos. Eles têm comunidades. Eles discordam do que nós dizemos sobre eles em tempo real. Mas quando você consome a imagem de um ídolo nas mesmas condições, nos mesmos meios em que você consome e produz as suas próprias coisas, a aura evapora. Você só precisa de um celular para começar, baby. Por",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "MEC",
+   "ini": 64.6,
+   "fim": 85.7,
+   "texto": "isso eles não podem dizer que são gente como a gente sem gerar um tipo de rivalidade. Nós é que te criamos. Você não seria nada sem nós, seu ingrato, seu vendido. E quando eles querem ser gente como a gente, eles passam a ser tratados como a gente. Trata gente como a gente. Como se tivessem sido traídos por um colega que ganhou na Mega Sena e não convidou nem para um churrasco. Um fã, então, passa a tratar a celebridade não como um ídolo distante, mas como um projeto pessoal de luxo. É por isso que o amor cego de um fã e o ódio mortal de um hater vem da mesma fonte. A ilusão de intimidade que essa rede oferece. A",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "SINT",
+   "ini": 85.7,
+   "fim": 92.2,
+   "texto": "celebridade tradicional morreu porque ela aceitou ser gente como a gente e jogar o nosso jogo. O problema é que a gente é que queria ser como ela. Nem a gente queria ser como a gente mesmo. E",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "REFL",
+   "ini": 92.2,
+   "fim": 100.0,
+   "texto": "se a distância acabou e a rivalidade tomou o lugar da admiração? Talvez a pergunta não seja mais quem é famoso. Talvez seja quem está vendendo o quê. Será que celebridade hoje é um outro nome para influencer? Influencer, só um outro nome para marqueteiro?",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "Sao os fas que matam / os idolos",
+ "gancho_fala": "Você acorda e vê que o Cristiano Ronaldo respondeu o seu comentário no Instagram.",
+ "legenda": {
+  "texto": "Siga o @rafaelcenson já que é uma pena nunca mais termos um Michael Jackson.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Siga o @rafaelcenson já que é uma pena nunca mais termos um Michael Jackson."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

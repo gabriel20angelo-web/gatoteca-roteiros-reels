@@ -1,0 +1,127 @@
+{
+ "id": "ref-psimyrelaferracini-DWT4cgpDrxv",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DWT4cgpDrxv",
+ "url": "https://www.instagram.com/reel/DWT4cgpDrxv/",
+ "data": "2026-03-25",
+ "duracao_s": 58.2,
+ "palavras": 168,
+ "visualizacoes": 31332,
+ "curtidas": 1968,
+ "comentarios": 17,
+ "seguidores_perfil": 55000,
+ "razao": 1.343,
+ "alcance": 0.5697,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "culpa-e-vergonha",
+  "defesas-psiquicas"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Defende que assumir o erro, em vez de se justificar, permite responsabilizar-se, reparar e aprender, sem invalidar o outro.",
+ "tese": "Reconhecer o erro importa mais do que justificá-lo, porque o que pesa é o que se faz depois dele.",
+ "crenca_contestada": "Que justificar o erro seja uma forma aceitável de lidar com ele.",
+ "virada": "Passa do desconforto universal de errar para as consequências de justificar em vez de reconhecer.",
+ "exemplo_central": "justificar o erro em vez de reconhecê-lo",
+ "forma_central": "OPO-2 | Reconhecer o erro e justificar o erro levam a posições opostas: responsabilidade ou defesa.",
+ "conceitos": [
+  "responsabilização",
+  "defesa",
+  "reparação"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 7.1,
+   "texto": "Você realmente reconhece os seus erros ou você apenas tenta justificá-los?",
+   "resumo": "Abre com uma pergunta ao espectador: ele reconhece os próprios erros ou apenas os justifica?",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 7.1,
+   "fim": 31.5,
+   "texto": "Independente da forma como você aprendeu a lidar com os erros, errar é desconfortável. É muito ruim essa sensação de se deparar com a possibilidade de ter falhado, magoado alguém ou com a sensação de que você poderia ter feito diferente.",
+   "resumo": "Normaliza o incômodo de errar, venha a pessoa da criação que vier, lembrando a possibilidade de ter falhado ou magoado alguém.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 31.5,
+   "fim": 80.4,
+   "texto": "Só que quando você não assume o lugar de reconhecer os erros e tenta apenas justificá-los, você sai da posição de se responsabilizar por eles e assume por muitas vezes uma posição de defesa. E com isso acaba por muitas vezes desvalidando o que o outro sente, não lidando com as consequências, com a tentativa e a necessidade por muitas vezes de se redimir, de reparar e até de aprender com aquele erro para que numa próxima vez você faça diferente. Porque",
+   "resumo": "Argumenta que justificar tira a pessoa da responsabilidade e a põe em defesa, invalidando o outro e impedindo reparar e aprender.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 80.4,
+   "fim": 100.0,
+   "texto": "por muitas vezes não é o erro que pesa mais, é o que a gente faz após ele. Então assumir o lugar de reconhecer é muito mais importante do que apenas justificar.",
+   "resumo": "Conclui que o peso está na reação ao erro, e reconhecer vale mais que se justificar.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Vocerealmente / recomhece os",
+ "gancho_fala": "Você realmente reconhece os seus erros ou você apenas tenta justificá-los?",
+ "legenda": {
+  "texto": "o que importa mais é o que a gente faz após o erro ✨\n\nerrar é desconfortável mesmo, mas tentar apenas justificar o erro ao invés de reconhecer te tira da posição de assumir a responsabilidade e te coloca, muitas vezes, em uma posição de defesa, o que acaba invalidando o que o outro pode ter sentido com o seu erro e não te permite se redimir caso seja necessário e nem aprender/refletir para que em uma próxima vez possa agir de uma outra forma!",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "o que importa mais é o que a gente faz após o erro ✨"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "errar é desconfortável mesmo, mas tentar apenas justificar o erro ao invés de reconhecer te tira da posição de assumir a responsabilidade e te coloca, muitas vezes, em uma posição de defesa, o que acaba invalidando o que o outro pode ter sentido com o seu erro e não te permite se redimir caso seja necessário e nem aprender/refletir para que em uma próxima vez possa agir de uma outra forma!"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

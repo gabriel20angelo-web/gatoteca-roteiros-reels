@@ -1,0 +1,122 @@
+{
+ "id": "ref-nataliadadaltopsi-DWbuvTOEVCa",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DWbuvTOEVCa",
+ "url": "https://www.instagram.com/reel/DWbuvTOEVCa/",
+ "data": "2026-03-28",
+ "duracao_s": 50.9,
+ "palavras": 182,
+ "visualizacoes": 37127,
+ "curtidas": 638,
+ "comentarios": 10,
+ "seguidores_perfil": 457000,
+ "razao": 0.8739,
+ "alcance": 0.0812,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 5.5,
+   "texto": "Eu vejo que muitas mulheres erram nisso aqui no relacionamento. É",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 5.5,
+   "fim": 53.3,
+   "texto": "o seguinte, eu vou deixar de sair com as minhas amigas, porque eu quero que ele faça o mesmo. Eu quero que ele pare de sair com os amigos dele. Eu vou deixar de ir nessa festa que eu quero ir, porque eu quero que ele também não vá em festas. A gente acaba deixando de fazer coisas pela gente, a gente começa a abrir mão dos nossos interesses, nossas atividades, nossas programações, na esperança, na ilusão de que o outro faça o mesmo pela gente. E",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 53.3,
+   "fim": 80.2,
+   "texto": "aí, quando o outro não faz o mesmo, a gente se frustra pra caramba. A gente fica meio assim, gente, mas eu deixei de fazer isso por ele. E ele não fez o mesmo por mim. Olha, ele não me ama o tanto que eu amo ele, etc.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 80.2,
+   "fim": 90.7,
+   "texto": "Só que você deixou de fazer por uma escolha sua. O outro não é obrigado a fazer o mesmo. Por",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 90.7,
+   "fim": 100.0,
+   "texto": "isso que é tão importante que você não se abandone, você não se deixe de lado.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Vocéseanulajurandoque / elefaraomesmoporvoce / euvejo quemuitasmulheres / erram",
+ "gancho_fala": "Eu vejo que muitas mulheres erram nisso aqui no relacionamento.",
+ "legenda": {
+  "texto": "Pra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅\n\n#relacionamentosaudavel #terapiadecasal #ciumes #dependenciaemocional",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Pra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#relacionamentosaudavel #terapiadecasal #ciumes #dependenciaemocional"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

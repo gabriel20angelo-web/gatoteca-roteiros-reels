@@ -1,0 +1,112 @@
+{
+ "id": "ref-psimyrelaferracini-CcgqkwbgvgP",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "CcgqkwbgvgP",
+ "url": "https://www.instagram.com/reel/CcgqkwbgvgP/",
+ "data": "2022-04-18",
+ "duracao_s": 30.7,
+ "palavras": 86,
+ "visualizacoes": 13585,
+ "curtidas": 688,
+ "comentarios": 5,
+ "seguidores_perfil": 55000,
+ "razao": 0.5823,
+ "alcance": 0.247,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "LIM",
+ "temas": [
+  "conversa-dificil-no-casal",
+  "limites",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica por que discutir com certas pessoas desgasta e propõe não discutir como autocuidado.",
+ "tese": "Discutir com quem está convencido de estar certo cansa porque essa pessoa não busca entender o que você sente.",
+ "crenca_contestada": null,
+ "virada": "Conclui que a saída é não discutir, como ato de autocuidado.",
+ "exemplo_central": null,
+ "forma_central": "UNI | Quem só vê o próprio lado esgota o outro, e deixar de discutir protege.",
+ "conceitos": [
+  "autocuidado"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 45.3,
+   "texto": "Discutir com algumas pessoas pode ser tão cansativo e desgastante pelo fato de que algumas delas estão tão convencidas de que estão certas que elas nem se colocam à disposição de buscar compreender ou entender como você se sente.",
+   "resumo": "Aponta que discutir cansa quando o outro nem tenta compreender o que você sente.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 45.3,
+   "fim": 81.4,
+   "texto": "E isso é muito cansativo, porque por mais que você tente dizer, por mais que você tente mostrar, é como se apenas um lado existisse, e esse lado é o delas. E",
+   "resumo": "Descreve a exaustão de ver só um lado existir, o do outro.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 81.4,
+   "fim": 100.0,
+   "texto": "não discutir com pessoas assim é um dos atos de autocuidado mais importantes que existem.",
+   "resumo": "Fecha dizendo que não discutir com essas pessoas é autocuidado.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "discutir com algumas pessoas",
+ "gancho_fala": "Discutir com algumas pessoas pode ser tão cansativo e desgastante pelo fato de que algumas delas estão tão convencidas de que estão certas que elas nem se colocam à disposição de buscar compreender ou entender como você se sente.",
+ "legenda": {
+  "texto": "✨ conhece alguém assim?",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "✨ conhece alguém assim?"
+   }
+  ],
+  "acrescenta": "Só pergunta ao leitor se conhece alguém assim.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

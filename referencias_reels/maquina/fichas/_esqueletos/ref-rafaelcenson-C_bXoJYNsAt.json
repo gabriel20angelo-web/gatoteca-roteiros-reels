@@ -1,0 +1,108 @@
+{
+ "id": "ref-rafaelcenson-C_bXoJYNsAt",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C_bXoJYNsAt",
+ "url": "https://www.instagram.com/reel/C_bXoJYNsAt/",
+ "data": "2024-09-02",
+ "duracao_s": 59.4,
+ "palavras": 148,
+ "visualizacoes": 2085,
+ "curtidas": 73,
+ "comentarios": 3,
+ "seguidores_perfil": 192000,
+ "razao": 0.1344,
+ "alcance": 0.0109,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [],
+ "abordagens": [],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 48.6,
+   "texto": "A solidariedade com que tratamos qualquer pessoa que se apresente vagamente como bem-sucedida no marketing é vexaminosa. Basta estar bem limpinho e num cenário arrumadinho para que ofereçamos toda a lealdade canina ao desconhecido mal engravatado. E ainda damos a patinha. O que em muitos lugares é apenas sinal de normalidade é que vira sinal de excepcionalidade. Aqueles que duvidam um pouco do poder da primeira impressão são invejosos e perdedores.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 48.6,
+   "fim": 64.2,
+   "texto": "Mas nunca criticar, nunca rejeitar abertamente uma ideia ou alguém por medo ou por conveniência é não ter nenhum rigor e nenhuma moral. A",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 64.2,
+   "fim": 70.3,
+   "texto": "régua não está subindo. A régua está sumindo. Nada",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 70.3,
+   "fim": 100.0,
+   "texto": "indica tão bem essa passividade como a humildade cerebral que o marqueteiro digital tem diante do conceito de narrativa. Na mão de marqueteiro vira um tipo de abracadabra capaz de abrir as carteiras mais resistentes do público. Isso nas hipóteses mais bem intencionadas.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / EstupidezcomoStorytelling / A solidariedade com que tratamos / vagamentecomo / qualquer pessoa que se apresente",
+ "gancho_fala": "A solidariedade com que tratamos qualquer pessoa que se apresente vagamente como bem-sucedida no marketing é vexaminosa.",
+ "legenda": {
+  "texto": "Entre os cretinos digitais “narrativa” virou um tipo de narcótico: vicia e alicia.\n\nEles apresentam narrativa de uma forma que não seria aceito nem em prova de ensino médio, mas no mercado digital centenas de pessoas pagam milhares de reais para aprender como “construir narrativas que vendem”.\n\nPoucas se perguntam “por que” ou “o que é” e menos ainda “como o senhor pode provar que foi a narrativa que vendeu”. Ninguém liga contanto que seja diferente de tudo e mais fácil do que tudo.\n\nComo eu tenho algo a ganhar não só com a confusão — pois os confusos viram péssimos profissionais — mas com o esclarecimento — os confusos se frustram e querem aprender — me vejo na obrigação de agir como um sabotador de narrativas. Verdade seja dita: não é apenas no marketing, mas os gurus do cinema também são assim. \n\nAfinal, de onde veio essa peste narrativa?\n\nCONTINUA NA NEWSLETTER DE HOJE:\n\nEstupidez como Storytelling. Link na bio.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Estupidez como Storytelling. Link na bio."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

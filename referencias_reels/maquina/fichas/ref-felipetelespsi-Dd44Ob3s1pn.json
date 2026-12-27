@@ -1,0 +1,131 @@
+{
+ "id": "ref-felipetelespsi-Dd44Ob3s1pn",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "Dd44Ob3s1pn",
+ "url": "https://www.instagram.com/reel/Dd44Ob3s1pn/",
+ "data": "2026-09-29",
+ "duracao_s": 225.1,
+ "palavras": 737,
+ "visualizacoes": 2516,
+ "curtidas": 25,
+ "comentarios": 0,
+ "seguidores_perfil": 24000,
+ "razao": 0.2454,
+ "alcance": 0.1048,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "divulgacao-do-psicologo",
+  "lacan-e-conceitos-lacanianos",
+  "tecnologia-e-vida-digital"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "narrativo",
+ "notas": null,
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Faz um tour pela versão mobile do portal de estudos de Lacan e mostra o que há nele.",
+ "tese": "O portal Lacaniando reúne grupos, cursos, e-books, pesquisador e simuladores para estudar Lacan.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o portal Lacaniando no celular",
+ "forma_central": "COM-1 | Percorre uma lista de áreas do portal: grupos, cursos, e-books, pesquisador, biblioteca e simuladores.",
+ "conceitos": [
+  "esquema-l",
+  "grafo-do-desejo",
+  "topologia"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 4.3,
+   "texto": "Bom, vamos lá. Vou mostrar para vocês como funciona o portal, porque algumas pessoas perguntaram. Esse é a versão mobile. Logo antes de acessar o portal, ele te dá as informações principais.",
+   "resumo": "Apresenta que mostrará o portal na versão mobile.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MOSTRA",
+   "ini": 4.3,
+   "fim": 31.3,
+   "texto": "Aqui é a área dos grupos, onde a pessoa vai acessar os grupos que ela está matriculada, todos eles. Aí está mostrando todos que são os meus. Dentro do grupo você pode clicar em assistir aulas, e aí você vai ter toda a lista de aulas desde que você está no grupo. Tem a descrição do grupo para saber o assunto, e aí você vai ter aula por aula. Você pode clicar no mês, você pode clicar pelo título, assistir a aula que você quiser, em ordem ou não. Bom, e aí todos os grupos ficam disponíveis, você pode ver quantas vezes quiser. Os cursos são a mesma coisa, qualquer pessoa que comprar um curso vai ter esse mesmo acesso. Ela vai ter o acesso às aulas do curso, os materiais, PDFs, etc. Aí ela pode assistir a aula, pode dar play, ele vai contabilizando quantos por cento você assistiu. E aí você vai clicando em outras aulas, até assistir completo e tal, pelo tempo que você quiser. Bom, e aí você pode dar zoom, pode jogar para a TV, pode ver no celular inteiro, pode ver no mobile, do jeito que você achar mais interessante e tudo mais.",
+   "resumo": "Percorre a área de grupos e cursos, com aulas, materiais e acompanhamento de progresso.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MOSTRA",
+   "ini": 31.3,
+   "fim": 79.2,
+   "texto": "Bom, voltando para o portal, você tem a área, por exemplo, dos e-books, né? Os e-books, eles vão ficando lotos lá, ou você compra um curso que tenha os e-books, ou você pode comprar eles separados, e aí você pode acessar página por página no visualizador, ou baixar o PDF lá em cima, e aí você acessa do jeito que você achar melhor, e faz a anotação e o KC de A4. Bom, e aí tem gente que imprime e não sei o que lá. Beleza? Bom, fora os e-books, a gente tem materiais que ajudam nos estudos, né? Isso também está lá dentro para todo mundo, tem alguns seminários extras, algumas aulas extras, que qualquer um que está dentro do portal pode acessar a qualquer momento. Nas pesquisas, né, para ajudar a estudar também, tem o pesquisador. No pesquisador você pode selecionar qualquer texto, qualquer seminário, ou texto avulso dos escritos, ou todo o escrito, todos os textos, qualquer, e sei lá, eu quero pesquisar um determinado termo, ou uma determinada frase, que eu não lembro o Lacan falou, vou pesquisar, por exemplo, o desejo. E aí, quando eu pesquiso esse termo, ele vai me mostrar, eu coloquei todos os textos, né? Então, ele vai me mostrar ali onde o Lacan fala, qual é a lição que ele está falando, tal, tal, tal, tal, tal, tal, tal, separado por seminário, separado por texto, eu quero saber só no seminário da angústia, e ele vai me mostrar a lição. Ah, eu quero saber só no texto da psicanálise sua relação com a realidade. Isso ajuda a gente a estudar, a entender onde está cada material, saber, ah, bom, é por aí que eu vou procurar, é por aí que eu vou estudar. Bom, entre outras coisas, tem a biblioteca, né? Na biblioteca você acha alguns PDFs, seja de seminário, eles vão sendo atualizados aos poucos. Na verdade, o portal inteiro é atualizado aos poucos. Se você abrir um PDF que tem duas edições, como o 20, né? Da Zahari, da Letra, vai ter os dois PDFs e tudo mais.",
+   "resumo": "Mostra e-books, materiais extras, pesquisador de termos nos textos de Lacan e biblioteca.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MOSTRA",
+   "ini": 79.2,
+   "fim": 100.0,
+   "texto": "Os simuladores, que eu uso muito nas aulas, as pessoas podem usar sozinho também, para estudar, esse é um simulador, por exemplo, do esquema L, que eu usei em aula, a pessoa pode entender o funcionamento, cada parte é explicada no próprio simulador. A pessoa pode entender o funcionamento da fala, né? Clicando ali, vendo acontecer. Tem um outro que a gente usa muito no grupo do grafo de desejo, que é o grafo alimentar, né? Onde eu mostrei as conexões, o familionário. Conforme o grupo vai avançando, os simuladores também vão avançando. O mesmo usado em aula vai para aí, para a galera poder estudar por conta. Recentemente, lá no Odisseia, a gente estava estudando um pouco de topologia, então, viu, banda de mebs, toro. Aí você pode construir direto, né? Entender a diferença da torção da fita, para montar a fita de mebs. E por aí vai, esse tipo de coisa.",
+   "resumo": "Demonstra os simuladores, como o do esquema L e o do grafo, e a topologia no grupo Odisseia.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  }
+ ],
+ "gancho_tela": "PORTAL LACANIANDO / (VERSAO MOBILE) / Lacaniando / PARTICIPANTES DOS / GRUPOS EIOU CURSOS / TEMACESSO / 19:18",
+ "gancho_fala": "Bom, vamos lá.",
+ "legenda": {
+  "texto": "COMO FUNCIONAL O PORTAL LACANIANDO\n\nVideo p mostrar a versão mobile que os participantes dos grupos e cursos tem acesso e tudo que tem por lá...\n\nBons estudos...",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "COMO FUNCIONAL O PORTAL LACANIANDO"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Video p mostrar a versão mobile que os participantes dos grupos e cursos tem acesso e tudo que tem por lá..."
+   },
+   {
+    "b": "CTA",
+    "texto": "Bons estudos..."
+   }
+  ],
+  "acrescenta": "Diz que o vídeo mostra a versão mobile para participantes de grupos e cursos.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Bons estudos..."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

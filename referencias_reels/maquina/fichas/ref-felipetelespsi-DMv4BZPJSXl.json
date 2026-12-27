@@ -1,0 +1,183 @@
+{
+ "id": "ref-felipetelespsi-DMv4BZPJSXl",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DMv4BZPJSXl",
+ "url": "https://www.instagram.com/reel/DMv4BZPJSXl/",
+ "data": "2025-07-30",
+ "duracao_s": 222.2,
+ "palavras": 698,
+ "visualizacoes": 8456,
+ "curtidas": 153,
+ "comentarios": 3,
+ "seguidores_perfil": 24000,
+ "razao": 0.8247,
+ "alcance": 0.3523,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "arte-literatura-e-cinema",
+  "mitologia-e-tragedia",
+  "lacan-e-conceitos-lacanianos"
+ ],
+ "abordagens": [
+  "lacan",
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "sofocles",
+   "papel": "base",
+   "trecho": "a gente vai começar pelo texto Édipo Rei",
+   "nome": "Sófocles"
+  },
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "trecho": "Lacan Literário",
+   "nome": "Jacques Lacan"
+  },
+  {
+   "slug": "william-shakespeare",
+   "papel": "citado",
+   "trecho": "Hamlet do Shakespeare, também pretendo que a gente leia",
+   "nome": "William Shakespeare"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "sofocles-edipo-rei",
+   "tipo": "livro",
+   "titulo": "Édipo Rei"
+  },
+  {
+   "slug": "sofocles-antigona",
+   "tipo": "livro",
+   "titulo": "Antígona"
+  },
+  {
+   "slug": "shakespeare-hamlet",
+   "tipo": "livro",
+   "titulo": "Hamlet"
+  },
+  {
+   "slug": "poe-a-carta-roubada",
+   "tipo": "livro",
+   "titulo": "A carta roubada"
+  }
+ ],
+ "em_uma_frase": "O professor apresenta um grupo aberto de leitura de tragédias e peças que Lacan usou, com primeiro encontro dedicado a Édipo Rei.",
+ "tese": "Um grupo gratuito vai ler juntos, sem articular com a teoria, textos literários que Lacan usa, começando pela trilogia tebana.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "a trilogia tebana de Sófocles",
+ "forma_central": "UNI | Convite para ler juntos obras literárias que a psicanálise lacaniana usa como referência.",
+ "conceitos": [
+  "tragédia",
+  "trilogia-tebana"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 11.2,
+   "texto": "Olá pessoal, tudo bem? Eu tô passando aqui pra apresentar um pouco, falar sobre os novos grupos do segundo semestre, segundo semestre de atar, a partir do próximo mês. E acho mais fácil falar assim por vídeo mais rápido, o coitado do Lacan aqui caiu, vou deixar ele lá dormindo um pouco, acabei de perceber. Enfim, cada vídeo eu vou falar sobre um grupo, o próximo, a gente já vai começar na próxima segunda-feira, o Lacan Literário. Então,",
+   "resumo": "Abre apresentando a série de vídeos sobre os grupos do semestre e anunciando o primeiro, de leitura literária.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PUBLI",
+   "ini": 11.2,
+   "fim": 38.8,
+   "texto": "a minha ideia é a gente ler junto alguns textos, alguns livros do Lacan que ele usa como referência literária. Então, vai ser um grupo gratuito, aberto. É só chegar e quem quiser ler junto vai ter o PDF. A ideia é essa. Então, nesta segunda-feira próxima, dia 4, será? Acho que é, né? Olha como ele explica bem as coisas. dia 4 de agosto, agora às 10 da manhã, das 10 às 11, via Zoom, gratuito. Vai começar o Lacan Literário e a gente vai começar pelo texto Édipo Rei. A gente vai seguir com a trilogia Tebana, Édipo Rei, Édipo em Colôno e Antígona. Bom, Édipo Rei e até umas partes do Édipo em Colôno não precisam nem falar onde o Lacan e o próprio Freud usam, maior referência de tragédia. O Édipo em Colôno um pouco menos, talvez a mudança da posição do Édipo quando chega no colono, o lugar dos filhos dele nisso. E a Antígona, uma baita referência também para a psicanálise, e não só, muito usada no seminário 7, para falar da questão da ética, o próprio Aristóteles usa muito a Antígona, a ética unicômica.",
+   "resumo": "Detalha o grupo gratuito por Zoom, com data e horário, e a sequência de peças tebanas e seus usos na psicanálise.",
+   "funcao": "vender",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 3,
+   "b": "PROM",
+   "ini": 38.8,
+   "fim": 86.5,
+   "texto": "Nesse primeiro encontro, na segunda-feira, eu vou falar um pouco da ideia de tragédia, um pouco da escrita do Sófocles, por que o Sófocles escreveu essa história, talvez um pouco sobre a ordem da trilogia tembana, como por exemplo o antigo, sempre apresentado como terceiro, mas ela foi a primeira escrita por Sófocles desses três, a história do, enfim, dos motivos que ele escreveu o fato de que Edipurrei é essa tragédia tão famosa, mas não ganhou o primeiro lugar, foram todas tragédias escritas entre mil aspas aqui, um concurso um festival e tal, e acho que são coisas interessantes, porque às vezes o Lacan toma isso como referência o momento da escrita, o motivo da escrita mas é isso, a nossa ideia é só ler mesmo, o que não é pouca coisa. Não vamos articular com a psicanálise, talvez a gente faça um encontro específico sobre isso, mas a ideia do grupo mesmo, do espaço, é só a gente chegar e ler. Vamos começar com a trilogia Tebana, na ordem, tá? Édipo Rei, Édipo em Colômbia, depois Antígona. Vamos ler os três textos, começando por Édipo Rei, provavelmente na segunda-feira, não sei como é que vai ser o tempo. Vou usar essa edição da Zahar, mas não é obrigatório esse uso. O PDF já foi enviado lá no grupo para o pessoal, quem quiser se preparar. E depois a gente vai vendo os outros textos. Estou pensando se vai ler a carta roubada, do Paul, Lacan usa lá no próprio Seminário da Carta Arrubada, tem esse nome, o Diabo Apaixonado ou Enamorado do Casote, que tem a ideia do que foi, muito usado no Gráfico do Desejo, Hamlet do Shakespeare, também pretendo que a gente leia, muito usado pela Canaço de Seis, Filoctetes, também do Sófocles, um pouco menos famosa do que a trilogia Tebana, para falar também da questão da ética, enfim, talvez a gente vá para o banquete, e a gente vai pensando juntos com as outras textas.",
+   "resumo": "Descreve o conteúdo do primeiro encontro, centrado em tragédia e na escrita de Sófocles, o formato só de leitura e outros textos possíveis depois.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CTA",
+   "ini": 86.5,
+   "fim": 100.0,
+   "texto": "Então, vocês estão convidados, achei essa forma do vídeo mais fácil de apresentar encontro vocês, quem tiver interesse eu vou deixar o link em algum lugar, que eu não sei onde eu vou publicar isso, mas também no link da bio do Instagram vai ter lá os grupos de estudo e este grupo especificamente é um grupo do WhatsApp, então é só entrar no grupo que eu vou mandar o link lá e todas as informações PDF e toda segunda-feira a partir da próxima segunda, dia 4 a gente vai começar beijos até",
+   "resumo": "Convida os interessados a entrar no grupo de WhatsApp, onde chegam o link e os PDFs.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "GRUPODELEITURA: / LACAN LITERARIO / SEMANAL / SEGUNDAFEIRA / GRATUITO / VIAZOOM / Olapessoal,tudobem?Euestoupassando / 10HAS11H",
+ "gancho_fala": "Olá pessoal, tudo bem?",
+ "legenda": {
+  "texto": "Sobre o grupo - LACAN LITERÁRIO \n\nComeçaremos na próxima segunda, 04/08\n\nSemanal\n\nSegunda das 10h às 11h\n\nGratuito\n\nLink na BIO, na parte de grupos",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Sobre o grupo - LACAN LITERÁRIO"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Começaremos na próxima segunda, 04/08"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Semanal"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Segunda das 10h às 11h"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Gratuito"
+   },
+   {
+    "b": "CTA",
+    "texto": "Link na BIO, na parte de grupos"
+   }
+  ],
+  "acrescenta": "Resume nome, data, horário, periodicidade e preço gratuito do grupo e indica onde se inscrever.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Link na BIO, na parte de grupos"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise",
+  "lacan"
+ ]
+}

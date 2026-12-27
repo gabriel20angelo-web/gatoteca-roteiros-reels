@@ -1,0 +1,161 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DTQQCBLDqNb",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DTQQCBLDqNb",
+ "url": "https://www.instagram.com/reel/DTQQCBLDqNb/",
+ "data": "2026-01-08",
+ "duracao_s": 119.5,
+ "palavras": 409,
+ "visualizacoes": 20162,
+ "curtidas": 531,
+ "comentarios": 9,
+ "seguidores_perfil": 55000,
+ "razao": 0.8876,
+ "alcance": 0.3666,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "traicao-e-infidelidade",
+  "tecnologia-e-vida-digital",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "gestalt"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica pelo olhar da gestalt-terapia que as microtraições digitais revelam acordos quebrados e necessidades não ditas no casal.",
+ "tese": "Nas microtraições, a questão central não é a rede em si, e sim o que está sendo evitado, deslocado ou silenciado na relação, com quebra de acordos.",
+ "crenca_contestada": "A rede social é a causa das traições e o foco é vigiar e controlar o parceiro.",
+ "virada": "Do exemplo de gestos digitais para a pergunta se a rede é causa ou só amplificadora de um vínculo já frágil.",
+ "exemplo_central": "conversas apagadas e curtidas recorrentes escondidas do parceiro",
+ "forma_central": "OPO-1 | o problema não é a rede em si, mas o que a relação deixa de cuidar",
+ "conceitos": [
+  "microtraicao",
+  "acordos-relacionais",
+  "contato",
+  "campo-relacional"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CONC",
+   "ini": 0.0,
+   "fim": 6.1,
+   "texto": "Microtraições, um termo que tem se popularizado aí atualmente, que diz respeito a práticas, situações que acontecem de maneira muito sutil, especialmente no ambiente digital.",
+   "resumo": "Define o termo popular para pequenas práticas sutis no ambiente digital.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "EXEM",
+   "ini": 6.1,
+   "fim": 17.8,
+   "texto": "Então vou dar alguns exemplos aqui pra vocês do que hoje é considerado pela maioria das pessoas microtraições. Conversas que são apagadas, interações que são tidas de maneira escondida, curtidas recorrentes, ou uma intimidade emocional que vai sendo criada, construída fora da relação, sem que o parceiro saiba.",
+   "resumo": "Dá exemplos: mensagens apagadas, curtidas recorrentes e intimidade emocional escondida do parceiro.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 17.8,
+   "fim": 42.8,
+   "texto": "E na gestalt terapia o foco não tá apenas no comportamento isolado, mas no que acontece no contato. Quando surge a necessidade de esconder, de dividir a experiência em partes, uma que pode ser mostrada, outra que tem que ser mantida em segredo, já existe uma quebra importante de acordo. E aí eu não tô dizendo aqui sobre invadir a privacidade do outro, se tem que ter senha compartilhada, não vou entrar aqui nessa discussão, mas o que eu tô trazendo pra vocês é em relação aos acordos que são estabelecidos e a coisas que deixam de ser compartilhadas por algum motivo. E",
+   "resumo": "Aplica a lente gestáltica: o segredo e a divisão da experiência já indicam acordo rompido, sem falar de senhas.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "PERG",
+   "ini": 42.8,
+   "fim": 53.1,
+   "texto": "aí nesse sentido, será que as redes sociais são a causa do problema, da questão, ou elas funcionam como um amplificador? Às vezes o que já tava fragilizado no vínculo, encontra no digital um espaço rápido, disponível, pra poder se manifestar. Então",
+   "resumo": "Pergunta se a rede causa o problema ou apenas encontra um vínculo já frágil para se manifestar.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 53.1,
+   "fim": 75.6,
+   "texto": "o ambiente online facilita esse acesso constante a outras pessoas, uma validação quase que imediata, através de curtidas, uma sensação de proximidade, que muitas vezes não é sustentada no mundo offline. E isso pode levar a deslocamentos afetivos que são quase imperceptíveis. Então menos presença na relação, menos diálogo, menos investimento emocional, onde a pessoa deveria estar investindo. Então é muito mais às vezes sobre considerar as necessidades do outro, sobre respeitar o que o outro sente, estar presente, ter clareza da responsabilidade, das nossas escolhas, do que a gente faz. Não",
+   "resumo": "Mostra como a validação rápida online desloca afeto e presença, e pede respeito às necessidades do outro.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "RESS",
+   "ini": 75.6,
+   "fim": 83.6,
+   "texto": "se trata de vigilância, controle, regras muito rígidas, mas de estar consciente inteiro naquela relação. Talvez o que pra você não seja importante e pro outro possa ser, ou o contrário também.",
+   "resumo": "Esclarece que não se trata de vigilância, e sim de estar inteiro na relação, ciente de que o importante varia.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "SINT",
+   "ini": 83.6,
+   "fim": 100.0,
+   "texto": "Então talvez a questão central não seja o uso da rede em si, mas o que está sendo evitado, deslocado ou silenciado dentro da relação, quando o digital passa a ocupar esse espaço. As redes elas evidenciam, elas colocam luz, né, e a terapia, por exemplo, é um espaço pra gente ajudar, né, se ajudar, tentar entender, compreender também o que está ou não está sendo cuidado.",
+   "resumo": "Conclui que o essencial é o que se evita na relação, e a terapia ajuda a compreender isso.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Microtraicoes,umtermo / atualmente,que diz / que tem se popularizado ai",
+ "gancho_fala": "Microtraições, um termo que tem se popularizado aí atualmente, que diz respeito a práticas, situações que acontecem de maneira muito sutil, especialmente no ambiente digital.",
+ "legenda": {
+  "texto": "Lembrando que esse termo ainda não foi amplamente estudado e tem se popularizado muito mais numa via do senso comum. Na perspectiva gestáltica, relacionamento é presença e responsabilidade pelo impacto das próprias escolhas no campo relacional. \nQuando a gente fala de microtraições, especialmente no digital, é importante entender que não existe uma definição única ou universal do que é “trair”. O que existe são acordos relacionais explícitos ou implícitos e a forma como eles são vividos no cotidiano. Por isso, talvez a pergunta mais importante não seja se algo é ou não traição, mas sim: o que está sendo buscado fora que não está encontrando espaço para ser vivido ou dialogado dentro? Esses limites estão claros? Se sim, estão sendo respeitados?",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Lembrando que esse termo ainda não foi amplamente estudado e tem se popularizado muito mais numa via do senso comum. Na perspectiva gestáltica, relacionamento é presença e responsabilidade pelo impacto das próprias escolhas no campo relacional."
+   },
+   {
+    "b": "PERG",
+    "texto": "Quando a gente fala de microtraições, especialmente no digital, é importante entender que não existe uma definição única ou universal do que é “trair”. O que existe são acordos relacionais explícitos ou implícitos e a forma como eles são vividos no cotidiano. Por isso, talvez a pergunta mais importante não seja se algo é ou não traição, mas sim: o que está sendo buscado fora que não está encontrando espaço para ser vivido ou dialogado dentro? Esses limites estão claros? Se sim, estão sendo respeitados?"
+   }
+  ],
+  "acrescenta": "Adverte que o termo é pouco estudado e popular no senso comum, e propõe perguntas sobre acordos e limites.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "gestalt"
+ ]
+}

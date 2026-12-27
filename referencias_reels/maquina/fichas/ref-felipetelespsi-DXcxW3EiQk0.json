@@ -1,0 +1,168 @@
+{
+ "id": "ref-felipetelespsi-DXcxW3EiQk0",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DXcxW3EiQk0",
+ "url": "https://www.instagram.com/reel/DXcxW3EiQk0/",
+ "data": "2026-04-22",
+ "duracao_s": 148.5,
+ "palavras": 523,
+ "visualizacoes": 10646,
+ "curtidas": 343,
+ "comentarios": 11,
+ "seguidores_perfil": 24000,
+ "razao": 1.0383,
+ "alcance": 0.4436,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "inconsciente",
+  "psicanalise"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-seminario-6",
+   "tipo": "livro",
+   "titulo": "Seminário 6 (O desejo e sua interpretação)"
+  }
+ ],
+ "em_uma_frase": "Explica real, simbólico, imaginário e fantasma lacaniano com imagens simples.",
+ "tese": "O fantasma é um roteiro inconsciente para lidar com a falta, que sempre falha; a análise o torna escrito a lápis.",
+ "crenca_contestada": "A ideia de travessia do fantasma como objetivo da análise.",
+ "virada": "Passa do palco com três câmeras para o fantasma como roteiro da falta.",
+ "exemplo_central": "o palco com três câmeras",
+ "forma_central": "SEN-2 | O fantasma é como um roteiro inconsciente que tenta resolver a falta e falha.",
+ "conceitos": [
+  "real-simbólico-imaginário",
+  "fantasma",
+  "castração",
+  "falta"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 2.7,
+   "texto": "Vamos lá. Real simbólico imaginário como se tivesse 10 anos. Vem comigo, vamos lá. Imagina",
+   "resumo": "Promete explicar os três registros como a uma criança.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ANAL",
+   "ini": 2.7,
+   "fim": 37.9,
+   "texto": "o seguinte, imagina que você está no centro de um palco, beleza? É um palco redondo, e esse palco, os arredores dele compõem a sua realidade. A forma como você voa o mundo, a forma como você vê as pessoas, etc. é esse palco, beleza? Real simbólico imaginário como se fossem 3 câmeras que estão apontando para esse palco. Mas na verdade você tem uma aqui, uma aqui e uma aqui. Fazendo um 360, você aponta para as 3 câmeras. E dependendo da câmera que você olha, você vai ter uma determinada perspectiva. Uma palavra importante, inclusive, muito trabalhada pelo Christian lá na USP e no YouTube. Então o real simbólico imaginário, como vai dizer Lacan, é o que compõe a realidade do sujeito. E o que diferencia eles é, eu não separo os três, mas é como se fosse cada câmera que está mostrando um ponto de vista da realidade. Por aí. Um clássico. Mas aqui eu estou supondo o que você está perguntando de fantasma, né? Aquela que muitas vezes é traduzida como fantasia, o fantasma. e não a fantasia freudiana. Então",
+   "resumo": "Usa o palco e três câmeras para os registros e introduz o fantasma.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 37.9,
+   "fim": 40.9,
+   "texto": "eu vou explicar como se fosse fantasma barra fantasia, dependendo da tradução que você quer.",
+   "resumo": "Avisa que usa fantasma e fantasia como equivalentes.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ANAL",
+   "ini": 40.9,
+   "fim": 65.4,
+   "texto": "Imagina que você, em determinado momento da vida, você se depara com uma falta, se depara com uma castração. Fim de relacionamento, perdi o emprego, acabou o ovo, não tem dinheiro na conta, sei lá. Você se deparou com isso na vida. E aí vamos supor que você vai abrir uma gaveta, vai pegar um papelzinho que é um script da vida, um modus operandi, um to-do, uma fórmula, e vai fazer bom, é isso aqui que eu preciso fazer pra resolver essa falta. Só que esse fazer é inconsciente e o acesso também é consciente. O spoiler é que não dá certo. E o movimento de uma análise desse roteiro vai ter que ir para o próximo story. Eu nunca disse que seria um story só. Então,",
+   "resumo": "Descreve o roteiro inconsciente usado diante da falta e que não funciona.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 65.4,
+   "fim": 91.4,
+   "texto": "imagina que você tem esse roteiro, esse script da vida, só que ele é inconsciente, você não tem acesso a ele, até porque ele está parte de cima do grafo. Fica aí a dica, seminário 6. Então, você vai lá, inconscientemente faz esse modo desoperante, sem perceber, para isso que serve a análise, com o objetivo de fechar, com o objetivo de concluir. Eu falei assim, putz, essa castração está dando ruim, mas se eu fizesse tal coisa, resolveria. Não resolve. E aí, no final das contas, há a frustração, o Lacan vai trabalhar bastante isso no Seminário 9, mas é esse modus operandi. Por isso que eu trabalho de análise, e depois eu falo sobre isso, mas eu discordo com a ideia de travessia do fantasma, travessia da fantasia, isso não é do Lacan. Então,",
+   "resumo": "Diz que o roteiro está no andar de cima do grafo, leva à frustração, e discorda da travessia do fantasma.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 91.4,
+   "fim": 100.0,
+   "texto": "o objetivo de uma análise é, ao invés de estar escrito a caneta, ele vai estar escrito a lápis. E, por último, outra forma de explicar isso é que fantasma e fantasia é o plano infalível de Cegolinha. Sempre tem, mas sempre falha. Beijo.",
+   "resumo": "Conclui que a análise passa a caneta para lápis e compara o fantasma ao plano infalível.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Perguntas de conceitosda / psicanalise Lacaniana: / Real, simbolico e / imaginario",
+ "gancho_fala": "Vamos lá.",
+ "legenda": {
+  "texto": "EXPLICANDO CONCEITOS DE LACAN COMO SE FOSSE PARA CRIANÇAS - Parte 1\n\nDos storys para reels, ideia roubada com permissão, amor e carinho do meu querido amigo @marcellsantospsicanalise (que faz isso bem melhor que eu)\n\nQualquer pedido de referência do que falei é só pedir nos comentários \n\nObs. Claro que a ideia é instigar o estudo e não finalizar o assunto em um trecho tão pequeno. ☺️😉",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "EXPLICANDO CONCEITOS DE LACAN COMO SE FOSSE PARA CRIANÇAS - Parte 1"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Dos storys para reels, ideia roubada com permissão, amor e carinho do meu querido amigo @marcellsantospsicanalise (que faz isso bem melhor que eu)"
+   },
+   {
+    "b": "CTA",
+    "texto": "Qualquer pedido de referência do que falei é só pedir nos comentários"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Obs. Claro que a ideia é instigar o estudo e não finalizar o assunto em um trecho tão pequeno. ☺️😉"
+   }
+  ],
+  "acrescenta": "Credita a ideia do formato e oferece as referências nos comentários.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Qualquer pedido de referência do que falei é só pedir nos comentários"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

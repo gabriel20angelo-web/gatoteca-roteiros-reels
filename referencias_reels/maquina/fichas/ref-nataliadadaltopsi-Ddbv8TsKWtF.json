@@ -1,0 +1,144 @@
+{
+ "id": "ref-nataliadadaltopsi-Ddbv8TsKWtF",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "Ddbv8TsKWtF",
+ "url": "https://www.instagram.com/reel/Ddbv8TsKWtF/",
+ "data": "2026-09-18",
+ "duracao_s": 87.0,
+ "palavras": 255,
+ "visualizacoes": 37588,
+ "curtidas": 1110,
+ "comentarios": 18,
+ "seguidores_perfil": 457000,
+ "razao": 0.8847,
+ "alcance": 0.0822,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "apego-e-dependencia-afetiva",
+  "habitos-e-repeticao"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica que a dúvida sobre um parceiro tem duas origens possíveis e ensina a perguntar de qual se trata.",
+ "tese": "Dúvida na relação nem sempre quer dizer não: pode ser incompatibilidade real ou só estranhamento de quem está rompendo um padrão.",
+ "crenca_contestada": "Se você está em dúvida sobre o cara, a resposta é não.",
+ "virada": "Depois de citar a frase popular, diz que não é bem assim e separa dúvida que avisa de dúvida de quem estranha o saudável.",
+ "exemplo_central": "a mulher que acha falta de química num homem estável e disponível",
+ "forma_central": "OPO-4 | Duas dúvidas parecidas: uma avisa de incompatibilidade real, a outra é estranhamento de quem sai do padrão.",
+ "conceitos": [
+  "red-flags",
+  "padrão-familiar",
+  "inegociáveis"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CREN",
+   "ini": 0.0,
+   "fim": 11.0,
+   "texto": "Porque quando é para ser com o cara, você tem certeza. Se você está na dúvida, é porque a resposta é não. Você já ouviu essa frase, né? Mas",
+   "resumo": "Começa citando a regra popular de que dúvida significa não.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 11.0,
+   "fim": 15.3,
+   "texto": "estou aqui para te dizer que não é bem assim. Às",
+   "resumo": "Vira: avisa que a regra é simplista.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 15.3,
+   "fim": 32.9,
+   "texto": "vezes, você está na dúvida porque existem incompatibilidades reais, seus inegociáveis não estão presentes ali naquela relação, ou você já viu muitas red flags. Nesse caso, ok, a dúvida merece ser escutada, né? Ela está tentando te dizer que não vai funcionar aquela relação.",
+   "resumo": "Primeiro cenário: a dúvida é legítima quando há incompatibilidade, valores ausentes ou alertas acumulados.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "VIRA",
+   "ini": 32.9,
+   "fim": 72.9,
+   "texto": "Só que, às vezes, você está em dúvida porque esse cara é diferente do padrão que você está acostumada. Muitas vezes, você já está familiarizado ali com ansiedade, com relações instáveis, com homens indisponíveis. E aí, quando aparece alguém saudável, alguém mais estável, disponível, presente, você pode entender que falta química, você pode se sentir na dúvida, sentir que não teve aquela conexão que você gosta. E aí, você percebe que a resposta, às vezes, não é não, mas é que você está tentando romper um padrão. E aquilo vai te gerar, sim, alguns pensamentos, né? Que não vai ser muito confortável.",
+   "resumo": "Segundo cenário: a dúvida surge porque alguém estável destoa do padrão instável conhecido, e a falta de química pode ser estranhamento.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "APLIC",
+   "ini": 72.9,
+   "fim": 92.9,
+   "texto": "Então, antes de terminar, só porque você está na dúvida, começa a se perguntar do que exatamente que eu estou duvidando que está me fazendo sentir isso. É um valor meu que está sendo violado? É uma incompatibilidade real? Ou eu estou só estranhando algo diferente do que eu sempre conheci?",
+   "resumo": "Propõe perguntas para separar valor violado, incompatibilidade real ou estranhamento do novo.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "CTA",
+   "ini": 92.9,
+   "fim": 100.0,
+   "texto": "Se você quer construir relações mais saudáveis e romper o padrão familiar de instabilidade, já me segue aqui.",
+   "resumo": "Chamada para seguir quem quer relações saudáveis e sair do padrão familiar.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "tudo que te deixa / dividas / éum / nao / porque o sim / sempre muito / claro. / de PARTIDA,nao Uma / resposta pronta! / é um / dePARTIDA,nao Uma",
+ "gancho_fala": "Porque quando é para ser com o cara, você tem certeza.",
+ "legenda": {
+  "texto": "Tudo DEPENDEE!!! Terapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "PUBLI",
+    "texto": "Tudo DEPENDEE!!! Terapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

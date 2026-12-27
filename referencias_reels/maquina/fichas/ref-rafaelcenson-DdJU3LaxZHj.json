@@ -1,0 +1,171 @@
+{
+ "id": "ref-rafaelcenson-DdJU3LaxZHj",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DdJU3LaxZHj",
+ "url": "https://www.instagram.com/reel/DdJU3LaxZHj/",
+ "data": "2026-09-11",
+ "duracao_s": 116.2,
+ "palavras": 349,
+ "visualizacoes": 45820,
+ "curtidas": 3767,
+ "comentarios": 41,
+ "seguidores_perfil": 192000,
+ "razao": 2.9538,
+ "alcance": 0.2386,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "arte-literatura-e-cinema",
+  "criacao-de-conteudo"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "LIS",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Apresenta três qualidades que formam o bom gosto e convida para um desafio de conteúdo.",
+ "tese": "Bom gosto se resume a coerência, conhecimento profundo e contenção.",
+ "crenca_contestada": "Que o bom gosto é difícil ou algo que dinheiro compra.",
+ "virada": null,
+ "exemplo_central": "o café especial",
+ "forma_central": "COM-1 | bom gosto é uma lista de três qualidades",
+ "conceitos": [
+  "coerência",
+  "repertório",
+  "esprezzatura"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 4.3,
+   "texto": "Ter bom gosto não é difícil, você só precisa de três coisas, segundo David Marks. A",
+   "resumo": "Anuncia que bom gosto depende de três coisas.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ITEM",
+   "ini": 4.3,
+   "fim": 23.2,
+   "texto": "primeira é coerência. O bom gosto exige uma harmonia intencional do contexto. Vamos fazer um teste. Qual dessas imagens aqui parece coerente pra você? Nenhuma. E nenhuma delas isso é necessariamente mau gosto. Veja o meu vídeo sobre isso. A congruência depende da estética. E a estética depende da cultura. E a combinação nesse contexto parece dizer assim, eu não sei como essa cultura funciona.",
+   "resumo": "Primeira: coerência entre elementos, que depende da cultura e da estética.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 23.2,
+   "fim": 56.4,
+   "texto": "E essa é a segunda característica do bom gosto. É o conhecimento profundo. Diferente do que você ouve aqui, aprender qualquer coisa leva tempo. O dinheiro ajuda. Você pode comprar todos os cafés especiais do mundo, mas você não pode comprar o tempo que leva para aprender a apreciá-los. Isto é, distinguir as suas qualidades. Por isso não basta dizer, deixa esse design mais legal aí. Quem tem conhecimento explica o porquê. Tem repertório pra mostrar como algo bom se parece. Ele tem critérios subjetivos e objetivos pra justificar as suas decisões. Você pode preferir subjetivamente entre essas duas coisas boas aqui. Mas você pode justificar objetivamente. Ou porque essa é melhor do que essa.",
+   "resumo": "Segunda: conhecimento profundo, que leva tempo e permite justificar escolhas.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 56.4,
+   "fim": 86.8,
+   "texto": "Por fim, a última característica do bom gosto é a contenção. É a originalidade com limites. É surpreender um pouco dentro das regras do jogo, porque você conhece todas elas. É a esprezzatura. É o conceito italiano do século XVI pra descrever a arte de fazer algo extremamente difícil parecer fácil. É o esforço tão bem escondido que parece um talento nato. É o oposto de seguir uma fórmula e de inventar algo do zero. É dominar a regra tão bem que você sabe onde pode quebrá-la sem perder ninguém no caminho. É a força e a graça na simplicidade, como dizia o Olavo Bilac.",
+   "resumo": "Terceira: contenção, a originalidade dentro das regras, com o esforço escondido.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 86.8,
+   "fim": 92.6,
+   "texto": "Junte os três e você vai poder preencher a lacuna entre ter uma boa ideia e ter uma boa execução. Se",
+   "resumo": "Resume que juntar as três fecha o espaço entre boa ideia e boa execução.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "PUBLI",
+   "ini": 92.6,
+   "fim": 100.0,
+   "texto": "você não quiser fazer isso sozinho, você pode participar do desafio de conteúdo que eu e meus alunos vamos fazer. O link tá na bio.",
+   "resumo": "Convida para um desafio de conteúdo, com link na bio.",
+   "funcao": "vender",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Como eu sei que ta bom?",
+ "gancho_fala": "Ter bom gosto não é difícil, você só precisa de três coisas, segundo David Marks.",
+ "legenda": {
+  "texto": "Você vai criar com a minha ajuda 15 conteúdos curtos, de até 3 minutos, em 30 dias, usando técnicas de micronarrativas (as mesmas que eu tenho usado no meu perfil e nos dos meus alunos e clientes).\n\nVocê vai fazer isso em grupo, com todos os alunos, porque é mais fácil e é mais divertido também. \n\nCriar conteúdo na internet é muito solitário (e você sabe disso). \n\nFazer em grupo funciona melhor e você faz novas amizades e parcerias. Além de sair do lugar.\n\n Ter alguém fazendo com você é muito bom e anima, mas ter alguém revisando seus vídeos é o ideal. \n\nAs pessoas não oferecem isso porque cursos são feitos para escala, colegas e funcionários têm medo de te desagradar e seus amigos muitas vezes não entendem nada do que você faz.\n\nEu posso fazer isso. Por isso eu pessoalmente vou revisar TODOS os seus vídeos.\n\nO link está na bio e nos stories.",
+  "blocos": [
+   {
+    "b": "PUBLI",
+    "texto": "Você vai criar com a minha ajuda 15 conteúdos curtos, de até 3 minutos, em 30 dias, usando técnicas de micronarrativas (as mesmas que eu tenho usado no meu perfil e nos dos meus alunos e clientes)."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Você vai fazer isso em grupo, com todos os alunos, porque é mais fácil e é mais divertido também."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Criar conteúdo na internet é muito solitário (e você sabe disso)."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Fazer em grupo funciona melhor e você faz novas amizades e parcerias. Além de sair do lugar."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Ter alguém fazendo com você é muito bom e anima, mas ter alguém revisando seus vídeos é o ideal."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "As pessoas não oferecem isso porque cursos são feitos para escala, colegas e funcionários têm medo de te desagradar e seus amigos muitas vezes não entendem nada do que você faz."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Eu posso fazer isso. Por isso eu pessoalmente vou revisar TODOS os seus vídeos."
+   },
+   {
+    "b": "CTA",
+    "texto": "O link está na bio e nos stories."
+   }
+  ],
+  "acrescenta": "Detalha o desafio de 30 dias com 15 conteúdos, trabalho em grupo e revisão pessoal dos vídeos.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "O link está na bio e nos stories."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,117 @@
+{
+ "id": "ref-rafaelcenson-C9f3hm6J3q1",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C9f3hm6J3q1",
+ "url": "https://www.instagram.com/reel/C9f3hm6J3q1/",
+ "data": "2024-07-16",
+ "duracao_s": 70.3,
+ "palavras": 163,
+ "visualizacoes": 80318,
+ "curtidas": 1136,
+ "comentarios": 17,
+ "seguidores_perfil": 192000,
+ "razao": 5.1778,
+ "alcance": 0.4183,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "criacao-de-conteudo",
+  "arte-literatura-e-cinema",
+  "escrita-e-oficio-do-conteudo"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Numa conversa, o vídeo explica que a rotina criativa de escritores e pintores deve incluir viver e treinar o ofício, não só produzir.",
+ "tese": "A rotina de um artista não serve para produzir obras e sim para aprimorar habilidades, e isso inclui viver, pois a vida vira matéria da criação.",
+ "crenca_contestada": "Que a rotina de um artista deve ser organizada para produzir obras, como a de um empresário.",
+ "virada": null,
+ "exemplo_central": "o escritor que vive para transformar experiências em textos",
+ "forma_central": "OPO-4 | A rotina de quem cria parece a de quem produz, mas serve para aprimorar quem cria, não para entregar obras.",
+ "conceitos": [
+  "vida-criativa",
+  "rotina-criativa"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 17.8,
+   "texto": "A gente está falando de artista e empresário Eu queria saber assim Você acha que existe uma diferença Entre, por exemplo, uma rotina de empresário Uma rotina de artista Eu",
+   "resumo": "Pergunta se há diferença entre a rotina de um empresário e a de um artista, abrindo o contraste.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 17.8,
+   "fim": 62.0,
+   "texto": "acredito Que na rotina De um artista, um escritor Um pintor e o caramba Ele não tem que pensar em ter uma rotina Para fazer obras Ele tem que ter uma rotina Para aprimorar habilidades Eu acho que na rotina dele Tem que ter primordialmente Independente se ele vá fazer algo objetivamente Que vá colaborar para o processo dele ou não Que melhore ele Como um escritor Ou como um pintor Você",
+   "resumo": "Defende que o artista deve ter rotina voltada a melhorar suas habilidades, mesmo em atividades sem ligação direta com a obra.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 62.0,
+   "fim": 100.0,
+   "texto": "acabou de resumir Basicamente Como é que funciona uma vida criativa Porque é assim mesmo A gente fala sobre oficina muito Boa parte da vida do escritor Não é escrever Você precisa viver Você precisa viver E você precisa transformar a sua vida Como se fosse um filtro De experiências Para que você possa pegar tudo isso E transformar em textos",
+   "resumo": "Fecha dizendo que criar exige viver e usar a própria experiência como filtro para convertê-la em texto.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "é A GENTE Ta FALANDO / DE ARTISTA / AKG",
+ "gancho_fala": "A gente está falando de artista e empresário Eu queria saber assim Você acha que existe uma diferença Entre, por exemplo, uma rotina de empresário Uma rotina de artista Eu acredito Que na rotina De um artista, um escritor Um pintor e o caramba Ele não tem que pensar em ter uma rotina Para fazer obras Ele tem que ter uma rotina Para aprimorar habilidades Eu acho que na rotina dele Tem que ter primordialmente Independente se ele vá fazer algo objetivamente Que vá colaborar para o processo dele ou não Que melhore ele Como um escritor Ou como um pintor Você acabou de resumir Basicamente Como é que funciona uma vida criativa Porque é assim mesmo A gente fala sobre oficina muito Boa parte da vida do escritor Não é escrever Você precisa viver Você precisa viver E você precisa transformar a sua vida Como se fosse um filtro De experiências Para que você possa pegar tudo isso E transformar em textos",
+ "legenda": {
+  "texto": "Se você escreve, o que mais precisa ter em sua rotina além da escrita?\n\nA vida, diacho.",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Se você escreve, o que mais precisa ter em sua rotina além da escrita?"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "A vida, diacho."
+   }
+  ],
+  "acrescenta": "Devolve a pergunta ao público e responde com humor que a rotina precisa incluir a própria vida.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

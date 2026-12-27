@@ -1,0 +1,160 @@
+{
+ "id": "ref-nathsalgadopsi-DfDWWfeh1ed",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DfDWWfeh1ed",
+ "url": "https://www.instagram.com/reel/DfDWWfeh1ed/",
+ "data": "2026-10-28",
+ "duracao_s": 70.9,
+ "palavras": 230,
+ "visualizacoes": 116418,
+ "curtidas": 16309,
+ "comentarios": 80,
+ "seguidores_perfil": 28000,
+ "razao": 9.7104,
+ "alcance": 4.1578,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "culpa-e-vergonha",
+  "ressentimento-e-perdao",
+  "lealdade-a-si"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "REA",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "jose-saramago",
+   "papel": "citado",
+   "trecho": "é preciso sair da ilha para ver a ilha",
+   "nome": "José Saramago"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Acolhe a culpa de quem aceitou maus-tratos e a apresenta como parte do processo de entender o que viveu.",
+ "tese": "A dificuldade de se reconciliar consigo depois de tolerar desrespeito é comum, mas o distanciamento pode ser o início da mudança.",
+ "crenca_contestada": "Que o pior de uma relação ruim é o erro do outro, e não o autojulgamento por ter permitido.",
+ "virada": "Diz que a culpa e a dificuldade de se perdoar também podem ser o começo da mudança.",
+ "exemplo_central": "a ilha que só se vê saindo dela",
+ "forma_central": "OPO-4 | Perdoar o outro costuma ser mais fácil do que se perdoar por ter aceitado.",
+ "conceitos": [
+  "culpa-retroativa",
+  "autoperdão"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 10.4,
+   "texto": "Quase ninguém fala sobre como é difícil o processo de reconciliação consigo mesmo depois de ter permitido tanto desrespeito por parte de outras pessoas.",
+   "resumo": "Abre com a frase sobre a dificuldade de se reconciliar consigo depois de tolerar desrespeito.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 10.4,
+   "fim": 40.4,
+   "texto": "Realmente é muito doido, né? Essa culpa retroativa que fica e a dificuldade de fazer as pazes depois de você ter tolerado tanta pisada de bola de alguém que você gosta. Às vezes a pior parte não é nem o vacilo da pessoa, mas é aquela coisa de, cara, como que eu permiti isso? Como eu deixei isso chegar nesse ponto? Como é que eu não tava vendo isso?",
+   "resumo": "Descreve a culpa retroativa e as perguntas de como permitiu aquilo.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "DIST",
+   "ini": 40.4,
+   "fim": 54.8,
+   "texto": "Chega a ser curioso, porque às vezes é até mais fácil perdoar o outro, mas é mais difícil você se perdoar por ter aceitado coisas que hoje você entende que você não merecia. Mas",
+   "resumo": "Contrasta perdoar o outro, mais fácil, com perdoar a si por ter aceitado o que não merecia.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "VIRA",
+   "ini": 54.8,
+   "fim": 58.3,
+   "texto": "isso também pode ser começo da mudança. José",
+   "resumo": "Muda o tom: essa dificuldade também pode ser o começo da mudança.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CIT",
+   "ini": 58.3,
+   "fim": 63.5,
+   "texto": "Saramago disse, é preciso sair da ilha para ver a ilha. Então",
+   "resumo": "Cita Saramago sobre sair da ilha para vê-la.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "APLIC",
+   "ini": 63.5,
+   "fim": 78.7,
+   "texto": "às vezes é importante esse processo da gente se distanciar de todo o contexto, de toda aquela situação, pra aí sim a gente conseguir entender todo o processo e como as coisas se desenrolaram. E",
+   "resumo": "Aplica a imagem: afastar-se da situação ajuda a entender como tudo se deu.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "VALID",
+   "ini": 78.7,
+   "fim": 100.0,
+   "texto": "realmente tem aquele tipo de situação que só de lembrar gera uma dor física, mas a verdade é que a gente faz o que a gente pode com as ferramentas que a gente tem naquele momento e pensa que hoje você faria diferente e é isso que importa.",
+   "resumo": "Valida a dor e diz que cada um fez o que pôde com o que tinha e hoje faria diferente.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "renanzin / X.com / @_nanzinn1 / de reconciliacao consigo mesmo depois de ter / permitido tanto desrespeito por parte de outras / pessoas",
+ "gancho_fala": "Quase ninguém fala sobre como é difícil o processo de reconciliação consigo mesmo depois de ter permitido tanto desrespeito por parte de outras pessoas.",
+ "legenda": {
+  "texto": "A culpa por não ter ido embora antes também pode ser uma forma de continuar preso ao que já passou.",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "A culpa por não ter ido embora antes também pode ser uma forma de continuar preso ao que já passou."
+   }
+  ],
+  "acrescenta": "Diz que a culpa por não ter saído antes pode prender a pessoa ao passado.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

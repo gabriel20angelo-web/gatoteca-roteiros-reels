@@ -1,0 +1,120 @@
+{
+ "id": "ref-rafaelcenson-C3TkCNrJfp7",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C3TkCNrJfp7",
+ "url": "https://www.instagram.com/reel/C3TkCNrJfp7/",
+ "data": "2024-02-13",
+ "duracao_s": 77.2,
+ "palavras": 255,
+ "visualizacoes": 1808,
+ "curtidas": 57,
+ "comentarios": 1,
+ "seguidores_perfil": 192000,
+ "razao": 0.1166,
+ "alcance": 0.0094,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "consumo-e-propaganda",
+  "inconsciente",
+  "sociedade-e-cultura"
+ ],
+ "abordagens": [
+  "psicologia-social"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica que a propaganda de cerveja usa imagens de juventude e desejo para mexer com a emoção, não argumentos.",
+ "tese": "Anúncios de cerveja não vendem o produto, vendem emoções e contextos que agem nos níveis profundos da mente.",
+ "crenca_contestada": "Que a propaganda age convencendo com argumentos sobre o produto, e que não nos afeta.",
+ "virada": null,
+ "exemplo_central": "o anúncio de cerveja com jovens na praia",
+ "forma_central": "SEN-3 | A imagem de festa e corpos desejáveis aponta para algo que o produto não tem.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 19.2,
+   "texto": "Em algum momento, durante as últimas 24 horas, você viu um anúncio de bebida fermentada com cereais. É claro que o anúncio não chama o produto por esse nome e esse recurso. Pense nele como um feitiço de invisibilidade. É uma parte importante da magia como vamos discutir aqui.",
+   "resumo": "Pede para lembrar do anúncio visto no dia e sugere que a omissão do nome do produto faz parte do truque.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 19.2,
+   "fim": 43.9,
+   "texto": "Observe que o anúncio não tentou convencê-lo dos méritos nutricionais, desse líquido borbulhante e gelado. É difícil pensar em algum benefício lógico para uma cerveja. Não, o anúncio utilizou imagens a fim de despertar em você reações emocionais que, se não tem nada a ver com o produto, com certeza não são exclusivas dele. Vários outros produtos poderiam usar a mesma imagem.",
+   "resumo": "Aponta que o anúncio não tenta provar méritos, e sim despertar reações emocionais que outros produtos também usariam.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 43.9,
+   "fim": 63.9,
+   "texto": "Um grupo de pessoas jovens, atraentes, saudáveis, de acordo com o estereótipo de saudável da época, ou seja, usam pouca roupa e são sexualmente desejáveis. Eles estão se divertindo muito e seguram latas de água com fermento de cereais na praia ou no churrasco cercado de biquínis e sorrisos com clareamento.",
+   "resumo": "Descreve o grupo jovem, atraente e sexualmente desejável em praia ou churrasco.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 63.9,
+   "fim": 100.0,
+   "texto": "Se eu tentasse convencê-lo de que engolir o conteúdo de uma dessas latas o deixaria jovem, atraente e gostosona, você reviraria os olhos. No entanto, essa é a mensagem que os níveis profundos da sua mente absorvem e, sem dizer uma palavra, você se vê desejando esse mesmo contexto. Embora, claro, você vai dizer, não tenha nada a ver com a propaganda. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado. Obrigado.",
+   "resumo": "Argumenta que a mensagem absorvida é de que beber traz juventude e desejo, apesar de negarmos.",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / Amagiadapropaganda / Em algum momento, durante as ultimas / 24 horas, voce viu um anuncio de / bebida fermentada com cereais. / 24 horas, vocé viu um anuncio de",
+ "gancho_fala": "Em algum momento, durante as últimas 24 horas, você viu um anúncio de bebida fermentada com cereais.",
+ "legenda": {
+  "texto": "Link para o texto completo nos stories.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Link para o texto completo nos stories."
+   }
+  ],
+  "acrescenta": "Apenas remete ao texto completo nos stories.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Link para o texto completo nos stories."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

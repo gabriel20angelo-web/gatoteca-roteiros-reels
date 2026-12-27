@@ -1,0 +1,140 @@
+{
+ "id": "ref-felipetelespsi-DZ-lNuCMXvX",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DZ-lNuCMXvX",
+ "url": "https://www.instagram.com/reel/DZ-lNuCMXvX/",
+ "data": "2026-06-24",
+ "duracao_s": 141.1,
+ "palavras": 352,
+ "visualizacoes": 6051,
+ "curtidas": 205,
+ "comentarios": 10,
+ "seguidores_perfil": 24000,
+ "razao": 0.5902,
+ "alcance": 0.2521,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "funcionamento-da-mente",
+  "inconsciente"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "narrativo",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "trecho": "isso um baita exemplo da retroação em Lacan, da criação por efeito de corte",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Um psicólogo conta como sua TV virou 'TV de tubo' quando outra pessoa comprou uma plana, para ilustrar a retroação em Lacan.",
+ "tese": "A TV de casa não mudou, mas ganhou o nome 'de tubo' só quando surgiu a plana: a diferença é criada pela nomeação, retroativamente.",
+ "crenca_contestada": "Que os nomes das coisas e das posições (caçula, filho do meio) descrevem algo que já estava nelas.",
+ "virada": "Passa da lembrança do colégio para nomeá-la como exemplo de retroação e criação por corte em Lacan.",
+ "exemplo_central": "a TV de tubo",
+ "forma_central": "SEN-5 | Uma cena banal da TV serve de caso para a ideia geral de que nomear cria a diferença depois do fato.",
+ "conceitos": [
+  "retroação",
+  "corte",
+  "nomeação",
+  "linguagem"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "RELATO",
+   "ini": 0.0,
+   "fim": 69.0,
+   "texto": "Tava lembrando de uma história, né, numa época do colégio, sim jovens, eu sou velho, uma vez eu cheguei no colégio, e aí todo mundo tava conversando sobre o mesmo assunto e tal, e aí o menino tava perguntando pros outros assim, né, e a sua TV, e a sua TV de casa? Aí eu escutando aqui, eu falei, minha TV? Aí o outro falou, a minha é de tubo, minha TV é de tubo, eu falei, minha TV é de tubo, o que tem que falar que a TV é de tubo? Eu falei, tá rápido que eu tenho uma, minha TV agora é plana, eu virei pra galera assim, pensando, né, eu falei, mas a gente nunca falou que a TV era de tubo, né, a gente só falou que era TV. Por que que agora, porque uma pessoa, aparentemente, estava com uma tecnologia nova, que era uma TV plana, por que que agora a gente tinha que dizer que a nossa TV era tubo? Porque a nossa TV de casa, que sempre foi a mesma, ela mudou o nome, porque uma outra pessoa comprou uma TV diferente, porque a TV, que era TV, não podia continuar a ser chamada de TV. Por que que ela tinha que ser chamada de TV tubo? TV de tubo? Eu não entendi isso. Bom, enfim, mas aí a gente passou a diferenciar as pessoas, né, com uma TV de tubo e a TV plana.",
+   "resumo": "Narra uma lembrança escolar em que a TV comum da casa passou a ser chamada de 'de tubo' quando surgiu a plana, estranhando a mudança de nome.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PONTE",
+   "ini": 69.0,
+   "fim": 87.2,
+   "texto": "E eu acho isso um baita exemplo de... da retroação em Lacan, né, da criação por efeito de corte, etc, etc. Ou seja, a TV não mudou, assim, mas a gente teve que rebatizar a TV pra criar uma diferença. E aí isso é a linguagem, né, isso é a relação com o desejo, isso é uma porrada de coisa. Essa nomeação pra diferenciar.",
+   "resumo": "Liga a lembrança à retroação lacaniana: rebatizar o objeto cria a diferença sem mudar o objeto, e isso toca a linguagem e o desejo.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 87.2,
+   "fim": 91.2,
+   "texto": "Por isso que um irmão ganha status de irmão mais novo, irmão mais velho. Eu",
+   "resumo": "Estende a ideia aos irmãos: ser mais novo ou mais velho são status criados pela chegada de outros.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "RELATO",
+   "ini": 91.2,
+   "fim": 99.7,
+   "texto": "fui caçula por 22 anos. E 22 anos cronológicos depois eu me tornei o irmão do meio. Status esse que eu nunca tive e eu continuo a mesma pessoa.",
+   "resumo": "Conta a própria experiência de ser caçula por 22 anos e virar irmão do meio sem ter mudado.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "REFL",
+   "ini": 99.7,
+   "fim": 100.0,
+   "texto": "Será?",
+   "resumo": "Fecha com uma pergunta que deixa em aberto se a pessoa realmente continua a mesma.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "Estava lembrando de / uma historia ne uma / época do colégio sim / jovens eu sou velho uma / vezeu / época do colegio sim",
+ "gancho_fala": "Tava lembrando de uma história, né, numa época do colégio, sim jovens, eu sou velho, uma vez eu cheguei no colégio, e aí todo mundo tava conversando sobre o mesmo assunto e tal, e aí o menino tava perguntando pros outros assim, né, e a sua TV, e a sua TV de casa?",
+ "legenda": {
+  "texto": "Sobre minha TV de tubo quando jovem e a retroação em Lacan...",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Sobre minha TV de tubo quando jovem e a retroação em Lacan..."
+   }
+  ],
+  "acrescenta": "Só anuncia o tema da TV de tubo e da retroação em Lacan, sem somar nada.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

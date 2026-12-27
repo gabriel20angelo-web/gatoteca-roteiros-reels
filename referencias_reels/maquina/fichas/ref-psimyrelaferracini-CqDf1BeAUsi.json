@@ -1,0 +1,109 @@
+{
+ "id": "ref-psimyrelaferracini-CqDf1BeAUsi",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "CqDf1BeAUsi",
+ "url": "https://www.instagram.com/reel/CqDf1BeAUsi/",
+ "data": "2023-03-21",
+ "duracao_s": 36.1,
+ "palavras": 108,
+ "visualizacoes": 4577,
+ "curtidas": 231,
+ "comentarios": 3,
+ "seguidores_perfil": 55000,
+ "razao": 0.1962,
+ "alcance": 0.0832,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "conversa-dificil-no-casal"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Pergunta se o casal sente estar no mesmo time e diz que contabilizar quem faz mais indica problema.",
+ "tese": "Num relacionamento saudável, o casal está no mesmo time, inclusive nas dificuldades, e não em times adversários.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o casal no mesmo time ou em times adversários",
+ "forma_central": "OPO-2 | Parceiros no mesmo time contra parceiros em times adversários.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 25.9,
+   "texto": "Se você parar pra pensar no seu relacionamento amoroso, você sente que você e seu parceiro ou sua parceira estão no mesmo time ou são de times adversários?",
+   "resumo": "Abre perguntando se o casal sente estar no mesmo time ou em times adversários.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 25.9,
+   "fim": 69.4,
+   "texto": "Se você está dentro de um relacionamento que sente que tudo é uma compreensão, de quem trabalha mais, de quem está mais cansado, de quem faz mais pela relação, de quem faz mais pela casa, de quem cuida mais dos filhos, tem alguma coisa de errado aí.",
+   "resumo": "Descreve o cenário em que tudo vira cobrança sobre quem trabalha, cansa ou faz mais, e sinaliza que há algo errado.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 69.4,
+   "fim": 100.0,
+   "texto": "Dentro de um relacionamento saudável, você deveria sentir que você e o outro estão dentro do mesmo time, até mesmo nas dificuldades, são um com o outro e não um contra o outro.",
+   "resumo": "Conclui que numa relação saudável os dois ficam do mesmo lado, mesmo nas dificuldades.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Se você parar pra pensar no seu relacionamento amoroso, você sente que você e seu parceiro ou sua parceira estão no mesmo time ou são de times adversários?",
+ "legenda": {
+  "texto": "se parar para pensar no seu relacionamento amoroso, você e o outro estão no mesmo time ou em times adversários? 💭",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "se parar para pensar no seu relacionamento amoroso, você e o outro estão no mesmo time ou em times adversários? 💭"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

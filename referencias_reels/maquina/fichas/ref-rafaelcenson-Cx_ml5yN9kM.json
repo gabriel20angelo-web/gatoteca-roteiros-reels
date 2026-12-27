@@ -1,0 +1,111 @@
+{
+ "id": "ref-rafaelcenson-Cx_ml5yN9kM",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "Cx_ml5yN9kM",
+ "url": "https://www.instagram.com/reel/Cx_ml5yN9kM/",
+ "data": "2023-10-04",
+ "duracao_s": 52.4,
+ "palavras": 150,
+ "visualizacoes": 1843,
+ "curtidas": 77,
+ "comentarios": 2,
+ "seguidores_perfil": 192000,
+ "razao": 0.1188,
+ "alcance": 0.0096,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "supervisao-e-pratica-deliberada",
+  "funcionamento-da-mente"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "RES",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Responde a quem pensa em só praticar que o aprendizado vem de refletir sobre a prática, e que teoria sem prática nunca é posta à prova.",
+ "tese": "A prática sozinha não ensina nada; o aprendizado vem da reflexão depois de praticar, que já é teoria.",
+ "crenca_contestada": "Praticar basta para aprender, sem precisar estudar.",
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": "LIG-2 | pratica, reflete sobre o resultado, forma teoria e corrige",
+ "conceitos": [
+  "teoria-e-pratica"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 30.0,
+   "texto": "Acho que a primeira dúvida sua ali em relação a só fazer a parte prática e não estudar mais, ele é um caminho de loucura, porque a prática não ensina nada, o que você aprende é o que você reflete depois que você praticou, né?",
+   "resumo": "Declara que apenas praticar é caminho ruim, pois o que ensina é pensar no que se fez.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 30.0,
+   "fim": 78.7,
+   "texto": "Então aí já não é mais prática, já é teoria, você fez alguma coisa, aí você viu os resultados, o que ela trouxe ali, como você trabalhou naquilo, como você sentiu depois daquilo, e aí ó, você já tá criando uma teoria em cima do porquê aquilo funcionava, ou deixou de funcionar, então o que eu quero dizer é que a prática não ensina nada, tá? Tudo é teoria, o que acontece é, a",
+   "resumo": "Descreve o processo: agir, ver o resultado, avaliar o que funcionou e construir uma explicação, ou seja, teoria.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "DIST",
+   "ini": 78.7,
+   "fim": 100.0,
+   "texto": "pessoa que só estuda teoria e não pratica, ela não pôs à prova a teoria que ela aprendeu, então ela não consegue corrigir as ideias que ela recebeu, ou aperfeiçoá-las.",
+   "resumo": "Contrapõe quem só estuda e jamais testa o que aprendeu, ficando sem como corrigir ou melhorar as ideias.",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Acho que a primeira dúvida sua ali em relação a só fazer a parte prática e não estudar mais, ele é um caminho de loucura, porque a prática não ensina nada, o que você aprende é o que você reflete depois que você praticou, né?",
+ "legenda": {
+  "texto": "A prática não ensina nada.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "A prática não ensina nada."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

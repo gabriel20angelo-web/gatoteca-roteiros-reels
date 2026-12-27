@@ -1,0 +1,135 @@
+{
+ "id": "ref-byrebeccalopez_-DeuiaQFuxbr",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DeuiaQFuxbr",
+ "url": "https://www.instagram.com/reel/DeuiaQFuxbr/",
+ "data": "2026-10-20",
+ "duracao_s": 35.5,
+ "palavras": 134,
+ "visualizacoes": 2489,
+ "curtidas": 3,
+ "comentarios": 0,
+ "seguidores_perfil": 271,
+ "razao": 1.2923,
+ "alcance": 9.1845,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "tempo-e-envelhecimento",
+  "autocobranca"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "identificacao",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Tranquiliza quem se desespera com um erro lembrando que ainda sobra muita vida para novas tentativas.",
+ "tese": "Você tem medo de falhar, mas é jovem e tem muito tempo para tentar de novo.",
+ "crenca_contestada": "Que um erro de hoje acaba com o mundo e não deixa chance de recomeçar.",
+ "virada": "Lembra que a pessoa ainda não viveu nem metade dos dias, e por isso pode errar e tentar de novo.",
+ "exemplo_central": "a decisão de hoje que deu errado e parece o fim do mundo",
+ "forma_central": "OPO-3 | O erro dói, mas o tempo que ainda resta pesa mais do que ele.",
+ "conceitos": [
+  "frustração"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 6.7,
+   "texto": "Olha só, você tá com muito medo de falhar",
+   "resumo": "Aponta que o medo de falhar domina a pessoa.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 6.7,
+   "fim": 27.6,
+   "texto": "Mas você esquece o quão jovem você é Tipo assim, você pode falhar Muitos dias da sua vida ainda Você não chegou nem na metade dos seus dias",
+   "resumo": "Contrapõe o medo com a juventude: ainda há muitos dias pela frente para errar.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CENA",
+   "ini": 27.6,
+   "fim": 67.2,
+   "texto": "E aí você tomou uma decisão hoje Que você errou, que não deu certo E você fica, meu Deus, acabou o meu mundo Agora eu vou ter que tentar de novo Mas tipo assim, você pode tentar de novo Mais 5 anos, mais 10 anos, mais 20 anos Você pode tentar de novo A",
+   "resumo": "Encena uma decisão que deu errado, a sensação de catástrofe e a possibilidade de tentar de novo daqui a anos.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 4,
+   "b": "VALID",
+   "ini": 67.2,
+   "fim": 90.3,
+   "texto": "gente fica tão desesperado Como se a nossa vida estivesse acabando Eu ainda posso formar mil planos diferentes Eu ainda posso ter mil ideias diferentes Porque eu ainda tenho tempo Porque",
+   "resumo": "Valida o desespero e reforça que ainda cabem muitos planos e ideias porque há tempo.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 90.3,
+   "fim": 100.0,
+   "texto": "a frustração, quando algo der errado Acaba me fazendo esquecer dessa parte",
+   "resumo": "Conclui que a frustração faz esquecer esse tempo disponível.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "voce",
+ "gancho_fala": "Olha só, você tá com muito medo de falhar Mas você esquece o quão jovem você é Tipo assim, você pode falhar Muitos dias da sua vida ainda Você não chegou nem na metade dos seus dias E aí você tomou uma decisão hoje Que você errou, que não deu certo E você fica, meu Deus, acabou o meu mundo Agora eu vou ter que tentar de novo Mas tipo assim, você pode tentar de novo Mais 5 anos, mais 10 anos, mais 20 anos Você pode tentar de novo A gente fica tão desesperado Como se a nossa vida estivesse acabando Eu ainda posso formar mil planos diferentes Eu ainda posso ter mil ideias diferentes Porque eu ainda tenho tempo Porque a frustração, quando algo der errado Acaba me fazendo esquecer dessa parte",
+ "legenda": {
+  "texto": "olha só que previlégio ❤️ \n#reflexão#psicologia#motivação#mente",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "olha só que previlégio ❤️"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#reflexão#psicologia#motivação#mente"
+   }
+  ],
+  "acrescenta": "Enquadra o tempo que ainda se tem como um privilégio.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

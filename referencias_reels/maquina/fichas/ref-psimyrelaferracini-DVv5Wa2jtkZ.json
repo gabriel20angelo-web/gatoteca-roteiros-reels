@@ -1,0 +1,139 @@
+{
+ "id": "ref-psimyrelaferracini-DVv5Wa2jtkZ",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DVv5Wa2jtkZ",
+ "url": "https://www.instagram.com/reel/DVv5Wa2jtkZ/",
+ "data": "2026-03-11",
+ "duracao_s": 79.8,
+ "palavras": 206,
+ "visualizacoes": 50432,
+ "curtidas": 1271,
+ "comentarios": 13,
+ "seguidores_perfil": 55000,
+ "razao": 2.1618,
+ "alcance": 0.9169,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "termino-e-separacao",
+  "apego-e-dependencia-afetiva"
+ ],
+ "abordagens": [
+  "apego"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica que o sofrimento após o fim muitas vezes vem de prender-se a uma versão idealizada da relação e sugere se despedir dessa história imaginada.",
+ "tese": "Superar um fim fica difícil quando a pessoa se apega ao que imaginou que a relação poderia ter sido, e não ao que ela foi.",
+ "crenca_contestada": "Que a dificuldade de superar um fim vem da relação que realmente existiu.",
+ "virada": "Quando a pessoa fica presa ao que poderia ter sido, deixa de olhar para o que de fato foi ou não foi.",
+ "exemplo_central": "a versão idealizada da relação, só com as partes boas, como se tudo pudesse ter dado certo",
+ "forma_central": "OPO-1 | A dor não vem da relação real, mas da relação imaginada que se perdeu.",
+ "conceitos": [
+  "idealização",
+  "fantasia",
+  "elaboração-do-fim"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 23.3,
+   "texto": "Talvez a dificuldade de superar esse fim não esteja na relação que existiu, mas no apego naquilo que você imaginou que ela poderia ter sido. Por muitas vezes essa dificuldade de superar um fim surge do apego a recortes a essa relação que por muitas vezes nem existiram.",
+   "resumo": "Abre propondo que a dificuldade de superar o fim está no apego ao imaginado, em recortes que talvez nem tenham existido.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 23.3,
+   "fim": 56.8,
+   "texto": "A ideia de se a gente tivesse continuado junto nós teríamos dado certo, se a gente tivesse conversado mais, se a gente tivesse tentado mais, talvez as coisas teriam tomado um outro rumo. E aí você se apega a uma fantasia dessa relação, uma versão idealizada onde você se apega principalmente às partes boas dessa relação, como se tudo pudesse ter sido lindo se essa relação não tivesse acabado. O",
+   "resumo": "Descreve os pensamentos do tipo 'se tivéssemos tentado mais' e mostra como alimentam uma fantasia que guarda só o lado bom.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 56.8,
+   "fim": 77.2,
+   "texto": "problema é que quando você fica preso naquilo que poderia ter sido, fica difícil olhar para aquilo que realmente foi, ou até mesmo aquilo que não foi. E isso pode dificultar o processo de encerrar esse vínculo e seguir em frente. Para",
+   "resumo": "Aponta que viver no que poderia ter sido atrapalha enxergar a relação real e travar o encerramento do vínculo.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 77.2,
+   "fim": 86.4,
+   "texto": "se elaborar um fim muitas vezes é necessário se despedir da história que você imaginou que pudesse viver.",
+   "resumo": "Fecha dizendo que elaborar o fim implica abrir mão da história que se imaginava viver.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "PUBLI",
+   "ini": 86.4,
+   "fim": 100.0,
+   "texto": "Tudo o que foi falado aqui pode se aprofundar no curso Estratégias para Elaboração de Finais de Relação, que está disponível lá na plataforma da Casa do Saber.",
+   "resumo": "Anuncia um curso da Casa do Saber sobre elaboração de finais de relação para aprofundar o tema.",
+   "funcao": "vender",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Talveza",
+ "gancho_fala": "Talvez a dificuldade de superar esse fim não esteja na relação que existiu, mas no apego naquilo que você imaginou que ela poderia ter sido.",
+ "legenda": {
+  "texto": "para se elaborar um fim, muitas vezes, é necessário se despedir da história que você imaginou que pudesse viver! \n\n— para se aprofundar mais no assunto indico o curso da @casadosaber 💌 (10% com 🏷️MYRELAOFF)",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "para se elaborar um fim, muitas vezes, é necessário se despedir da história que você imaginou que pudesse viver!"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "— para se aprofundar mais no assunto indico o curso da @casadosaber 💌 (10% com 🏷️MYRELAOFF)"
+   }
+  ],
+  "acrescenta": "Repete a frase final e indica o curso da Casa do Saber com cupom de desconto.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "apego"
+ ]
+}

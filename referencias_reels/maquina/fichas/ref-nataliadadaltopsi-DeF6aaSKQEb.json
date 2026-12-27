@@ -1,0 +1,135 @@
+{
+ "id": "ref-nataliadadaltopsi-DeF6aaSKQEb",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DeF6aaSKQEb",
+ "url": "https://www.instagram.com/reel/DeF6aaSKQEb/",
+ "data": "2026-10-04",
+ "duracao_s": 55.7,
+ "palavras": 176,
+ "visualizacoes": 29705,
+ "curtidas": 331,
+ "comentarios": 17,
+ "seguidores_perfil": 457000,
+ "razao": 0.6992,
+ "alcance": 0.065,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "habitos-e-repeticao"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Usa o ditado da pista salgada para pedir que cada um examine o que escolhe, aceita e repete nas relações.",
+ "tese": "Quem reclama de que as relações são ruins deve olhar para a própria participação em construí-las.",
+ "crenca_contestada": "Que o problema das relações está só no comportamento dos outros.",
+ "virada": null,
+ "exemplo_central": "a pista salgada",
+ "forma_central": "SEN-2 | Se todo mundo reclama que a pista está salgada, talvez você também esteja salgando.",
+ "conceitos": [
+  "responsabilidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 15.9,
+   "texto": "Se está todo mundo reclamando que a pista está salgada, às vezes vale a pena a gente perguntar, né? O que eu estou fazendo para salgar essa pista?",
+   "resumo": "Abre com o ditado da pista salgada, perguntando qual o próprio papel.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 15.9,
+   "fim": 51.1,
+   "texto": "Porque é muito fácil olhar para o comportamento dos outros e perceber tudo aquilo que está errado e o que não funciona. Mas o que eu vejo pouca gente fazer é olhar para o próprio umbigo e reconhecer o que anda escolhendo, o que anda aceitando, o que repete e o que pode estar fazendo que está dificultando construir uma relação saudável.",
+   "resumo": "Argumenta que é fácil apontar defeitos alheios e raro examinar as próprias escolhas, aceitações e repetições.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "RESS",
+   "ini": 51.1,
+   "fim": 70.5,
+   "texto": "E eu não estou falando aqui de assumir a responsabilidade ou a culpa por algo de errado que outra pessoa fez com você. Mas reconhecer que você também participa ativamente da construção dessas relações. Que",
+   "resumo": "Ressalva: não é carregar culpa pelo que outro fez, mas admitir que se participa da relação.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 70.5,
+   "fim": 89.8,
+   "texto": "talvez, se mais gente começasse a olhar para a própria parte, ao invés de apenas apontar o que há de errado no outro, talvez essa pista começasse a ficar um pouco mais doce. Se",
+   "resumo": "Fecha imaginando que, se mais gente olhasse a própria parte, o cenário melhoraria.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 89.8,
+   "fim": 100.0,
+   "texto": "você quer construir relações saudáveis com base na psicologia científica, já me segue aqui para aprender mais.",
+   "resumo": "Convite para seguir e aprender sobre relações com base científica.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Apistata / salgadissima!!!",
+ "gancho_fala": "Se está todo mundo reclamando que a pista está salgada, às vezes vale a pena a gente perguntar, né?",
+ "legenda": {
+  "texto": "Qual a sua opinião? Deixa nos comentários! \n\nTerapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Qual a sua opinião? Deixa nos comentários!"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Terapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": "Convida a opinar nos comentários.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

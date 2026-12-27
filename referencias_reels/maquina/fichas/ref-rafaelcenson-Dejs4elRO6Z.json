@@ -1,0 +1,262 @@
+{
+ "id": "ref-rafaelcenson-Dejs4elRO6Z",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "Dejs4elRO6Z",
+ "url": "https://www.instagram.com/reel/Dejs4elRO6Z/",
+ "data": "2026-10-16",
+ "duracao_s": 171.4,
+ "palavras": 653,
+ "visualizacoes": 1037269,
+ "curtidas": 127196,
+ "comentarios": 2148,
+ "seguidores_perfil": 192000,
+ "razao": 66.8688,
+ "alcance": 5.4024,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "consumo-e-propaganda",
+  "genero-e-feminismo"
+ ],
+ "abordagens": [
+  "psicologia-social"
+ ],
+ "formato": "ENC",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Segue a Bruna comprando um vestido de casamento para mostrar três padrões de compra feminina e uma hipótese evolutiva.",
+ "tese": "Mulheres tendem a comprar ocasiões, não peças, guiadas por contexto, conversa e composição.",
+ "crenca_contestada": "Que o tempo gasto por mulheres em compras seja perda de tempo ou fruto de emoção contra razão masculina.",
+ "virada": "Depois da cena de compras exaustivas, afirma que nada foi perda de tempo, pois ela comprava um evento.",
+ "exemplo_central": "a Bruna comprando o vestido para o casamento da prima",
+ "forma_central": "LIG-3 | Contexto, conversa e composição convergem para um jeito de comprar centrado em ocasiões.",
+ "conceitos": [
+  "compra-por-ocasião",
+  "psicologia-evolutiva-do-consumo"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 1.5,
+   "texto": "Por que a mulher transforma toda compra em um evento?",
+   "resumo": "Abre perguntando por que compras viram evento para mulheres.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PERS",
+   "ini": 1.5,
+   "fim": 28.0,
+   "texto": "Essa é a Bruna. E esse é o convite de casamento da prima dela. Fazenda. 500 convidados. Estão vivendo, hein? A Bruna tem 30 vestidos. Mas nenhum serve pra aquele sábado, às 4 da tarde, numa fazenda e ito. O azul, ela usou na formatura da Carol. Ela postou esses dias. O verde é muito madrinha. O preto é balada. E o vermelho, ela não é louca. Então ela abre uma pasta no Pinterest. Casamento Ju. Salva 42 looks. No sábado, ela chama uma amiga e vai pro shopping. Prova 14 vestidos. Três vezes. Manda foto do provador no grupo. Ela compra dois. Pede mais um pela internet, só pra garantir. E fim. Fim. Você deve ser homem ou maluco pra achar que isso é o fim. Porque tem um sapato. O sapato pede uma bolsa. A bolsa pede um brinco. O brinco pede uma unha. Três semanas depois, o casamento chega. E Bruna vai com o primeiro vestido que provou. E ela está feliz porque acordou num dia com a pele boa.",
+   "resumo": "Narra a maratona da Bruna: vestidos que não servem, Pinterest, provadores, acessórios em cadeia e escolha final.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "TESE",
+   "ini": 28.0,
+   "fim": 32.6,
+   "texto": "Nada disso foi perda de tempo. Mulher não tem presta de comprar, porque tem o prazer de escolher. Ela só precisava de um vestido. E agora ela tem um evento.",
+   "resumo": "Reformula: o prazer está em escolher, e ela ganhou um evento, não só um vestido.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 32.6,
+   "fim": 36.4,
+   "texto": "Porque ela não está apenas escolhendo um vestido. Ela está imaginando a noite em que vai usá-lo. O vestido existe dentro de uma cena.",
+   "resumo": "Explica que ela imagina a noite de uso, com o vestido dentro de uma cena.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "EXEM",
+   "ini": 36.4,
+   "fim": 39.2,
+   "texto": "E não é só o vestido. Um aniversário precisa de tema. Um presente precisa de embrulho. Cartão. Laço.",
+   "resumo": "Estende a lógica a festas e presentes, que também pedem tema e embrulho.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "DADO",
+   "ini": 39.2,
+   "fim": 50.8,
+   "texto": "Por que elas fazem isso? Daniel Kruger tem uma hipótese. A mulher compra como quem colhe. Coletoras exploravam com calma. Comparavam. Voltavam aos mesmos lugares e prestavam atenção em cada detalhe antes de levar algo pra casa. No estudo dele, as mulheres gostavam mais de fazer compras por períodos mais longos. E prestavam mais atenção em cor, tecido e textura do que os homens. Pra quem sempre só existem duas combinações. Preto e branco. E colorido.",
+   "resumo": "Apresenta a hipótese de Kruger da compra como coleta e dados de maior atenção a cor e textura.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "PROM",
+   "ini": 50.8,
+   "fim": 51.8,
+   "texto": "E essa colheita tem três padrões. O",
+   "resumo": "Anuncia três padrões desse comportamento.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "ITEM",
+   "ini": 51.8,
+   "fim": 61.7,
+   "texto": "primeiro é contexto. A Bruna nunca perguntou se esse vestido é bonito. Um vestido lindo pode ser o vestido errado. A pergunta era. É bonito pra esse casamento? De dia? Ao ar livre? Com o sol das quatro? Do lado da madrinha de rosa? Essa pesquisa mostrou que as mulheres tendem a juntar mais informações. E conectar detalhes que parecem secundários. Pros homens, claro.",
+   "resumo": "Primeiro padrão: o contexto decide se o vestido é adequado ao casamento, não se é bonito.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 9,
+   "b": "ITEM",
+   "ini": 61.7,
+   "fim": 81.6,
+   "texto": "O segundo padrão é a conversa. As mulheres tendem a levar mais a sério a opinião das colegas. O maior problema das mulheres numa loja é não encontrar alguém para ajudá-las quando elas precisam. Elas gostam mais daquela vendedora que sabe recomendar e sempre tem um número que fica escondido no estoque. E ela vai lá magicamente encontrar o seu número. E o que mais irritava as mulheres nesse estudo são aquelas vendedoras que parecem irritadas, incomodadas de serem interrompidas. Ouviu, Zara? A Bruna pode até não lembrar o nome da loja. Mas ela vai lembrar o nome da Jéssica, que achou o tamanho certo no estoque. E a conversa não termina no caixa. Ela manda foto pro grupo antes de sair de casa. Ficou maravilhosa em você, amiga.",
+   "resumo": "Segundo padrão: a conversa, com peso na opinião de amigas e no atendimento da vendedora.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 10,
+   "b": "ITEM",
+   "ini": 81.6,
+   "fim": 86.7,
+   "texto": "O último padrão é a composição. Ela não compra uma peça. Ela compra um look. Uma peça sozinha não significa nada. O que ela está montando é uma versão dela para aquela noite. É",
+   "resumo": "Terceiro padrão: a composição de um look inteiro como versão de si para a noite.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 11,
+   "b": "SINT",
+   "ini": 86.7,
+   "fim": 91.9,
+   "texto": "isso que une os três padrões. O contexto garante que seja certo pra ocasião. A conversa garante que ela não decida tudo sozinha. E a composição garante que tudo conte a mesma história. Isso",
+   "resumo": "Une os três: ocasião certa, decisão compartilhada e história coerente.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 12,
+   "b": "RESS",
+   "ini": 91.9,
+   "fim": 94.6,
+   "texto": "não significa que as mulheres sejam emocionais e os homens racionais. É mais interessante do que isso.",
+   "resumo": "Esclarece que isso não equivale a mulheres emotivas e homens racionais.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 13,
+   "b": "SINT",
+   "ini": 94.6,
+   "fim": 99.4,
+   "texto": "O padrão de feminino é uma compra de ocasiões. A Bruna não comprou só o vestido. Ela comprou uma noite com aquele vestido. É assim que as mulheres em geral compram. E",
+   "resumo": "Conclui que a compra feminina é de ocasiões e ilustra com a Bruna.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 14,
+   "b": "REFL",
+   "ini": 99.4,
+   "fim": 100.0,
+   "texto": "você, compra sim?",
+   "resumo": "Termina perguntando ao espectador se compra assim.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "Como a mulher compra",
+ "gancho_fala": "Por que a mulher transforma toda compra em um evento?",
+ "legenda": {
+  "texto": "Tendências de compras não leis absolutas e universais. \n\nEm média, homens e mulheres tendem a comprar de jeitos diferentes e serem persuadidos de forma diferente. \n\nO porquê ainda é um debate.\n\nReferências:\n- Kruger, D. & Byker, D. (2009). Evolved foraging psychology underlies sex differences in shopping experiences and behaviors. Journal of Social, Evolutionary, and Cultural Psychology.\n- Meyers-Levy, J. (1989). Gender differences in information processing: a selectivity interpretation. In: Cognitive and Affective Responses to Advertising.\n- Meyers-Levy, J. & Maheswaran, D. (1991). Exploring differences in males’ and females’ processing strategies. Journal of Consumer Research.\n- Wharton School & Verde Group (2007). He Buys, She Shops: A Study of Gender Differences in the Retail Experience.\n- Su, R., Rounds, J. & Armstrong, P. (2009). Men and things, women and people: a meta-analysis of sex differences in interests. Psychological Bulletin.\n- Flügel, J. C. (1930). The Psychology of Clothes.\n- Stewart-Williams, S. A Billion Years of Sex Differences.",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Tendências de compras não leis absolutas e universais."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Em média, homens e mulheres tendem a comprar de jeitos diferentes e serem persuadidos de forma diferente."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "O porquê ainda é um debate."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Referências:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "- Kruger, D. & Byker, D. (2009). Evolved foraging psychology underlies sex differences in shopping experiences and behaviors. Journal of Social, Evolutionary, and Cultural Psychology."
+   },
+   {
+    "b": "FONTE",
+    "texto": "- Meyers-Levy, J. (1989). Gender differences in information processing: a selectivity interpretation. In: Cognitive and Affective Responses to Advertising."
+   },
+   {
+    "b": "FONTE",
+    "texto": "- Meyers-Levy, J. & Maheswaran, D. (1991). Exploring differences in males’ and females’ processing strategies. Journal of Consumer Research."
+   },
+   {
+    "b": "FONTE",
+    "texto": "- Wharton School & Verde Group (2007). He Buys, She Shops: A Study of Gender Differences in the Retail Experience."
+   },
+   {
+    "b": "FONTE",
+    "texto": "- Su, R., Rounds, J. & Armstrong, P. (2009). Men and things, women and people: a meta-analysis of sex differences in interests. Psychological Bulletin."
+   },
+   {
+    "b": "FONTE",
+    "texto": "- Flügel, J. C. (1930). The Psychology of Clothes."
+   },
+   {
+    "b": "FONTE",
+    "texto": "- Stewart-Williams, S. A Billion Years of Sex Differences."
+   }
+  ],
+  "acrescenta": "Ressalva que são tendências médias, não leis, e lista as referências científicas.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

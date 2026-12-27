@@ -1,0 +1,35 @@
+[
+ {
+  "arquivo": "dorian_gray_en.txt",
+  "titulo": "The Picture of Dorian Gray",
+  "autor": "Oscar Wilde",
+  "chaves": [
+   "wilde[^\"\\n]{0,90}(1891|picture of dorian)|picture of dorian gray \\(1891|dorian gray \\(1891"
+  ],
+  "lingua": "en",
+  "fonte": "Project Gutenberg #174 (dominio publico)",
+  "data": "2026-12-17"
+ },
+ {
+  "arquivo": "king_lear_en.txt",
+  "titulo": "King Lear",
+  "autor": "William Shakespeare",
+  "chaves": [
+   "king lear|rei lear"
+  ],
+  "lingua": "en",
+  "fonte": "Project Gutenberg #1532 (dominio publico)",
+  "data": "2026-12-17"
+ },
+ {
+  "arquivo": "madame_bovary_en.txt",
+  "titulo": "Madame Bovary (trad. inglesa)",
+  "autor": "Gustave Flaubert",
+  "chaves": [
+   "madame bovary|flaubert, madame"
+  ],
+  "lingua": "en",
+  "fonte": "Project Gutenberg #2413 (dominio publico)",
+  "data": "2026-12-17"
+ }
+]

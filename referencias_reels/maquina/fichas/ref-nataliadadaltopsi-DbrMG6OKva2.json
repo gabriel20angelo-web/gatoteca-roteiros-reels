@@ -1,0 +1,153 @@
+{
+ "id": "ref-nataliadadaltopsi-DbrMG6OKva2",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DbrMG6OKva2",
+ "url": "https://www.instagram.com/reel/DbrMG6OKva2/",
+ "data": "2026-08-05",
+ "duracao_s": 49.3,
+ "palavras": 152,
+ "visualizacoes": 235946,
+ "curtidas": 5523,
+ "comentarios": 142,
+ "seguidores_perfil": 457000,
+ "razao": 5.5536,
+ "alcance": 0.5163,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "amor-e-paixao",
+  "relacionamento-amoroso",
+  "termino-e-separacao"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "REA",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Desfaz o mito do amor único, mostrando que um amor novo não anula o casamento anterior.",
+ "tese": "Dizer que ele sempre amou a ex é um erro: dá para formar vínculos profundos com mais de uma pessoa ao longo da vida.",
+ "crenca_contestada": "Existe um amor único, a alma gêmea, e o primeiro amor é o mais importante.",
+ "virada": "Mas somos capazes de vínculos verdadeiros com mais de uma pessoa, sem hierarquia entre eles.",
+ "exemplo_central": "o homem que casou por décadas e depois ficou com outra pessoa",
+ "forma_central": "OPO-1 | Não é que ele sempre amou a ex; o amor se renova em cada vínculo.",
+ "conceitos": [
+  "amor-unico",
+  "alma-gemea"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 25.0,
+   "texto": "Isso aqui é um erro clássico, dizer que ele sempre amou a ex é muito mais confortável para algumas pessoas do que aceitar que o casamento de décadas foi real, mas ainda assim a vida dele seguiu depois.",
+   "resumo": "Aponta como erro atribuir ao homem um amor eterno pela ex, pois isso poupa de aceitar que o casamento foi real.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CREN",
+   "ini": 25.0,
+   "fim": 44.7,
+   "texto": "Muita gente acredita nisso porque existe o mito aí do amor único, né, da nossa alma gêmea predestinada, que o primeiro amor é o mais importante, a gente nunca esquece.",
+   "resumo": "Explica que a crença vem do mito da alma gêmea e do primeiro amor insubstituível.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 44.7,
+   "fim": 67.1,
+   "texto": "Mas na verdade nós somos capazes de formar vínculos afetivos profundos e verdadeiros com mais de uma pessoa ao longo da vida, né, em momentos diferentes, sem que isso hierarquize ou desqualifique os anteriores.",
+   "resumo": "Vira: vínculos profundos podem existir com várias pessoas em momentos distintos, sem ranking.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 67.1,
+   "fim": 81.6,
+   "texto": "O amor não é um recurso finito guardado ali para uma única pessoa, é uma capacidade que se renova a cada vínculo. Se",
+   "resumo": "Sintetiza o amor como capacidade que se renova, não estoque limitado.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 81.6,
+   "fim": 100.0,
+   "texto": "você quer parar de acreditar nessas bobeiras que criam sobre o amor, quer vir ter um relacionamento mais saudável com base na psicologia, já me segue aqui.",
+   "resumo": "Convida a seguir o perfil para um relacionamento mais saudável.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "HOJE / OviuvodaRitaleevoltandocomaexnamoradade / adolescenciapraprovarquenenhumciume / retroativoéinfundado!!! / secue / atcami",
+ "gancho_fala": "Isso aqui é um erro clássico, dizer que ele sempre amou a ex é muito mais confortável para algumas pessoas do que aceitar que o casamento de décadas foi real, mas ainda assim a vida dele seguiu depois.",
+ "legenda": {
+  "texto": "Existem pessoas que NUNCA superam os ex? SIMM!! Mas… ⬇️\n\nMas transformar isso em regra é um erro.\n\nTambém é possível que ele tenha vivido um amor verdadeiro, inteiro e presente com outra pessoa. \n\nE, depois que esse relacionamento terminou, a vida simplesmente o reencontrou com alguém do passado. \n\nDessa vez, ambos estavam em outro momento, mais maduros, disponíveis e prontos para viver uma nova versão daquela história e tudo bem! \n\nTerapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Existem pessoas que NUNCA superam os ex? SIMM!! Mas… ⬇️"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Mas transformar isso em regra é um erro."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Também é possível que ele tenha vivido um amor verdadeiro, inteiro e presente com outra pessoa."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "E, depois que esse relacionamento terminou, a vida simplesmente o reencontrou com alguém do passado."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Dessa vez, ambos estavam em outro momento, mais maduros, disponíveis e prontos para viver uma nova versão daquela história e tudo bem!"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Terapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": "Admite que há quem nunca supere o ex e propõe a possibilidade de reencontro maduro com alguém do passado.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

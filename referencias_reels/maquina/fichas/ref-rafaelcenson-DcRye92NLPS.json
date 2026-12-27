@@ -1,0 +1,164 @@
+{
+ "id": "ref-rafaelcenson-DcRye92NLPS",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DcRye92NLPS",
+ "url": "https://www.instagram.com/reel/DcRye92NLPS/",
+ "data": "2026-08-20",
+ "duracao_s": 162.7,
+ "palavras": 521,
+ "visualizacoes": 32986,
+ "curtidas": 3205,
+ "comentarios": 41,
+ "seguidores_perfil": 192000,
+ "razao": 2.1265,
+ "alcance": 0.1718,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "criacao-de-conteudo",
+  "tecnologia-e-vida-digital",
+  "escrita-e-oficio-do-conteudo"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "O vídeo mostra três problemas de ser legível demais nas redes e defende manter um traço inesperado que faça as pessoas quererem acompanhar.",
+ "tese": "Ser fácil demais de entender torna você previsível e comparável; uma marca pessoal precisa de clareza na oferta e de uma parte ilegível na pessoa.",
+ "crenca_contestada": "Ser fácil de ler e categorizar é sempre vantagem para quem constrói presença digital.",
+ "virada": "Após definir legibilidade e por que todos a querem, o vídeo aponta três problemas e distingue clareza de legibilidade.",
+ "exemplo_central": "o teste de perfume, profissão e botão, todos fáceis de ler",
+ "forma_central": "OPO-4 | Clareza e legibilidade parecem a mesma coisa, mas uma diz o que você faz e a outra deixa você previsível.",
+ "conceitos": [
+  "legibilidade",
+  "clareza",
+  "previsibilidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 2.3,
+   "texto": "Você sabe qual é o problema de ser fácil demais de entender?",
+   "resumo": "Abre com uma pergunta sobre o custo oculto de ser simples demais de compreender.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ENCEN",
+   "ini": 2.3,
+   "fim": 10.6,
+   "texto": "Faça esse teste comigo. Esse é um perfume masculino ou feminino? Qual é a profissão desse cara? Pra que serve esse botão? Parabéns! Provavelmente você acertou todas, porque todas são fáceis de ler. Todas elas têm o que a gente chama de legibilidade. Legibilidade",
+   "resumo": "Propõe um mini teste de leitura rápida com objetos e pessoas, e nomeia o que o torna fácil: legibilidade.",
+   "funcao": "prender",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 10.6,
+   "fim": 25.1,
+   "texto": "é a facilidade com que algo é lido e compreendido sem esforço. Pra legibilidade funcionar, ela precisa confirmar as expectativas de quem lê. Quer dizer, então, que ser legível é ser previsível e fácil de categorizar pelos outros. A pessoa bate o olho e já sabe o que você é e o que você faz. Logo, todo mundo aqui no digital, nesse meio muito competitivo, quer ser fácil de ler. Todo mundo quer legibilidade digital.",
+   "resumo": "Define legibilidade como compreensão sem esforço por confirmar expectativas, e diz que no digital todos a buscam.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 25.1,
+   "fim": 49.1,
+   "texto": "Mas existem alguns problemas de você ser fácil demais de entender. A legibilidade ajuda alguém a entender rapidamente o que você faz. Sou designer gráfico, sou nutricionista, ajudo experts a vender mentorias. Como todos os outros. A legibilidade reduz a dificuldade de ser entendido, mas ela aumenta a dificuldade de se destacar. Quanto mais fácil é classificar você, mais fácil é comparar você com todos os outros daquela mesma categoria. Pra mim, você precisa de uma camada que não possa ser resumida pelaquela profissão ou pela promessa que tem na sua bio. Alguma loucurinha sua que, em geral, os mentores de posicionamento querem tirar de você pra colocar num caminho mais seguro e aí acabar com toda a vontade sua de fazer algo significativo aqui.",
+   "resumo": "Primeiro problema: ser fácil de categorizar facilita a comparação e dificulta se destacar; pede uma camada que a profissão não resuma.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ITEM",
+   "ini": 49.1,
+   "fim": 64.9,
+   "texto": "O segundo problema é que, pra ser lido rapidamente, você precisa ser fácil de ser consumido. Também níveis, então, precisam ser cada vez mais exagerados. Textos cada vez menores e com cara de bullet points. Produtos que parecem feitos pra aparecer no Instagram, mas não pra serem usados na vida real. Você conquistou atenção sem construir memória. Você conseguiu alcance sem relevância. Eu acho que você precisa ser legível o suficiente pra ser conhecido, mas complexa o bastante pra continuar sendo descoberta. O",
+   "resumo": "Segundo problema: a leitura rápida pede conteúdo exagerado e enxuto, gerando atenção sem memória e alcance sem relevância.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "ITEM",
+   "ini": 64.9,
+   "fim": 82.9,
+   "texto": "terceiro problema é que você descobre que certos comportamentos funcionam melhor e aí você tende a repeti-los. Uma opinião forte, uma opinião polêmica, um jeito de começar os vídeos, um personagem seu. Isso pra manter as expectativas em relação à legibilidade que as pessoas têm de quem você é. Você começa a pensar assim e fazer assim porque é isso que as pessoas esperam que eu fale. E se isso tem muitas vantagens, isso também tem uma desvantagem que tem a ver com a própria legibilidade. Você se torna alguém extremamente previsível.",
+   "resumo": "Terceiro problema: repetir o que funciona prende a pessoa ao que esperam dela e a torna previsível.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "SINT",
+   "ini": 82.9,
+   "fim": 97.1,
+   "texto": "Isso não é clareza. Clareza é eu sei o que você está dizendo. Legibilidade é eu já sei o que você vai dizer. Uma marca pessoal precisa de uma clareza na oferta, mas ela precisa de uma ilegibilidade na pessoa. Algo inesperado. Algo que não parece fazer sentido de imediato. Porque é essa parte que faz alguém pensar. Eu ainda não entendi muito bem esse cara, mas eu quero continuar acompanhando porque parece interessante.",
+   "resumo": "Distingue clareza de legibilidade e propõe oferta clara com pessoa um pouco ilegível, que gera curiosidade.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "CTA",
+   "ini": 97.1,
+   "fim": 100.0,
+   "texto": "E por isso vou clicar no botão de seguir pra descobrir se eu estou certo.",
+   "resumo": "Encerra com uma brincadeira que convida a seguir o perfil.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Isso nao é clareza",
+ "gancho_fala": "Você sabe qual é o problema de ser fácil demais de entender?",
+ "legenda": {
+  "texto": "Ser fácil também é ser previsível. Siga o @rafaelcenson  se quiser saber como combinar clareza e legibilidade. Às vezes ele acerta.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Ser fácil também é ser previsível. Siga o @rafaelcenson  se quiser saber como combinar clareza e legibilidade. Às vezes ele acerta."
+   }
+  ],
+  "acrescenta": "Resume a ideia em uma frase e convida a seguir o perfil, sem conteúdo novo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Ser fácil também é ser previsível. Siga o @rafaelcenson  se quiser saber como combinar clareza e legibilidade. Às vezes ele acerta."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

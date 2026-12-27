@@ -1,0 +1,160 @@
+{
+ "id": "ref-nataliadadaltopsi-DVzKx2JDIPo",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DVzKx2JDIPo",
+ "url": "https://www.instagram.com/reel/DVzKx2JDIPo/",
+ "data": "2026-03-12",
+ "duracao_s": 88.6,
+ "palavras": 232,
+ "visualizacoes": 29143,
+ "curtidas": 440,
+ "comentarios": 11,
+ "seguidores_perfil": 457000,
+ "razao": 0.686,
+ "alcance": 0.0638,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacao-toxica",
+  "apego-e-dependencia-afetiva",
+  "psicologia-comportamental-e-cognitiva"
+ ],
+ "abordagens": [
+  "analise-do-comportamento"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 4,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "b-f-skinner",
+   "papel": "base",
+   "trecho": "Skinner fez experimentos e percebeu que quando o reforço não vem sempre, a gente tende a insistir mais.",
+   "nome": "B. F. Skinner"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Usa o reforço intermitente de Skinner para explicar por que é tão difícil sair de alguém que some e volta.",
+ "tese": "Ficar em relação de idas e vindas pode vir do reforço intermitente, não de dedo podre.",
+ "crenca_contestada": "A de que continuar numa relação instável é ter dedo podre ou gostar de sofrer.",
+ "virada": "Troca a pergunta sobre ter dedo podre pela pergunta sobre qual padrão mantém a pessoa ali.",
+ "exemplo_central": "o parceiro que some e reaparece com mensagem fofa",
+ "forma_central": "LIG-1 | Atenção imprevisível faz o comportamento de insistir ficar mais resistente a parar.",
+ "conceitos": [
+  "reforço-intermitente",
+  "reforçamento-imprevisível"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 16.4,
+   "texto": "Você já percebeu como é difícil encerrar uma relação com alguém que some, aparece, manda mensagem fofa num dia e no outro desaparece de novo? Nem sempre isso é o famoso dedo podre que te falam por aí. Lá",
+   "resumo": "Descreve o parceiro que some e volta e questiona a explicação do dedo podre.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "DADO",
+   "ini": 16.4,
+   "fim": 27.2,
+   "texto": "atrás, um psicólogo chamado Skinner fez experimentos e percebeu algo muito importante. Quando o reforço não vem sempre, a gente tende a insistir mais. Na",
+   "resumo": "Cita os experimentos de Skinner: reforço irregular leva a insistir mais.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 27.2,
+   "fim": 37.5,
+   "texto": "análise do comportamento, isso ficou conhecido como reforço intermitente. Quando um comportamento é reforçado de forma imprevisível, ele tem mais resistência a parar.",
+   "resumo": "Nomeia o fenômeno como reforço intermitente e diz que resiste a parar.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 37.5,
+   "fim": 77.2,
+   "texto": "Ou seja, se às vezes você recebe atenção, carinho, promessas, e às vezes não recebe nada, a tendência é continuar tentando. E isso não significa que você gosta de sofrer. Significa que você está num padrão de reforçamento imprevisível. Se ele fosse sempre frio, grosso e distante, seria muito mais fácil de você ir embora. O problema é que às vezes ele é incrível com você. Relacionamentos de muitas idas e vindas, muitas vezes não se mantém apenas por sentimento, mas sim por esse reforço imprevisível. Às vezes vem, às vezes não. Então",
+   "resumo": "Aplica ao namoro: carinho às vezes, nada em outras, e por isso se continua tentando; frio constante seria mais fácil de deixar.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "VIRA",
+   "ini": 77.2,
+   "fim": 93.1,
+   "texto": "talvez não seja sobre você ter dedo podre. Talvez seja sobre entender qual padrão está te mantendo nessa relação. E se continuar persistindo nessa relação inconsistente, realmente faz sentido pra você e pra sua saúde mental.",
+   "resumo": "Propõe olhar o padrão que sustenta a relação e avaliar se ela faz sentido para a saúde mental.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "CTA",
+   "ini": 93.1,
+   "fim": 100.0,
+   "texto": "Se você quer aprender a se relacionar melhor com base na psicologia, segue a gente aqui.",
+   "resumo": "Chama a seguir para aprender a se relacionar com base na psicologia.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Por que migalhas de atencao / te mantem nessa relacao:",
+ "gancho_fala": "Você já percebeu como é difícil encerrar uma relação com alguém que some, aparece, manda mensagem fofa num dia e no outro desaparece de novo?",
+ "legenda": {
+  "texto": "Às vezes, a pergunta que aparece é: “por que eu continuo insistindo nisso, mesmo sabendo que me machuca?”. E talvez a resposta não esteja em “ter dedo podre”, como muitos falam por aí, mas em como aprendemos a nos manter em contextos imprevisíveis.\n\nQuando o reforço acontece de forma intermitente, ora existe atenção, ora não; ora existe presença, ora não, o comportamento de permanecer tende a se tornar ainda mais resistente. Porque você não está lidando com ausência total, mas com uma presença imprevisível e, por vezes, muito intensa quando acontece.\n\nEntender esse padrão não invalida o que você sente. Pelo contrário, legitima a experiência e amplia a possibilidade de uma escolha mais consciente. Porque, no fim, a reflexão talvez seja menos sobre “o que há de errado comigo?” e mais sobre “essa dinâmica está alinhada com o tipo de relação que eu desejo viver?”.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Às vezes, a pergunta que aparece é: “por que eu continuo insistindo nisso, mesmo sabendo que me machuca?”. E talvez a resposta não esteja em “ter dedo podre”, como muitos falam por aí, mas em como aprendemos a nos manter em contextos imprevisíveis."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Quando o reforço acontece de forma intermitente, ora existe atenção, ora não; ora existe presença, ora não, o comportamento de permanecer tende a se tornar ainda mais resistente. Porque você não está lidando com ausência total, mas com uma presença imprevisível e, por vezes, muito intensa quando acontece."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Entender esse padrão não invalida o que você sente. Pelo contrário, legitima a experiência e amplia a possibilidade de uma escolha mais consciente. Porque, no fim, a reflexão talvez seja menos sobre “o que há de errado comigo?” e mais sobre “essa dinâmica está alinhada com o tipo de relação que eu desejo viver?”."
+   }
+  ],
+  "acrescenta": "Reforça que entender o padrão legitima o que se sente e troca a pergunta sobre o que há de errado comigo por se a dinâmica combina com a relação desejada.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "analise-do-comportamento"
+ ]
+}

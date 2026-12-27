@@ -1,0 +1,118 @@
+{
+ "id": "ref-rafaelcenson-DIcbHGPJbcQ",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DIcbHGPJbcQ",
+ "url": "https://www.instagram.com/reel/DIcbHGPJbcQ/",
+ "data": "2025-04-14",
+ "duracao_s": 107.4,
+ "palavras": 190,
+ "visualizacoes": 250970,
+ "curtidas": 5620,
+ "comentarios": 98,
+ "seguidores_perfil": 192000,
+ "razao": 16.1791,
+ "alcance": 1.3071,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [],
+ "abordagens": [],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 12.6,
+   "texto": "A vida? A vida é um problema. Não quero dizer que a vida tenha problemas, eu quero dizer que a vida é um problema.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 12.6,
+   "fim": 30.0,
+   "texto": "E ela é um problema porque somos humanos. Prometemos e não cumprimos, desejamos e não possuímos, e quando possuímos não desejamos mais, ferimos quem mais amamos a nós mesmos e não conseguimos parar.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 30.0,
+   "fim": 64.2,
+   "texto": "E o engraçado é que nos distraímos com tecnologia. Fomos para a lua, jogamos uma bomba atômica, criamos a internet. E mesmo assim, não conseguimos responder quem somos e o que fazemos com a nossa própria vida. O maior problema do ser humano permanece sem solução. Porque quando temos frio, inventamos o fogo. Quando temos fome, inventamos o forno. Quando temos pressa, inventamos o carro.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "VIRA",
+   "ini": 64.2,
+   "fim": 73.2,
+   "texto": "Então, qual tecnologia resolve o problema de ser gente? Histórias. Quando temos o caos, inventamos as histórias. Contar",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 73.2,
+   "fim": 100.0,
+   "texto": "uma história é converter a dor em significado, é transformar o passado em legado, é ver ordem no caos e propósito no acaso. Nascemos em histórias, vivemos por histórias e deixamos histórias quando partimos. Fazemos isso porque quando precisamos ser gente, inventamos histórias. A história é a tecnologia da vida.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "A vida?",
+ "legenda": {
+  "texto": "O que resolve o problema de ser gente?\n\nComente “história” aqui nos comentários e participe do Storylab conosco. \n\nAprenda a contar e analisar histórias — aprenda a ser gente.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Comente “história” aqui nos comentários e participe do Storylab conosco."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

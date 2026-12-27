@@ -1,0 +1,143 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DO9SyXkEhyu",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DO9SyXkEhyu",
+ "url": "https://www.instagram.com/reel/DO9SyXkEhyu/",
+ "data": "2025-09-23",
+ "duracao_s": 94.9,
+ "palavras": 290,
+ "visualizacoes": 24420,
+ "curtidas": 960,
+ "comentarios": 34,
+ "seguidores_perfil": 55000,
+ "razao": 1.0751,
+ "alcance": 0.444,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "vicio-em-telas",
+  "classe-e-desigualdade",
+  "tecnologia-e-vida-digital",
+  "sociedade-e-cultura"
+ ],
+ "abordagens": [
+  "filosofia-sociedade"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 1,
+  "sociedade_ideias": 5
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [
+  {
+   "slug": "han-sociedade-do-cansaco",
+   "tipo": "livro",
+   "titulo": "Sociedade do cansaço"
+  }
+ ],
+ "em_uma_frase": "Explica que a dependência de telas nasce da falta de lazer acessível e de uma lógica que transforma até o descanso em produtividade.",
+ "tese": "O uso excessivo de redes não é escolha individual: é sintoma de uma sociedade desigual em que o lazer virou privilégio e a tela, a única alternativa sob controle do capital.",
+ "crenca_contestada": "A dependência tecnológica é apenas uma escolha ou falha individual.",
+ "virada": "Da falta de lazer real para a tela que, mesmo sem parecer, ainda faz o descanso render valor ao sistema.",
+ "exemplo_central": "rolar o feed como falso descanso",
+ "forma_central": "LIG-1 | sem lazer de verdade, a rede social ocupa o vazio e transforma a atenção em mercadoria",
+ "conceitos": [
+  "sociedade-do-desempenho",
+  "atencao-como-mercadoria",
+  "ocio-criativo"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 17.9,
+   "texto": "A gente vive numa sociedade onde o acesso ao lazer se tornou um privilégio. A maioria das pessoas não tem tempo, não tem recurso. A gente não tem espaços públicos de qualidade que garantam descanso, lazer, ludicidade. E a ausência desse direito básico abre um vazio que a rede social acaba ocupando.",
+   "resumo": "Afirma que lazer virou privilégio por falta de tempo, dinheiro e espaços públicos, e que a rede preenche esse vazio.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 17.9,
+   "fim": 40.7,
+   "texto": "Então, a rede social acaba oferecendo uma distração que é rápida, barata, gratuita, entre aspas, e que acaba sendo acessível a quase todo mundo. Só que esse lazer digital, ele não é neutro, né? A gente já sabe que cada segundo da nossa atenção atualmente é transformado em mercadoria. Ou seja, até quando a gente está supostamente descansando, a gente está produzindo valor para esse sistema. O",
+   "resumo": "Mostra que a distração digital é barata, mas não neutra: até o descanso gera lucro para o sistema.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CIT",
+   "ini": 40.7,
+   "fim": 59.0,
+   "texto": "Bianchurran, no livro Sociedade do Cansaço, explica que a gente vive num regime hoje de desempenho, né? Nessa sociedade do desempenho, que é essa sociedade na qual até o lazer precisa ser útil, rentável, instagramável, né? A gente tem visto hoje a disseminação dos hobbies. Descansar de verdade se torna quase impossível. Então,",
+   "resumo": "Recorre ao livro sobre a sociedade do desempenho, onde o lazer precisa ser útil e postável.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 59.0,
+   "fim": 79.7,
+   "texto": "o resultado é que a gente passa a confundir distração com descanso. E a gente fica ali rolando tela, não porque a gente quer, mas porque não foi garantida a chance da gente viver um outro tipo de ócio criativo, né? A gente não tem acesso à cultura, esporte, a gente não tem o simples direito de fazer nada. Então,",
+   "resumo": "Conclui que se confunde distração com descanso por falta de acesso à cultura, ao esporte e ao ócio.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 79.7,
+   "fim": 100.0,
+   "texto": "quando a gente fala de dependência tecnológica, a gente não está falando de uma escolha individual. Porque esse uso excessivo das redes também é sintoma de uma sociedade desigual que privatizou até com lazer e que entrega com uma alternativa só a tela. Um espaço que parece livre, parece gratuito, mas que também está sob controle do capital.",
+   "resumo": "Fecha reenquadrando a dependência de telas como sintoma social, não falha pessoal.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "onde o acesso ao lazer se / tornou um privilegio",
+ "gancho_fala": "A gente vive numa sociedade onde o acesso ao lazer se tornou um privilégio.",
+ "legenda": {
+  "texto": "Se falta lazer de verdade, sobra distração na tela. Mas, será que rolar o feed é descansar?",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Se falta lazer de verdade, sobra distração na tela. Mas, será que rolar o feed é descansar?"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "filosofia-sociedade"
+ ]
+}

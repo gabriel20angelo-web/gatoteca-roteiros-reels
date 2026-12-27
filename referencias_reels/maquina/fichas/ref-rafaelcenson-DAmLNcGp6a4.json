@@ -1,0 +1,129 @@
+{
+ "id": "ref-rafaelcenson-DAmLNcGp6a4",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DAmLNcGp6a4",
+ "url": "https://www.instagram.com/reel/DAmLNcGp6a4/",
+ "data": "2024-10-01",
+ "duracao_s": 63.8,
+ "palavras": 176,
+ "visualizacoes": 17837,
+ "curtidas": 318,
+ "comentarios": 6,
+ "seguidores_perfil": 192000,
+ "razao": 1.1499,
+ "alcance": 0.0929,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "escrita-e-oficio-do-conteudo",
+  "criacao-de-conteudo",
+  "sociedade-e-cultura"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 0,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Diz que a falta de realismo no mercado de livros leva a decisões emocionais e dificulta a vida do autor, embora escrever seja nobre.",
+ "tese": "A desinformação e a venda de sonhos no mercado editorial tornam mais difícil ser escritor.",
+ "crenca_contestada": "Que ser escritor no Brasil é difícil por falta de leitores.",
+ "virada": null,
+ "exemplo_central": "o mercado editorial imaturo, com editoras predadoras",
+ "forma_central": "LIG-1 | pouca informação real faz o autor decidir pela emoção e complica a carreira",
+ "conceitos": [
+  "expectativa",
+  "decisão-emocional"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CREN",
+   "ini": 0.0,
+   "fim": 19.3,
+   "texto": "Também não é fácil ser empresário, também não é fácil ser criador de conteúdo, também não é fácil ser professor, também não é fácil ser dona de casa, também não é fácil ser mãe.",
+   "resumo": "Lista profissões que também são difíceis, para relativizar a dificuldade do escritor.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 19.3,
+   "fim": 92.0,
+   "texto": "Então assim, como existe pouca informação, como existe pouco realismo, poucas doses de realidade no mercado editorial, como eu falei lá no começo, o mercado editorial é um mercado muito imaturo, porque tem muitas editoras predadoras falando qualquer coisa e tudo bem. Como ainda existe essa aura da desinformação, da venda de sonhos, a noção de que é difícil ser escritor no Brasil, piora, fica uma névoa. Enquanto a gente não baixar essa névoa, vai continuar sempre cada vez mais difícil, porque as pessoas estão tomando decisões com base na emoção, escolhendo editora por conta da emoção, decidindo lançar um livro com base na emoção e não de uma forma racional, estudando e entendendo o mercado, e tendo um objetivo claro, e sabendo medir, dosar a expectativa dela,",
+   "resumo": "Argumenta que a pouca informação e as editoras predadoras fazem autores decidirem pela emoção em vez de estudar o mercado.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 92.0,
+   "fim": 100.0,
+   "texto": "é uma batalha, mas eu acho que a escrita é um trabalho muito nobre.",
+   "resumo": "Encerra dizendo que é uma batalha, mas que escrever é trabalho nobre.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "MAS PO, / TAMBEM",
+ "gancho_fala": "Também não é fácil ser empresário, também não é fácil ser criador de conteúdo, também não é fácil ser professor, também não é fácil ser dona de casa, também não é fácil ser mãe.",
+ "legenda": {
+  "texto": "“Ninguém lê no Brasil”.\n\nProporcionalmente falando, é verdade que o brasileiro lê pouco. Mas o Brasil tem quase 220 milhões de pessoas. Só o estado de São Paulo tem quatro vezes mais pessoas do que Portugal INTEIRO.\n\nNa verdade, o Brasil tem muitos, muitos leitores.\n\nTalvez não faltem leitores.\n\nTalvez, só falte seu livro…",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "“Ninguém lê no Brasil”."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Proporcionalmente falando, é verdade que o brasileiro lê pouco. Mas o Brasil tem quase 220 milhões de pessoas. Só o estado de São Paulo tem quatro vezes mais pessoas do que Portugal INTEIRO."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Na verdade, o Brasil tem muitos, muitos leitores."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Talvez não faltem leitores."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Talvez, só falte seu livro…"
+   }
+  ],
+  "acrescenta": "Rebate a ideia de que ninguém lê no Brasil, com dados de população, e sugere que falta o livro, não o leitor.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

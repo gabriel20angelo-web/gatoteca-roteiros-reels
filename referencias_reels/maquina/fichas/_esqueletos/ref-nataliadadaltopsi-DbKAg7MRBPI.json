@@ -1,0 +1,148 @@
+{
+ "id": "ref-nataliadadaltopsi-DbKAg7MRBPI",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DbKAg7MRBPI",
+ "url": "https://www.instagram.com/reel/DbKAg7MRBPI/",
+ "data": "2026-07-23",
+ "duracao_s": 128.5,
+ "palavras": 372,
+ "visualizacoes": 31496,
+ "curtidas": 332,
+ "comentarios": 4,
+ "seguidores_perfil": 457000,
+ "razao": 0.7413,
+ "alcance": 0.0689,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "AUL",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 2,
+  "sociedade_ideias": 2
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 5.1,
+   "texto": "O que você acha quando a pessoa fala que, ah, se não tem ciúme, não gosta? Isso é verdade?",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "TESE",
+   "ini": 5.1,
+   "fim": 6.2,
+   "texto": "Não, não é verdade. Muitas",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CREN",
+   "ini": 6.2,
+   "fim": 29.6,
+   "texto": "vezes é vendido como uma verdade, né, pra gente. Como eu falei, a arte, né. Porque também qual seria a graça de ter um livro sobre um relacionamento saudável? Que não tem vai e volta, que não tem drama, né. Ia ser bem sem graça, eu concordo. Conflito de conflito, é. É, eu costumo deixar essas coisas pros filmes. Eu amo drama, amo romance, pros filmes e livros, assim. Mas pra vida real, não é nada saudável, nem funcional. É difícil de manter uma relação assim. É",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "TESE",
+   "ini": 29.6,
+   "fim": 33.9,
+   "texto": "possível gostar de alguém e não sentir ciúme. É possível. Ao contrário do que dizem. Se",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 33.9,
+   "fim": 53.2,
+   "texto": "você tá com alguém que te gera muito ciúme, que faz você sentir ciúme várias vezes. Por que que eu tô com essa pessoa que me faz sentir esse sentimento de ter que proteger? Porque o ciúme nada mais é, né, na forma evolutiva dessa emoção. É uma forma de te dar um alerta, assim, ó. Esse vínculo que você se importa tanto, ele tá correndo risco. Ele tá sendo ameaçado.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "EXEM",
+   "ini": 53.2,
+   "fim": 63.2,
+   "texto": "Então, se eu tô num bar com meu marido e chega uma mulher estranha e abraça ele. Eu vou sentir um ciúme, né. É normal, porque vai apitar aqui dentro. Ó, fica atenta. Tem alguma coisa acontecendo. Agora,",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "DIST",
+   "ini": 63.2,
+   "fim": 84.1,
+   "texto": "se qualquer coisa me desperta um ciúme, tem alguma coisa que não tá certa, não tá encaixando, sabe? O que eu faço a partir desse ciúme? Porque eu senti o ciúme é uma coisa. Agora, eu usar esse ciúme pra controlar o outro, pra brigar, pra jogar na cara, já são outros que entram. É, porque assim, eu acho que tem o ciumento que reconhece, talvez é esse que tá procurando o teu curso, é, e tal.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "CENA",
+   "ini": 84.1,
+   "fim": 100.0,
+   "texto": "Só que tem aquele que nem acha que ele é ciumento. Aham. E aí que é complicado, né? Aham. Tem muita gente que vive nessa negação, né? Não, eu não sou ciumento, é normal. É cuidado. É, tô só cuidando do que é meu. E é uma frase ruim também, né? É, tô só cuidando do que é meu.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "Ciume é / uma / Prova / de amor? / ENTE",
+ "gancho_fala": "O que você acha quando a pessoa fala que, ah, se não tem ciúme, não gosta?",
+ "legenda": {
+  "texto": "Psicóloga Natalia Dadalto no Entrando na Mente Podcast \n@nataliadadaltopsi \n@entrandonamentepodcast \n\n#relacionamento \n#ciume \n#dependenciaemocional",
+  "blocos": [
+   {
+    "b": "TAGS",
+    "texto": "#relacionamento \n#ciume \n#dependenciaemocional"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

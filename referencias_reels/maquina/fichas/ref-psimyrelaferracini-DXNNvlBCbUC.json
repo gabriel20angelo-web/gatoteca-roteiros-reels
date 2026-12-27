@@ -1,0 +1,122 @@
+{
+ "id": "ref-psimyrelaferracini-DXNNvlBCbUC",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DXNNvlBCbUC",
+ "url": "https://www.instagram.com/reel/DXNNvlBCbUC/",
+ "data": "2026-04-16",
+ "duracao_s": 55.7,
+ "palavras": 180,
+ "visualizacoes": 18743,
+ "curtidas": 819,
+ "comentarios": 14,
+ "seguidores_perfil": 55000,
+ "razao": 0.8034,
+ "alcance": 0.3408,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "comparacao-e-felicidade",
+  "tecnologia-e-vida-digital"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "ordem_alerta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Lembra que as redes mostram só um recorte da vida alheia e convida a voltar o olhar para as próprias possibilidades quando bater a comparação.",
+ "tese": "Quando você se pegar comparando sua vida com a de outra pessoa nas redes, é hora de largar o celular e fazer outra coisa.",
+ "crenca_contestada": null,
+ "virada": "Admite que saber do recorte muitas vezes não basta para parar de comparar e oferece a saída de voltar-se à própria vida.",
+ "exemplo_central": "o recorte da vida do outro visto nas redes sociais",
+ "forma_central": "POS-3 | As redes mostram um recorte da vida do outro, não o todo.",
+ "conceitos": [
+  "comparação",
+  "recorte"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 15.0,
+   "texto": "A hora que você começa a se comparar com a vida de uma outra pessoa, é a hora de largar o celular e ir fazer outra coisa.",
+   "resumo": "Propõe como regra largar o celular ao começar a se comparar com outra pessoa.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 15.0,
+   "fim": 36.7,
+   "texto": "O fato de que aquilo que nós enxergamos da vida do outro dentro das redes sociais ser, na grande maioria das vezes, apenas um recorte, e não um todo, deveria ser o suficiente para que nós não nos comparássemos. Mas,",
+   "resumo": "Argumenta que o que se vê nas redes é parte e não todo, o que já deveria bastar contra a comparação.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VALID",
+   "ini": 36.7,
+   "fim": 84.4,
+   "texto": "como eu sei que na grande maioria das vezes isso não é o suficiente, eu estou aqui para te lembrar que quando você sai das redes sociais e volta o seu olhar para a sua vida, para as suas possibilidades, para aquilo que está no seu alcance, a vida passa a ser mais justa e por muitas vezes até mais interessante. Porque você sai desse lugar da falta e volta o seu olhar para aquilo que é real, para aquilo que é possível para você.",
+   "resumo": "Reconhece que isso costuma não bastar e sugere voltar o olhar às próprias possibilidades, saindo do lugar da falta para o real.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 84.4,
+   "fim": 100.0,
+   "texto": "Então, sempre que você se pegar se comparando com a vida de uma outra pessoa, talvez seja a hora de sair do celular e ir fazer outra coisa.",
+   "resumo": "Retoma a regra: ao perceber a comparação, sair do celular e fazer outra coisa.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "epbibp / A hora que voce",
+ "gancho_fala": "A hora que você começa a se comparar com a vida de uma outra pessoa, é a hora de largar o celular e ir fazer outra coisa.",
+ "legenda": {
+  "texto": "💭 quando olhamos para nossa vida a partir das nossas possibilidades e para aquilo que é possível para nós, ela fica muito mais justa e, por muitas vezes, mais interessante!",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "💭 quando olhamos para nossa vida a partir das nossas possibilidades e para aquilo que é possível para nós, ela fica muito mais justa e, por muitas vezes, mais interessante!"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

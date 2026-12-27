@@ -1,0 +1,129 @@
+{
+ "id": "ref-felipetelespsi-DUHAErhiaIF",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DUHAErhiaIF",
+ "url": "https://www.instagram.com/reel/DUHAErhiaIF/",
+ "data": "2026-01-29",
+ "duracao_s": 93.9,
+ "palavras": 173,
+ "visualizacoes": 27865,
+ "curtidas": 615,
+ "comentarios": 152,
+ "seguidores_perfil": 24000,
+ "razao": 2.7177,
+ "alcance": 1.161,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "homens-e-mulheres-no-amor",
+  "sociedade-e-cultura",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "narrativo",
+ "notas": null,
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Comenta uma cena do BBB em que alguém luta com um limão para falar de lidar com o outro com jeito e da dificuldade dos homens de admitir que não sabem.",
+ "tese": "Quem tenta espremer o limão na força só briga com ele, e a cena do BBB mostra a dificuldade masculina de pedir ajuda.",
+ "crenca_contestada": "Que o homem deva saber e resolver sozinho, sem perguntar.",
+ "virada": "Passa da metáfora do limão para o homem posto no lugar de quem sabe e não pode pedir ajuda.",
+ "exemplo_central": "a cena do BBB em que alguém espreme um limão",
+ "forma_central": "SEN-2 | Espremer o limão sem cortar é como tirar algo de outra pessoa sem entendê-la.",
+ "conceitos": [
+  "lugar-fálico",
+  "masculinidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MOSTRA",
+   "ini": 0.0,
+   "fim": 2.9,
+   "texto": "Essa cena do BBB, né? Pra",
+   "resumo": "Apresenta a cena do BBB como ponto de partida.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ANAL",
+   "ini": 2.9,
+   "fim": 15.6,
+   "texto": "espremer um limão, você vai se degladear com ele, você vai lutar com ele, você vai tentar espremer algo sem cortar.",
+   "resumo": "Compara a briga com o limão à tentativa de extrair algo sem cortar.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 15.6,
+   "fim": 28.9,
+   "texto": "É incrível aqui, tanto em dupla metáfora, né? É você tirar algo da planta, da natureza, de um ser humano na barra, né?",
+   "resumo": "Liga a imagem à natureza e ao ser humano como metáfora.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 28.9,
+   "fim": 54.9,
+   "texto": "Que tal ir com jeitinho? Que tal olhar para o outro? Que tal tirar a casca do outro? Que tal escutar o outro, ver como ele funciona? Conversar, interagir. E se você não consegue fazer essa conexão, fazer esse pensamento, fazer essa dedução, buscar ajuda.",
+   "resumo": "Sugere ir com jeito, escutar o outro, entender como funciona e buscar ajuda se faltar a conexão.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ARG",
+   "ini": 54.9,
+   "fim": 100.0,
+   "texto": "E aqui a gente tem a outra face de uma atitude típica masculina, e assim, isso é muito pesquisado, e é uma coisa de menino, que é não perguntar, não poder pedir essa ajuda, não poder dizer, eu não sei como faz, porque o masculino sempre foi colocado no lugar daquele que sabe, daquele que resolve, que provê, que está num lugar fálico. Então, como descer para a humildade mortal e poder perguntar? Essa cena do BBB, né?",
+   "resumo": "Aponta a dificuldade masculina de pedir ajuda, ligada ao lugar fálico de quem sabe e resolve, e pergunta como descer à humildade.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "BigBother",
+ "gancho_fala": "Essa cena do BBB, né?",
+ "legenda": {
+  "texto": "DEGLADEAR COM O LIMÃO PARA...",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "DEGLADEAR COM O LIMÃO PARA..."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

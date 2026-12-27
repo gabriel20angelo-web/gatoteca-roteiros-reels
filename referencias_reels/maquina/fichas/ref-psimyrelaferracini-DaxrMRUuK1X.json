@@ -1,0 +1,124 @@
+{
+ "id": "ref-psimyrelaferracini-DaxrMRUuK1X",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DaxrMRUuK1X",
+ "url": "https://www.instagram.com/reel/DaxrMRUuK1X/",
+ "data": "2026-07-14",
+ "duracao_s": 40.9,
+ "palavras": 92,
+ "visualizacoes": 161373,
+ "curtidas": 3,
+ "comentarios": 35,
+ "seguidores_perfil": 55000,
+ "razao": 6.9173,
+ "alcance": 2.9341,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "limites",
+  "implorar-amor"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "O vídeo explica que ninguém muda por força de outra pessoa e que insistir nisso é carregar uma responsabilidade que não nos pertence.",
+ "tese": "Não dá para querer pelo outro: sem o querer dele, ninguém ensina nem muda nada.",
+ "crenca_contestada": "Que com as ferramentas certas e esforço suficiente dá para fazer o outro mudar.",
+ "virada": "Do foco em faltar recursos para ajudar o outro, para a ideia de que o sofrimento vem de insistir numa responsabilidade alheia.",
+ "exemplo_central": null,
+ "forma_central": "OPO-4 | Ajudar o outro e querer por ele parecem a mesma coisa, mas o querer é só dele e não se transfere.",
+ "conceitos": [
+  "responsabilidade",
+  "querer",
+  "limite-do-controle"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 20.7,
+   "texto": "Podemos ensinar tudo ao outro, menos o querer. E sem isso, não somos capazes de ensinar ou mudar nada. Nenhuma",
+   "resumo": "Abre afirmando que se pode transmitir qualquer saber ao outro, exceto a vontade, e que sem ela nada se altera.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 20.7,
+   "fim": 40.2,
+   "texto": "mudança acontece apenas porque você quer. Ela precisa, antes de tudo, fazer sentido para quem vai mudar.",
+   "resumo": "Explica que a transformação depende do desejo próprio de quem muda e de ela ter significado para essa pessoa.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 40.2,
+   "fim": 68.5,
+   "texto": "Às vezes, o seu sofrimento não está na falta de possibilidades e ferramentas de ajudar esse outro. Está no insistir numa responsabilidade que não é sua. Não",
+   "resumo": "Desloca a dor de quem ajuda: ela vem menos de faltar recursos e mais de insistir em um encargo que pertence ao outro.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 68.5,
+   "fim": 100.0,
+   "texto": "tem como você querer por alguém. Se o outro não quiser caminhar, não existe nada que você possa fazer que te possibilite em realizar esse percurso por ele.",
+   "resumo": "Fecha dizendo que ninguém pode querer no lugar de outra pessoa e que o trajeto, se não for desejado, não será feito por ela.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Podemos ensinar / tudo ao outro,",
+ "gancho_fala": "Podemos ensinar tudo ao outro, menos o querer.",
+ "legenda": {
+  "texto": "💭 Não tem como querer pelo outro!",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "💭 Não tem como querer pelo outro!"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

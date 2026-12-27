@@ -1,0 +1,118 @@
+{
+ "id": "ref-nataliadadaltopsi-DZFmt-yRUyr",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DZFmt-yRUyr",
+ "url": "https://www.instagram.com/reel/DZFmt-yRUyr/",
+ "data": "2026-06-02",
+ "duracao_s": 51.1,
+ "palavras": 147,
+ "visualizacoes": 16521,
+ "curtidas": 296,
+ "comentarios": 9,
+ "seguidores_perfil": 457000,
+ "razao": 0.3889,
+ "alcance": 0.0362,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "POL",
+ "gancho_tipo": "identificacao",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 10.2,
+   "texto": "Eu aposto que você já viu por aí um casal se gabando porque nunca briga.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 10.2,
+   "fim": 23.8,
+   "texto": "Mas isso eu te disser, que o casal que nunca briga é quase sempre aquele que evita conversar de verdade.",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "DADO",
+   "ini": 23.8,
+   "fim": 66.7,
+   "texto": "As pesquisas mostram que o que mantém um relacionamento duradouro não é a ausência de conflito, mas ter maturidade, conexão e segurança o suficiente para atravessar esses conflitos sem transformar toda a diferença em uma ameaça de término. Diferenças, discussões vão existir, é natural. O problema não é o conflito, mas tornar qualquer conflito em uma frustração enorme, abandono ou uma briga catastrófica. Então",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 66.7,
+   "fim": 84.4,
+   "texto": "coloca uma coisa na sua cabeça, relacionamento saudável não é ter paz o tempo inteiro, mas principalmente conseguir continuar se escolhendo mesmo nos dias difíceis. Se",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 84.4,
+   "fim": 100.0,
+   "texto": "você quer receber um teste de comunicação na sua direct, me segue e comenta comunicação que eu vou te enviar por mensagem.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "viu por ai um casal se gabando",
+ "gancho_fala": "Eu aposto que você já viu por aí um casal se gabando porque nunca briga.",
+ "legenda": {
+  "texto": "“Briga” no sentido de discutir sobre opiniões diferentes, conversar do que não tem funcionado: não sobre desresespeito, gritaria, ameaças…\n\nComenta comunicação e me segue para receber o teste @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Comenta comunicação e me segue para receber o teste @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

@@ -1,0 +1,279 @@
+{
+ "id": "ref-rafaelcenson-Dd44-tcT8AG",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "Dd44-tcT8AG",
+ "url": "https://www.instagram.com/reel/Dd44-tcT8AG/",
+ "data": "2026-09-29",
+ "duracao_s": 176.8,
+ "palavras": 702,
+ "visualizacoes": 3519760,
+ "curtidas": 451330,
+ "comentarios": 10520,
+ "seguidores_perfil": 192000,
+ "razao": 226.9056,
+ "alcance": 18.3321,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "genero-e-feminismo",
+  "sociedade-e-cultura",
+  "homens-e-mulheres-no-amor"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "ENC",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 5,
+  "psicologia": 3,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Propõe que hobbies femininos tendem a criar cantinhos e descreve quatro tipos de lugar que eles formam.",
+ "tese": "O hobby do homem leva a um lugar, o da mulher costuma criar um lugar, o cantinho.",
+ "crenca_contestada": null,
+ "virada": "No fim, diz que a questão não é o que cada gênero pode, mas o que prefere quando pode escolher.",
+ "exemplo_central": "o cantinho da Amanda no apartamento novo",
+ "forma_central": "OPO-2 | hobby masculino é um lugar para ir; o feminino, um lugar para estar",
+ "conceitos": [
+  "psicologia-dos-cantinhos",
+  "preferência-vs-possibilidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 1.4,
+   "texto": "Por que toda hobby de mulher precisa de um cantinho?",
+   "resumo": "Abre perguntando por que hobbies de mulher pedem um cantinho.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PERS",
+   "ini": 1.4,
+   "fim": 17.1,
+   "texto": "Olha a Amanda. Ela acabou de sair de casa e não precisa mais dividir o banheiro nem com o irmão, nem com ninguém. O problema é que ela mora num apartamento de parede branca. Ela percebe que nada ali é dela, nem os pregos da parede. Ela tem dinheiro, mas ela não tem ainda um cantinho. Então ela compra uma planta. A planta pede um vaso bonito. O vaso deixa a parede um pouco vazia. Ela pendura um quadro. O quadro pede uma luz mais quente. Com a luz, dá vontade de um café. O café pede um conjunto de xícaras. Xícaras pedem colheres bonitas. Amanda agora tem um cantinho. O",
+   "resumo": "Conta a história de Amanda, cujo apartamento vazio vai ganhando objetos que se puxam uns aos outros.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "DIST",
+   "ini": 17.1,
+   "fim": 19.8,
+   "texto": "hobby de um homem te leva pra algum lugar. O hobby da mulher quase sempre cria um lugar.",
+   "resumo": "Contrasta o hobby masculino, que leva a algum lugar, com o feminino, que cria um.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "PROM",
+   "ini": 19.8,
+   "fim": 21.1,
+   "texto": "É o que eu chamo de psicologia dos cantinhos. Se",
+   "resumo": "Dá nome à ideia: psicologia dos cantinhos.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "EXEM",
+   "ini": 21.1,
+   "fim": 34.8,
+   "texto": "ela gosta de livros, ela precisa de um cantinho de leitura. Se ela gosta de skincare, ela precisa de um cantinho com penteadeira e geladeira de cosméticos. E é muito bom que você não toque em nada escrito SkinCeuticals. Eu te avisei. Se ela gosta de moda, ela tem um cantinho chamado Closet. Eu tenho muita pena de você, meu irmão. Se ela gosta de papelaria, ela precisa de um cantinho da escrita. Ou um planner do ano, é claro. Se ela gosta de videogame, ela tem um cozy setup. E não um battle station. Talvez",
+   "resumo": "Lista exemplos de hobbies, cada um com seu cantinho próprio.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "PONTE",
+   "ini": 34.8,
+   "fim": 42.9,
+   "texto": "seja por isso que muitos hobbies femininos pareçam ter uma coisa em comum. Eles precisam de um cenário. Se o hobby do homem é um lugar pra ir, o hobby da mulher é um lugar pra se estar. É por isso que você vai ver em tantos hobbies femininos quatro tipos de lugares ou de cantinhos. Um",
+   "resumo": "Sugere que o ponto comum é o cenário e anuncia quatro tipos de lugar.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "ITEM",
+   "ini": 42.9,
+   "fim": 49.9,
+   "texto": "lugar pra cuidar. Da casa, com decoração. Das plantas, com atenção. De si mesma, com spa. Coisas que dizem alguém aqui se importa. E não, será que alguém morreu aqui? Como é o caso de um apartamento de homem. A lógica é, do que isso precisa pra crescer? O",
+   "resumo": "Primeiro tipo: lugar para cuidar, de casa, planta e si.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "ITEM",
+   "ini": 49.9,
+   "fim": 56.6,
+   "texto": "segundo lugar é um lugar pra compor roupa, maquiagem, mesa posta. O prazer está em perceber a relação entre cor, textura e proporção. Porque num contexto, num cenário, o problema não é se a coisa funciona ou se é a melhor, mas sim se ela combina. O",
+   "resumo": "Segundo tipo: lugar para compor, onde importa se combina.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 9,
+   "b": "ITEM",
+   "ini": 56.6,
+   "fim": 60.0,
+   "texto": "terceiro é um lugar pra se reconhecer. Um lugar pra marcar. Que roupa é a minha cara? Qual casa tem a minha cara? Bachelard",
+   "resumo": "Terceiro tipo: lugar para se reconhecer.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 10,
+   "b": "CIT",
+   "ini": 60.0,
+   "fim": 66.2,
+   "texto": "escreveu em A Poética do Espaço que cada canto é o começo de uma casa. O cantinho da Amanda tem 80 centímetros. Não importa o tamanho dele. Às vezes é a única parte daquele apartamento que ela pode dizer, isso aqui sou eu.",
+   "resumo": "Cita Bachelard para dizer que um canto, mesmo pequeno, é o espaço onde ela se afirma.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 11,
+   "b": "ITEM",
+   "ini": 66.2,
+   "fim": 76.6,
+   "texto": "E aí chegamos à quarta coisa, ao quarto tipo de lugar. Um lugar pra pertencer, pra receber, para partilhar. Os homens também têm comunidades, claro. Mas muitas vezes existe uma atividade que organiza o encontro. Em hobbies femininos, é o encontro que organiza a atividade. Vamos pintar juntas. Vamos fazer hot yoga juntas. O homem pode usar uma atividade para criar uma amizade. A mulher pode usar uma amizade para criar uma atividade.",
+   "resumo": "Quarto tipo: lugar para pertencer, onde a amizade organiza a atividade.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 12,
+   "b": "SINT",
+   "ini": 76.6,
+   "fim": 83.9,
+   "texto": "Junte isso tudo e você tem um cantinho, um refúgio com a sua cara, feita por você, onde alguma coisa sempre acontece do seu jeito. É essa vontade de transformar objetos, atividades e interesses em um mundo pessoal que, pra mim, definem boa parte dos hobbies que as mulheres preferem ter.",
+   "resumo": "Junta os quatro como um mundo pessoal criado por quem o habita.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 13,
+   "b": "ARG",
+   "ini": 83.9,
+   "fim": 87.5,
+   "texto": "E talvez essa diferença seja mais antiga do que qualquer cantinho. O corpo feminino é o único capaz de abrigar uma vida dentro de si. Não",
+   "resumo": "Levanta a hipótese de uma raiz mais antiga ligada ao corpo que abriga.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 14,
+   "b": "RESS",
+   "ini": 87.5,
+   "fim": 92.6,
+   "texto": "quer dizer que toda mulher queira ou precise ser mãe. Mas talvez não seja coincidência que o corpo que pode abrigar uma vida desenvolva tantas vezes um gosto por criar abrigos onde quer que esteja. A",
+   "resumo": "Ressalva que isso não obriga ninguém a ser mãe, só sugere uma pista.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 15,
+   "b": "VIRA",
+   "ini": 92.6,
+   "fim": 98.1,
+   "texto": "verdade é que, com tempo e dinheiro, qualquer um pode ter qualquer hobby. Por isso, a pergunta não é o que um homem e uma mulher podem fazer. É o que você prefere fazer quando você pode escolher.",
+   "resumo": "Fecha lembrando que todos podem tudo e que importa a preferência.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 16,
+   "b": "CTA",
+   "ini": 98.1,
+   "fim": 100.0,
+   "texto": "Agora me diz um hobby feminino que não precisa de cantinhos. Eu duvido.",
+   "resumo": "Provoca o público a achar um hobby feminino sem cantinho.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "A psicologia do hobby / feminino",
+ "gancho_fala": "Por que toda hobby de mulher precisa de um cantinho?",
+ "legenda": {
+  "texto": "Academia, crossfit, correr… onde tem cantinho nisso? Me conta aí nos comentários.\n\nO foco aqui é o estudo das preferências, não das possibilidades: \n\ncom tempo e dinheiro qualquer um pode ter qualquer hobby.  Não há regras. Esse é apenas um padrão. É o que você  prefere fazer quando pode escolher. \n\nExistem problemas econômicos e sociais, como a conhecida falta de tempo para as mulheres com filhos pequenos, mas isso não confirmaria ainda mais essa criação de cantinhos nos intervalos?\n\nEu não tenho todas as respostas, mas neses livros você pode achar algumas:\n\nA Poética do Espaço de Bachelar\nA Billion Years of Sex Differences de Stewart-Williams\nWarriors and Worriers de Joyce Benenson\nOf Boys and Men, Richard Reeves\nThe Meaning of Things: Domestic Symbols and the Self, de Mihaly Csikszentmihalyi e Eugene Rochberg",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Academia, crossfit, correr… onde tem cantinho nisso? Me conta aí nos comentários."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "O foco aqui é o estudo das preferências, não das possibilidades:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "com tempo e dinheiro qualquer um pode ter qualquer hobby.  Não há regras. Esse é apenas um padrão. É o que você  prefere fazer quando pode escolher."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Existem problemas econômicos e sociais, como a conhecida falta de tempo para as mulheres com filhos pequenos, mas isso não confirmaria ainda mais essa criação de cantinhos nos intervalos?"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Eu não tenho todas as respostas, mas neses livros você pode achar algumas:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "A Poética do Espaço de Bachelar"
+   },
+   {
+    "b": "FONTE",
+    "texto": "A Billion Years of Sex Differences de Stewart-Williams"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Warriors and Worriers de Joyce Benenson"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Of Boys and Men, Richard Reeves"
+   },
+   {
+    "b": "FONTE",
+    "texto": "The Meaning of Things: Domestic Symbols and the Self, de Mihaly Csikszentmihalyi e Eugene Rochberg"
+   }
+  ],
+  "acrescenta": "Delimita o foco em preferências, admite limites econômicos e sociais e lista livros de referência.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

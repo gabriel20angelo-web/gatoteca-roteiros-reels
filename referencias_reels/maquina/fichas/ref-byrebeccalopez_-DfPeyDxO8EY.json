@@ -1,0 +1,127 @@
+{
+ "id": "ref-byrebeccalopez_-DfPeyDxO8EY",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DfPeyDxO8EY",
+ "url": "https://www.instagram.com/reel/DfPeyDxO8EY/",
+ "data": "2026-11-02",
+ "duracao_s": 40.7,
+ "palavras": 140,
+ "visualizacoes": 1765,
+ "curtidas": 3,
+ "comentarios": 0,
+ "seguidores_perfil": 271,
+ "razao": 0.9164,
+ "alcance": 6.5129,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "MEN",
+ "temas": [
+  "funcionamento-da-mente",
+  "psicologia-comportamental-e-cognitiva"
+ ],
+ "abordagens": [
+  "tcc",
+  "autoajuda"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra com duas pessoas diante do mesmo problema que a interpretação pelos pensamentos muda o poder do problema.",
+ "tese": "O problema não é o que acontece, mas como você lida com o que acontece.",
+ "crenca_contestada": "Que o problema em si determina o quanto sofremos.",
+ "virada": null,
+ "exemplo_central": "duas pessoas com o mesmo problema e pensamentos opostos",
+ "forma_central": "OPO-2 | O mesmo problema, com pensamento de derrota de um lado e de confiança do outro.",
+ "conceitos": [
+  "interpretacao-cognitiva",
+  "resiliencia"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 22.1,
+   "texto": "O problema não é o que acontece, é como você lida com o que acontece. Quando a gente entende isso, a gente consegue passar por cima de quase todos os problemas.",
+   "resumo": "Afirma que o que pesa é como lidamos com o problema.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "EXEM",
+   "ini": 22.1,
+   "fim": 77.9,
+   "texto": "Vamos supor que aparece o mesmo problema para duas pessoas. Uma pessoa resolve pensar que ela nunca vai conseguir, pensar que não vai dar conta, pensar que já era, e aquele problema realmente tem poder sobre ela. Agora, a segunda pessoa tem o mesmo problema, mas os seus pensamentos são de que ela vai conseguir, de que ela tem resiliência para aquilo, de que ela dá conta daquilo. Sua mente interpreta o problema de uma forma completamente diferente. A",
+   "resumo": "Compara duas pessoas com o mesmo problema e pensamentos opostos que mudam seu efeito.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 77.9,
+   "fim": 89.3,
+   "texto": "questão é você tentar forçar os seus pensamentos a serem da forma que você quer. Isso",
+   "resumo": "Propõe esforçar-se para direcionar os próprios pensamentos.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 89.3,
+   "fim": 100.0,
+   "texto": "não é um caminho fácil, mas também não é fácil viver perdendo para eles.",
+   "resumo": "Admite que é difícil, mas que perder para eles também é.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "O problema não é o que acontece, é como você lida com o que acontece.",
+ "legenda": {
+  "texto": "o poder tá aqui 🧠 \n#psicologia#reflexão#autoconhecimento#motivação",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "o poder tá aqui 🧠"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicologia#reflexão#autoconhecimento#motivação"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,247 @@
+{
+ "id": "ref-rafaelcenson-DdzkBWdzKa5",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DdzkBWdzKa5",
+ "url": "https://www.instagram.com/reel/DdzkBWdzKa5/",
+ "data": "2026-09-27",
+ "duracao_s": 179.3,
+ "palavras": 669,
+ "visualizacoes": 4028989,
+ "curtidas": 418308,
+ "comentarios": 4671,
+ "seguidores_perfil": 192000,
+ "razao": 259.7337,
+ "alcance": 20.9843,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "homens-e-mulheres-no-amor",
+  "sociedade-e-cultura",
+  "amizade",
+  "sentido-da-vida"
+ ],
+ "abordagens": [
+  "filosofia-sociedade"
+ ],
+ "formato": "ENC",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 5,
+  "psicologia": 3,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "O vídeo explica por que tantos homens se apegam a motos e máquinas: elas oferecem causa e efeito claros, fim e companhia, o que o trabalho abstrato não dá.",
+ "tese": "Hobbies mecânicos masculinos servem para entrar num mundo onde os problemas têm solução e as coisas fazem sentido, e não por algo biológico.",
+ "crenca_contestada": "Que homens nasceram programados biologicamente para gostar de máquinas, e que consertar o objeto é o objetivo do hobby.",
+ "virada": "Perto do fim, o vídeo diz que consertar o objeto talvez nunca tenha sido o objetivo, e sim entrar num mundo com sentido e conserto.",
+ "exemplo_central": "a moto usada que o Ricardo restaura no fim de semana e revende",
+ "forma_central": "OPO-2 | O mundo mecânico, finito e com resposta clara, se opõe ao mundo abstrato do trabalho moderno, que não tem fim.",
+ "conceitos": [
+  "mundo-mecanico",
+  "mundo-abstrato",
+  "problema-finito"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 1.8,
+   "texto": "Porque parece que todo hobby de homem é um meio de transporte. Veja",
+   "resumo": "Abre com a provocação de que todo hobby de homem parece ser um veículo.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PERS",
+   "ini": 1.8,
+   "fim": 12.4,
+   "texto": "o Ricardo. Ele trabalha em casa. Aos 30 anos, ele passa o dia inteiro tomando decisões sobre coisas que ele não toca e nem controla. Os resultados bons ou ruins acontecem tão longe dele que ele nem liga mais. O Ricardo, então, faz o que todo homem de mais de 20 anos quer hoje. Uma moto usada para restaurar no final de semana. E ele vai comprar outra em breve.",
+   "resumo": "Apresenta Ricardo, que decide à distância no trabalho e compensa com uma moto para restaurar e trocar por outra.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 12.4,
+   "fim": 16.1,
+   "texto": "Existe uma espécie de labirinto mecânico no lazer masculino. Objetos que podem ser desmontados, ajustados, restaurados, acelerados e depois revendidos abaixo do preço de tabela.",
+   "resumo": "Descreve o lazer masculino como objetos que se desmontam, ajustam e revendem.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "PERG",
+   "ini": 16.1,
+   "fim": 17.6,
+   "texto": "Mas o que tem neles que falta na vida moderna?",
+   "resumo": "Pergunta o que esses objetos oferecem que a vida moderna não dá.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 17.6,
+   "fim": 21.1,
+   "texto": "Uma resposta clara. Quando você gira uma chave, ou o motor pega ou não pega, existe uma relação clara entre ação e consequência. E",
+   "resumo": "Responde que a máquina mostra relação nítida entre ação e resultado.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "DIST",
+   "ini": 21.1,
+   "fim": 28.6,
+   "texto": "isso é muito diferente do trabalho moderno. Você pode passar horas respondendo e-mails e até resolver um problema de escala bíblica dentro da sua empresa. E você nunca vai saber o que você produziu, quanto vale e por que deu certo. A máquina é o contrário. Ela responde. Segundo",
+   "resumo": "Contrasta isso com o trabalho em que nunca se sabe o valor do que se produziu, enquanto a máquina dá retorno.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "CIT",
+   "ini": 28.6,
+   "fim": 36.2,
+   "texto": "Matthew Crawford, o hobby devolve para o homem três coisas que o trabalho moderno tirou de nós. O sentimento de fazer algo com as próprias mãos que funciona. A competência de consertá-lo. E o prazer de terminar alguma coisa. Ele te permite juntar corpo e cabeça. Mão e mente. Essa",
+   "resumo": "Traz Crawford para listar o que o hobby devolve: fazer com as mãos, competência e conclusão, unindo corpo e mente.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "DIST",
+   "ini": 36.2,
+   "fim": 48.3,
+   "texto": "é a diferença entre o mundo mecânico e o mundo abstrato. O mundo abstrato não tem fim. Uma empresa sempre tem outro problema. Você nunca termina de educar um filho. Você nunca vai se entender 100%. Mas no mundo mecânico, ou funciona ou não funciona. Você pega um problema infinito e transforma em um problema finito. Talvez por isso que consertar alguma coisa seja uma atividade tão satisfatória. É a rara experiência de um mundo onde os problemas têm solução. Foi",
+   "resumo": "Distingue o mundo abstrato, sem fim, do mecânico, que transforma problema infinito em finito e gera satisfação.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 9,
+   "b": "PIADA",
+   "ini": 48.3,
+   "fim": 56.7,
+   "texto": "o que o meu mecânico disse sobre o meu Ford Focus. Eu não entendo nada de carros. No mundo abstrato, você precisa interpretar o que seu chefe quis dizer com você que sabe. Se você quiser fazer home office, você faz. No mundo mecânico, você tem competência sem ambiguidade. E seus colegas podem confirmar isso. Muitos",
+   "resumo": "Conta a anedota do mecânico do carro do autor para ilustrar competência sem ambiguidade, confirmada pelos pares.",
+   "funcao": "prender",
+   "registro": "humorístico"
+  },
+  {
+   "ordem": 10,
+   "b": "ARG",
+   "ini": 56.7,
+   "fim": 69.5,
+   "texto": "hobbies masculinos servem como desculpas para fazer amizade. E os homens estão precisando cada vez mais de fazer amizades. Principalmente com outros homens mais velhos. Só que a amizade masculina precisa de uma desculpa para acontecer. Você nunca vai receber uma mensagem no WhatsApp de um amigo seu dizendo Vem aí para a gente falar sobre nossos sentimentos. Vai ser Vem aí para ver a moto que eu comprei. Duas cervejas depois você pode chorar. A moto é só uma desculpa. Nós somos frágeis mesmo.",
+   "resumo": "Argumenta que o hobby é pretexto de amizade entre homens, que só se aproximam por um assunto concreto antes de se abrirem.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 11,
+   "b": "ARG",
+   "ini": 69.5,
+   "fim": 83.9,
+   "texto": "O hobby de um homem quase sempre te permite ir para algum lugar. Ou ver ele se mexendo, como num relógio. Ficar bom significa que você entendeu um sistema. Que você pode escolher um caminho. Que você pode chegar lá. E lá, nesse caso, é um lugar que existe mesmo e está no mapa. E não uma versão vaga de sucesso absoluto. Onde ninguém nunca chega nunca. E por algumas horas você consegue fazer o que muitas pessoas exigem dos homens hoje em dia. Que você continue avançando. Que você siga em frente. Literalmente, nesse caso. Talvez",
+   "resumo": "Argumenta que o hobby permite avançar rumo a um destino real, atendendo à exigência social de seguir em frente.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 12,
+   "b": "PONTE",
+   "ini": 83.9,
+   "fim": 87.3,
+   "texto": "seja por isso que um homem pode gastar 3 meses reformando uma moto que ele vai vender 2 meses depois na OLX. Mas",
+   "resumo": "Faz a ponte para o paradoxo de meses de reforma para uma revenda rápida.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 13,
+   "b": "VIRA",
+   "ini": 87.3,
+   "fim": 91.5,
+   "texto": "talvez consertar o objeto nunca tenha sido o objetivo. O objetivo era entrar no mundo onde as coisas fazem sentido novamente. Um mundo que ainda tenha conserto. E",
+   "resumo": "Vira a chave: o alvo não era o objeto, e sim um mundo com sentido e conserto.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 14,
+   "b": "RESS",
+   "ini": 91.5,
+   "fim": 95.4,
+   "texto": "talvez seja um erro chamar isso de coisa de homem. Porque não precisamos supor que os homens nasceram programados biologicamente para gostar de óleo mobil. E",
+   "resumo": "Ressalva que não se deve tratar isso como algo masculino por natureza, pois não há programação biológica por óleo de motor.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 15,
+   "b": "CTA",
+   "ini": 95.4,
+   "fim": 100.0,
+   "texto": "eu tenho certeza que você quer saber onde equipamento de som entra nisso. E qual que é a diferença de um hobby masculino para um hobby feminino. Coloca nos comentários.",
+   "resumo": "Convida a comentar sobre equipamento de som e sobre a diferença para hobbies femininos.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "masculino",
+ "gancho_fala": "Porque parece que todo hobby de homem é um meio de transporte.",
+ "legenda": {
+  "texto": "É curioso como o hobby masculino frequentemente (que quer dizer em português “nem sempre”, ok?) acaba envolvendo algum tipo de máquina, equipamento ou meio de transporte.\n\nCarro, moto, bike, barco, avião, relógio, câmera, computador…\n\nTalvez o verdadeiro hobby não seja o objeto.\n\nSeja comprar acessórios para o objeto.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "É curioso como o hobby masculino frequentemente (que quer dizer em português “nem sempre”, ok?) acaba envolvendo algum tipo de máquina, equipamento ou meio de transporte."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Carro, moto, bike, barco, avião, relógio, câmera, computador…"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Talvez o verdadeiro hobby não seja o objeto."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Seja comprar acessórios para o objeto."
+   }
+  ],
+  "acrescenta": "Lista exemplos de objetos (carro, moto, barco, câmera) e sugere que o hobby real talvez seja comprar acessórios.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,118 @@
+{
+ "id": "ref-nataliadadaltopsi-DYFPycxReeE",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DYFPycxReeE",
+ "url": "https://www.instagram.com/reel/DYFPycxReeE/",
+ "data": "2026-05-08",
+ "duracao_s": 41.3,
+ "palavras": 101,
+ "visualizacoes": 42207,
+ "curtidas": 1188,
+ "comentarios": 6,
+ "seguidores_perfil": 457000,
+ "razao": 0.9935,
+ "alcance": 0.0924,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "ANA",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MOSTRA",
+   "ini": 0.0,
+   "fim": 10.9,
+   "texto": "Essa aqui é você e esse aqui é o seu parceiro. Você",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CREN",
+   "ini": 10.9,
+   "fim": 36.6,
+   "texto": "pode achar que um relacionamento saudável tem que ser assim, onde os dois se encaixam de forma absoluta, concordam, têm as mesmas opiniões em tudo.",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 36.6,
+   "fim": 72.3,
+   "texto": "Só que uma relação saudável de verdade acontece assim, quando vocês compartilham os mesmos valores, princípios, sonhos, objetivos futuros e ainda assim mantém seus gostos, suas opiniões pessoais, seus hobbies. E ele também mantém os dele. Mesmo",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 72.3,
+   "fim": 88.1,
+   "texto": "que você não goste tanto, não acompanhe, é importante um incentivar essa autonomia do outro.",
+   "resumo": "",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 88.1,
+   "fim": 100.0,
+   "texto": "E se você gostou desse conteúdo, já me segue para aprender mais.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "voce",
+ "gancho_fala": "Essa aqui é você e esse aqui é o seu parceiro.",
+ "legenda": {
+  "texto": "Terapia com meu time de confiança e valores variados na bio! ✅\n\nJá clica em seguir porque aqui você aprende a ter uma relação saudável de verdade ❤️‍🩹\n\n#relacionamentosaudavel #terapiadecasal #ciumes #dependenciaemocional",
+  "blocos": [
+   {
+    "b": "TAGS",
+    "texto": "#relacionamentosaudavel #terapiadecasal #ciumes #dependenciaemocional"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

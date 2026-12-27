@@ -1,0 +1,122 @@
+{
+ "id": "ref-psimyrelaferracini-DXeWMgGjj-6",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DXeWMgGjj-6",
+ "url": "https://www.instagram.com/reel/DXeWMgGjj-6/",
+ "data": "2026-04-23",
+ "duracao_s": 39.4,
+ "palavras": 101,
+ "visualizacoes": 59110,
+ "curtidas": 3384,
+ "comentarios": 17,
+ "seguidores_perfil": 55000,
+ "razao": 2.5338,
+ "alcance": 1.0747,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "comparacao-e-felicidade",
+  "autocobranca",
+  "tempo-e-envelhecimento"
+ ],
+ "abordagens": [
+  "psicologia-social"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 1,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra com dados aproximados que marcos como casa própria chegam mais tarde para a maioria e que a comparação com exceções engana.",
+ "tese": "Você não está atrasada: está se comparando com exceções e não com padrões.",
+ "crenca_contestada": "Que você está atrasada na vida.",
+ "virada": "Sugere que o atraso vem de comparar-se com exceções.",
+ "exemplo_central": "a idade média da primeira casa própria",
+ "forma_central": "OPO-1 | Você não está atrasada, só se compara com exceções em vez de padrões.",
+ "conceitos": [
+  "comparacao-social"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 9.9,
+   "texto": "Diferente do que te fizeram acreditar, você não está atrasada.",
+   "resumo": "Nega de saída que a pessoa esteja atrasada.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "DADO",
+   "ini": 9.9,
+   "fim": 57.4,
+   "texto": "No Brasil, a primeira casa própria costuma vir para a maioria das pessoas perto dos 40 anos. A primeira viagem internacional acontece geralmente entre os 25 e 35 anos. E a estabilidade financeira, quando acontece, geralmente é depois dos 45 anos e não é a realidade da maioria.",
+   "resumo": "Cita idades típicas de casa própria, viagem internacional e estabilidade financeira.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 57.4,
+   "fim": 68.3,
+   "texto": "Talvez você esteja se comparando com exceções e não com padrões.",
+   "resumo": "Aponta que a comparação costuma ser com exceções.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 68.3,
+   "fim": 100.0,
+   "texto": "Cada um tem o seu contexto e a sua realidade. E olhar a partir da sua é extremamente importante, porque senão você corre o risco de sempre acreditar que você está atrasada.",
+   "resumo": "Pede olhar a própria realidade para não se sentir sempre atrasada.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Diferente do.",
+ "gancho_fala": "Diferente do que te fizeram acreditar, você não está atrasada.",
+ "legenda": {
+  "texto": "💭 se comparar com exceções e não com padrões além de injusto, é uma forma de sempre acreditar que está atrasada em relação a sua própria vida que tem um contexto e realidade diferente dos recortes que você vê da vida das outras pessoas!",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "💭 se comparar com exceções e não com padrões além de injusto, é uma forma de sempre acreditar que está atrasada em relação a sua própria vida que tem um contexto e realidade diferente dos recortes que você vê da vida das outras pessoas!"
+   }
+  ],
+  "acrescenta": "Reforça que comparar-se com exceções é injusto e ignora contextos diferentes.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

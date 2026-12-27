@@ -1,0 +1,126 @@
+{
+ "id": "ref-byrebeccalopez_-DehGVOdx8AZ",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DehGVOdx8AZ",
+ "url": "https://www.instagram.com/reel/DehGVOdx8AZ/",
+ "data": "2026-10-15",
+ "duracao_s": 50.0,
+ "palavras": 196,
+ "visualizacoes": 2947,
+ "curtidas": 3,
+ "comentarios": 4,
+ "seguidores_perfil": 271,
+ "razao": 1.5301,
+ "alcance": 10.8745,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "FAM",
+ "temas": [
+  "familia",
+  "limites"
+ ],
+ "abordagens": [
+  "sistemica"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Diz ao filho adulto que ele não precisa salvar os pais e que se afastar desse papel não é amar menos.",
+ "tese": "Você não é obrigado a consertar seus pais: sua responsabilidade é o futuro que você constrói.",
+ "crenca_contestada": "Que o filho deve consertar os pais e que deixar de tentar é desistir deles ou amá-los menos.",
+ "virada": "Depois de tirar do filho o papel de salvador, lembra que ele continua sendo filho e pode construir algo novo em vez de reparar o antigo.",
+ "exemplo_central": "o filho que assume o papel de terapeuta e salvador dos pais",
+ "forma_central": "PAR-3 | O filho se diferencia dos pais: não é cópia deles, nem eles são cópia dele.",
+ "conceitos": [
+  "parentalização",
+  "diferenciação"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 34.7,
+   "texto": "Tá, isso pode doer um pouco, mas vamos lá Você não é obrigado a consertar os seus pais É, você é filho Não é você que é o pai e a mãe Você não é o terapeuta, você não é o salvador Tem responsabilidades emocionais que você não tá pronto pra assumir Você tem que ter toda a responsabilidade de controlar o que acontece dentro da sua casa Mas",
+   "resumo": "Afirma que o filho não precisa assumir o papel de pai, terapeuta ou salvador nem cuidar de tudo na casa.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 34.7,
+   "fim": 72.4,
+   "texto": "não, você ainda é o filho Você vai perceber alguns padrões que não eram legais Mas aí que tá, você pode tentar fazer algo novo É uma família de uma outra forma Pra se consertar o que já tá velho Ou seja, os pensamentos deles Que é um pouco mais difícil E não é a tua responsabilidade também É a tua responsabilidade que você vai construir Não aquilo que já foi construído, entendeu?",
+   "resumo": "Muda o foco: ele segue sendo filho, enxerga padrões ruins e pode criar uma família diferente em vez de reparar o antigo.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "RESS",
+   "ini": 72.4,
+   "fim": 89.3,
+   "texto": "Não significa que você tá amando menos os seus pais Que você tá desistindo deles E sim que você tá amando mais ainda Quando você entende que às vezes eles não vão mudar Mesmo",
+   "resumo": "Reinterpreta o afastamento desse papel como forma de amar mais, aceitando que os pais talvez não mudem.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 89.3,
+   "fim": 100.0,
+   "texto": "que você venha deles, você não é uma cópia deles Mas assim também, eles não são uma cópia de você",
+   "resumo": "Encerra marcando a separação entre as duas gerações: nenhuma é réplica da outra.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "vocé / OBRIGADO",
+ "gancho_fala": "Tá, isso pode doer um pouco, mas vamos lá Você não é obrigado a consertar os seus pais É, você é filho Não é você que é o pai e a mãe Você não é o terapeuta, você não é o salvador Tem responsabilidades emocionais que você não tá pronto pra assumir Você tem que ter toda a responsabilidade de controlar o que acontece dentro da sua casa Mas não, você ainda é o filho Você vai perceber alguns padrões que não eram legais Mas aí que tá, você pode tentar fazer algo novo É uma família de uma outra forma Pra se consertar o que já tá velho Ou seja, os pensamentos deles Que é um pouco mais difícil E não é a tua responsabilidade também É a tua responsabilidade que você vai construir Não aquilo que já foi construído, entendeu?",
+ "legenda": {
+  "texto": "vc só é responsável pelo o futuro 🫶🏻 \n#familia#relacionamento#reflexão#psicologia",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "vc só é responsável pelo o futuro 🫶🏻"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#familia#relacionamento#reflexão#psicologia"
+   }
+  ],
+  "acrescenta": "Condensa a mensagem em uma frase: a responsabilidade do filho está apenas no futuro.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

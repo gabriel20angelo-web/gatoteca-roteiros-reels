@@ -1,0 +1,157 @@
+{
+ "id": "ref-felipetelespsi-DI9z1vLJPiI",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DI9z1vLJPiI",
+ "url": "https://www.instagram.com/reel/DI9z1vLJPiI/",
+ "data": "2025-04-27",
+ "duracao_s": 70.9,
+ "palavras": 250,
+ "visualizacoes": 8341,
+ "curtidas": 272,
+ "comentarios": 7,
+ "seguidores_perfil": 24000,
+ "razao": 0.8135,
+ "alcance": 0.3475,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "tecnica-clinica",
+  "amor-e-paixao"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "obra": "lacan-escritos",
+   "trecho": "É isso que o Lacan está dizendo sobre uma separação entre demanda de necessidade e demanda de amor.",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-escritos",
+   "tipo": "livro",
+   "titulo": "Escritos"
+  }
+ ],
+ "em_uma_frase": "Continua a explicação sobre demanda em Lacan e define a posição do analista como o intervalo entre o que se pede e o amor que se quer.",
+ "tese": "Toda demanda é demanda de amor: o analista fica no intervalo entre o pedido concreto e o amor, sem tomá-lo como necessidade nem interpretá-lo de pronto.",
+ "crenca_contestada": "Que o pedido concreto do paciente seja uma necessidade real.",
+ "virada": "Do conceito de demanda passa a definir o lugar do analista no intervalo entre pedido e amor.",
+ "exemplo_central": "o pedido de promoção no emprego que esconde o desejo do amor de alguém",
+ "forma_central": "POS-2 | Por trás do pedido concreto que se ouve está o pedido de amor, e o analista trabalha no intervalo.",
+ "conceitos": [
+  "demanda-de-amor",
+  "demanda-de-necessidade",
+  "posição-do-analista",
+  "pulsão"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MEC",
+   "ini": 0.0,
+   "fim": 9.2,
+   "texto": "A partir daquilo que você supõe que quer, você quer alguma coisa para além daquilo. Amo algo para além de tu. Vou objetuar.",
+   "resumo": "Diz que o querer vai além do objeto pedido.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "EXEM",
+   "ini": 9.2,
+   "fim": 37.2,
+   "texto": "Tomar a demanda de alguém, mesmo que esteja dizendo, quero fazer duas sessões por semana. Quero que a minha mãe me valorize. Quero que o meu marido me enxergue. Quero a promoção do emprego. Quero trocar o horário da sessão. Não importa. Tomar isso como uma real necessidade, que isso é uma construção neurótica, mas que efetivamente o que se quer com aquilo é algo que está para além daquilo.",
+   "resumo": "Lista pedidos comuns e afirma que tomá-los como necessidade é construção neurótica, pois o querido está além.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 37.2,
+   "fim": 50.4,
+   "texto": "É isso que o Lacan está dizendo sobre uma separação entre demanda de necessidade e demanda de amor. Demandar amor é demandar aquilo que é impossível. Demando o impossível de uma outra forma.",
+   "resumo": "Associa isso à separação lacaniana entre necessidade e amor, pedindo o impossível de outra forma.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "PONTE",
+   "ini": 50.4,
+   "fim": 100.0,
+   "texto": "E esse intervalo entre quero promoção no emprego e o amor é nesse intervalo que o analista está. Essa é a posição do analista. De não ficar nessa posição de é isso que você quer, esse retorno, tudo a promoção, etc. Não tomar isso como necessidade, mas também não tentar dar essa alguma outra coisa. Me parece que você está buscando essa promoção para poder ter o amor de tal pessoa. Esse intervalo que é o que nos interessa. Que é o cláudio que eu me chamo muitas vezes de separar demanda de pulsão. E aqui tá separando entre demanda de amor e demanda de necessidade. Por isso que lá no 8 toda demanda é demanda de amor. Porque necessidade é pedido. Perguntas. Oitários.",
+   "resumo": "Situa o analista no intervalo entre pedido e amor, sem tomá-lo como necessidade nem oferecer outra interpretação pronta.",
+   "funcao": "virar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "...parte 2 / DEMANDADEAMOR / DEMANDADENECESSIDADE / PARTE2",
+ "gancho_fala": "A partir daquilo que você supõe que quer, você quer alguma coisa para além daquilo.",
+ "legenda": {
+  "texto": "A diferença de DEMANDA de necessidade é DEMANDA de amor, explicada por Lacan no texto \"Direção do Tratamento e os princípios do seu poder\".\n\nParte 2\n\nTrecho do grupo de estudos Escritos 2,  onde estudamos esse texto.\n\nSegundas às 18h, quinzenalmente, gravado\n\nE aí? Faz sentido a diferença?\n\n🎥 @fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "A diferença de DEMANDA de necessidade é DEMANDA de amor, explicada por Lacan no texto \"Direção do Tratamento e os princípios do seu poder\"."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Parte 2"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Trecho do grupo de estudos Escritos 2,  onde estudamos esse texto."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Segundas às 18h, quinzenalmente, gravado"
+   },
+   {
+    "b": "PERG",
+    "texto": "E aí? Faz sentido a diferença?"
+   },
+   {
+    "b": "CTA",
+    "texto": "🎥 @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Identifica o texto de Lacan, a parte 2 e o grupo de estudo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "🎥 @fernandaestessi"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

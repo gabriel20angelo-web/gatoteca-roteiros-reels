@@ -1,0 +1,118 @@
+{
+ "id": "ref-rafaelcenson-C_9LC69vBEr",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C_9LC69vBEr",
+ "url": "https://www.instagram.com/reel/C_9LC69vBEr/",
+ "data": "2024-09-15",
+ "duracao_s": 58.8,
+ "palavras": 170,
+ "visualizacoes": 2957,
+ "curtidas": 146,
+ "comentarios": 6,
+ "seguidores_perfil": 192000,
+ "razao": 0.1906,
+ "alcance": 0.0154,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [],
+ "abordagens": [],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 17.6,
+   "texto": "Sabe, no começo de todo projeto, a parte mais difícil não é técnica, a parte mais difícil é o emocional, tá? Quer dizer, é difícil para você emocionalmente, não tecnicamente.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "APLIC",
+   "ini": 17.6,
+   "fim": 44.1,
+   "texto": "Por isso você tem que achar um projeto em que você consiga comparecer todos os dias. O objetivo não é que você fique bom, impressione e ganhe prêmio. O objetivo é que você compareça, que você consiga fazer aquilo um pouco todos os dias, tá?",
+   "resumo": "",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 44.1,
+   "fim": 67.1,
+   "texto": "Sem isso, sem um projeto de longo prazo, você vai achar que toda a ação que você faz é definitiva e a gente volta para outro problema. Você precisa achar algo que você consiga um pouquinho, por exemplo, escrever. A",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 67.1,
+   "fim": 89.4,
+   "texto": "página em branco é um jeito de você enfrentar a própria vida, porque quem sem consciência iria escrever sobre si mesmo e suas fraquezas e seus problemas numa página, sabe? Principalmente querer que outras pessoas leiam aquilo.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "VALID",
+   "ini": 89.4,
+   "fim": 100.0,
+   "texto": "Então é normal que o seu cérebro queira te proteger disso, tá? Então é difícil. E de novo...",
+   "resumo": "",
+   "funcao": "acolher",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "SABEB NO COMECO DE / DIFiCIL",
+ "gancho_fala": "Sabe, no começo de todo projeto, a parte mais difícil não é técnica, a parte mais difícil é o emocional, tá?",
+ "legenda": {
+  "texto": "Novo vídeo no canal do YouTube sobre a Síndrome do Impostor.\n\nLink na bio.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Link na bio."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

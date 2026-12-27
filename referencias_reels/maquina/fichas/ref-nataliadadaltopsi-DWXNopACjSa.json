@@ -1,0 +1,140 @@
+{
+ "id": "ref-nataliadadaltopsi-DWXNopACjSa",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DWXNopACjSa",
+ "url": "https://www.instagram.com/reel/DWXNopACjSa/",
+ "data": "2026-03-26",
+ "duracao_s": 54.3,
+ "palavras": 202,
+ "visualizacoes": 28465,
+ "curtidas": 521,
+ "comentarios": 4,
+ "seguidores_perfil": 457000,
+ "razao": 0.67,
+ "alcance": 0.0623,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "ciume",
+  "apego-e-dependencia-afetiva"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "LIS",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Lista três atitudes comuns, como esquecer o bom por um erro, que prejudicam sem a pessoa perceber o relacionamento dela.",
+ "tese": "Reagir com insegurança e leitura catastrófica às atitudes do parceiro sabota a própria relação.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o parceiro que chega cansado e é lido como alguém que não ama mais",
+ "forma_central": "COM-1 | Três atitudes diferentes que levam ao mesmo resultado: sabotar a relação.",
+ "conceitos": [
+  "sabotagem"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 5.4,
+   "texto": "Coisas que você faz sem perceber que sabotam o seu relacionamento",
+   "resumo": "Anuncia o tema: comportamentos inconscientes que prejudicam a vida a dois.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ITEM",
+   "ini": 5.4,
+   "fim": 29.7,
+   "texto": "Se ele te manda mensagem a semana toda, te ama pra sair, te dá atenção, é super fofo Mas um dia ele faz algo que você não gosta E você esquece tudo que ele fez de positivo e lembra só da coisa ruim Você tá sabotando o seu relacionamento",
+   "resumo": "Primeiro caso: uma falha do parceiro atencioso apaga todo o lado bom na memória.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 29.7,
+   "fim": 56.4,
+   "texto": "Se o seu parceiro chega cansado em casa, meio triste, na dele Porque ele trabalhou muito o dia inteiro E você já acha que aquilo ali é sobre você Que ele não te quer mais, que ele não te ama, que ele não se importa com você Você também tá sabotando o seu relacionamento",
+   "resumo": "Segundo caso: o cansaço dele é tomado como sinal de rejeição.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 56.4,
+   "fim": 81.7,
+   "texto": "Se você sente alguma insegurança, tem um pensamento de ciúme E já acha que aquilo ali é uma verdade absoluta Sem nem checar os fatos com ele E começa a tratar ele com muita raiva e ignorância E ele fica sem entender nada Provavelmente você também tá sabotando o seu relacionamento Se",
+   "resumo": "Terceiro caso: um ciúme vira certeza, sem checar, e provoca hostilidade confusa.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 81.7,
+   "fim": 100.0,
+   "texto": "você se identificou com alguma dessas formas Já me segue aqui que eu vou te ajudar a quebrar esse ciclo Eu vou te ajudar a quebrar esse ciclo Eu vou te ajudar a quebrar esse ciclo",
+   "resumo": "Convite a seguir o perfil para quebrar o ciclo, repetido ao final.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Coisas que você faz sem perceber que sabotam o seu relacionamento Se ele te manda mensagem a semana toda, te ama pra sair, te dá atenção, é super fofo Mas um dia ele faz algo que você não gosta E você esquece tudo que ele fez de positivo e lembra só da coisa ruim Você tá sabotando o seu relacionamento Se o seu parceiro chega cansado em casa, meio triste, na dele Porque ele trabalhou muito o dia inteiro E você já acha que aquilo ali é sobre você Que ele não te quer mais, que ele não te ama, que ele não se importa com você Você também tá sabotando o seu relacionamento Se você sente alguma insegurança, tem um pensamento de ciúme E já acha que aquilo ali é uma verdade absoluta Sem nem checar os fatos com ele E começa a tratar ele com muita raiva e ignorância E ele fica sem entender nada Provavelmente você também tá sabotando o seu relacionamento Se você se identificou com alguma dessas formas Já me segue aqui que eu vou te ajudar a quebrar esse ciclo Eu vou te ajudar a quebrar esse ciclo Eu vou te ajudar a quebrar esse ciclo",
+ "legenda": {
+  "texto": "Se identificou com alguma? ⬇️\n\nTerapia com meu time de confiança e valores variados na bio! ✅\n\n#relacionamentosaudavel #terapiadecasal #ciumes #dependenciaemocional",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Se identificou com alguma? ⬇️"
+   },
+   {
+    "b": "CTA",
+    "texto": "Terapia com meu time de confiança e valores variados na bio! ✅"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#relacionamentosaudavel #terapiadecasal #ciumes #dependenciaemocional"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Terapia com meu time de confiança e valores variados na bio! ✅"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

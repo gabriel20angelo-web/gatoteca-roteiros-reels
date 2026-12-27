@@ -1,0 +1,147 @@
+{
+ "id": "ref-nataliadadaltopsi-DeHjzbuqokY",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DeHjzbuqokY",
+ "url": "https://www.instagram.com/reel/DeHjzbuqokY/",
+ "data": "2026-10-05",
+ "duracao_s": 65.6,
+ "palavras": 189,
+ "visualizacoes": 37730,
+ "curtidas": 608,
+ "comentarios": 9,
+ "seguidores_perfil": 457000,
+ "razao": 0.8881,
+ "alcance": 0.0826,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "funcionamento-da-mente",
+  "homens-e-mulheres-no-amor",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica o clique em que tudo faz sentido como a soma de pequenos sinais que o cérebro já tinha captado.",
+ "tese": "A intuição feminina não é sexto sentido, é o cérebro reconhecendo padrões antes de você conseguir organizá-los conscientemente.",
+ "crenca_contestada": "Que a intuição feminina seja algo místico ou um sexto sentido.",
+ "virada": "Diz que o clique parece vir do nada, mas na verdade foi precedido por vários pequenos sinais.",
+ "exemplo_central": "o clique em que a mulher percebe que algo mudou no parceiro",
+ "forma_central": "OPO-1 | Não é sexto sentido nem mágica, é o cérebro reconhecendo padrões.",
+ "conceitos": [
+  "intuição-feminina",
+  "reconhecimento-de-padrões"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 15.3,
+   "texto": "Sabe aquele momento em que alguma coisa simplesmente clica na sua cabeça e de repente você começa a enxergar tudo de forma diferente? Parece que foi do nada, né?",
+   "resumo": "Abre com a cena do estalo em que tudo passa a fazer sentido, que parece surgir do nada.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "PROM",
+   "ini": 15.3,
+   "fim": 23.3,
+   "texto": "Mas na verdade não. Eu sou psicóloga e eu vou te explicar o que acontece. Antes",
+   "resumo": "Anuncia que, como psicóloga, vai explicar o que de fato ocorre.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 23.3,
+   "fim": 46.0,
+   "texto": "desse clique acontecer, já existiram vários pequenos sinais ali. Uma mudança no jeito do outro falar com você, uma atitude que não combinava com o discurso dele, alguma coisa que te deixou levemente desconfortável, só que você foi seguindo e deixando passar.",
+   "resumo": "Descreve sinais pequenos acumulados antes do estalo, ignorados por desconforto leve.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CONC",
+   "ini": 46.0,
+   "fim": 72.0,
+   "texto": "A psicologia nos mostra que a intuição feminina, como a gente chama, não é algo místico e nem um sexto sentido que você prevê o que está acontecendo. É só o seu cérebro reconhecendo padrões antes mesmo de você conseguir organizar conscientemente o que se passa ao seu redor. E",
+   "resumo": "Desmistifica a intuição feminina: nada de sexto sentido, apenas o cérebro captando regularidades.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 72.0,
+   "fim": 92.1,
+   "texto": "é por isso que às vezes você não consegue explicar exatamente o que te incomodou. Você só sente que alguma coisa mudou e aquele clique pode ser o momento em que todos os sinais finalmente se conectaram. Se",
+   "resumo": "Explica por que é difícil nomear o incômodo: o estalo é a junção final dos sinais.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "CTA",
+   "ini": 92.1,
+   "fim": 100.0,
+   "texto": "você quer ter mais autoconhecimento com base na psicologia científica, já me segue aqui.",
+   "resumo": "Convite para seguir por mais autoconhecimento.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "como a / intuicao / feminina / funciona / funcion",
+ "gancho_fala": "Sabe aquele momento em que alguma coisa simplesmente clica na sua cabeça e de repente você começa a enxergar tudo de forma diferente?",
+ "legenda": {
+  "texto": "O que é INTUIÇÃO FEMININA? \n\nTerapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "O que é INTUIÇÃO FEMININA?"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Terapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,120 @@
+faceta	tipo	vocabulario	meio	versao	acerto	custo_por_reel	lentes	descricao
+roteiro_de_verdade	fechada	sim|nao	ia	v1				três veredictos lado a lado: faxina, categorias, Raposa; corrente nessa ordem
+tema_v1	fechada	registro/de_para.tsv	ia	v1				tema macro em código de 3 letras (categorias e ficha)
+formato_v1	fechada	registro/de_para.tsv	ia	v1				os 13 formatos da máquina, em código
+gancho_tipo_v1	fechada	registro/de_para.tsv	ia	v1				os 7 tipos de gancho, em slug
+temas_v1	lista	maquina/vocab/temas.tsv	ia	v1				slugs finos da ficha
+abordagens_v1	lista	maquina/vocab/abordagens.tsv	ia	v1				da ficha
+autores_v1	lista	maquina/vocab/autores.tsv	ia	v1				slug; o papel vai em obs
+obras_v1	lista	maquina/vocab/obras.tsv	ia	v1				slug; o tipo vai em obs
+conceitos_v1	lista		ia	v1				campo livre da ficha: só para busca
+registro_dominante_v1	fechada		ia	v1				da ficha
+publico_v1	fechada		ia	v1				da ficha
+humor_v1	fechada		ia	v1				categoria do humor.jsonl; o motivo vai em obs
+humor_tipo_v1	fechada		ia	v1				tipo do humor.jsonl, quando há
+humor_cat_v1	fechada		ia	v1				campo humor do reels_categorizados.jsonl
+nota_qualidade_roteiro_v1	numero	0 a 5	ia	v1				categorias e ficha
+nota_psicologia_v1	numero	0 a 5	ia	v1				categorias e ficha
+nota_sociedade_ideias_v1	numero	0 a 5	ia	v1				categorias e ficha
+resumo_v1	texto		ia	v1				resumo do reels_categorizados.jsonl
+em_uma_frase_v1	texto		ia	v1				da ficha
+tese_v1	texto		ia	v1				da ficha
+crenca_contestada_v1	texto		ia	v1				da ficha
+virada_v1	texto		ia	v1				da ficha
+exemplo_central_v1	texto		ia	v1				da ficha
+forma_central_v1	texto		ia	v1				campo livre da ficha: só para busca
+gancho_fala_v1	texto		script	v1				primeira frase, da ficha
+ficha_v1	texto		ia	v1				id da ficha em maquina/fichas
+esqueleto_v1	texto		script	v1				id do esqueleto em maquina/fichas/_esqueletos
+natureza_v1	fechada	reflexao|obra|publi|humor|atualidade|vlog|sem_fala_propria|tutorial	ia	v1				natureza do Reel, de limpeza\natureza.jsonl (IA, 14/12); confiança (texto), modelo e motivo vão em obs
+fora_de_roteiro_v1	fechada	sim|nao	ia	v1				fora de roteiro, da mesma limpeza
+tese_livre_v1	texto		ia	v1				da passada_livre\fichas_livres.jsonl (IA, 14 a 15/12); ficha livre, sem vocabulário
+em_uma_frase_livre_v1	texto		ia	v1				da ficha livre
+crenca_contestada_livre_v1	texto		ia	v1				da ficha livre
+virada_livre_v1	texto		ia	v1				da ficha livre
+exemplo_central_livre_v1	texto		ia	v1				da ficha livre
+forma_livre_v1	texto		ia	v1				da ficha livre
+gancho_livre_v1	texto		ia	v1				da ficha livre
+pergunta_plantada_livre_v1	texto		ia	v1				da ficha livre
+tela_x_fala_livre_v1	texto		ia	v1				da ficha livre
+acrescenta_livre_v1	texto		ia	v1				da ficha livre
+publico_livre_v1	texto		ia	v1				da ficha livre (texto livre, diferente de publico_v1)
+bloco_que_paga_livre_v1	texto		ia	v1				da ficha livre; objeto guardado como JSON
+temas_livres_v1	lista		ia	v1				da ficha livre; texto livre, sem vocabulário
+conceitos_livre_v1	lista		ia	v1				da ficha livre; texto livre
+abordagem_livre_v1	lista		ia	v1				da ficha livre; texto livre
+autores_livre_v1	lista		ia	v1				da ficha livre; nome livre
+obras_livre_v1	lista		ia	v1				da ficha livre; nome livre
+legenda_rotulos_livre_v1	lista		ia	v1				da ficha livre
+views_z	numero	log das views em desvios da janela	script	m1		0		log(1+views) contra os outros Reels do mesmo perfil a 60 dias antes ou depois (janela de 8 ou mais; abaixo disso null)
+razao	numero		script	m1		0		views dividido pela mediana de views do perfil
+alcance	numero		script	m1		0		views dividido pelos seguidores do perfil; null sem seguidores
+maduro	numero	0|1	script	m1		0		1 se 15 dias ou mais entre publicacao e coleta
+conversa	numero		script	m1		0		comentarios dividido por views; obs marca a isca de comentario
+duplica	lista		script	m1		0		codigos com transcricao quase igual (Jaccard de trechos de 8 palavras, 0,6 ou mais)
+transcricao_cortada	fechada	sim|nao	regra	r1		0		true se duracao_s > 180 (o Whisper ouve só 0 a 180 s); false; null sem como saber
+idioma	fechada	pt|en|outro	regra	r1		0		fração de palavras funcionais pt, en e es; fração em obs
+gancho_fala_forma	fechada	pergunta|afirmacao|ordem|cena|citacao|lista prometida|confissao|nenhum	ia	r1	0.85	71		forma da abertura da fala (pontuação e primeiras palavras) [v2: vocabulario_v2.json#gancho_fala_forma]
+gancho_tela_forma	fechada	pergunta|afirmacao|ordem|cena|citacao|lista prometida|confissao|nenhum	cortada	r1	0.79	0		forma do gancho de tela (pontuação e primeiras palavras) [v2: vocabulario_v2.json#gancho_tela_forma]
+porta	fechada	voce|eu|terceiro|paciente|geral	ia_sonnet	r1	0.83	93		pessoa gramatical da abertura; proposto [v2: vocabulario_v2.json#porta]
+comercial	fechada	nenhuma|produto proprio embutido|publi de terceiro|chamada de curso|convite para evento	regra	r1	0.82	0		expressões de chamada e oferta (R1 tabela 7) na fala final, legenda e tela; proposto [v2: vocabulario_v2.json#comercial]
+origem	fechada	fala direta|corte de aula ou podcast|reacao a clipe|resposta a pergunta|texto lido|encenacao	classificador	r1	0.82	43		pistas: nome e ofício na tela, trecho do curso na legenda, fala e tela; proposto [v2: vocabulario_v2.json#origem]
+estrutura	fechada	lista|comparacao|pergunta e resposta|narrativa|circular	ia_sonnet	r1	0.83	59		ordinais e marcas de comparação, abertura de cena, abertura e fecho; proposto; sem pista, sem linha [v2: vocabulario_v2.json#estrutura]
+quem_fala	fechada	dono|convidado|clipe alheio|personagem de obra|misto	regra	r1	0.83	0		pistas de legenda e tela; proposto [v2: vocabulario_v2.json#quem_fala]
+quadro	texto		regra	r1		0		título (antes de dois-pontos, no gancho de tela ou na legenda) que se repete no perfil; proposto
+autores	lista	maquina/vocab/autores.tsv	regra	r1		0		slugs do vocabulário achados no texto; nome inteiro 0,9, só sobrenome 0,7
+obras	lista	maquina/vocab/obras.tsv	regra	r1		0		slugs do vocabulário achados no texto
+natureza_l1	fechada	reflexao|obra|publi|humor|sem_fala_propria|atualidade|vlog|tutorial	ia	l1-1412				importada de limpeza/natureza.jsonl; confiança alta 0,9, média 0,7, baixa 0,5; obs = motivo
+duplica_vetor	lista		script	v1		0		codigos cuja fala comeca igual (cosseno dos vetores do começo da fala acima do limiar calibrado na OS 11); obs = limiar e similaridades
+vizinhos_fala	lista		script	v1		0		10 Reels mais próximos pelo que foi dito (centroide dos vetores da fala), fora o próprio e as duplicatas; obs = similaridades
+vizinhos_tese	lista		script	v1		0		10 Reels mais próximos pela ideia (vetor de tese, frase e crença da ficha livre), fora o próprio e as duplicatas; obs = similaridades
+natureza	fechada	registro/vocabulario_v2.json#natureza	classificador	v2	0.80	17		Mesmos 8 valores de natureza_v1, que os grupos confirmam; só ganham definição e vizinhos.
+assunto_tipo	fechada	registro/vocabulario_v2.json#assunto_tipo	classificador	v2	0.84	6		Decide se cabe o bloco obra_assunto; os grupos de exemplo mostram os quatro tipos.
+tema_macro	fechada	registro/vocabulario_v2.json#tema_macro	cortada	v2	0.78	0		Os 14 códigos ficam; entram os acréscimos do plano e três que os grupos mostram (gênero, ofício, estudo), a conferir contra os 14.
+temas	lista	registro/vocabulario_v2.json#temas	ia_sonnet	v2	0.86	201		temas.tsv segue como base; acréscimos do plano e os que os grupos com 30 ou mais perfis mostram.
+mecanismo_de_atencao	lista	registro/vocabulario_v2.json#mecanismo_de_atencao	ia	v2	0.87	94		Lista do plano; os grupos da ficha livre não descrevem mecanismo, então nada a fundir nem cortar com base neles.
+tom	lista	registro/vocabulario_v2.json#tom	ia	v2	0.85	149		Lista do plano mantida.
+intencao	fechada	registro/vocabulario_v2.json#intencao	ia_sonnet	v2	0.87	125		Lista do plano mantida.
+onde_mora_o_conteudo	fechada	registro/vocabulario_v2.json#onde_mora_o_conteudo	ia	v2	0.97	54		Lista do plano; o grupo EXPANDE mostra que a legenda guarda conteúdo com frequência.
+validade_no_tempo	fechada	registro/vocabulario_v2.json#validade_no_tempo	classificador	v2	0.80	14		Lista do plano; calendário liga com o calendário da profissão.
+alvo	lista	registro/vocabulario_v2.json#alvo	ia	v2	0.83	41		Lista do plano; os grupos de crença confirmam colega de profissão e grupo como alvos frequentes.
+risco	lista	registro/vocabulario_v2.json#risco	classificador	v2	0.96	0	gestao-clinica	Entra promessa_de_renda, que a lente barra e nenhuma faceta guardava; caso clínico ganha a linha da lente.
+frase_citavel	numero	registro/vocabulario_v2.json#frase_citavel	cortada	v2	0.60	0		Índice da frase numerada do pacote que se sustenta sozinha fora do Reel. Uma só, a melhor.
+frase_citavel_atribuicao	fechada	registro/vocabulario_v2.json#frase_citavel_atribuicao	classificador	v2	0.84	69		nao_se_aplica quando frase_citavel está vazia; se a atribuição foi conferida é script.
+recurso	lista	registro/vocabulario_v2.json#recurso	classificador	v2	0.81	1		Entra analogia (os grupos separam bem da metáfora-mãe); sai estrutura_circular, que já mora em estrutura.
+publico	fechada	registro/vocabulario_v2.json#publico	classificador	v2	0.84	9	gestao-clinica	Os 9 slugs da lente, sem troca; a ficha livre só separa leigo e psicólogo, então a passada refina dentro de cada lado.
+tela_x_fala	fechada	registro/vocabulario_v2.json#tela_x_fala	ia_sonnet	v2	0.84	72		Completa se divide em três (título, pergunta, outro) e nada em dois, como os 15 grupos mostram; legenda automática da fala não conta como tela.
+pergunta_plantada	texto	registro/vocabulario_v2.json#pergunta_plantada	ia	v2		74		Uma linha, em palavras da passada: o que a abertura faz a pessoa querer saber. Termina em ponto de interrogação.
+curiosidade_tipo	fechada	registro/vocabulario_v2.json#curiosidade_tipo	cortada	v2	0.56	0		Faceta nova: os 25 grupos da pergunta plantada cabem em 10 tipos, todos com 13 ou mais perfis; deixa buscar ganchos pelo tipo de curiosidade.
+bloco_que_paga	numero	registro/vocabulario_v2.json#bloco_que_paga	cortada	v2	0.34	0		Índice da frase numerada do pacote onde a pergunta plantada recebe resposta. O script converte em % do vídeo.
+molde_da_tese	fechada	registro/vocabulario_v2.json#molde_da_tese	cortada	v2	0.64	0		Faceta nova que substitui tipo_reflexao: os 40 grupos da forma livre caem em 13 moldes; nao_se_aplica quando o Reel não tem tese.
+exemplo_tipo	lista	registro/vocabulario_v2.json#exemplo_tipo	cortada	v2	0.79	0		Os 30 grupos do exemplo central cabem em 12 tipos; metáfora-mãe vira imagem_ou_objeto aqui e fica em recurso quando organiza o Reel.
+profundidade	fechada	registro/vocabulario_v2.json#profundidade	ia_sonnet	v2	0.80	143		Lista do plano mantida.
+abordagens	lista	registro/vocabulario_v2.json#abordagens	classificador	v2	0.80	14		Os 20 grupos fundem em 10; escolas com menos de 4 perfis (esporte, psiquiatria isolada) vão para o vizinho. Vazio na maioria.
+legenda_rotulos	lista	registro/vocabulario_v2.json#legenda_rotulos	ia_sonnet	v2	0.81	57		Faceta nova, copiada dos 7 rótulos que a ficha livre já grava; serve à busca e a corrigir comercial pela legenda.
+profissional_pilar	lista	registro/vocabulario_v2.json#profissional.pilar	ia	v2	0.88	69	gestao-clinica	Os 13 da lente, sem troca de grafia.
+profissional_estagio	lista	registro/vocabulario_v2.json#profissional.estagio	ia_sonnet	v2	0.86	40	gestao-clinica	Os 7 da lente, sem troca de grafia; vazio se o Reel fala a todos os estágios.
+profissional_funcao	fechada	registro/vocabulario_v2.json#profissional.funcao	ia_sonnet	v2	0.81	28	gestao-clinica	As 4 funções do funil da lente.
+profissional_prova	lista	registro/vocabulario_v2.json#profissional.prova	ia	v2	0.82	38	gestao-clinica	Os 7 da lente.
+profissional_oferta	lista	registro/vocabulario_v2.json#profissional.oferta	ia	v2	0.82	49	gestao-clinica	Os 11 da lente; a chamada fica no campo ao lado.
+profissional_chamada	lista	registro/vocabulario_v2.json#profissional.chamada	ia	v2	1.00	19	gestao-clinica	As 3 da lente; vazio quando não há chamada.
+profissional_e_publi	fechada	registro/vocabulario_v2.json#profissional.e_publi	ia	v2	1.00	12	gestao-clinica	Sim ou não; quem anuncia vai em publi_de_quem.
+profissional_publi_de_quem	texto	registro/vocabulario_v2.json#profissional.publi_de_quem	ia	v2		15	gestao-clinica	Nome do anunciante como aparece; nao_se_aplica se e_publi é nao.
+profissional_disputa	fechada	registro/vocabulario_v2.json#profissional.disputa	ia	v2	0.82	45	gestao-clinica	As 7 da lente mais formação aligeirada, que dois grupos grandes de crença mostram.
+profissional_disputa_posicao	fechada	registro/vocabulario_v2.json#profissional.disputa_posicao	cortada	v2	0.33	0	gestao-clinica	nao_se_aplica quando disputa vazia.
+obra_assunto_obra	texto	registro/vocabulario_v2.json#obra_assunto.obra	ia	v2		9		Nome padronizado por obras.tsv; várias obras vão separadas por ponto e vírgula.
+obra_assunto_autor	texto	registro/vocabulario_v2.json#obra_assunto.autor	ia	v2		7		Nome padronizado por autores.tsv.
+obra_assunto_obra_tipo	fechada	registro/vocabulario_v2.json#obra_assunto.obra_tipo	ia	v2	0.93	42		Tipos que os grupos de exemplo e de pergunta mostram.
+obra_assunto_forma_de_falar	fechada	registro/vocabulario_v2.json#obra_assunto.forma_de_falar	ia	v2	0.83	29		Os grupos de forma sobre obra separam indicação, lista, trecho e reação.
+obra_assunto_personagem	texto	registro/vocabulario_v2.json#obra_assunto.personagem	ia	v2		7		Nome do personagem central, se há.
+obra_assunto_tema_humano	texto	registro/vocabulario_v2.json#obra_assunto.tema_humano	ia	v2		10		O sentimento ou conflito humano que a obra trata, em poucas palavras.
+obra_assunto_situacao_do_leitor	texto	registro/vocabulario_v2.json#obra_assunto.situacao_do_leitor	ia	v2		37		Para quem ou para que momento a obra é indicada.
+obra_assunto_pergunta_de_debate	texto	registro/vocabulario_v2.json#obra_assunto.pergunta_de_debate	ia	v2		41		A pergunta que a obra deixa para discutir, em palavras da passada.
+obra_assunto_trecho_citado	fechada	registro/vocabulario_v2.json#obra_assunto.trecho_citado	ia	v2	0.95	19		Sim ou não; o texto nunca entra.
+obra_assunto_cena_citada	fechada	registro/vocabulario_v2.json#obra_assunto.cena_citada	ia	v2	0.90	20		Sim ou não.
+obra_assunto_spoiler	fechada	registro/vocabulario_v2.json#obra_assunto.spoiler	ia_sonnet	v2	0.81	22		Três graus bastam para busca.
+obra_assunto_veredito	fechada	registro/vocabulario_v2.json#obra_assunto.veredito	ia_sonnet	v2	0.92	28		Quatro valores cobrem o que a resenha faz.
+obra_assunto_estado_da_leitura	fechada	registro/vocabulario_v2.json#obra_assunto.estado_da_leitura	ia_sonnet	v2	0.81	24		Vazio quando o Reel não diz.
+obra_assunto_porta_de_entrada	fechada	registro/vocabulario_v2.json#obra_assunto.porta_de_entrada	ia_sonnet	v2	0.89	22		Por onde começar é pergunta frequente nos grupos de obra.
+discussao	texto		script	d1		0		grupo da pergunta de fundo (OS O4 DISCUSSOES; nome e polos em discussoes\grupos.jsonl)
+obra_padrao	texto		script	o4_v1		0		nome padrao da obra citada (OS O4 OBRAS; vocabulario em obras\vocabulario.jsonl)

@@ -1,0 +1,118 @@
+{
+ "id": "ref-byrebeccalopez_-DfBERF9OAIe",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DfBERF9OAIe",
+ "url": "https://www.instagram.com/reel/DfBERF9OAIe/",
+ "data": "2026-10-27",
+ "duracao_s": 33.3,
+ "palavras": 129,
+ "visualizacoes": 1472,
+ "curtidas": 3,
+ "comentarios": 4,
+ "seguidores_perfil": 271,
+ "razao": 0.7643,
+ "alcance": 5.4317,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "autoestima"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 1,
+  "psicologia": 0,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Lembra a quem se cobra pela aparência que o valor está na pessoa e no caráter, não só no corpo.",
+ "tese": "Você é muito mais do que o corpo que carrega: sua pessoa, personalidade e caráter são o que importa.",
+ "crenca_contestada": "Que o corpo é tudo o que se tem a oferecer ao outro e precisa ser perfeito.",
+ "virada": "Afirma que o que realmente importa é a alma, e deixa o corpo de lado.",
+ "exemplo_central": "o corpo visto como a primeira coisa que as pessoas enxergam",
+ "forma_central": "POS-2 | O corpo é a superfície que aparece primeiro, mas o valor está mais fundo, na pessoa.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 13.2,
+   "texto": "Sabe, eu queria te lembrar que você é muito mais do que o corpo que te carrega. Às",
+   "resumo": "Abre lembrando que a pessoa vale mais que o corpo.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 13.2,
+   "fim": 54.3,
+   "texto": "vezes a gente anda muito engoxado porque a gente acha que o nosso corpo é tudo que a gente tem pra entregar pro outro. Nosso corpo é sempre aquilo que tá em prioridade, é a primeira coisa que as pessoas veem, é aquilo que tem que tá perfeito, mais bonito em mim. Mas",
+   "resumo": "Descreve a pressão de tratar o corpo como a principal oferta e a prioridade a ser aperfeiçoada.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 54.3,
+   "fim": 76.7,
+   "texto": "a real é que o mundo, ele está trocando aquilo que é mais bonito. Eles estão parando de olhar praquilo que realmente importa, que é a sua alma.",
+   "resumo": "Contesta isso apontando que o essencial é o interior, e não a aparência.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "VALID",
+   "ini": 76.7,
+   "fim": 100.0,
+   "texto": "A sua alma é tão bonita. Sim, o seu corpo também, mas vamos esquecer essa parte. Você como pessoa, a sua personalidade, o seu caráter, você é uma pessoa bonita.",
+   "resumo": "Fecha elogiando a pessoa inteira, com personalidade e caráter, deixando o corpo em segundo plano.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Sabe, eu queria te lembrar que você é muito mais do que o corpo que te carrega.",
+ "legenda": {
+  "texto": "você não é só isso!! ✨ #reflexão#psicologia#autoconhecimento #conselho#explore",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "você não é só isso!! ✨ #reflexão#psicologia#autoconhecimento #conselho#explore"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

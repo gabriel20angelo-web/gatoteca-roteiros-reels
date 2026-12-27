@@ -1,0 +1,130 @@
+{
+ "id": "ref-nathsalgadopsi-DZLZq5uvUp6",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DZLZq5uvUp6",
+ "url": "https://www.instagram.com/reel/DZLZq5uvUp6/",
+ "data": "2026-06-04",
+ "duracao_s": 98.6,
+ "palavras": 299,
+ "visualizacoes": 9718,
+ "curtidas": 566,
+ "comentarios": 14,
+ "seguidores_perfil": 28000,
+ "razao": 0.8106,
+ "alcance": 0.3471,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "luto-e-perda",
+  "tempo-e-envelhecimento",
+  "arte-literatura-e-cinema"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "clarice-lispector",
+   "papel": "base",
+   "trecho": "Sinto saudades de tudo que marcou a minha vida.",
+   "nome": "Clarice Lispector"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Lê um texto de Clarice Lispector sobre saudade e fala de como esse sentimento nostálgico a acompanha, ressignificado por uma cena de série.",
+ "tese": "A saudade é agridoce e dói porque o que passou foi bom, e ela não acompanha a velocidade das mudanças.",
+ "crenca_contestada": null,
+ "virada": "Sai da análise da saudade para o relato pessoal e fecha com a cena da série que mudou o sentido dela.",
+ "exemplo_central": "a cena de This Is Us em que o personagem fala da tristeza de algo que termina",
+ "forma_central": "LIG-1 | a dor do fim vem de aquilo ter sido maravilhoso",
+ "conceitos": [
+  "saudade",
+  "nostalgia"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 39.1,
+   "texto": "A Clarice Lispector poderia só ter dito É que eu sou uma pessoa muito nostálgica, sabe? Mas ela preferiu dizer assim Sinto saudades de tudo que marcou a minha vida Quando eu vejo retratos, quando sinto cheiros Quando escuto uma voz, quando me lembro do passado Eu sinto saudades Sinto saudades de amigos que nunca mais vi De pessoas com quem não mais falei ou cruzei Sinto saudades da minha infância Do meu primeiro amor, do segundo, do terceiro, do penúltimo E daqueles que eu ainda vou ter, se Deus quiser Sinto saudade do presente que eu não aproveitei de tudo Lembrando do passado e apostando no futuro Mais um dia misturando psicologia e literatura por aqui",
+   "resumo": "Contrasta uma frase simples com o texto de Clarice, que lista saudades de pessoas, da infância e de amores.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 39.1,
+   "fim": 71.2,
+   "texto": "A saudade é um sentimento esquisito, né? É um pouco agridoce, porque ao mesmo tempo que é gostoso Também carrega um pouquinho de desconforto Porque ela carrega aquele desejo impossível De voltar para algo que provavelmente nunca mais vai existir Daquela mesma maneira O passado não fica nos esperando de maneira intacta E aí é meio assustador a gente pensar que tudo muda E tudo segue mudando As pessoas, os lugares e principalmente a gente E o problema é que às vezes a saudade não muda E não passa tão rápido Não acompanha na mesma velocidade",
+   "resumo": "Descreve a saudade como mistura de prazer e desconforto, desejo de voltar ao que não existe mais, enquanto tudo muda.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "RELATO",
+   "ini": 71.2,
+   "fim": 81.9,
+   "texto": "Assim como a Clarice, eu também sou uma pessoa Que sempre sofri muito com a saudade Sempre sofri enquanto as coisas ainda estavam acontecendo E eu já estava naquela nostalgia, sentindo falta",
+   "resumo": "Conta que sofre de nostalgia até antes de as coisas terminarem.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "CASO",
+   "ini": 81.9,
+   "fim": 100.0,
+   "texto": "Mas tem uma cena de This Is Us Que é uma série que eu sempre indico por aqui Que ressignificou muito esse sentimento para mim Que é uma cena do Will falando para a Rebecca Que quando uma coisa nos deixa triste e quando termina É porque provavelmente foi maravilhoso Enquanto ainda estava acontecendo",
+   "resumo": "Traz uma cena de série segundo a qual a tristeza do fim indica que o vivido foi ótimo.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  }
+ ],
+ "gancho_tela": "@nathsalgadopsi / A Clarice Lispector poderia / so ter dito:",
+ "gancho_fala": "A Clarice Lispector poderia só ter dito É que eu sou uma pessoa muito nostálgica, sabe?",
+ "legenda": {
+  "texto": "Essa a Clarice escreveu para nós, pessoas profundamente nostálgicas 🫂",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Essa a Clarice escreveu para nós, pessoas profundamente nostálgicas 🫂"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

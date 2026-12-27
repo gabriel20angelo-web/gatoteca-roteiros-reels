@@ -1,0 +1,143 @@
+{
+ "id": "ref-felipetelespsi-DbDrVF6uWi0",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DbDrVF6uWi0",
+ "url": "https://www.instagram.com/reel/DbDrVF6uWi0/",
+ "data": "2026-07-21",
+ "duracao_s": 122.2,
+ "palavras": 365,
+ "visualizacoes": 3354,
+ "curtidas": 92,
+ "comentarios": 6,
+ "seguidores_perfil": 24000,
+ "razao": 0.3271,
+ "alcance": 0.1398,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "divulgacao-do-psicologo"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "comercial",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-seminario-11",
+   "tipo": "livro",
+   "titulo": "Seminário 11 (Os quatro conceitos fundamentais)"
+  }
+ ],
+ "em_uma_frase": "Divulga um evento e um grupo de estudos sobre o Seminário 11 de Lacan e explica a leitura que o orienta.",
+ "tese": "Ler os quatro conceitos do Seminário 11 com o significante muda completamente o entendimento de cada um, em vez de uma leitura só freudiana.",
+ "crenca_contestada": "Que os quatro conceitos fundamentais de Lacan sejam apenas conceitos freudianos tomados isoladamente.",
+ "virada": null,
+ "exemplo_central": "os quatro conceitos do Seminário 11 lidos junto com o significante",
+ "forma_central": "UNI | Divulgação de um evento com uma tese curta: o significante muda a leitura dos quatro conceitos.",
+ "conceitos": [
+  "significante",
+  "transferência",
+  "pulsão",
+  "repetição"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 12.3,
+   "texto": "E aí, tudo bem? Eu vim aqui no meio desses eventos de como articular a volta pra casa de Odisseu, compulsão de morte, como falar do luto pela Copa e como a psicanálise explica a raiva pela Argentina. Enfim, esse é o momento do Instagram.",
+   "resumo": "Abre listando os assuntos do momento e anuncia que vai tratar de um evento.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PUBLI",
+   "ini": 12.3,
+   "fim": 45.8,
+   "texto": "Mas pra dizer que, pra falar do evento que vai rolar agora no sábado, que é aberto por enquanto, enfim, que é sobre, que eu chamei de 5 conceitos fundamentais da psicanálise e eu já vou explicar pra quem quiser colar a cola, senão já sabe qual é. Eu tenho uma perspectiva na leitura do Seminário 4, que é esse evento preparatório pro grupo de estudos que vai rolar no mês que vem, sobre os 4 conceitos do Seminário 11. A gente se pega muito no título, às vezes eu vejo por aí que é uma leitura nada exclusiva minha, lógico, mas às vezes a gente se pega 4 conceitos fundamentais só nos 4 e fica uma coisa um pouco freidiana demais. E",
+   "resumo": "Apresenta o evento de sábado como preparação do grupo sobre o Seminário 11 e critica a leitura presa aos quatro conceitos.",
+   "funcao": "vender",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 45.8,
+   "fim": 69.0,
+   "texto": "o Lacan é muito enfático nesse seminário, em muitos momentos, já na introdução e em vários outros momentos, de como ele vai articular os 4 conceitos, repetição, transferência, pulsão e inconsciente, não necessariamente nessa ordem porque ele faz duas duplinhas, com os significantes. uma leitura incluindo o significante, conceito de significante, articulação significante. Com ou sem os 4 conceitos muda completamente. Estudar a transferência com o inconsciente, com o significante é diferente, pulsão então, porra, diferentona. Diferentona, isso foi muito paulista, puta que pariu.",
+   "resumo": "Explica que Lacan articula repetição, transferência, pulsão e inconsciente em duplas, com o significante, o que altera cada estudo.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "PUBLI",
+   "ini": 69.0,
+   "fim": 100.0,
+   "texto": "Enfim, essa é a ideia, no sábado eu vou falar um pouco sobre isso, acho que é 10 horas o evento, inscrição aberta lá no link, blá blá blá blá, e o grupo vai rolar no mês que vem. Mas a ideia é essa, se vai pro YouTube eu não, ainda não sei, depende muito do que rola no evento. Mas o importante também é que quando o evento vai pro YouTube, ele não vai com as pessoas do discurso, só vai eu falando, tá? Ele é editado antes de subir. Então isso é importante pras pessoas ficarem mais de boa. Eu acho que é isso, qualquer coisa vocês perguntam, um beijo, tchau.",
+   "resumo": "Dá detalhes de horário, inscrição e edição do vídeo no YouTube e se despede.",
+   "funcao": "vender",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "RECS",
+ "gancho_fala": "E aí, tudo bem?",
+ "legenda": {
+  "texto": "Sobre o evento aberto agora de sábado, o grupo de estudos do Seminário 11 e zas...\n\nLinks na bio.\n\nSó inscrever e colar",
+  "blocos": [
+   {
+    "b": "PUBLI",
+    "texto": "Sobre o evento aberto agora de sábado, o grupo de estudos do Seminário 11 e zas..."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Links na bio."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Só inscrever e colar"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise",
+  "lacan"
+ ]
+}

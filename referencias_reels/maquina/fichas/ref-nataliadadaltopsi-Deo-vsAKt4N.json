@@ -1,0 +1,125 @@
+{
+ "id": "ref-nataliadadaltopsi-Deo-vsAKt4N",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "Deo-vsAKt4N",
+ "url": "https://www.instagram.com/reel/Deo-vsAKt4N/",
+ "data": "2026-10-18",
+ "duracao_s": 57.7,
+ "palavras": 154,
+ "visualizacoes": 21873,
+ "curtidas": 308,
+ "comentarios": 5,
+ "seguidores_perfil": 457000,
+ "razao": 0.5148,
+ "alcance": 0.0479,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "apego-e-dependencia-afetiva",
+  "trauma-de-infancia",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "ENC",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Encena um diálogo de balcão de atendimento em que o pedido de confiar é negado por um cadastro antigo da infância, mostrando que a crença precisa ser atualizada.",
+ "tese": "Quem não consegue confiar no parceiro não precisa desistir do amor, e sim atualizar crenças antigas ligadas a feridas passadas.",
+ "crenca_contestada": "Que a desconfiança vem do parceiro atual e que desistir do amor é a saída.",
+ "virada": "A desconfiança é explicada como um cadastro antigo, que protege contra o sofrimento e não tem relação com o parceiro de agora.",
+ "exemplo_central": "o balcão de atendimento com o cadastro de crenças",
+ "forma_central": "SEN-2 | A mente funciona como um sistema de cadastro que nega pedidos até a crença antiga ser atualizada.",
+ "conceitos": [
+  "crenças-inconscientes",
+  "ressignificação"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ENCEN",
+   "ini": 0.0,
+   "fim": 83.1,
+   "texto": "Próximo. Ei, tudo bem? Eu vim da entrada nesse pedido. Eu quero confiar no meu namorado. Pedido negado. Como assim pedido negado? Eu não aguento mais desconfiar de tudo. Solução incompatível com protocolo de sobrevivência. Sobrevivência? Eu só quero paz no meu relacionamento. Associação encontrada. Entregar confiança é igual aceitar a traição. Que? Isso não tem nada a ver com ele. Mas aqui consta que tem. Associação cadastrada aos 12 anos. Evento localizado, promessas quebradas na infância ou em relacionamentos passados. Interpretação registrada. Se eu baixar a guarda, serei machucada de novo. Mas ele não fez nada disso. Eu pago pelo erro dos outros? O cadastro aqui permanece ativo. Tá, mas como atualiza esse cadastro? Lá no departamento de consciência. Retorne apenas após a atualização do cadastro. Ah.",
+   "resumo": "Encena um atendimento no qual o pedido de confiar no namorado é recusado porque confiar foi cadastrado como risco de traição, a partir de feridas da infância.",
+   "funcao": "prender",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "APLIC",
+   "ini": 83.1,
+   "fim": 94.2,
+   "texto": "E só uma dica. A maioria das pessoas, quando recebe o pedido negado, não atualiza o cadastro. Então",
+   "resumo": "Avisa que a maioria das pessoas não atualiza o cadastro depois da negativa.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 94.2,
+   "fim": 100.0,
+   "texto": "não desiste do amor. Só atualiza o cadastro.",
+   "resumo": "Fecha dizendo que a saída é atualizar o cadastro, não abrir mão do amor.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Próximo.",
+ "legenda": {
+  "texto": "O departamento de consciência para atualização do cadastro é na terapia, onde você vai ressignificando todas essas crenças insconscientes: \n\nMinha clínica especializada em relacionamentos com Psis de confiança e valores variados na bio ✅ @nataliadadaltopsi\n\n#relacionamentosaudavel #relacionamento \n\nIb: @anaveiga.tsa",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "O departamento de consciência para atualização do cadastro é na terapia, onde você vai ressignificando todas essas crenças insconscientes:"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Minha clínica especializada em relacionamentos com Psis de confiança e valores variados na bio ✅ @nataliadadaltopsi"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#relacionamentosaudavel #relacionamento"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Ib: @anaveiga.tsa"
+   }
+  ],
+  "acrescenta": "Diz que a atualização do cadastro acontece na terapia, ressignificando crenças inconscientes.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,342 @@
+# Reels de referência: aproveitamento para a Raposa Analítica
+
+**Critério novo (11/12/2026, correção do Gabriel: "tudo é tema da Raposa se juntar com psicologia"):** a nota mede o roteiro como molde (gancho, desenvolvimento, clareza para leigo, ritmo) e a força da ponte possível com psicologia/Jung, seja qual for o tema (consumo, gênero, marketing, redes, relacionamento). Só propaganda pura fica baixa. Versão anterior: raposa_v1.jsonl.
+
+Avaliados: 407 de 407 Reels lidos no instantâneo.
+
+Com roteiro de verdade ("sim"): 334. Sem roteiro (trend, dublagem, meme, POV, react, compilado, vlog, propaganda, só música ou frase): 73, nota no máximo 1.
+
+## Distribuição das notas
+
+- 5: 5
+- 4: 79
+- 3: 123
+- 2: 62
+- 1: 65
+- 0: 73
+
+## Nota 4 e 5 (só roteiro de verdade), por nota e visualizações
+
+- **5** · @rafaelcenson · 1347749 views · gancho: "Porque todo anúncio pra homem tem um número e todo anúncio pra mulher tem uma pessoa" · https://www.instagram.com/reel/DfNn4lSuHNN/
+  - Como viraria: Número para homem, pessoa para mulher vira a função pensamento contra a função sentimento como linguagem de venda.
+- **5** · @_edfran · 236400 views · gancho: "Freud fez uma afirmação bastante radical em A Interpretação dos Sonhos" · https://www.instagram.com/reel/DdYzWNcRpfS/
+  - Como viraria: Afirmação radical (todo sonho é desejo), a objeção do leigo e a resposta de Jung: o sonho compensa o lado que a consciência deixou de fora.
+- **5** · @rafaelcenson · 147898 views · gancho: "Você sabe por que os anúncios de perfume são tão bizarros? As mulheres são chiques, lindas e solteiras" · https://www.instagram.com/reel/Dd97FLhh7gv/
+  - Como viraria: Anúncio de perfume bizarro vira o mito: cisne e centauro são imagens arquetípicas que vendem o invisível.
+- **5** · @rafaelcenson · 100257 views · gancho: "CEO vampiro ou macho bruto que dorme de conchinha" · https://www.instagram.com/reel/Df3ErH4PK6k/
+  - Como viraria: O galã que manda em todos menos na leitora vira o animus projetado: a fantasia compensa o que falta no marido real.
+- **5** · @rafaelcenson · 85709 views · gancho: "Como uma coisa vira coisa de pobre? A Granado fez uma semana de live com descontos e se envolveu numa polêmica porque alguém, sem querer, curtiu esse comentário" · https://www.instagram.com/reel/DcPRUQeP7N0/
+  - Como viraria: "Como algo vira coisa de pobre" vira a persona de classe e a sombra social que o gosto esconde.
+- **4** · @rafaelcenson · 2823153 views · gancho: "Por que o homem transforma toda a compra em uma missão? Esse é o Matheus" · https://www.instagram.com/reel/DecwijXhG3S/
+  - Como viraria: A compra que vira missão vira o herói cotidiano: o arquétipo da busca aplicado a uma cadeira.
+- **4** · @rafaelcenson · 2268187 views · gancho: "Por que usar sutiã na rua é estranho, mas biquíni na praia não? Será que é só um truque pra gente espiar a mulher dos outros sem o risco de tomar um tiro? Talve" · https://www.instagram.com/reel/DfVSVGRtaaD/
+  - Como viraria: Por que a mesma coisa assusta num lugar e não em outro: a persona é uma moldura, e o que a sociedade aceita depende do palco, não do corpo.
+- **4** · @psimyrelaferracini · 1289302 views · gancho: "Clarice Lispector poderia ter dito, às vezes é necessário nos retirarmos de onde precisamos implorar, pelo amor" · https://www.instagram.com/reel/DYkJo1-uNn0/
+  - Como viraria: Molde "poderia ter dito X, mas disse Y" com uma frase verificada de Jung, lida devagar e desdobrada para o leigo.
+- **4** · @psimyrelaferracini · 1164243 views · gancho: "Se o desconforto é seu, quem tem que levantar dessa mesa é você" · https://www.instagram.com/reel/Dcv9X4vOKOV/
+  - Como viraria: "Se o desconforto é seu, quem levanta da mesa é você" vira a responsabilidade do eu diante do que escolhe continuar vivendo.
+- **4** · @nathsalgadopsi · 1138027 views · gancho: "A Clarice Lispector poderia só ter dito, se essa pessoa não te quer, mete o pé, vai embora" · https://www.instagram.com/reel/DPl0tcsDuC8/
+  - Como viraria: Molde "ele poderia só ter dito X, mas disse Y" aplicado a uma frase verificada de Jung, lida devagar e desdobrada para o leigo.
+- **4** · @rafaelcenson · 1037269 views · gancho: "Por que a mulher transforma toda compra em um evento? Essa é a Bruna" · https://www.instagram.com/reel/Dejs4elRO6Z/
+  - Como viraria: A compra que vira evento vira a persona: cada vestido carrega um olhar social e uma história.
+- **4** · @psimyrelaferracini · 968627 views · gancho: "Cuidado com quem tenta te convencer de que a sua reação não foi causada por aquilo que fizeram com você" · https://www.instagram.com/reel/DQUECPIDsBt/
+  - Como viraria: Quando o foco muda do ato para a reação vira a projeção invertida: quem fere devolve a culpa a quem sente.
+- **4** · @rafaelcenson · 744456 views · gancho: "Como saímos disso pra isso? E disso pra isso? Não é coisa da sua cabeça" · https://www.instagram.com/reel/DcuBLg9vVUq/
+  - Como viraria: A propaganda que piorou vira a cultura do curto prazo que mata o símbolo duradouro.
+- **4** · @nataliadadaltopsi · 455091 views · gancho: "Ah, ele não gostou dessa roupa, vou parar de usar" · https://www.instagram.com/reel/DYkxqjGKFN9/
+  - Como viraria: Abrir mão de si aos poucos vira a persona que engole o eu: cada concessão pequena some com uma parte da pessoa.
+- **4** · @rafaelcenson · 367133 views · gancho: "Para o homem, um motivo basta pra decidir" · https://www.instagram.com/reel/DfFQjp6xDZB/
+  - Como viraria: "Um motivo basta para decidir ou para desistir" vira os tipos psicológicos na escolha: critério único contra o todo das relações.
+- **4** · @psimyrelaferracini · 354457 views · gancho: "Talvez você precise aprender a sustentar o desconforto em saber que causou um desconforto ao outro" · https://www.instagram.com/reel/Dadx9lUpk5P/
+  - Como viraria: Sustentar o desconforto de ter magoado vira a integração da sombra: aceitar ser também quem fere.
+- **4** · @psimyrelaferracini · 284163 views · gancho: "Não é sua responsabilidade fazer o outro se sentir melhor depois de te magoar" · https://www.instagram.com/reel/DZIGMGLuNyk/
+  - Como viraria: Não precisar consolar quem te magoou vira o eu que se apaga para não sentir o desconforto do outro.
+- **4** · @psimyrelaferracini · 254354 views · gancho: "Relacionamentos saudáveis são, na grande maioria das vezes, construídos e não apenas encontrados" · https://www.instagram.com/reel/DdJlbFDut1c/
+  - Como viraria: Relação construída, não encontrada, vira o fim da projeção da alma gêmea e o trabalho com o outro real.
+- **4** · @rafaelcenson · 203715 views · gancho: "Você prefere ter carisma ou glamour? Você acha que as pessoas só vão gostar de você se você for atencioso e muito próximo e assim elas vão ficar viciadas em voc" · https://www.instagram.com/reel/DdkW1BBscg_/
+  - Como viraria: Carisma ou glamour, cachorro ou gato, vira extroversão e introversão como modos de atrair.
+- **4** · @nataliadadaltopsi · 193364 views · gancho: "Esse post viralizou e muita gente acredita nisso" · https://www.instagram.com/reel/Dchj9F_KXu1/
+  - Como viraria: "Tapa-buraco" vira a pergunta de quando a libido está livre para um novo vínculo, sem regra de prazo.
+- **4** · @nataliadadaltopsi · 128843 views · gancho: "Traição não é falta de caráter e eu vou te explicar o porquê" · https://www.instagram.com/reel/DXHcX1JkfKX/
+  - Como viraria: A traição que não é falta de caráter vira a sombra: o que o casamento não deixa viver vai procurar saída.
+- **4** · @psicologa.estefanieribeiro · 122817 views · gancho: "Eu acho curioso quando eu vejo pessoas falando sobre psicologia neutra porque parece que as pessoas esquecem ou não sei se não tiveram aquela disciplina lá no c" · https://www.instagram.com/reel/DeM6HxRoQ6f/
+  - Como viraria: A psicologia não neutra vira a própria história de Jung e Freud diante do nazismo: a psique não vive fora da história.
+- **4** · @rafaelcenson · 101756 views · gancho: "Você prefere ter sucesso por causa do seu talento natural ou porque você trabalhou que nem um cachorro por ele? Em 2011, essas pesquisadoras colocaram a mesma g" · https://www.instagram.com/reel/DdEV4ZNRspk/
+  - Como viraria: Talento ou esforço vira o mito do dom: projetamos no "natural" um poder quase sagrado.
+- **4** · @rafaelcenson · 96628 views · gancho: "Por que isso é considerado de bom gosto e isso é considerado de mau gosto? Não é aleatório" · https://www.instagram.com/reel/Dc_SdNkRtpL/
+  - Como viraria: As quatro marcas do mau gosto viram a persona que quer corrigir a natureza e esconder o defeito.
+- **4** · @psimyrelaferracini · 87607 views · gancho: "Se você olhar para as repetições dessa relação e não para as promessas, quem esse outro está te mostrando o que é? Porque promessas falam por muitas vezes sobre" · https://www.instagram.com/reel/DaNgDPGu3Xm/
+  - Como viraria: Olhar as repetições, não as promessas, vira o padrão como sinal do complexo, mais verdadeiro que a intenção.
+- **4** · @rafaelcenson · 86665 views · gancho: "Por que todo homem de comercial não sabe fritar ovo? O Pedro cozinha bem" · https://www.instagram.com/reel/DflAo2DpEG3/
+  - Como viraria: O homem de comercial que não sabe fritar ovo vira a imagem coletiva do masculino incapaz, uma persona de gênero que a cultura repete.
+- **4** · @rafaelcenson · 84569 views · gancho: "A Sidney Sweeney fez a gente discutir mais uma vez o maior clichê de propaganda de todos os tempos, o de que sexo vende" · https://www.instagram.com/reel/DdsF3Z3RTx6/
+  - Como viraria: "Sexo vende?" vira a libido que a imagem desperta e não leva à compra: desejo não é ação.
+- **4** · @nataliadadaltopsi · 82762 views · gancho: "Se eu pedisse pra você puxar essa faca da minha mão, você puxaria mesmo sabendo que iria me cortar? É exatamente isso que acontece em alguns relacionamentos" · https://www.instagram.com/reel/Dc1IHQYA-se/
+  - Como viraria: A faca na mão vira imagem do complexo: saber que machuca não basta para soltar o que nos segura.
+- **4** · @rafaelcenson · 81796 views · gancho: "Você é perfeito demais pra mim, disse a sua namorada quando meteu um pé na sua bunda" · https://www.instagram.com/reel/DdUohzJOH2a/
+  - Como viraria: O efeito pratfall vira a sombra que humaniza: o defeito aparente torna a pessoa amável.
+- **4** · @nataliadadaltopsi · 67504 views · gancho: "Quando você tá muito apaixonado pela pessoa, você não tá apaixonado por aquela pessoa" · https://www.instagram.com/reel/DbJXNdDpNNf/
+  - Como viraria: A paixão como projeção da anima ou do animus: você ama a imagem interna, e o fim da paixão é o encontro com a pessoa real.
+- **4** · @nataliadadaltopsi · 67084 views · gancho: "Essa aqui é você e esse aqui é o seu namorado" · https://www.instagram.com/reel/DVexO3Tqpai/
+  - Como viraria: O círculo que corta as pontas do outro vira a projeção do potencial: querer moldar o outro à imagem interna.
+- **4** · @psimyrelaferracini · 65797 views · gancho: "Se você teve que implorar para o outro fazer, então quem fez? Foi você" · https://www.instagram.com/reel/DH6xQUQvq9P/
+  - Como viraria: "Se você teve que implorar, quem fez foi você" vira a ilusão de receber do outro o que a própria insistência produziu.
+- **4** · @psimyrelaferracini · 63325 views · gancho: "Enquanto você estiver presa ao ressentimento, vai ser muito difícil seguir em frente" · https://www.instagram.com/reel/Ddt0x9lOHiv/
+  - Como viraria: O ressentimento que prende numa versão da história vira o complexo que repete a mesma narrativa e congela o tempo.
+- **4** · @rafaelcenson · 61462 views · gancho: "Como a banda Nirvana virou uma camisa xadrez, depois virou uma camiseta de shopping e terminou como uma marca chamada Nirvana, com os integrantes errados" · https://www.instagram.com/reel/DccUczcsExW/
+  - Como viraria: O Nirvana que virou camiseta vira o símbolo esvaziado em sinal: o que era vivo vira etiqueta.
+- **4** · @psimyrelaferracini · 59110 views · gancho: "Diferente do que te fizeram acreditar, você não está atrasada" · https://www.instagram.com/reel/DXeWMgGjj-6/
+  - Como viraria: "Você não está atrasada" com dados vira o relógio coletivo contra o tempo próprio da individuação.
+- **4** · @rafaelcenson · 51920 views · gancho: "Você prefere vender pra homem ou pra mulher? Esse é o Rafael" · https://www.instagram.com/reel/DfiVtpAyzTb/
+  - Como viraria: Vender para homem ou para mulher vira as imagens de poder e de vínculo que cada persona coletiva promete.
+- **4** · @psimyrelaferracini · 50432 views · gancho: "Talvez a dificuldade de superar esse fim não esteja na relação que existiu, mas no apego naquilo que você imaginou que ela poderia ter sido" · https://www.instagram.com/reel/DVv5Wa2jtkZ/
+  - Como viraria: Superar o fim é largar o que a relação poderia ter sido: o luto da fantasia, não do fato.
+- **4** · @psimyrelaferracini · 49683 views · gancho: "Quantas mulheres aprenderam a engolir limonada salgada dentro das suas relações? Um estudo realizado pela ABC News com a Universidade da Califórnia colocou meni" · https://www.instagram.com/reel/DgSVJEdBmPt/
+  - Como viraria: A limonada salgada que as meninas engolem vira a persona da adaptação: o eu aprende cedo a calar o próprio gosto.
+- **4** · @nataliadadaltopsi · 46152 views · gancho: "Se fosse a frequência que você encontra o seu namorado que gerasse a dependência, todas as pessoas que são casadas ou moram juntos seriam dependentes emocionais" · https://www.instagram.com/reel/DV3tavSx5ye/
+  - Como viraria: A dependência que não é de presença vira a libido investida no outro: o laço está onde a mente está, não onde o corpo está.
+- **4** · @nataliadadaltopsi · 42287 views · gancho: "Eu sei que vai parecer meio estranho o que eu vou falar agora, mas quando eu fui traída no meu primeiro relacionamento, uma parte de mim se sentiu aliviada" · https://www.instagram.com/reel/DY0UNylK0C6/
+  - Como viraria: O alívio ao ser traída vira a profecia do complexo: a expectativa do abandono organiza a relação até ele chegar.
+- **4** · @nataliadadaltopsi · 40769 views · gancho: "Tem um tipo de dependência emocional que as mulheres nem sabem que existe" · https://www.instagram.com/reel/Dec9SshKQ4-/
+  - Como viraria: A dependência que não aparece vira a autonomia de fachada: a persona funciona e o centro da vida continua fora do eu.
+- **4** · @psicologa.estefanieribeiro · 38194 views · gancho: "Você já viu isso aqui? Aqui pelo Instagram? Ou isso aqui? Ou isso? O nome disso é gamificação, que nada mais é do que o uso de elementos de jogos em contextos q" · https://www.instagram.com/reel/C5BWH3YrpHa/
+  - Como viraria: A gamificação das redes vira o jogo sem rito: recompensa que captura a libido sem dar sentido.
+- **4** · @nataliadadaltopsi · 37588 views · gancho: "Porque quando é para ser com o cara, você tem certeza" · https://www.instagram.com/reel/Ddbv8TsKWtF/
+  - Como viraria: "Na dúvida é não" vira a leitura junguiana da dúvida: tensão de opostos que pede escuta, não uma regra pronta.
+- **4** · @nataliadadaltopsi · 37140 views · gancho: "Sempre que eu escutava uma música da Marília Mendonça, eu ficava muito ansiosa" · https://www.instagram.com/reel/DbzEorcKQBT/
+  - Como viraria: A música da Marília que dava ansiedade vira o complexo constelado: um estímulo neutro acende um medo antigo.
+- **4** · @nataliadadaltopsi · 36992 views · gancho: "Eu queria muito comer o hambúrguer, mas não tinha hamburgueria perto da minha casa, então eu fui numa pizzaria mesmo" · https://www.instagram.com/reel/DXNbA-2ikO-/
+  - Como viraria: Pedir hambúrguer na pizzaria vira a escolha repetida do lugar errado: a compulsão de repetição lida como complexo.
+- **4** · @_edfran · 32391 views · gancho: "Freud dizia que os sonhos eram realizações de desejos, mas tem um problema nisso" · https://www.instagram.com/reel/DdnAKFmBUWb/
+  - Como viraria: Tese de Freud, objeção dos pesadelos e a virada junguiana: o sonho mostra a situação psíquica como ela é, não um desejo escondido.
+- **4** · @nataliadadaltopsi · 29143 views · gancho: "Você já percebeu como é difícil encerrar uma relação com alguém que some, aparece, manda mensagem fofa num dia e no outro desaparece de novo? Nem sempre isso é " · https://www.instagram.com/reel/DVzKx2JDIPo/
+  - Como viraria: O reforço intermitente das migalhas vira a pergunta junguiana: o que em mim responde a esse ritmo de esperança e falta.
+- **4** · @nataliadadaltopsi · 28960 views · gancho: "Sem querer ser aquela chata, estraga prazeres, mas o seu relacionamento, ele não só vai cair na rotina, como ele tem que cair na rotina" · https://www.instagram.com/reel/DanNMJxRt-O/
+  - Como viraria: A rotina que mata a paixão vira o fim da projeção romântica e o começo do amor pela pessoa real.
+- **4** · @psicologa.estefanieribeiro · 27270 views · gancho: "Se você assiste vídeo, escuta podcast, áudio, videoaula, tudo num vezes dois o tempo todo, eu tenho uma coisa pra te contar" · https://www.instagram.com/reel/DHqoMZDR3xt/
+  - Como viraria: Ver tudo em 2x vira a intolerância ao tédio, que para Jung é a porta do inconsciente.
+- **4** · @rafaelcenson · 26768 views · gancho: "Você acorda e vê que o Cristiano Ronaldo respondeu o seu comentário no Instagram" · https://www.instagram.com/reel/DcewxhhTfj0/
+  - Como viraria: "Os fãs matam os ídolos" vira a projeção que cai quando o ídolo fica perto demais: a aura precisa de distância.
+- **4** · @psicologa.estefanieribeiro · 26482 views · gancho: "Sabe aqueles perfis de psicologia que só postam listas de sintomas que eu carinhosamente apelidei de perfis da SM? Aqueles posts do tipo, ah, se você tem o sint" · https://www.instagram.com/reel/DQURDzBjTKl/
+  - Como viraria: Perfis de lista de sintomas vira a crítica junguiana ao rótulo: a pessoa não cabe no diagnóstico.
+- **4** · @rafaelcenson · 24947 views · gancho: "Você já sentiu que todos os textos no Instagram estão iguais? Começam com uma frase curta e moralizante de impacto, uma rápida historinha de como o sujeito era " · https://www.instagram.com/reel/C36QRBJtj26/
+  - Como viraria: Todos os textos iguais do Instagram viram a persona do sofrimento redimido, um mito de herói vendido em série.
+- **4** · @nataliadadaltopsi · 24819 views · gancho: "Você aceitaria uma traição? Eu aposto que você respondeu que não, né? Mas e quando essa traição vem de você mesma? Você se trai quando se promete coisas e nunca" · https://www.instagram.com/reel/DYV1v2bxSKe/
+  - Como viraria: "Você se trai" vira a traição do Self: a promessa a si mesmo quebrada como infidelidade interna.
+- **4** · @psicologa.estefanieribeiro · 24420 views · gancho: "A gente vive numa sociedade onde o acesso ao lazer se tornou um privilégio" · https://www.instagram.com/reel/DO9SyXkEhyu/
+  - Como viraria: Lazer como privilégio vira o vazio que a rede ocupa: a psique sem jogo e descanso se agarra à distração.
+- **4** · @psimyrelaferracini · 23525 views · gancho: "Erros são diferentes de padrões, e talvez essa seja uma diferença muito importante quando falamos sobre relacionamentos, porque errar é uma condição humana" · https://www.instagram.com/reel/Db5tWCYu3KX/
+  - Como viraria: Erro diferente de padrão vira o complexo: o padrão é o que se repete sem o eu decidir.
+- **4** · @nataliadadaltopsi · 21873 views · gancho: "Próximo" · https://www.instagram.com/reel/Deo-vsAKt4N/
+  - Como viraria: O complexo como um guichê autônomo que carimba "pedido negado" com base num registro antigo, e o eu não manda nele.
+- **4** · @psicologa.estefanieribeiro · 20969 views · gancho: "Ser humano é um bicho curioso e fofoqueiro, né? E o Instagram, sabendo disso, criou essa nova aba Amigos dentro dos Reels" · https://www.instagram.com/reel/DObQ0WBjddB/
+  - Como viraria: A aba Amigos do Instagram vira a curiosidade pela vida alheia como projeção e fome de comunidade.
+- **4** · @rafaelcenson · 17858 views · gancho: "Você já percebeu que o jovem agora não quer mais Playstation de presente? Ele quer perfumes? E a geração Z não quer mais um caiaque pra sair e um Axie pra jogar" · https://www.instagram.com/reel/DcJ8IWlh_pu/
+  - Como viraria: O jovem que troca o PlayStation por perfume vira a persona que se pode comprar quando a casa própria ficou impossível.
+- **4** · @nathsalgadopsi · 17848 views · gancho: "Será que é melhor falar ou morrer? Essa frase ficou muito famosa com o filme Me Chame Pelo Seu Nome, mas originalmente veio de um livro de 1558, e é muito inter" · https://www.instagram.com/reel/Dgh-kTLBxU8/
+  - Como viraria: "Melhor falar ou morrer?" vira a tensão de opostos entre impulso e silêncio, que Jung via como o lugar da escolha moral.
+- **4** · @psicologa.estefanieribeiro · 17672 views · gancho: "A gente está vivendo uma era em que tudo está disponível" · https://www.instagram.com/reel/DV1DthKDRaX/
+  - Como viraria: Tudo disponível e esmagador vira a perda do desejo pela espera: sem falta, o símbolo não se forma.
+- **4** · @nataliadadaltopsi · 16521 views · gancho: "Eu aposto que você já viu por aí um casal se gabando porque nunca briga" · https://www.instagram.com/reel/DZFmt-yRUyr/
+  - Como viraria: O casal que nunca briga vira a sombra empurrada para baixo do tapete: o conflito não dito volta de lado.
+- **4** · @psimyrelaferracini · 16291 views · gancho: "Uma vez, durante uma discussão, o Bruno, meu namorado, pra quem não sabe, virou pra mim e falou uma coisa que mudou o rumo de todas as outras discussões que a g" · https://www.instagram.com/reel/Cd_DsTiAbLz/
+  - Como viraria: "Eu não sou seu inimigo" vira a projeção do adversário no parceiro, e o momento em que ela cai.
+- **4** · @rafaelcenson · 15512 views · gancho: "A internet está chata" · https://www.instagram.com/reel/C93FXa2ppX-/
+  - Como viraria: "A internet está chata" vira a busca de sinais de vida numa rede sem alma: a perda do numinoso no cotidiano.
+- **4** · @psimyrelaferracini · 14780 views · gancho: "Existe a dor de dente e a gente pode conviver com ela o resto da vida" · https://www.instagram.com/reel/DWpMqM-Duni/
+  - Como viraria: Jung escreveu que a neurose é sempre substituto do sofrimento legítimo: a dor de dente crônica é o preço de não tratar a dor que dói uma vez.
+- **4** · @rafaelcenson · 14564 views · gancho: "Você sabe qual é a diferença entre essa pirâmide e essa pirâmide? A diferença é que essa pirâmide não existe" · https://www.instagram.com/reel/DbT01ZCuVOQ/
+  - Como viraria: A pirâmide de Maslow que Maslow nunca desenhou vira o mito que a cultura cria e a psique aceita como verdade.
+- **4** · @nathsalgadopsi · 14460 views · gancho: "Você não tem medo de errar, você tem medo de escolher" · https://www.instagram.com/reel/Dai9ONIBnfB/
+  - Como viraria: A "vida provisória" do eterno adolescente (puer), descrita por Jung e por Marie-Louise von Franz: não escolher é guardar todas as possibilidades e não viver nenhuma.
+- **4** · @nathsalgadopsi · 13547 views · gancho: "Nem sempre ciúmes é medo de perder" · https://www.instagram.com/reel/DfmwNULB1hU/
+  - Como viraria: O ciúme como incômodo com a alegria do outro vira a sombra do amor possessivo: amar sem possuir.
+- **4** · @nathsalgadopsi · 11989 views · gancho: "Talvez uma das coisas mais importantes para você manter o desejo dentro da sua relação seja desejando outras coisas" · https://www.instagram.com/reel/DchO_1Vv-IL/
+  - Como viraria: O desejo que nasce da falta vira a libido que precisa de outros objetos: desejar outras coisas mantém o casal vivo.
+- **4** · @psimyrelaferracini · 10712 views · gancho: "Você iria querer fazer as mesmas coisas, ir nos mesmos lugares, se não pudesse postar nas redes sociais? Será que você deseja mesmo viver essa experiência ou ap" · https://www.instagram.com/reel/C742GIovuzn/
+  - Como viraria: Faria a mesma viagem sem postar? vira a persona que vive para o olhar alheio em vez do desejo próprio.
+- **4** · @nathsalgadopsi · 10664 views · gancho: "Na psicanálise, o Freud fala que não existe amor sem ódio, aquela coisa toda que a gente já conhece" · https://www.instagram.com/reel/Db3-ce3PBgF/
+  - Como viraria: Amor e ódio juntos no trecho literário vira a ambivalência e a união dos opostos no afeto.
+- **4** · @nathsalgadopsi · 9967 views · gancho: "Deixa eu te contar uma fofoca aqui? Nenhuma terapia no mundo vai te consertar ou te livrar dos seus defeitos" · https://www.instagram.com/reel/DUYEsE8DnHn/
+  - Como viraria: Para Jung a análise não extirpa a sombra, integra: o defeito que se quer cortar pode ser o que sustenta a casa.
+- **4** · @rafaelcenson · 9816 views · gancho: "Você tem se sentido um pouco atrasado na vida, com a sensação de que aos 25 anos você já deveria ter se formado, aos 30 você já deveria estar ganhando bem, e ao" · https://www.instagram.com/reel/DcMulTVy_Wn/
+  - Como viraria: A sensação de atraso diante do jovem de Dubai vira o relógio coletivo que esmaga o tempo próprio da individuação.
+- **4** · @rafaelcenson · 9779 views · gancho: "Você acha que o desejo é criado ou ele é direcionado? Essa aqui é a Bruna" · https://www.instagram.com/reel/DbjgKLTBpBF/
+  - Como viraria: Desejo criado ou direcionado vira a pergunta junguiana sobre o que é desejo próprio e o que é contágio coletivo.
+- **4** · @nathsalgadopsi · 8682 views · gancho: "A gente escuta muito que, quando você é jovem, você deveria viajar, ver o mundo, experienciar novas culturas, fazer um mochilão, conhecer a Europa, fazer um int" · https://www.instagram.com/reel/DHlPSxlR91r/
+  - Como viraria: Os conselhos contraditórios à juventude viram a tensão de opostos: não há receita, há o caminho próprio da individuação.
+- **4** · @psimyrelaferracini · 7337 views · gancho: "Você, por acaso, lembra que a última pessoa que você viu na rua, assistiu no Sisters ou num vídeo, estava fazendo ou usando? Muito provavelmente não, né? Isso p" · https://www.instagram.com/reel/DEzvS9bulxr/
+  - Como viraria: Você não lembra o que o último passante vestia vira o efeito holofote: a persona vigia um público que não está olhando.
+- **4** · @_edfran · 7192 views · gancho: "Quando você acorda e conta seu sonho para alguém, você está contando aquilo que conseguiu lembrar" · https://www.instagram.com/reel/DdbW7XDzQKU/
+  - Como viraria: Manifesto e latente em Freud contra Jung dizendo que o sonho não esconde nada: "é sua própria interpretação".
+- **4** · @rafaelcenson · 3821 views · gancho: "Você já se perguntou por que as modelos de moda têm aquela aparência? Se você perguntar a alguém do ramo por que as modelos são assim, ele dirá que as meninas m" · https://www.instagram.com/reel/C_jM1ZvBZHZ/
+  - Como viraria: A modelo de aparência sobrenatural vira a imagem arquetípica: a beleza que sai do humano para virar ícone.
+- **4** · @_edfran · 3183 views · gancho: "Quanto mais estranho é o seu sonho, mais ele pode ser interessante para compreender o como a sua mente funciona" · https://www.instagram.com/reel/DdjosXKN_Fc/
+  - Como viraria: Jung lê o sonho estranho pela associação do sonhador e pela amplificação: a imagem bizarra é a forma exata, não um disfarce.
+- **4** · @byrebeccalopez_ · 3056 views · gancho: "A ansia de ter e o tédio de possuir Por que que essa frase é violentamente real? A gente passa tanto tempo desejando desesperadamente alguma coisa E quando essa" · https://www.instagram.com/reel/DeaQhQ2OeIh/
+  - Como viraria: "A ânsia de ter e o tédio de possuir" vira a energia psíquica que se desloca: o objeto só brilhava porque carregava uma projeção.
+- **4** · @psimyrelaferracini · 2993 views · gancho: "Às vezes, o melhor que podemos fazer a nós mesmas é aceitar a nossa desimportância" · https://www.instagram.com/reel/C2fLOp3OtUk/
+  - Como viraria: Aceitar a própria desimportância vira o alívio da persona: ninguém está olhando tanto quanto o eu teme.
+- **4** · @rafaelcenson · 2759 views · gancho: "Eu acho que a procrastinação, quer dizer, adiar algo que você não quer fazer até o último minuto, fazendo algo mais agradável, é uma maldição para essa cultura " · https://www.instagram.com/reel/C_qSVnzhidS/
+  - Como viraria: A procrastinação na cultura da performance vira a sombra do prazer: o que se recusa volta como culpa.
+- **4** · @_edfran · 2206 views · gancho: "Durante muito tempo, o ser humano buscou encontrar respostas do que acontecia enquanto dormia" · https://www.instagram.com/reel/DdV994nBQ2h/
+  - Como viraria: Dos templos de incubação de Asclépio a Jung: o sonho deixa de ser mensagem do além e vira mensagem da natureza psíquica.
+- **4** · @_edfran · 1548 views · gancho: "Durante grande parte da história da humanidade, o trabalho exigia esforço físico" · https://www.instagram.com/reel/DdENFpeuEss/
+  - Como viraria: A máquina que tira o esforço mental vira a função inferior que atrofia: Jung diria que a psique cobra o que deixamos de exercer.
+- **4** · @_edfran · 1479 views · gancho: "Você não é uma pessoa que não sonha" · https://www.instagram.com/reel/DgxdvvyhShM/
+  - Como viraria: Para Jung o sonho esquecido continua compensando a atitude consciente; anotar a primeira imagem é dar ao inconsciente um interlocutor.
+
+## Nota 3 (roteiro de verdade), por visualizações
+
+- @rafaelcenson · 4028989 views · https://www.instagram.com/reel/DdzkBWdzKa5/ · O hobby que pede consertar algo com as mãos é a função compensando a vida abstrata: o inconsciente busca o concreto que o trabalho tirou.
+- @rafaelcenson · 3519760 views · https://www.instagram.com/reel/Dd44-tcT8AG/ · O "cantinho" de cada um é o temenos: o espaço protegido que a psique pede para se reconhecer como sua.
+- @nataliadadaltopsi · 853827 views · https://www.instagram.com/reel/Dd4ywG-qoob/ · O mesmo limão visto por dois tipos psicológicos: cada um quer uma parte diferente da mesma coisa e ninguém pergunta.
+- @psimyrelaferracini · 843684 views · https://www.instagram.com/reel/DT20XrcjkDn/ · Pedir sempre as mesmas coisas vira a repetição que mostra o limite do outro e a insistência própria.
+- @nataliadadaltopsi · 644430 views · https://www.instagram.com/reel/DckC_ZYKaxG/ · Mulher insegura e segura em contraste vira o eu que tem ou não um centro próprio fora da relação.
+- @rafaelcenson · 299989 views · https://www.instagram.com/reel/DfAxCEByaiw/ · As poses de Instagram são persona em estado puro: a imagem pública que se monta para o olhar do outro e o que ela esconde.
+- @psimyrelaferracini · 280308 views · https://www.instagram.com/reel/Dcdxyb7Ovua/ · Lealdade a si maior que a vontade de ser amada vira o Self contra a persona que agrada.
+- @rafaelcenson · 250970 views · https://www.instagram.com/reel/DIcbHGPJbcQ/ · "A vida é um problema": desejamos e, quando temos, não desejamos mais; Jung responderia que o sentido não se resolve fora, só na relação com o inconsciente.
+- @psimyrelaferracini · 240835 views · https://www.instagram.com/reel/DY2PUONOB36/ · "É a forma de se relacionar que sustenta o amor" vira o amor como ato, não só sentimento.
+- @nataliadadaltopsi · 235946 views · https://www.instagram.com/reel/DbrMG6OKva2/ · A "alma gêmea" vista como projeção da anima ou do animus: o primeiro amor carrega uma imagem interna, não só a pessoa.
+- @rafaelcenson · 229786 views · https://www.instagram.com/reel/DcwvqILNvxq/ · O humor que sumiu da propaganda vira a perda do trickster na cultura publicitária.
+- @psimyrelaferracini · 209154 views · https://www.instagram.com/reel/DWy0tSWjq1n/ · Nem toda discordância é discussão vira a tensão de opostos que pode coexistir sem vencedor.
+- @psimyrelaferracini · 161373 views · https://www.instagram.com/reel/DaxrMRUuK1X/ · "Não se ensina o querer" vira o limite da vontade do eu sobre a psique do outro.
+- @nataliadadaltopsi · 125124 views · https://www.instagram.com/reel/DdMUv4-qic2/ · A pressa de definir a relação vira a ansiedade que não suporta o tempo do conhecimento do outro.
+- @nathsalgadopsi · 116418 views · https://www.instagram.com/reel/DfDWWfeh1ed/ · A culpa retroativa por ter tolerado desrespeito vira a reconciliação do eu com a própria sombra passiva.
+- @nathsalgadopsi · 114336 views · https://www.instagram.com/reel/Dav3sHTPcbq/ · Os dois velhos são os opostos que Jung pede para segurar juntos: o amor que se evita e o amor que se busca para morrer e renascer.
+- @rafaelcenson · 107849 views · https://www.instagram.com/reel/DeIJnXzBwyG/ · Dados contra criatividade vira o pensamento que mede e a intuição que cria, funções que se precisam.
+- @psimyrelaferracini · 102394 views · https://www.instagram.com/reel/DRUoQs4Dh0C/ · Casal que não briga vira o conflito como sinal de vida psíquica.
+- @rafaelcenson · 89669 views · https://www.instagram.com/reel/Dfr4766ghmR/ · Fábrica de sapatos só no tamanho médio vira a pessoa "normal" que não existe: Jung dizia que o indivíduo nunca cabe na média, e individuação é sair dela.
+- @psimyrelaferracini · 80070 views · https://www.instagram.com/reel/DZxTLL8uN8h/ · Discutir para ouvir ou para ditar vira a escuta do outro como alteridade real.
+- @nataliadadaltopsi · 73912 views · https://www.instagram.com/reel/DfNCJ2-KA5E/ · Confundir ansiedade com amor vira o complexo: o conhecido atrai mesmo quando faz mal, e o bom parece estranho.
+- @psimyrelaferracini · 66861 views · https://www.instagram.com/reel/DW9FyUajq0V/ · Dizer o que sente em vez de cobrar vira a fala do eu em vez da acusação projetada.
+- @rafaelcenson · 60487 views · https://www.instagram.com/reel/DeSidY6PHgj/ · Por que as pessoas compram vira a pergunta pelo desejo, que a teoria do chefe nunca explica inteiro.
+- @rafaelcenson · 60306 views · https://www.instagram.com/reel/Dc10EmFNCfp/ · "Gosto não se discute" nasce da teoria dos quatro humores: Jung partiu dessa mesma tipologia antiga para chegar aos tipos psicológicos.
+- @psimyrelaferracini · 60015 views · https://www.instagram.com/reel/DX_3xQ_OLL4/ · Reclamar sem mudar também é escolha vira a resistência do eu ao novo, o conforto do conhecido.
+- @rafaelcenson · 59160 views · https://www.instagram.com/reel/DdMUPVURi4e/ · O relógio de luxo para quem não compra casa vira o símbolo de status como compensação do que falta.
+- @nataliadadaltopsi · 57639 views · https://www.instagram.com/reel/DbJOgTRRn8s/ · Performar no primeiro encontro vira a persona que começa a relação no lugar da pessoa.
+- @psimyrelaferracini · 54193 views · https://www.instagram.com/reel/DSDmk6rj2-J/ · Olhar como trata e não o que diz sentir vira o fato contra a projeção.
+- @nathsalgadopsi · 52447 views · https://www.instagram.com/reel/DQmI-wHDlDg/ · "Segue o teu destino" como individuação: o caminho próprio, que Jung distingue de imitar o caminho alheio.
+- @nataliadadaltopsi · 52179 views · https://www.instagram.com/reel/DewuAvfqkIJ/ · "Todo homem trai" vira a projeção coletiva que cria o que teme: a expectativa organiza a escolha.
+- @psimyrelaferracini · 50864 views · https://www.instagram.com/reel/DfpZcWagH8J/ · Julgar o sentimento do outro como exagero vira a projeção da própria medida psíquica sobre o outro.
+- @nataliadadaltopsi · 47340 views · https://www.instagram.com/reel/DbI9MHTxwsF/ · "Culpa sua ou dele" vira a distinção entre o que é do outro e o que é projeção minha.
+- @rafaelcenson · 45820 views · https://www.instagram.com/reel/DdJU3LaxZHj/ · Bom gosto como coerência vira a estética como expressão de uma totalidade interna.
+- @psimyrelaferracini · 44619 views · https://www.instagram.com/reel/DSSUEUKDj3Z/ · "Esse foi o dia dela, e o seu?" vira a vida própria engolida pela atenção ao outro, a projeção como fuga.
+- @nataliadadaltopsi · 42891 views · https://www.instagram.com/reel/DVo8FMfqIMT/ · O teste do roxo mostra a estreiteza da consciência: o amarelo que você não viu continua ali, e é aí que Jung situa o inconsciente.
+- @nataliadadaltopsi · 42683 views · https://www.instagram.com/reel/DbmV_axq8AE/ · Ciúme que vira controle vira a ansiedade que busca alívio e alimenta a fantasia.
+- @rafaelcenson · 42227 views · https://www.instagram.com/reel/C9xjNL9pB96/ · A voz que lê dentro da cabeça vira a pergunta junguiana sobre as vozes interiores e quem fala em nós.
+- @psicologa.estefanieribeiro · 40327 views · https://www.instagram.com/reel/Chcd5nmg10c/ · O medo de sublocar sala vira a persona idealizada que impede de começar.
+- @psimyrelaferracini · 38360 views · https://www.instagram.com/reel/Cbs3ON2g8Fc/ · O outro não muda porque não vê problema vira o limite da consciência alheia, que não se força de fora.
+- @psicologa.estefanieribeiro · 37946 views · https://www.instagram.com/reel/C--foRiRXxf/ · A trend do ChatGPT que insulta o feed vira a persona exposta: o feed como máscara e a crise ao ver de fora.
+- @rafaelcenson · 37925 views · https://www.instagram.com/reel/Ddm4fxJhHoh/ · Marcas tentando entrar no sonho: para Jung, o sonho não se deixa programar, ele compensa o que a consciência exagera.
+- @nataliadadaltopsi · 37758 views · https://www.instagram.com/reel/DZgPyttqzc_/ · "Todo incômodo é verdadeiro, nem todo é verdade" vira a realidade psíquica: a fantasia é real como vivência.
+- @nataliadadaltopsi · 37730 views · https://www.instagram.com/reel/DeHjzbuqokY/ · Jung chamou de intuição a percepção pelo inconsciente: sinais pequenos somam abaixo da consciência até o "clique".
+- @psimyrelaferracini · 37721 views · https://www.instagram.com/reel/DUQm68rjmpg/ · Curar-se de quem não reconheceu a ferida vira soltar o vínculo que espera reparação do outro.
+- @nataliadadaltopsi · 35576 views · https://www.instagram.com/reel/DbJTEa7JGL7/ · O parceiro escolhido para dar o amor que faltou na infância é a projeção do complexo materno ou paterno.
+- @nataliadadaltopsi · 34136 views · https://www.instagram.com/reel/Dc7BiY_Kr9k/ · O complexo responde ao interrogatório em primeira pessoa ("eu apareço quando..."), e o leigo vê que ele age por conta própria.
+- @nataliadadaltopsi · 33593 views · https://www.instagram.com/reel/DXut-a1Coc7/ · A casa de vários andares do sonho de Jung, explicada "como se você tivesse 5 anos", com desenho simples de andares da psique.
+- @nathsalgadopsi · 33232 views · https://www.instagram.com/reel/DR19Hx7DtAu/ · "Vemos o que somos" é a projeção: o mundo de fora devolve o conteúdo de dentro que ainda não reconhecemos.
+- @rafaelcenson · 32986 views · https://www.instagram.com/reel/DcRye92NLPS/ · Ser fácil demais de entender vira o clichê que não ativa nada: o símbolo precisa de algo não dito.
+- @nataliadadaltopsi · 32893 views · https://www.instagram.com/reel/DVKQ3Qckeh9/ · "A pista está salgada" com viés de confirmação vira a atitude consciente que seleciona o mundo que confirma o complexo.
+- @nataliadadaltopsi · 31707 views · https://www.instagram.com/reel/DaT0bhIKlCG/ · O que a não monogamia ensina vira a crítica ao pressuposto não dito: o outro não é extensão do meu desejo.
+- @psimyrelaferracini · 31332 views · https://www.instagram.com/reel/DWT4cgpDrxv/ · Reconhecer ou justificar o erro vira a sombra assumida contra a defesa do ego.
+- @psimyrelaferracini · 31162 views · https://www.instagram.com/reel/DchIBcRJnBf/ · A rejeição como sentença de valor vira o eu que entrega ao outro a medida de si.
+- @psicologa.estefanieribeiro · 30112 views · https://www.instagram.com/reel/DW3gPnLiPO0/ · O que a internet faz parecer normal vira a persona profissional montada contra a realidade do começo.
+- @nataliadadaltopsi · 29952 views · https://www.instagram.com/reel/DdZ7vV8qsf_/ · A mulher que cuida do namorado vira a projeção do potencial: ama-se o que ele poderia ser, não o que é.
+- @nataliadadaltopsi · 29705 views · https://www.instagram.com/reel/DeF6aaSKQEb/ · "A pista está salgada" vira a sombra: o que reclamo no outro aponta o que eu escolho e não vejo.
+- @psimyrelaferracini · 29400 views · https://www.instagram.com/reel/DbGHvdPO45d/ · Agradar para merecer amor vira a persona útil que esconde a necessidade de ser amado sem função.
+- @nataliadadaltopsi · 27344 views · https://www.instagram.com/reel/DYN3CRjqRPw/ · O "monstrinho do ciúme" vira o complexo que fala na cabeça como uma voz autônoma.
+- @rafaelcenson · 26617 views · https://www.instagram.com/reel/Dc4awowTniB/ · O fim dos jingles vira a música como memória coletiva que gruda sem pedir licença.
+- @psimyrelaferracini · 26105 views · https://www.instagram.com/reel/Dd9Lcz0u8d-/ · Trazer o passado para elaborar e não para ferir vira a diferença entre integrar a ferida e usá-la como arma.
+- @psicologa.estefanieribeiro · 23714 views · https://www.instagram.com/reel/DfFIa8sI_yU/ · Jung via no homem-massa a sombra coletiva: quem para de refletir entrega a consciência ao grupo.
+- @psimyrelaferracini · 23133 views · https://www.instagram.com/reel/DUnxdJ1Dvjc/ · Idealizar pais e parceiros é pôr imagens arquetípicas (a mãe que sempre protege) em pessoas reais; o sofrimento nasce do desencontro.
+- @psicologa.estefanieribeiro · 22714 views · https://www.instagram.com/reel/C7Ww4hAsbkg/ · A celebridade recebe a projeção de algo nosso ainda não vivido; por isso a admiração pode virar obsessão.
+- @psicologa.estefanieribeiro · 22623 views · https://www.instagram.com/reel/DJXW7UWxB43/ · A treta das influencers teen vira a exposição precoce da persona antes de haver um eu.
+- @psimyrelaferracini · 21648 views · https://www.instagram.com/reel/DHTUKGfuUoI/ · A última mensagem que não vem vira o fechamento que o eu precisa fazer sozinho, sem depender do outro.
+- @nathsalgadopsi · 20726 views · https://www.instagram.com/reel/DU8bxPrDmNu/ · O primeiro amor que morreu jovem fica intocado como imagem da anima ou do animus e compete com o casamento real.
+- @byrebeccalopez_ · 20195 views · https://www.instagram.com/reel/DgtH8O5p8Td/ · Quem só ama quando você vai embora vira a projeção: o outro ama a imagem que perde, não a pessoa presente.
+- @psicologa.estefanieribeiro · 20162 views · https://www.instagram.com/reel/DTQQCBLDqNb/ · Microtraições vira a sombra digital: o que se esconde em curtidas diz o que não se vive às claras.
+- @rafaelcenson · 20095 views · https://www.instagram.com/reel/DbD2qC3R4As/ · Influência, cópia e plágio viram a influência inconsciente: a criptomnésia que Jung estudou em Nietzsche.
+- @rafaelcenson · 19027 views · https://www.instagram.com/reel/DYUqq0PMFIU/ · Burro ou sem requisitos vira a série vista pela metade: o eu julga sem a história que formou a outra pessoa.
+- @nathsalgadopsi · 18483 views · https://www.instagram.com/reel/DdXM9PrPEbC/ · O repertório cultural do psicólogo vira o próprio Jung, que lia mito, alquimia e arte para entender pessoas.
+- @rafaelcenson · 18477 views · https://www.instagram.com/reel/C4G1sUyJz6T/ · O livro que ele quis arrancar a magia vira o chamado: a obra que desperta uma vocação.
+- @psimyrelaferracini · 16281 views · https://www.instagram.com/reel/DYUivgJOL_8/ · O sonho de ser pai sem o de ser parceiro vira a imagem idealizada que deixa de fora a realidade da relação.
+- @psicologa.estefanieribeiro · 14734 views · https://www.instagram.com/reel/DdT83N1IRAd/ · O "único caminho por onde só tu podes passar" como individuação, com o molde "poderia ter dito".
+- @psimyrelaferracini · 14585 views · https://www.instagram.com/reel/DgxUQqmBTHy/ · Querer muito quem te quer pouco vira a projeção que preenche com a imaginação o que o outro não oferece.
+- @nataliadadaltopsi · 13969 views · https://www.instagram.com/reel/DgIOqZKxL5c/ · A mulher que se orgulha de "não entender de dinheiro" vira a persona que se adapta ao estereótipo e abre mão de uma função.
+- @psicologa.estefanieribeiro · 13281 views · https://www.instagram.com/reel/DbdH_1PI3xF/ · Não ver o dia passar no celular vira a vida não vivida por inteiro e a atenção dividida da consciência.
+- @nathsalgadopsi · 13201 views · https://www.instagram.com/reel/DHZAyUER6kd/ · O skin picking descoberto tarde vira o sintoma que fala pelo corpo o que a psique não diz.
+- @psimyrelaferracini · 12023 views · https://www.instagram.com/reel/DRhk-l5jlqV/ · A raiva do outro que é raiva de si vira a projeção da própria parte que fica.
+- @psimyrelaferracini · 12019 views · https://www.instagram.com/reel/CnNXXisgofZ/ · Amor fati de Nietzsche lido por Jung: aceitar o destino é reconhecer que o que aconteceu também é parte do Si-mesmo que se realiza.
+- @psicologa.estefanieribeiro · 11592 views · https://www.instagram.com/reel/DaAwZtBoFq8/ · O show sem celular do Iron Maiden vira a experiência inteira contra o registro: estar no rito em vez de filmá-lo.
+- @rafaelcenson · 11478 views · https://www.instagram.com/reel/DYm9HxEx0lY/ · Transformar falta de habilidade em problema de identidade vira o complexo de inferioridade que toma o eu.
+- @psimyrelaferracini · 10516 views · https://www.instagram.com/reel/C6erX-dP1uU/ · Quem evita os próprios sentimentos evita os seus vira a sombra emocional que vira incapacidade de acolher.
+- @nathsalgadopsi · 10163 views · https://www.instagram.com/reel/DcPNO_ovBMu/ · O amor que parecia vir do outro era a imagem interna projetada; retirar a projeção não tira a capacidade de amar.
+- @rafaelcenson · 9806 views · https://www.instagram.com/reel/DbZHZ-xukjn/ · Toda marca com um vilão vira o bode expiatório: a sombra coletiva projetada num inimigo comum.
+- @nathsalgadopsi · 9718 views · https://www.instagram.com/reel/DZLZq5uvUp6/ · Saudade em Clarice vira a nostalgia como contato com o passado vivo na psique.
+- @rafaelcenson · 9315 views · https://www.instagram.com/reel/DZC77PiRy2C/ · Contar é fácil, avaliar é difícil vira a função pensamento que mede contra a função sentimento que valora.
+- @psimyrelaferracini · 8965 views · https://www.instagram.com/reel/DScr_UcjkLO/ · O balanço de dezembro vira o juiz interno que transforma a lembrança em autopunição.
+- @psimyrelaferracini · 8412 views · https://www.instagram.com/reel/DgqWpM6AOQj/ · O que se empurra para fora ganha autonomia: quanto mais se evita o complexo, mais ele ocupa a cena, como o urso branco.
+- @rafaelcenson · 7857 views · https://www.instagram.com/reel/DbRXYUtyv90/ · Manipular ou persuadir vira a diferença entre falar à consciência e capturar o complexo do outro.
+- @psicologa.estefanieribeiro · 7714 views · https://www.instagram.com/reel/DcBJ-s_preE/ · Terminar por WhatsApp vira a fuga do desconforto do confronto, que Jung chamaria de evitar a sombra no encontro.
+- @nathsalgadopsi · 7649 views · https://www.instagram.com/reel/Dbdo2dYOSAH/ · "O que importa para nós reflete o que importa a quem amamos" vira a herança psíquica da família, o que se transmite sem ser dito.
+- @rafaelcenson · 7240 views · https://www.instagram.com/reel/DYNizmGuD7C/ · É mais fácil fazer para os outros vira a projeção: no outro a obra não carrega o meu complexo.
+- @nathsalgadopsi · 7095 views · https://www.instagram.com/reel/DKABTMeOzk1/ · O cansaço do online vira a perda do encontro corpo a corpo, que nenhuma tela substitui como relação.
+- @psimyrelaferracini · 5986 views · https://www.instagram.com/reel/DLAUbVduja8/ · "Diante do abandono somos todos iguais" (Ferrante) vira a ferida arquetípica do abandono que atravessa qualquer disciplina do eu.
+- @nathsalgadopsi · 5975 views · https://www.instagram.com/reel/DZa2-29BkVj/ · Voltar no tempo do filme vira a aceitação do vivido como parte da individuação.
+- @nathsalgadopsi · 5867 views · https://www.instagram.com/reel/DZz9vVoxK80/ · Os dois psicólogos vira a ideia de Jung de que a relação cura mais que a técnica, a equação pessoal do terapeuta.
+- @rafaelcenson · 5805 views · https://www.instagram.com/reel/DYQe7UTs2bO/ · Aceitar parecer estúpido vira a persona inteligente que impede de aprender, a sombra do não saber.
+- @psimyrelaferracini · 5638 views · https://www.instagram.com/reel/C5OQc0sOxAM/ · "Para mudar precisa incomodar a quem muda" vira a energia psíquica que só se move pelo próprio conflito.
+- @psimyrelaferracini · 4612 views · https://www.instagram.com/reel/CidhoAjgqTy/ · O cérebro que protege da memória traumática vira a dissociação e o complexo que guarda o que o eu não suporta.
+- @psimyrelaferracini · 4577 views · https://www.instagram.com/reel/CqDf1BeAUsi/ · Mesmo time ou adversários vira a relação como competição de egos contra o par como unidade.
+- @rafaelcenson · 4294 views · https://www.instagram.com/reel/C1AaSajJD57/ · O segredo do vencedor vira a projeção no outro do poder que não reconheço em mim.
+- @psimyrelaferracini · 4225 views · https://www.instagram.com/reel/DP35eLTjthf/ · O estudo de Harvard sobre felicidade vira a relação como lugar da individuação, não o isolamento.
+- @_edfran · 3109 views · https://www.instagram.com/reel/Dd7LC0KhDUy/ · Voltar ao que faz mal vira o complexo autônomo: um núcleo carregado que puxa a pessoa de volta sem pedir licença ao eu.
+- @rafaelcenson · 2939 views · https://www.instagram.com/reel/CyjmszGOYgR/ · A síndrome do impostor vira o papel novo que a persona ainda não sabe atuar.
+- @rafaelcenson · 2913 views · https://www.instagram.com/reel/C7UHCAQuI7J/ · Identidade construída por consumo vira a persona feita de objetos e a ansiedade de escolher quem ser.
+- @_edfran · 2763 views · https://www.instagram.com/reel/Dc_Eo6fOrmh/ · A IA como nova Era Axial vira a pergunta junguiana sobre a mudança de imagem de Deus e de mito coletivo numa época.
+- @rafaelcenson · 2711 views · https://www.instagram.com/reel/CyY6DvTxtn6/ · A formiga no círculo vira o rótulo auto-imposto como complexo que prende sem muro real.
+- @_edfran · 2395 views · https://www.instagram.com/reel/DdeXK8ZJjI7/ · Um terço da vida dormindo vira a pergunta junguiana: o que a outra metade da psique faz enquanto o eu sai de cena.
+- @rafaelcenson · 2079 views · https://www.instagram.com/reel/C8c575yNRbx/ · "Fui manipulado" vira a recusa da própria participação: a sombra que transfere a responsabilidade.
+- @byrebeccalopez_ · 1926 views · https://www.instagram.com/reel/DgyfvL1Bfq5/ · "Todo mundo merece perdão, menos eu" vira o juiz interno: um complexo que aplica ao eu uma lei que não aplica a ninguém.
+- @byrebeccalopez_ · 1891 views · https://www.instagram.com/reel/DfYLczZOoIN/ · A voz que te xinga por dentro é um complexo personificado; Jung propunha conversar com ela em vez de obedecer.
+- @rafaelcenson · 1824 views · https://www.instagram.com/reel/Cz1qhJOOgwv/ · O medo do artista diante da IA vira a ferida de não ser suficiente que move a criação.
+- @rafaelcenson · 1808 views · https://www.instagram.com/reel/C3TkCNrJfp7/ · A magia da propaganda vira o símbolo que esconde o produto: a cerveja vende um rito, não uma bebida.
+- @rafaelcenson · 1649 views · https://www.instagram.com/reel/C8pFm_YveBn/ · Carisma e glamour viram a projeção: no glamour nos projetamos no personagem porque não vemos dentro dele.
+- @byrebeccalopez_ · 1589 views · https://www.instagram.com/reel/DeRbkceRXES/ · Autossabotagem quando dá certo: outra parte da psique (sombra ou complexo) não assinou o projeto do eu.
+- @byrebeccalopez_ · 1553 views · https://www.instagram.com/reel/DgtRxY4pBum/ · O custo irrecuperável vira o apego do eu a uma persona antiga: largar é deixar morrer uma identidade, não só um investimento.
+- @nathsalgadopsi · 1183 views · https://www.instagram.com/reel/CAYnqHIl7fE/ · O diálogo interno como conversa com complexos personificados, que Jung levava a sério na imaginação ativa.
+- @byrebeccalopez_ · 572 views · https://www.instagram.com/reel/DeQCTpAO1zw/ · Jung, em crise, voltou a brincar de construir com pedras: o brincar sem finalidade abre a porta ao inconsciente.
+- @_edfran · 435 views · https://www.instagram.com/reel/DguW9QXBddt/ · O pesadelo, para Jung, não é desejo disfarçado: é a compensação ou o alarme do inconsciente sobre a atitude do sonhador.
+- @felipetelespsi · s/ dado views · https://www.instagram.com/reel/DFpwlHOupbd/ · "Quero que todo mundo me ame" vira o complexo materno e a exigência infantil que o adulto carrega sem ver.
+- @felipetelespsi · s/ dado views · https://www.instagram.com/reel/DBFM4UixUon/ · A meta alcançada que esvazia (Soul) vira a crise do meio da vida: o eu chegou, e a alma pede outro sentido.
+- @felipetelespsi · s/ dado views · https://www.instagram.com/reel/Dgn7mQYMP3Z/ · "Você sabe o que um analista junguiano faz com o seu sonho?" em passos: contexto, associação, amplificação.
+
+## Ganchos que mais servem de modelo
+
+- "Freud fez uma afirmação bastante radical em A Interpretação dos Sonhos" (@_edfran, 236400 views): 236 mil views com tese radical explicada para leigo; molde perfeito para a dialética Freud x Jung.
+- "Você sabe por que os anúncios de perfume são tão bizarros? As mulheres são chiques, lindas e solteiras" (@rafaelcenson, 147898 views): Pergunta-gancho curiosa e virada mitológica; ponte direta com Jung.
+- "Como uma coisa vira coisa de pobre? A Granado fez uma semana de live com descontos e se envolveu numa polêmica porque alguém, sem querer, curtiu esse comentário" (@rafaelcenson, 85709 views): Polêmica real, conceito de Bourdieu explicado; molde exemplar.
+- "Por que usar sutiã na rua é estranho, mas biquíni na praia não? Será que é só um truque pra gente espiar a mulher dos outros sem o risco de tomar um tiro? Talve" (@rafaelcenson, 2268187 views): 2,2 mi com pergunta cotidiana absurda e conceito explicado em exemplos rápidos; molde ótimo para a persona.
+- "Clarice Lispector poderia ter dito, às vezes é necessário nos retirarmos de onde precisamos implorar, pelo amor" (@psimyrelaferracini, 1289302 views): 1,29 milhão de views; o molde de citação é o mais forte do lote e serve a Jung com rigor.
+- "Se o desconforto é seu, quem tem que levantar dessa mesa é você" (@psimyrelaferracini, 1164243 views): Frase-gancho memorável, 1,16 mi de views.
+- "A Clarice Lispector poderia só ter dito, se essa pessoa não te quer, mete o pé, vai embora" (@nathsalgadopsi, 1138027 views): 1,1 milhão de views com o contraste entre o conselho banal e a frase profunda; o molde serve a citação de Jung (com rigor ROT-6).
+- "Cuidado com quem tenta te convencer de que a sua reação não foi causada por aquilo que fizeram com você" (@psimyrelaferracini, 968627 views): Mecanismo nomeado com clareza; 968 mil views.
+- "Como saímos disso pra isso? E disso pra isso? Não é coisa da sua cabeça" (@rafaelcenson, 744456 views): Antes e depois visual e quatro razões claras.
+- "Talvez você precise aprender a sustentar o desconforto em saber que causou um desconforto ao outro" (@psimyrelaferracini, 354457 views): Parte de comentários do público e aprofunda; molde bom de continuação.
+- "Não é sua responsabilidade fazer o outro se sentir melhor depois de te magoar" (@psimyrelaferracini, 284163 views): Gancho contraintuitivo, muito visto, mecanismo claro.
+- "Esse post viralizou e muita gente acredita nisso" (@nataliadadaltopsi, 193364 views): Parte de post viral e desmonta crença com nuance.
+- "Eu acho curioso quando eu vejo pessoas falando sobre psicologia neutra porque parece que as pessoas esquecem ou não sei se não tiveram aquela disciplina lá no c" (@psicologa.estefanieribeiro, 122817 views): História concreta (Freud fugindo de Viena) para derrubar crença.
+- "Por que todo homem de comercial não sabe fritar ovo? O Pedro cozinha bem" (@rafaelcenson, 86665 views): Personagem com detalhe engraçado e argumento; molde ótimo.
+- "A Sidney Sweeney fez a gente discutir mais uma vez o maior clichê de propaganda de todos os tempos, o de que sexo vende" (@rafaelcenson, 84569 views): Assunto quente, história desde 1871 e resposta surpreendente.
+
+## Perfis por aproveitamento médio
+
+- @_edfran: média 3.42 (12 Reels; nota 3+: 11)
+- @nataliadadaltopsi: média 2.43 (72 Reels; nota 3+: 38)
+- @psimyrelaferracini: média 2.35 (97 Reels; nota 3+: 50)
+- @rafaelcenson: média 2.26 (107 Reels; nota 3+: 58)
+- @byrebeccalopez_: média 2.13 (15 Reels; nota 3+: 7)
+- @felipetelespsi: média 2.00 (7 Reels; nota 3+: 3)
+- @nathsalgadopsi: média 2.00 (41 Reels; nota 3+: 22)
+- @psicologa.estefanieribeiro: média 1.52 (56 Reels; nota 3+: 18)

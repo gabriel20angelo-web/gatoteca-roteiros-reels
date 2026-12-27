@@ -1,0 +1,127 @@
+{
+ "id": "ref-rafaelcenson-Czlxb0yyD4X",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "Czlxb0yyD4X",
+ "url": "https://www.instagram.com/reel/Czlxb0yyD4X/",
+ "data": "2023-11-13",
+ "duracao_s": 92.6,
+ "palavras": 259,
+ "visualizacoes": 2404,
+ "curtidas": 73,
+ "comentarios": 4,
+ "seguidores_perfil": 192000,
+ "razao": 0.155,
+ "alcance": 0.0125,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "criacao-de-conteudo",
+  "escrita-e-oficio-do-conteudo",
+  "arte-literatura-e-cinema"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "ENC",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 0,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [
+  {
+   "slug": "serie-harry-potter",
+   "tipo": "livro",
+   "titulo": "Harry Potter"
+  }
+ ],
+ "em_uma_frase": "Em tom de sátira, o autor finge ter escrito Harry Potter e Star Wars e conta como foram inspirados, ironizando o plágio.",
+ "tese": "Toda ideia vem de todos os lugares, isto é, dos outros.",
+ "crenca_contestada": "Que ideias nascem de inspiração original.",
+ "virada": null,
+ "exemplo_central": "o autor alegando ter escrito Harry Potter e a Batalha nas Estrelas",
+ "forma_central": "SEN-5 | a ideia de buscar inspiração em todo lugar vira caso concreto de cópia descarada",
+ "conceitos": [
+  "inspiração",
+  "plágio"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 11.2,
+   "texto": "Rafael, de onde você tira suas ideias? Quase todo mundo que eu conheço já me perguntou ou vai me perguntar isso e eu vou dar sempre a mesma resposta. Eu",
+   "resumo": "Abre com a pergunta de onde vêm as ideias e a promessa de resposta fixa.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ENCEN",
+   "ini": 11.2,
+   "fim": 66.4,
+   "texto": "tiro ideias de todos os lugares. Veja, por exemplo, como eu escrevi o meu último romance Harry Potter e a Pedra Mágica, que será lançado em 2024. Certa manhã eu estava mexendo no celular enquanto deveria tomar café, quando vi no meu feed um desenho de uma varinha encantada. A inspiração baixou dos céus como um míssel em mim e, de repente, toda a história surgiu na minha cabeça. Comecei a fazer anotações, quase por uma inspiração psicográfica e só parei quando o suor pingou na última página. Era como se todo o enredo se escrevesse com a mesma mágica do meu protagonista, Harry Potter, que pode, num livro, mover objetos, atravessar paredes no metrô e voar de vassoura. Como artista de obras ou da própria vida, o segredo é permanecer aberto ao universo. Você nunca sabe o que pode inspirar você.",
+   "resumo": "Narra uma inspiração suposta ao ver um desenho de varinha no feed, que teria gerado Harry Potter, e conclui com o conselho de abrir-se ao universo.",
+   "funcao": "prender",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "ENCEN",
+   "ini": 66.4,
+   "fim": 100.0,
+   "texto": "A mesma coisa aconteceu comigo quando escrevi a franquia Batalha nas Estrelas. Eu estava jogando bolinha de gude com meu sobrinho quando eu acertava com força as bolinhas dele e sem nenhuma piada, ok? Imaginei nas faíscas do vidro e agora eu penso se vidro solta a faísca. Enfim, milhares de naves espaciais lançando lasers umas nas outras porque o vilão quer conquistar o universo e o mocinho não sabe que é filho do vilão. O segredo, como eu disse, é estar aberto às ideias dos outros.",
+   "resumo": "Repete o truque com uma saga espacial surgida de um jogo de bolinhas de gude, e reafirma o conselho de abrir-se às ideias alheias.",
+   "funcao": "prender",
+   "registro": "narrativo"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / Plagio: igual mas diferente / Rafael, de onde voce tira suas / ideias?",
+ "gancho_fala": "Rafael, de onde você tira suas ideias?",
+ "legenda": {
+  "texto": "Nova edição da Newsletter sobre um assunto que interessa a todo mundo que trabalha na internet: PLÁGIO.\n\nLink nos stories e na bio.\n\nÉ gratuita, seu mão de vaca.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Nova edição da Newsletter sobre um assunto que interessa a todo mundo que trabalha na internet: PLÁGIO."
+   },
+   {
+    "b": "CTA",
+    "texto": "Link nos stories e na bio."
+   },
+   {
+    "b": "CTA",
+    "texto": "É gratuita, seu mão de vaca."
+   }
+  ],
+  "acrescenta": "Revela que o assunto é plágio e que o vídeo é ironia.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Link nos stories e na bio."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

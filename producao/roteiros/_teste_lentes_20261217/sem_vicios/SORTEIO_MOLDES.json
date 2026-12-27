@@ -1,0 +1,38 @@
+{
+ "semente": 1797518786,
+ "pool": [
+  "ANA",
+  "AUL",
+  "CON",
+  "ENC",
+  "EXP",
+  "HIS",
+  "LIS",
+  "POL",
+  "QUI",
+  "REA",
+  "REF",
+  "RES",
+  "TUT",
+  "T_ENIGMA",
+  "T_TESEOBJ",
+  "T_SINAIS",
+  "T_EXPER",
+  "T_REAGE"
+ ],
+ "regra": "5 por lente, sem o molde da v1 (gestao: REF/TESE; gatoteca: EXP/OBRA)",
+ "gestao-clinica": [
+  "T_REAGE",
+  "HIS",
+  "POL",
+  "ANA",
+  "QUI"
+ ],
+ "gatoteca": [
+  "REF",
+  "TUT",
+  "T_REAGE",
+  "ANA",
+  "T_TESEOBJ"
+ ]
+}

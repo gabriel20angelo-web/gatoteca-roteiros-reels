@@ -1,0 +1,123 @@
+{
+ "id": "ref-psimyrelaferracini-DSDmk6rj2-J",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DSDmk6rj2-J",
+ "url": "https://www.instagram.com/reel/DSDmk6rj2-J/",
+ "data": "2025-12-09",
+ "duracao_s": 61.7,
+ "palavras": 163,
+ "visualizacoes": 54193,
+ "curtidas": 3510,
+ "comentarios": 11,
+ "seguidores_perfil": 55000,
+ "razao": 2.323,
+ "alcance": 0.9853,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "relacao-toxica",
+  "implorar-amor"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Convida a comparar o que o outro diz sentir com como ele realmente age, e a avaliar se vale ficar quando há abismo entre os dois.",
+ "tese": "O que define uma relação não é o sentimento declarado, mas as atitudes do outro.",
+ "crenca_contestada": "Que o que o outro diz sentir (eu te amo, vou mudar) define a relação.",
+ "virada": "Ao colocar as palavras ao lado das atitudes, elas se confrontam e mostram que o sentimento declarado não define a relação.",
+ "exemplo_central": "o eu te amo e o vou mudar que não se confirmam nas atitudes",
+ "forma_central": "OPO-2 | De um lado o que o outro diz, do outro o que ele faz; o que vale é o que faz.",
+ "conceitos": [
+  "discurso-e-ato",
+  "desejo-projetado"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 16.6,
+   "texto": "Se você olhasse para a forma como o outro te trata e não para aquilo que ele diz sentir, o que você realmente pensaria sobre essa relação? O",
+   "resumo": "Abre com pergunta: como você veria a relação se olhasse só o tratamento e não o que o outro diz sentir?",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 16.6,
+   "fim": 44.2,
+   "texto": "que acontece por muitas vezes é que ficamos presas naquilo que o outro diz sentir, no eu te amo, no eu me importo, no eu vou mudar, porque essas palavras se encontram com o desejo daquilo que você deseja e espera para essa relação. Mas",
+   "resumo": "Descreve como ficamos presas às palavras do outro porque elas encontram o que desejamos para a relação.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 44.2,
+   "fim": 63.8,
+   "texto": "quando você coloca essas palavras ao lado das atitudes do outro dentro desse relacionamento, elas conversam entre si, elas se encontram, porque não é o sentimento declarado que define uma relação.",
+   "resumo": "Vira ao pôr palavras e atitudes lado a lado: o sentimento declarado não define a relação.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 63.8,
+   "fim": 100.0,
+   "texto": "Por isso que quando existe um abismo entre aquilo que o outro fala e aquilo que o outro faz, é muito importante você se questionar se o impacto que existe dessa relação no dia a dia, a posição que você ocupa, que o outro te coloca, os comportamentos, aquilo que você sente, se realmente faz sentido você permanecer ali.",
+   "resumo": "Aplica: diante do abismo entre fala e ação, avaliar o impacto no dia a dia, o lugar ocupado e se faz sentido ficar.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Sevoce olhasse / paraaforma",
+ "gancho_fala": "Se você olhasse para a forma como o outro te trata e não para aquilo que ele diz sentir, o que você realmente pensaria sobre essa relação?",
+ "legenda": {
+  "texto": "Dentro dessa relação, aquilo que o outro diz se encontra com aquilo que esse outro faz? 💭",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Dentro dessa relação, aquilo que o outro diz se encontra com aquilo que esse outro faz? 💭"
+   }
+  ],
+  "acrescenta": "Repete o Reel em forma de pergunta ao leitor, sem acrescentar conteúdo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

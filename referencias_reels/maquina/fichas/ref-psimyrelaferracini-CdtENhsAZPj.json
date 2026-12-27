@@ -1,0 +1,113 @@
+{
+ "id": "ref-psimyrelaferracini-CdtENhsAZPj",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "CdtENhsAZPj",
+ "url": "https://www.instagram.com/reel/CdtENhsAZPj/",
+ "data": "2022-05-18",
+ "duracao_s": 41.4,
+ "palavras": 101,
+ "visualizacoes": 4834,
+ "curtidas": 264,
+ "comentarios": 9,
+ "seguidores_perfil": 55000,
+ "razao": 0.2072,
+ "alcance": 0.0879,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "termino-e-separacao",
+  "amor-e-paixao",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Fala do término em que o amor continua mas a dor supera o valor da relação, e do crescimento que vem dele.",
+ "tese": "O término que mais dói é aquele em que ainda há amor, mas a relação já não faz sentido.",
+ "crenca_contestada": "Que o amor basta para manter uma relação.",
+ "virada": "Termina dizendo que, apesar da dor, esse término faz crescer e escolher lugares pelo sentido.",
+ "exemplo_central": "o término com amor ainda presente",
+ "forma_central": "OPO-3 | Ainda há amor, mas a dor e a falta de sentido pesam mais.",
+ "conceitos": [
+  "término",
+  "amor-sem-sentido"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 29.7,
+   "texto": "Uma das coisas que eu falo para minhas pacientes é que um dos términos que mais dói é aquele que ainda existe amor, mas não faz mais sentido estar ali.",
+   "resumo": "Relata o que diz às pacientes: o término mais doloroso é o com amor sem sentido.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 29.7,
+   "fim": 63.4,
+   "texto": "Quando você ainda ama a pessoa, mas a dor que aquele relacionamento faz se sentir não vale mais a pena. Quando você já tentou, mas não existe mais nenhuma opção para que aquilo funcione. Esse",
+   "resumo": "Descreve o caso em que a dor supera o valor e não há mais saída para funcionar.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 63.4,
+   "fim": 100.0,
+   "texto": "é o término que mais dói, mas também é aquele que faz você crescer e aprender a não estar mais em lugares pelo que você sente pelo outro, mas por aquilo que lhe faz esse sentido.",
+   "resumo": "Afirma que, apesar da dor, esse término ensina a ficar pelo sentido e não pelo sentimento.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "minhas pacientes",
+ "gancho_fala": "Uma das coisas que eu falo para minhas pacientes é que um dos términos que mais dói é aquele que ainda existe amor, mas não faz mais sentido estar ali.",
+ "legenda": {
+  "texto": "esse é o termino que mais dói 😥",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "esse é o termino que mais dói 😥"
+   }
+  ],
+  "acrescenta": "Nada além do título do vídeo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

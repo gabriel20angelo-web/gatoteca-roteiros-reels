@@ -1,0 +1,98 @@
+{
+ "id": "ref-rafaelcenson-C7UHCAQuI7J",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C7UHCAQuI7J",
+ "url": "https://www.instagram.com/reel/C7UHCAQuI7J/",
+ "data": "2024-05-23",
+ "duracao_s": 41.8,
+ "palavras": 111,
+ "visualizacoes": 2913,
+ "curtidas": 94,
+ "comentarios": 3,
+ "seguidores_perfil": 192000,
+ "razao": 0.1878,
+ "alcance": 0.0152,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [],
+ "abordagens": [],
+ "formato": "EXP",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 50.5,
+   "texto": "O paradoxo da sociedade moderna é que as pessoas são relativamente livres de escolher a forma como se apresentam, ao mesmo tempo que são quase forçadas a construir uma identidade cultural através de uma série de decisões de consumo. Quer queiramos ou não, transmitimos a nossa identidade através dos bens e práticas que possuímos e exibimos. Com",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 50.5,
+   "fim": 83.8,
+   "texto": "tantas opções hoje, muitas pessoas ficam ansiosas. Estou usando a coisa certa para o escritório? Como me visto para este casamento na praia ouvindo um cover do Charlie Brown? Meu guarda-roupa reflete quem realmente sou? É",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 83.8,
+   "fim": 100.0,
+   "texto": "em grande parte por isso que o gosto se tornou um tema tão importante na vida moderna.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / Amoralidadedasbermudas / O paradoxo da sociedade moderna é que / as pessoas sao relativamente livres de",
+ "gancho_fala": "O paradoxo da sociedade moderna é que as pessoas são relativamente livres de escolher a forma como se apresentam, ao mesmo tempo que são quase forçadas a construir uma identidade cultural através de uma série de decisões de consumo.",
+ "legenda": {
+  "texto": "Novo texto de exorcismo cultural na newsletter Coisas Ocultas.\n\nLINK NA BIO.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "LINK NA BIO."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

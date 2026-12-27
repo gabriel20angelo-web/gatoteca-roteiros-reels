@@ -1,0 +1,122 @@
+{
+ "id": "ref-rafaelcenson-C9ur8pTJZ3-",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C9ur8pTJZ3-",
+ "url": "https://www.instagram.com/reel/C9ur8pTJZ3-/",
+ "data": "2024-07-22",
+ "duracao_s": 36.4,
+ "palavras": 100,
+ "visualizacoes": 9877,
+ "curtidas": 166,
+ "comentarios": 2,
+ "seguidores_perfil": 192000,
+ "razao": 0.6367,
+ "alcance": 0.0514,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "criacao-de-conteudo",
+  "escrita-e-oficio-do-conteudo",
+  "autocobranca"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 1,
+  "psicologia": 1,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Um professor de escrita diz que alunos temem publicar e conta que ele só evolui porque publica, sem se achar bom.",
+ "tese": "O maior obstáculo de quem escreve é publicar, e só se melhora fazendo, então é preciso publicar.",
+ "crenca_contestada": "Só se deve publicar depois de ficar bom, perfeito ou pronto para viralizar.",
+ "virada": null,
+ "exemplo_central": "o próprio autor, que nunca se achou bom e por isso publica para melhorar",
+ "forma_central": "LIG-1 | publicar é o que faz a pessoa melhorar, não esperar ficar boa",
+ "conceitos": [
+  "medo-de-publicar"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MEC",
+   "ini": 0.0,
+   "fim": 67.0,
+   "texto": "filosofia, eu acho que é muito importante pra galera ouvir, porque nós temos vários alunos de escrita e nós sabemos que a principal dificuldade de quem escreve é publicar, né? Eles têm um medo terrível de publicar o que eles escrevem. Você falou uma coisa interessante, o Raul, as pessoas, elas têm muito medo mesmo, e eu tava falando disso hoje mais cedo com alguns alunos meus.",
+   "resumo": "Apresenta o medo de publicar como a maior dificuldade dos alunos de escrita, endossando a fala do entrevistado.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "RELATO",
+   "ini": 67.0,
+   "fim": 100.0,
+   "texto": "Eu nunca tive esse medo, assim, mesmo, porque eu nunca me considerei bom pra caramba. E eu acho que eu só vou ficar bom se eu fizer. Então, cara, eu tenho que fazer.",
+   "resumo": "Conta de sua própria experiência: sem se achar craque, concluiu que só evolui produzindo e expondo o trabalho.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "filosofia, eu acho que é muito importante pra galera ouvir, porque nós temos vários alunos de escrita e nós sabemos que a principal dificuldade de quem escreve é publicar, né?",
+ "legenda": {
+  "texto": "Escrever é só metade da história.\n\nA outra metade é *publicar* o que você escreveu.\n\nTer a coragem de expor-se às piadinhas do primo engenheiro ou pior: à completa e violenta indiferença de todo mundo que você conhece.\n\nPublique, publique, publique.\n\nNão precisa ser perfeito, não precisa viralizar, não precisa ser a melhor coisa que você já escreveu na sua vida — mas precisa ser publicado.\n\nPergunte ao Elton quantos textos ele escreveu (e publicou) até vitalizar o seu primeiro carrossel…",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Escrever é só metade da história."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "A outra metade é *publicar* o que você escreveu."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Ter a coragem de expor-se às piadinhas do primo engenheiro ou pior: à completa e violenta indiferença de todo mundo que você conhece."
+   },
+   {
+    "b": "CTA",
+    "texto": "Publique, publique, publique."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Não precisa ser perfeito, não precisa viralizar, não precisa ser a melhor coisa que você já escreveu na sua vida — mas precisa ser publicado."
+   },
+   {
+    "b": "PERG",
+    "texto": "Pergunte ao Elton quantos textos ele escreveu (e publicou) até vitalizar o seu primeiro carrossel…"
+   }
+  ],
+  "acrescenta": "Afirma que publicar não exige perfeição nem viralização e provoca com a pergunta sobre quantos textos o Elton publicou antes de acertar.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Publique, publique, publique."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

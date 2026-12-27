@@ -1,0 +1,108 @@
+{
+ "id": "ref-rafaelcenson-CxdWdjvrKto",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "CxdWdjvrKto",
+ "url": "https://www.instagram.com/reel/CxdWdjvrKto/",
+ "data": "2023-09-21",
+ "duracao_s": 62.6,
+ "palavras": 184,
+ "visualizacoes": 2732,
+ "curtidas": 81,
+ "comentarios": 4,
+ "seguidores_perfil": 192000,
+ "razao": 0.1761,
+ "alcance": 0.0142,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [],
+ "abordagens": [],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 22.8,
+   "texto": "Uma das tarefas de quem quer opinar na internet é ser capaz não de apenas dar respostas melhores, mas de fazer perguntas melhores. Ter a habilidade de ver a pergunta por trás da pergunta é o que no fundo produz respostas melhores.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 22.8,
+   "fim": 46.7,
+   "texto": "Isso deprime os inseguros porque em vez de responder apenas é isto ou aquilo, você responde nenhum ou os dois. É ruim para os negócios porque a insegurança é o melhor mercado do mundo. Todo mundo quer a resposta certa, ninguém quer a verdade.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 46.7,
+   "fim": 63.6,
+   "texto": "Vamos fazer um exercício do que os psicólogos chamam de pensamento lateral. Em vez de tomar os caminhos conhecidos ou começar a raciocinar a partir de premissas, questionamos as próprias premissas. Se",
+   "resumo": "",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "EXEM",
+   "ini": 63.6,
+   "fim": 100.0,
+   "texto": "perguntam se o copywriter é um especialista em vendas porque ele não consegue vender os próprios serviços, devemos perguntar, o copywriter é um especialista em vendas? Da mesma forma, quando me perguntam como vencer a procrastinação, eu respondo, mas procrastinação é mesmo um problema ser vencido? Quando foi quebra é um papel deine Moore Eu construí um papel ali Eu construí um papel ali você pronto",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / DaProcrastinacao / Uma das tarefas de quem quer opinar / na internet é ser capaz nao de apenas / dar respostas melhores, mas de fazer / perguntas melhores.",
+ "gancho_fala": "Uma das tarefas de quem quer opinar na internet é ser capaz não de apenas dar respostas melhores, mas de fazer perguntas melhores.",
+ "legenda": {
+  "texto": "Por que fazer quando é tão bom sonhar? \n\nNovo texto na newsletter sobre a tal da \"Procrastinação\". \n\nLink na bio e nos stories.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Link na bio e nos stories."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

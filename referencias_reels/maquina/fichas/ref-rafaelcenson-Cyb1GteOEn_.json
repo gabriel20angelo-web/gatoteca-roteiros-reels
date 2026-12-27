@@ -1,0 +1,131 @@
+{
+ "id": "ref-rafaelcenson-Cyb1GteOEn_",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "Cyb1GteOEn_",
+ "url": "https://www.instagram.com/reel/Cyb1GteOEn_/",
+ "data": "2023-10-15",
+ "duracao_s": 93.8,
+ "palavras": 256,
+ "visualizacoes": 1939,
+ "curtidas": 74,
+ "comentarios": 1,
+ "seguidores_perfil": 192000,
+ "razao": 0.125,
+ "alcance": 0.0101,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "culpa-e-vergonha",
+  "autocobranca",
+  "sociedade-e-cultura",
+  "arte-literatura-e-cinema"
+ ],
+ "abordagens": [
+  "filosofia-sociedade"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Compara a cultura imposta nas redes ao iogurte que se come só porque faz bem, e mostra a culpa de quem não gosta do que deveria.",
+ "tese": "Consumir cultura como obrigação que faz bem, sem sabor, gera culpa e desconforto.",
+ "crenca_contestada": "Que consumir tudo o que um influenciador culto indica é remédio para a falta de repertório e leva à felicidade.",
+ "virada": "Passa da brincadeira com o iogurte para a cobrança de cultura nas redes, com a analogia como ponte.",
+ "exemplo_central": "o iogurte com bilhões de culturas vivas",
+ "forma_central": "SEN-2 | a cultura que se exige do adulto é como o iogurte: come-se por fazer bem, não por gostar",
+ "conceitos": [
+  "nutricionismo",
+  "culpa",
+  "cultura-como-dever"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ANAL",
+   "ini": 0.0,
+   "fim": 27.0,
+   "texto": "Antes de ser inteligente, a única cultura que eu conhecia era a dos iogurtes. Toda vez que eu lia na embalagem tal iogurte que ele tinha bilhões de culturas vivas, eu já imaginava quão maravilhoso deveria ser essa empolgante comunidade de bactérias eruditas. Algo assim só podia fazer bem. E é o que dizem professores, pais e cientistas para todos os seres metabólicos desse planeta do berço ao túmulo. Mal",
+   "resumo": "Abre com a memória do iogurte e sua fama de fazer bem a todos.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PONTE",
+   "ini": 27.0,
+   "fim": 40.6,
+   "texto": "sabia que essa era uma excelente analogia para o tipo de cultura que exigem de todo adulto nos recantos cultos da internet. Que você coma algo sem sabor apenas porque faz bem para você.",
+   "resumo": "Liga o iogurte à cultura exigida de adultos na internet, ingerida sem gosto.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CENA",
+   "ini": 40.6,
+   "fim": 100.0,
+   "texto": "Você sabe do que eu estou falando. Você começa a seguir alguém porque essa pessoa parece inteligente, culta e bem sucedida. Você descobre que todos os anos milhões de brasileiros nascem com uma deficiência de imaginário. Você não sabe o que é. Então acha que esse exame comprova a sua deficiência imaginativa. O tratamento prescrito é ler e amar tudo o que essa pessoa indica, já que na sua cabeça parece haver alguma relação entre felicidade e virtude que só pode ser curada com mais cultura. Tudo vai bem por um tempo até que de repente você começa a sentir um desconforto numa área confusa do corpo. Você começa a perceber que coisas de que você gostava de fazer começam a pesar como um dever. De repente você passa a mão no rosto e sente o suor, a própria culpa de não gostar daquilo que deveria gostar como pessoa culta e reformada.",
+   "resumo": "Encena a pessoa que segue um influenciador, se diz deficiente de imaginário, lê tudo o que ele manda e acaba sentindo peso e culpa.",
+   "funcao": "prender",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / Culturasemculpa / Antes de ser inteligente, a unica / cultura que eu conhecia era a dos / iogurtes.",
+ "gancho_fala": "Antes de ser inteligente, a única cultura que eu conhecia era a dos iogurtes.",
+ "legenda": {
+  "texto": "Você passa a ver a cultura da mesma forma que os bodybuilders veem a comida: como um meio para um fim. Isso é na nutrição conhecido como “nutricionismo”: a ideia de ver na comida apenas macro e micronutrientes, sem nenhuma atenção ao sabor, história, contexto. Se eles pudessem comer pneu e alumínio para bater suas proteínas diárias, eles comeriam.\n\nO problema dessa abordagem é que ela cria uma divisão entre “comidas puras” e “impuras2 e gera um sentimento de culpa quando você não consegue cumprir o ritual diário de flagelação. Dirão que o sofrimento é necessário para conseguir grandes coisas.\n\nA verdade é que eles não podem acreditar que é possível alcançar o que eles querem sem sofrer inutilmente porque juram que só coisas difíceis valem a pena. \n\nO prazer é um pecado e a graça uma ilusão.\n\n[termina na newsletter. Link na bio e nos stories. É gratuita].",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Você passa a ver a cultura da mesma forma que os bodybuilders veem a comida: como um meio para um fim. Isso é na nutrição conhecido como “nutricionismo”: a ideia de ver na comida apenas macro e micronutrientes, sem nenhuma atenção ao sabor, história, contexto. Se eles pudessem comer pneu e alumínio para bater suas proteínas diárias, eles comeriam."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "O problema dessa abordagem é que ela cria uma divisão entre “comidas puras” e “impuras2 e gera um sentimento de culpa quando você não consegue cumprir o ritual diário de flagelação. Dirão que o sofrimento é necessário para conseguir grandes coisas."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "A verdade é que eles não podem acreditar que é possível alcançar o que eles querem sem sofrer inutilmente porque juram que só coisas difíceis valem a pena."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "O prazer é um pecado e a graça uma ilusão."
+   },
+   {
+    "b": "CTA",
+    "texto": "[termina na newsletter. Link na bio e nos stories. É gratuita]."
+   }
+  ],
+  "acrescenta": "Nomeia o nutricionismo, compara com fisiculturistas e fala de culto ao sofrimento como valor.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "[termina na newsletter. Link na bio e nos stories. É gratuita]."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

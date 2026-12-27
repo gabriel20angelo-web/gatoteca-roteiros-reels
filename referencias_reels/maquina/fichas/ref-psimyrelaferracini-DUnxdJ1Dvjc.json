@@ -1,0 +1,125 @@
+{
+ "id": "ref-psimyrelaferracini-DUnxdJ1Dvjc",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DUnxdJ1Dvjc",
+ "url": "https://www.instagram.com/reel/DUnxdJ1Dvjc/",
+ "data": "2026-02-11",
+ "duracao_s": 71.2,
+ "palavras": 184,
+ "visualizacoes": 23133,
+ "curtidas": 1141,
+ "comentarios": 13,
+ "seguidores_perfil": 55000,
+ "razao": 0.9916,
+ "alcance": 0.4206,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "sofrimento-emocional",
+  "familia",
+  "amizade"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra que idealizamos pais, parceiros e amigos, que o outro não corresponde e que aceitá-lo como é traz relações mais leves.",
+ "tese": "Grande parte do sofrimento nas relações nasce do desencontro entre o outro real e o outro idealizado.",
+ "crenca_contestada": "Que o outro vai corresponder à imagem que criamos dele.",
+ "virada": "Depois dos exemplos de idealização, afirma que raramente o outro corresponde, pois existe a partir das próprias experiências.",
+ "exemplo_central": "a idealização de pais, parceiros e amigos",
+ "forma_central": "OPO-2 | De um lado o outro idealizado, do outro o outro real; entre eles nasce a frustração.",
+ "conceitos": [
+  "idealização",
+  "frustração",
+  "expectativa"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 12.5,
+   "texto": "Nós idealizamos as nossas relações e por isso muitas vezes a gente sofre. Desde cedo criamos imagens do que o outro pode ser.",
+   "resumo": "Afirma que idealizamos relações e sofremos por isso, desde cedo.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "EXEM",
+   "ini": 12.5,
+   "fim": 43.5,
+   "texto": "Idealizamos os nossos pais por acreditar que eles sempre saberiam o que fazer ou iriam sempre nos proteger de tudo. Idealizamos os nossos parceiros por acreditar que eles sempre superiam as nossas faltas, os nossos vazios ou adivinhariam as nossas necessidades. Idealizamos os nossos amigos por acreditar que eles sempre estariam disponíveis ou sempre iriam nos compreender. Mas",
+   "resumo": "Dá exemplos de idealização de pais, parceiros e amigos.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 43.5,
+   "fim": 73.4,
+   "texto": "a verdade é que raramente o outro vai corresponder às nossas expectativas, à imagem que criamos na nossa cabeça. Porque o outro não existe para isso. Ele existe a partir da perspectiva, das experiências, das vivências dele. E é nesse desencontro entre o real e o idealizado que nasce grande parte das nossas frustrações. Diferente",
+   "resumo": "Vira dizendo que o outro raramente corresponde, porque tem a própria história, e que daí nasce a frustração.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 73.4,
+   "fim": 100.0,
+   "texto": "do que a nossa idealização nos diz, não existe ninguém perfeito. E buscar se relacionar com o que o outro é e com o que o outro pode ser, abre mais espaço para a possibilidade de relações reais e mais leves, e com isso, menos frustração e sofrimento.",
+   "resumo": "Conclui que ninguém é perfeito e que se relacionar com o outro real traz relações mais leves.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Nos idealizamos / asnossas relacoes",
+ "gancho_fala": "Nós idealizamos as nossas relações e por isso muitas vezes a gente sofre.",
+ "legenda": {
+  "texto": "— é no desencontro entre o real e o idealizado que nascem grande partes das nossas frustrações!",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "— é no desencontro entre o real e o idealizado que nascem grande partes das nossas frustrações!"
+   }
+  ],
+  "acrescenta": "Resume a ideia central numa frase destacável.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,127 @@
+{
+ "id": "ref-felipetelespsi-DMtXYhOJEni",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DMtXYhOJEni",
+ "url": "https://www.instagram.com/reel/DMtXYhOJEni/",
+ "data": "2025-07-29",
+ "duracao_s": 119.5,
+ "palavras": 379,
+ "visualizacoes": 8932,
+ "curtidas": 320,
+ "comentarios": 8,
+ "seguidores_perfil": 24000,
+ "razao": 0.8712,
+ "alcance": 0.3722,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [],
+ "abordagens": [],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 4.2,
+   "texto": "A gente estuda para estudar. Ninguém disse que ele ser fácil, pelo menos no modo divino.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 4.2,
+   "fim": 19.8,
+   "texto": "Metáfora e metonime é alguma coisa que você estuda para estudar. Se você não estuda o funcionamento da metáfora e da metonime, a gente vai avançar um pouco lá no seminário 5 para frente, começa a se deparar com uma tal metáfora paterna, de cair num engodo de... Ah, metáfora paterna quer dizer que é uma metáfora do pai. Sempre",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "DIST",
+   "ini": 19.8,
+   "fim": 34.6,
+   "texto": "que a gente vai pensando na metáfora, uma complicação é quando a gente pensa em metáfora como uma analogia. Então a analogia é isso, quer dizer isso. E aí eu tenho um entendimento, uma verdade prévia, que não interessa ao analista. O analista precisa entender o movimento que acontece, tanto na metáfora como na metonímia. A",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 34.6,
+   "fim": 51.7,
+   "texto": "gente vai estudar a formação da metáfora e da metonímia, só que o trabalho do analista é ao contrário. A gente não observa uma criação acontecendo. A gente entende e supõe um material criado e tenta entender qual foi a estrutura feita para se chegar nisso. Mas isso está no campo da enunciação, ou seja, não tem acesso direto. A gente estuda para estudar.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "PONTE",
+   "ini": 51.7,
+   "fim": 85.8,
+   "texto": "Porque lá na frente, o Lacan, além da metáfora paterna, o Lacan vai falar, por exemplo, a estrutura da metáfora é a mesma estrutura do sintoma. E aí a gente precisa entender isso, porque senão, de novo, a gente vai trabalhar com o sintoma no nível do fenômeno, no nível do objeto, e não a sua estrutura. Assim como o Lacan vai dizer, o sintoma não é a metáfora. O desejo não é a metonímia. Metonímia. Mas existe uma estrutura que funciona pra se criar uma metonímia que é a mesma estrutura que se cria pra criar o desejo. A gente tá estudando metáfora e metonímia pra entender como se articula o desejo, como se articula o sintoma, constituição do sujeito, que a gente vai falar da metáfora paterna. A",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 85.8,
+   "fim": 100.0,
+   "texto": "gente estuda essas coisas chatinhas pra não entender errado lá na frente. Pra vocês não se depararem com comentadores escrito assim, não tem pai biológico é psicose. Porque não tem metáfora paterna. E aí a gente vai estudar hoje pra entender por que que isso é errado. Não só predizer que é errado.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "METAFORA E METONIMIA EM LACAN / CURSOGRAVADO / ENCONTRODE2H / S  S (+)s / f (S...S) S = S (-) s / LINK:@FELIPETELESPSI / FELIPETELESPSI.COM.BR/CURSOS / foetelespsi",
+ "gancho_fala": "A gente estuda para estudar.",
+ "legenda": {
+  "texto": "Curso Metáfora e Metonímia em Lacan\n\nCurso de duas horas + E-book\n\nDisponível em: felipetelespsi.com.br/cursos\n\n🎥 @fernandaestessi \n\nReferências: Texto: \"Instancia da letra e a razão desde Freud\" e \"Metafora do sujeito\"",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Disponível em: felipetelespsi.com.br/cursos"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

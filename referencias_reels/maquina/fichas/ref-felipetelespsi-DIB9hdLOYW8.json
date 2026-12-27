@@ -1,0 +1,154 @@
+{
+ "id": "ref-felipetelespsi-DIB9hdLOYW8",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DIB9hdLOYW8",
+ "url": "https://www.instagram.com/reel/DIB9hdLOYW8/",
+ "data": "2025-04-04",
+ "duracao_s": 101.4,
+ "palavras": 283,
+ "visualizacoes": 12508,
+ "curtidas": 413,
+ "comentarios": 18,
+ "seguidores_perfil": 24000,
+ "razao": 1.2199,
+ "alcance": 0.5212,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "tecnica-clinica",
+  "trauma-de-infancia"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [
+  {
+   "slug": "lacan-seminario-14",
+   "tipo": "livro",
+   "titulo": "Seminário 14 (A lógica do fantasma)"
+  }
+ ],
+ "em_uma_frase": "Explica que a escuta lê o que é dito na sessão como sequência em que cada termo muda o anterior, sem recorrer a um passado fora do texto.",
+ "tese": "Na escuta analítica, o processo estocástico opera no texto da sessão, onde cada posição do significante define a seguinte, e não no passado do paciente.",
+ "crenca_contestada": "Que o passado do paciente determine o presente.",
+ "virada": "Contrapõe a objeção de que o passado define o presente ao dizer que a lógica só vale no texto dito na sessão.",
+ "exemplo_central": "o paciente que se revoltava aos 10 anos com a separação dos pais e hoje diz não se revoltar",
+ "forma_central": "UNI | ",
+ "conceitos": [
+  "processo-estocástico",
+  "significante",
+  "texto-clínico"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 26.1,
+   "texto": "Bom, vamos lá. O paciente chega e diz, estou aqui porque eu tive um problema, que os meus pais me separaram aos 10 anos, e naquela época eu fiquei muito revoltado. Mas hoje em dia não, hoje em dia eu não fico mais revoltado. E aí você tem este paciente no momento dos 10 anos, quando ele estava revoltado, e tem agora que ele não está revoltado. E aí eu levo em conta qual?",
+   "resumo": "Apresenta o paciente revoltado aos 10 anos e não revoltado hoje, e pergunta qual momento vale.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "CONC",
+   "ini": 26.1,
+   "fim": 36.7,
+   "texto": "Quando eu faço uso do processo Tokashi, o processo Tokashi é uma base de que o item ou elemento anterior define o próximo e assim sucessivamente, de pressão por variantes.",
+   "resumo": "Define processo estocástico como cadeia em que um elemento define o próximo.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 36.7,
+   "fim": 61.5,
+   "texto": "Convenhamos, se você está falando que não existe um passado e sim esse presente discursivo, como eu não vou dizer que este passado que o paciente passou vai definir o que está acontecendo hoje? Isso não seria um processo estocástico? Onde, então, o analista faz uso desse sistema de escuta estocástico? Eu só posso usar processo estocástico no texto. E o texto clínico é criado quando? quando ele está falando. Ali",
+   "resumo": "Objeta que se não há passado fora do presente discursivo, o passado definiria o hoje, e responde que o processo só vale no texto da fala.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 61.5,
+   "fim": 64.7,
+   "texto": "eu começo a pensar no processo de tocado. Vamos",
+   "resumo": "Retoma a ideia ao introduzir o termo revoltado.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 64.7,
+   "fim": 91.5,
+   "texto": "piorar. Revoltado. S1 ou S2? Significante não é igual ao significante. A é diferente de A seminário 14. Então por que a gente está tratando o significante como um sócio? São dois revoltados, dois sons. O fato deles aparecerem na sequência faz com que o segundo revoltado mude o primeiro e o primeiro mude o segundo. E aí o que mais interessa em significante é posição. Esta posição dos dois equivale a este lugar. Então,",
+   "resumo": "Trata o significante pela posição: as duas ocorrências de revoltado se alteram mutuamente.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 91.5,
+   "fim": 100.0,
+   "texto": "onde eu fiz uma leitura estocástica de uma posição que define a próxima? No texto, que aparece na sessão. Quando? No momento do dito.",
+   "resumo": "Conclui que a leitura estocástica está no texto da sessão, no momento do dito.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi",
+ "gancho_fala": "Bom, vamos lá.",
+ "legenda": {
+  "texto": "PROCESSO ESTOCÁSTICO NO ATO DA ESCUTA ANALÍTICA \n\nTrecho do grupo FUNDAMENTOS - ODISSEIA, sextas às 14h.\n\n🎥 @fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "PROCESSO ESTOCÁSTICO NO ATO DA ESCUTA ANALÍTICA"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Trecho do grupo FUNDAMENTOS - ODISSEIA, sextas às 14h."
+   },
+   {
+    "b": "CTA",
+    "texto": "🎥 @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Dá o título do tema e o grupo, Fundamentos Odisseia, com o horário.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "🎥 @fernandaestessi"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

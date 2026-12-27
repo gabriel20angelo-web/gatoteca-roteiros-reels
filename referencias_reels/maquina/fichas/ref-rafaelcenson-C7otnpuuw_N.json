@@ -1,0 +1,130 @@
+{
+ "id": "ref-rafaelcenson-C7otnpuuw_N",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C7otnpuuw_N",
+ "url": "https://www.instagram.com/reel/C7otnpuuw_N/",
+ "data": "2024-05-31",
+ "duracao_s": 90.6,
+ "palavras": 236,
+ "visualizacoes": 2137,
+ "curtidas": 103,
+ "comentarios": 3,
+ "seguidores_perfil": 192000,
+ "razao": 0.1378,
+ "alcance": 0.0111,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "criacao-de-conteudo",
+  "escrita-e-oficio-do-conteudo",
+  "inteligencia-artificial"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Defende que escrever com olhar próprio, e não por métricas e truques, cria uma internet de autores distinta da de criadores de conteúdo.",
+ "tese": "Escrever é transferência emocional, e quem escreve com autenticidade se separa da internet de conteúdo automatizado.",
+ "crenca_contestada": "Que produzir conteúdo estratégico guiado por métricas e volume seja o caminho para escrever bem.",
+ "virada": "Passa da crítica ao conteúdo movido por métricas para a visão da escrita como arte de ver e pensar, a serviço de dar sentido à vida.",
+ "exemplo_central": "as duas internets: a dos autores e a dos criadores de conteúdo",
+ "forma_central": "OPO-2 | Duas internets: a dos autores, que fazem arte, e a dos criadores de conteúdo, que seguem métricas",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 8.1,
+   "texto": "Escrever é telepatia, é transferência emocional. Como você se sente ao escrever é como eles se sentirão ao ler. Cada",
+   "resumo": "Abre afirmando que escrever transmite ao leitor o que o autor sente.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 8.1,
+   "fim": 32.2,
+   "texto": "truque para produzir conteúdo estratégico é o hábito insensível de alguém que é movido pelas métricas do sistema. E você acaba atraindo pessoas interessadas em te medir com esse método. A roda continua girando, mas nunca no seu caminho. Comece a trazer coisas de fora da internet para a internet e você verá a mágica acontecer.",
+   "resumo": "Critica o uso de truques movidos por métricas e recomenda trazer o mundo de fora da internet para dentro dela.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 32.2,
+   "fim": 49.6,
+   "texto": "Se você ler o que todo mundo lê, escreverá o que todo mundo escreve, porque você pensa da mesma forma que todo mundo pensa. Em um negócio que vive de diferenciação, como é o marketing, não lhe parece burrice insistir nisso? Portanto,",
+   "resumo": "Argumenta que ler o mesmo que todos leva a escrever o mesmo, o que é ruim num negócio de diferenciação.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 49.6,
+   "fim": 88.1,
+   "texto": "para nós, aqueles que vêm na escrita, não só um meio de sustento, mas uma arte de ver e pensar melhor, o esforço e o volume estão a serviço de um critério rigoroso de qualidade. O objetivo não é escrever loucamente o máximo que pudermos. O objetivo é dar sentido ao mundo, aos outros e à sua própria vida. Aqueles que valorizam e desejam a expressão humana autêntica se separam das criações automatizadas, feitas por gente ou feitas por máquinas, tanto faz. Serão oásis de arte num deserto de conteúdo.",
+   "resumo": "Propõe a escrita como modo de ver e dar sentido ao mundo, com qualidade acima de volume, e distinta da produção automatizada.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 88.1,
+   "fim": 100.0,
+   "texto": "Teremos assim dois tipos de internet, a dos autores e a dos criadores de conteúdo. A internet morta ficará mais morta e a internet real ficará mais real.",
+   "resumo": "Conclui com a divisão entre internet de autores e de criadores de conteúdo, uma ficando mais real e outra mais morta.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / Odesertodoconteudo / emocional. / Escrever é telepatia, é transferencia",
+ "gancho_fala": "Escrever é telepatia, é transferência emocional.",
+ "legenda": {
+  "texto": "Nova newsletter disponível. Link na bio. É grátis. (E essa é curta também).",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Nova newsletter disponível. Link na bio. É grátis. (E essa é curta também)."
+   }
+  ],
+  "acrescenta": "Apenas anuncia a newsletter gratuita.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Nova newsletter disponível. Link na bio. É grátis. (E essa é curta também)."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

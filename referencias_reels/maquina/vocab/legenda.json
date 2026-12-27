@@ -1,0 +1,52 @@
+{
+ "blocos": {
+  "ABRE": {
+   "definicao": "Frase de entrada da legenda, com a palavra-chave nos primeiros 125 caracteres.",
+   "regex": null,
+   "marcado_por": "IA (1o paragrafo)"
+  },
+  "EXPANDE": {
+   "definicao": "O que o video nao disse: desenvolvimento, exemplo ou contexto que a legenda soma.",
+   "regex": null,
+   "marcado_por": "IA"
+  },
+  "FONTE": {
+   "definicao": "Autor, obra, estudo ou referencia citada (ex.: \"Referencias:\", \"Seminario 6\").",
+   "regex": "(?im)^\\s*(refer[eê]ncias?|fontes?|bibliografia)\\s*:",
+   "marcado_por": "script sugere por regex; IA confirma"
+  },
+  "PERG": {
+   "definicao": "Pergunta ao leitor para abrir comentario.",
+   "regex": "\\?\\s*$",
+   "marcado_por": "script sugere (paragrafo terminando em ?); IA confirma"
+  },
+  "CTA": {
+   "definicao": "Chamada para agir: comentar, salvar, compartilhar, seguir, link na bio, \"comenta PALAVRA\".",
+   "regex": "(?i)\\b(comenta(?:r|e)?|salv(?:a|e|ar)|compartilh(?:a|e|ar)|link na bio|chama(?:m)? (?:na )?dm|me segue|segue (?:o )?perfil|siga|manda(?:r)? (?:pra|para)|marca (?:um|uma|alguem|alguém))\\b",
+   "regex_link": "https?://\\S+|www\\.\\S+",
+   "marcado_por": "script"
+  },
+  "PUBLI": {
+   "definicao": "Publicidade, parceria, cupom ou divulgacao de curso/produto.",
+   "regex": "(?i)#publi\\b|\\bpubli\\b|parceria|cupom|c[oó]digo de desconto|inscri[cç][oõ]es|vagas|matr[ií]cula",
+   "marcado_por": "script sugere; IA confirma"
+  },
+  "TAGS": {
+   "definicao": "Linha de hashtags e/ou marcacoes de perfil (@) no fim.",
+   "regex": "^(?:\\s*(?:#\\w+|@[\\w.]+)\\s*)+$",
+   "regex_linha_com_hashtag": "#\\w+",
+   "marcado_por": "script"
+  }
+ },
+ "ordem_tipica": [
+  "ABRE",
+  "EXPANDE",
+  "FONTE",
+  "PERG",
+  "CTA",
+  "PUBLI",
+  "TAGS"
+ ],
+ "corte": "por paragrafo (linha em branco)",
+ "nota": "regex sao Python re; \"marcado_por\" diz quem decide."
+}

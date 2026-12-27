@@ -1,0 +1,106 @@
+{
+ "id": "ref-felipetelespsi-DchDKLDs6BF",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DchDKLDs6BF",
+ "url": "https://www.instagram.com/reel/DchDKLDs6BF/",
+ "data": "2026-08-26",
+ "duracao_s": 125.4,
+ "palavras": 316,
+ "visualizacoes": 3954,
+ "curtidas": 117,
+ "comentarios": 3,
+ "seguidores_perfil": 24000,
+ "razao": 0.3856,
+ "alcance": 0.1648,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [],
+ "abordagens": [],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 8.2,
+   "texto": "Eu quero que vocês entendam a fluidez de que é uma sessão de análise. E ela acontece desse jeito. Ou seja, vou fazer várias vezes, tá?",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 8.2,
+   "fim": 27.2,
+   "texto": "Você vai ter uma diacronia, ou seja, qualquer coisa que o paciente fala. Você, analista, marca alguma coisa. Esse momento do risquinho é quando você fala assim, falta. Fala mais sobre falta. Você marcou, você decidiu marcar falta. Ele vai produzir alguma coisa. Quando você falou falta, me veio aqui falha. Não sei, primeira coisa que me veio na cabeça.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 27.2,
+   "fim": 95.6,
+   "texto": "Claro, vamos supor, né? Que todo paciente é aquele presente que o Papai Noel que associa tudo que você fala. Se tudo der certo, é isso que ele contou. Mas nunca der certo. Ah, falta. Pô, me lembrou de falha. Hum, então fala sobre falha. Falha veio sincronicamente. Só que a partir do momento que ele te conta o que veio sincronicamente, O que ele tá fazendo? Produzindo uma outra diacronia. E diante dessa outra diacronia, você marca outra coisa. Isso não é uma regra, tá? É só tudo no exemplo. Se a gente fizesse uma falha, uma falha atrás da outra. Uma fala atrás da outra. Isso seria falha. Mas você pode marcar uma sincronia, vai falar sobre outra coisa. Daqui a 20 minutos você marca outra coisa. Aqui é só pra dar a exatividade. Então tem uma diacronia, marquei uma sincronia. Quando alguém fala sobre a sincronia, não tem como falar da sincronia, vai produzir uma outra diacronia. Diante da outra diacronia, você pode de novo marcar falha. O que é falha nenhuma? A falha me lembrou folha. Não sei porquê. Folha, me fala desse folha. Vai produzir outra diacronia. Diante dessa outra diacronia, o que vai acontecer? Pode marcar uma sincronia. Ou seja, eu não fiz esse desenho por uma questão de tem. Mas,",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 95.6,
+   "fim": 100.0,
+   "texto": "perceberam ou não? A análise funciona assim. Fala, né? A análise funciona assim.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "obj a / COMO SE ESCUTA / (Soa) / NA CLINICA / LACANIANA / i(a) / PARTE 1 / DIACRONIA E SINCRONIA / S(A) / Diceronid / Eu quero que voces entendam a fluidez / do que é uma sessao de analise. / Trecho do grupo de estudos do Grafo do desejo / sextas as 16h / LACANIANDO / por Felipe Teles / LACANIANDO.COM.BR / Sincronia",
+ "gancho_fala": "Eu quero que vocês entendam a fluidez de que é uma sessão de análise.",
+ "legenda": {
+  "texto": "Pra além de analista chique falar que o grupo dele vai ser sincronico e diacronico, essas palavras dizem algo mais:\n\n--------------------------\n\nComo se escuta na clínica lacaniana?\n\nNeste trecho, abordo:\n\n• a fala em sua dimensão diacrônica\n• as relações sincrônicas entre os significantes\n• a marcação feita pelo analista\n• a produção de novas associações na análise\n\nTrecho do Grupo de Estudos do Grafo do Desejo, realizado às sextas-feiras, às 16h.\n\nAula disponível nas gravações de Agosto do grupo, lá no lacaniando.com.br",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Aula disponível nas gravações de Agosto do grupo, lá no lacaniando.com.br"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

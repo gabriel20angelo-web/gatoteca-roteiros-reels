@@ -1,0 +1,137 @@
+{
+ "id": "ref-felipetelespsi-DL7rsNJOas7",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DL7rsNJOas7",
+ "url": "https://www.instagram.com/reel/DL7rsNJOas7/",
+ "data": "2025-07-10",
+ "duracao_s": 144.7,
+ "palavras": 406,
+ "visualizacoes": 26332,
+ "curtidas": 1502,
+ "comentarios": 63,
+ "seguidores_perfil": 24000,
+ "razao": 2.5682,
+ "alcance": 1.0972,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "profissao-do-psicologo",
+  "tecnica-clinica",
+  "lacan-e-conceitos-lacanianos"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "argumentativo",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Um psicanalista responde à objeção de que analista não convence ninguém, dizendo que ser analista é um ato raro que abre espaço para o paciente criar algo.",
+ "tese": "O analista existe no ato de sair de cena e abrir um terceiro lugar, transformando a limitação do neurótico em delimitação.",
+ "crenca_contestada": "Que ser analista seja uma postura fixa ou que a análise consista em convencer o paciente.",
+ "virada": "Quando passa de dizer que o analista não intervém para dizer que a pessoa entra e sai da posição de analista por um ato.",
+ "exemplo_central": "a paciente que quer deixar uma faca no peito de alguém",
+ "forma_central": "FOR-3 | Do vazio criado quando o analista sai de cena nasce um terceiro lugar onde o paciente precisa produzir algo.",
+ "conceitos": [
+  "castração",
+  "posição-do-analista",
+  "ato-analítico",
+  "delimitação"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "OBJ",
+   "ini": 0.0,
+   "fim": 16.5,
+   "texto": "Então, a provocação pra vocês de que a gente não convence o paciente, mas a gente recebe, por exemplo, pacientes querendo se matar, pacientes querendo se separar, pacientes querendo matar alguém, sofrendo violência doméstica, mas a gente não convence. Ninguém ia fazer alguma coisa. E aí? E aí eu diria assim, né? De fato, o analista não faz qualquer movimento intervencionista nessa ação, mas o Felipe faz.",
+   "resumo": "Levanta a objeção de que o analista não convence pacientes em situações graves e responde que a pessoa do analista pode agir mesmo assim.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 16.5,
+   "fim": 68.5,
+   "texto": "E acho que a graça da análise é você poder entrar e sair dessa posição de analista. Você conseguir fazer isso. O que te faz analista não é se posicionar numa cadeira de perna cruzada, com gola alta e livres atrás. É um ato. Quando esse ato acontece, ali se faz um analista. Pode ser que você esteja numa semana péssima, você não consiga se posicionar como analista como você tenta fazer. O analista é esse que cria, junto com o analisante, um outro lugar. E quando isso acontece é quando ele sai de cena no seu ato, provocando esse terceiro lugar. Você abandona a sua posição, os seus interesses, o seu desejo, para produzir um outro lugar. E só nesse momento a gente está falando de uma posição de analista. Sei lá, numa sessão inteira, 15% do tempo, às vezes 5% que você é analista. Você fica ali escutando, escutando, escutando, escutando Chega ali, você vai lá e faz uma posição Nesse momento, quando o analisante vai para um outro lugar Ao qual ele vai precisar produzir alguma coisa ali Porque é um lugar de falta, um lugar de vazio Você não vai suplantar aquilo com outra coisa E você sai de cena Ali a gente está falando de analista Uma",
+   "resumo": "Defende que a posição de analista é um ato breve, que abandona os próprios interesses para criar com o paciente um lugar de falta.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 68.5,
+   "fim": 81.8,
+   "texto": "vez a paciente disse se não é alguma coisa do tipo A gente tem essa vontade de deixar uma faca no peito Ele falou, partindo da ideia, que não dá para fazer isso Qual outra alternativa é possível? Então vamos criar a partir dessa castração, vamos criar a partir desse não, desse nada. Os",
+   "resumo": "Relata uma paciente com impulso violento e propõe criar algo a partir do impossível em vez de remover o desejo.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "PONTE",
+   "ini": 81.8,
+   "fim": 100.0,
+   "texto": "neuróticos que vocês atendem veem a castração do mundo como uma limitação. O papel do analista é colocar duas letrinhas ali, fazer com que essa limitação aparente se torne uma delimitação. Porque a partir do momento que você vê uma limitação, parece que não tem nada para fazer, impotência. Agora, quando você vê como uma delimitação, opa, espera aí, isso aqui é um espaço. Se eu sair desse espaço é uma outra coisa.",
+   "resumo": "Contrasta ver a castração como impotência e vê-la como espaço delimitado onde algo pode ser feito.",
+   "funcao": "virar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / pravoces / de que a gente nao convence / opaciente",
+ "gancho_fala": "Então, a provocação pra vocês de que a gente não convence o paciente, mas a gente recebe, por exemplo, pacientes querendo se matar, pacientes querendo se separar, pacientes querendo matar alguém, sofrendo violência doméstica, mas a gente não convence.",
+ "legenda": {
+  "texto": "O que faz de um analista, um analista???\n\nProvocações e boas trocas do grupo de estudos do Seminário 2, toda qui tá às 17h.\n\nDebate importante para o \"fazer\" do (o) analista.\n\nO que você acha???\n\n🎥@fernandaestessi",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "O que faz de um analista, um analista???"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Provocações e boas trocas do grupo de estudos do Seminário 2, toda qui tá às 17h."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Debate importante para o \"fazer\" do (o) analista."
+   },
+   {
+    "b": "PERG",
+    "texto": "O que você acha???"
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥@fernandaestessi"
+   }
+  ],
+  "acrescenta": "Pouco além de reformular a pergunta e situar o vídeo num grupo de estudos.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

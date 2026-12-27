@@ -1,0 +1,141 @@
+{
+ "id": "ref-_edfran-DdV994nBQ2h",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "_edfran",
+ "codigo": "DdV994nBQ2h",
+ "url": "https://www.instagram.com/reel/DdV994nBQ2h/",
+ "data": "2026-09-16",
+ "duracao_s": 55.8,
+ "palavras": 154,
+ "visualizacoes": 2206,
+ "curtidas": 71,
+ "comentarios": 2,
+ "seguidores_perfil": 2406,
+ "razao": 0.7984,
+ "alcance": 0.9169,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "PSI",
+ "temas": [
+  "sonhos",
+  "psicanalise",
+  "inconsciente"
+ ],
+ "abordagens": [
+  "psicanalise"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "sigmund-freud",
+   "papel": "base",
+   "nome": "Sigmund Freud"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "interpretacao-dos-sonhos",
+   "tipo": "livro",
+   "titulo": "A interpretação dos sonhos"
+  }
+ ],
+ "em_uma_frase": "O vídeo conta como os sonhos eram vistos como recados divinos na antiguidade e como Freud passou a procurar a origem deles na própria mente.",
+ "tese": "Freud mudou a pergunta sobre os sonhos: a origem deles não está fora, mas dentro de nós.",
+ "crenca_contestada": "O sonho é uma mensagem vinda de fora, dos deuses ou do além, ou uma previsão do futuro.",
+ "virada": "Depois de apresentar a leitura antiga, o vídeo pergunta se o sonho não viria de dentro de nós, e é aí que entra Freud.",
+ "exemplo_central": "os gregos que dormiam em templos esperando resposta ou cura dos deuses",
+ "forma_central": "OPO-1 | O sonho não vem de fora como mensagem divina, vem de dentro da própria pessoa.",
+ "conceitos": [
+  "interpretacao-dos-sonhos",
+  "incubacao-de-sonhos"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CREN",
+   "ini": 0.0,
+   "fim": 18.8,
+   "texto": "Durante muito tempo, o ser humano buscou encontrar respostas do que acontecia enquanto dormia. E para algumas culturas, o sonho era mensagem do além ou uma previsão do futuro.",
+   "resumo": "Apresenta a busca humana por entender o que acontece durante o sono e a leitura de que o sonho seria aviso do além ou do futuro.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "EXEM",
+   "ini": 18.8,
+   "fim": 67.5,
+   "texto": "Os gregos antigos, por exemplo, associavam o sonho como comunicação com os deuses. Existiam até práticas de incubação de sonhos em templos, onde as pessoas dormiam esperando respostas ou cura. E no Egito Antigo, os sonhos também eram interpretados como uma mensagem divina da natureza. E durante muito tempo, a interpretação que nós tínhamos dos sonhos eram essas. Só que tinha uma pergunta que não se calava. O que esses sonhos estavam tentando nos dizer?",
+   "resumo": "Dá exemplos de gregos e egípcios que viam o sonho como contato com o divino, inclusive com rituais em templos, e deixa no ar a pergunta sobre o que o sonho quer dizer.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 67.5,
+   "fim": 92.2,
+   "texto": "Milhares de anos depois, Freud propôs uma mudança radical nessa pergunta. E se o sonho não estiver vindo de fora? E se aquilo que a gente vê no sonho estiver relacionado a algo existente dentro de nós mesmos?",
+   "resumo": "Mostra Freud virando a pergunta do avesso: e se a origem do sonho estiver na pessoa que sonha?",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "PROM",
+   "ini": 92.2,
+   "fim": 100.0,
+   "texto": "E é exatamente aí onde começa o estudo da interpretação dos sonhos.",
+   "resumo": "Anuncia que dessa virada nasce o estudo moderno dos sonhos.",
+   "funcao": "situar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Durante muito tempo, o ser humano buscou encontrar respostas do que acontecia enquanto dormia.",
+ "legenda": {
+  "texto": "Freud não foi o primeiro a tentar interpretar sonhos. O que muda em sua proposta é o lugar de onde ele procura a origem deles.\n\nO sonho deixa de ser apenas uma mensagem passiva e passa a ser investigado como uma produção da própria vida psíquica.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Freud não foi o primeiro a tentar interpretar sonhos. O que muda em sua proposta é o lugar de onde ele procura a origem deles."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "O sonho deixa de ser apenas uma mensagem passiva e passa a ser investigado como uma produção da própria vida psíquica."
+   }
+  ],
+  "acrescenta": "Esclarece que Freud não foi o primeiro a interpretar sonhos e que a novidade é o lugar de origem, a vida psíquica.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise"
+ ]
+}

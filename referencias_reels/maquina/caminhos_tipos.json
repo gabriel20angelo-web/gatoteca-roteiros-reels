@@ -1,0 +1,19 @@
+{
+ "versao": "2026-12-17",
+ "tipos": [
+  {"id": "contraste_obra", "nome": "contraste com outra obra", "como": "Pôr o livro ou filme da parte ao lado de outra obra (romance, filme, mito) que trata do mesmo nó de modo oposto ou deslocado, e deixar a diferença dizer algo que nenhuma das duas diz sozinha."},
+  {"id": "voz_psicologo", "nome": "voz de outro psicólogo", "como": "Trazer o que um psicólogo ou psicanalista (de Reel do acervo, de livro ou de entrevista) diz sobre o ponto, e responder a ele: concordar em parte, deslocar ou discordar com razão."},
+  {"id": "conceito_jung", "nome": "conceito de Jung", "como": "Ler a parte por um conceito junguiano preciso (sombra, persona, complexo, individuação, compensação) com a fonte e a obra, mostrando o que o conceito enxerga e o senso comum não."},
+  {"id": "dado_estudo", "nome": "dado ou estudo", "como": "Apoiar a reflexão em um dado, pesquisa ou estudo empírico (com o grau da fonte dito com franqueza), e dizer o que ele mostra e o que não mostra."},
+  {"id": "objecao_forte", "nome": "objeção forte", "como": "Levantar a melhor objeção contra o que a parte afirma, sem espantalho, e fazer a reflexão passar por ela em vez de contorná-la."},
+  {"id": "cena_livro", "nome": "cena do próprio livro", "como": "Voltar a uma cena ou fala concreta da obra em questão e ler nela, devagar, o que a parte só enunciava em abstrato."},
+  {"id": "pergunta_sem_resposta", "nome": "pergunta sem resposta", "como": "Transformar o ponto numa pergunta honesta que a psicologia não fecha, e mostrar o que se ganha em ficar com ela aberta."},
+  {"id": "exemplo_fora", "nome": "exemplo de fora da psicologia", "como": "Explicar o ponto por um caso de outro campo (direito, esporte, arte, economia, cozinha, religião) que revela a mesma estrutura com outra cara."},
+  {"id": "virada_historica", "nome": "virada histórica", "como": "Contar quando e por que a ideia mudou na história (da psicologia, da cultura, da obra), de modo que o presente apareça como uma entre várias respostas."},
+  {"id": "pratica_deliberada", "nome": "prática deliberada", "como": "Passar a reflexão para o treino: o que se faria, em passos, para desenvolver a habilidade que o ponto pede, com critério de erro e de acerto."},
+  {"id": "caso_clinico_geral", "nome": "caso clínico genérico", "como": "Descrever um tipo de situação de consultório de forma geral (sem relato pessoal inventado), mostrando o mecanismo em funcionamento e o que o terapeuta faz com ele."},
+  {"id": "palavra_origem", "nome": "palavra e origem", "como": "Partir de uma palavra-chave da parte (etimologia, tradução, uso corrente) e mostrar o que o uso esconde ou revela do conceito."},
+  {"id": "inversao_premissa", "nome": "inversão da premissa", "como": "Virar a premissa de ponta-cabeça (e se o problema fosse a solução, e se o sintoma servisse a algo) e testar quanto a inversão se sustenta."},
+  {"id": "roteiro_dele", "nome": "ecos do que ele já disse", "como": "Ligar a parte a uma ideia que ele já desenvolveu em outro roteiro, retomando-a por outro ângulo, sem repetir a frase, para a obra dialogar com o conjunto."}
+ ]
+}

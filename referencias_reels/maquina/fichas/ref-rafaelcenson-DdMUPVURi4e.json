@@ -1,0 +1,163 @@
+{
+ "id": "ref-rafaelcenson-DdMUPVURi4e",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DdMUPVURi4e",
+ "url": "https://www.instagram.com/reel/DdMUPVURi4e/",
+ "data": "2026-09-12",
+ "duracao_s": 126.1,
+ "palavras": 424,
+ "visualizacoes": 59160,
+ "curtidas": 4782,
+ "comentarios": 49,
+ "seguidores_perfil": 192000,
+ "razao": 3.8138,
+ "alcance": 0.3081,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "consumo-e-propaganda",
+  "tecnologia-e-vida-digital",
+  "tempo-e-envelhecimento"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica por que o relógio de luxo atrai jovens que vivem no digital, e quem realmente criou esse desejo.",
+ "tese": "Jovens sem poder de compra apostam em relógios mecânicos porque o físico combate a imaterialidade digital.",
+ "crenca_contestada": "Que o smartwatch mataria o relógio mecânico e que as marcas descobriram como falar com jovens.",
+ "virada": "Ao dizer que foi o Apple Watch que criou a consciência de pulso e que as marcas falam como sempre falaram.",
+ "exemplo_central": "o Tudor Black Bay 58 com lista de espera",
+ "forma_central": "MED-2 | quanto mais tempo no digital, mais valor tem o objeto físico",
+ "conceitos": [
+  "consciência-de-pulso",
+  "imaterialidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 7.5,
+   "texto": "Eles não podem comprar uma casa, trabalham em um escritório e estão perdendo emprego para a inteligência artificial. E mesmo assim, a indústria de relógio de luxo aposta tudo neles para sobreviver.",
+   "resumo": "Mostra o paradoxo: jovens sem casa nem emprego seguro são a aposta da indústria.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CASO",
+   "ini": 7.5,
+   "fim": 11.8,
+   "texto": "O Tudor Black Bay 58 foi uma lista de espera cheia de gente na casa dos 20 anos. É",
+   "resumo": "Cita a fila de espera de um relógio como sinal.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 11.8,
+   "fim": 19.3,
+   "texto": "um sinal para você prestar atenção no que a gente do marketing chama de consciência de pulso. É a tendência de usar o relógio para combater a imaterialidade do mundo digital.",
+   "resumo": "Nomeia a tendência de usar relógio contra o mundo digital.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 19.3,
+   "fim": 42.9,
+   "texto": "Quanto mais tempo alguém passa vivendo num ambiente digital, mais valioso um objeto físico se torna. Foi assim que o vinil ganhou espaço por causa do streaming e é assim que as revistas ganharam mais espaço por causa das redes sociais. Isso porque um objeto físico vem com a história da marca, do relogioeiro, do usuário. Logo, além do relógio, você também compra o tempo. Principalmente um tempo onde as coisas que envelhecem não perdem valor, muito diferente de fazer conteúdo. O relógio é o único objeto na vida desses jovens que não pede atualização e não fica para trás.",
+   "resumo": "Explica que o objeto físico ganha valor com a vida digital, como vinil e revista, e carrega história e tempo.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "VIRA",
+   "ini": 42.9,
+   "fim": 63.0,
+   "texto": "E o mais irônico é que quem criou essa consciência não foi a relogioaria suíça, foi o Apple Watch. O mesmo dispositivo que deveria ter matado o relógio mecânico. A gente sabia que isso seria impossível. Tudo que é vintage é sexy. Tudo que é novo é virgem. Assim, literalmente. O James Bond usa smartwatch. Tente achar um comercial de carros sexy com carros elétricos. Nem adianta mostrar a Ferrari. O Apple Watch jamais vai ter esse molho, o que é ótimo para a Cartier. A",
+   "resumo": "Aponta a ironia de o Apple Watch ter criado o desejo e o vintage ser sexy.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "DADO",
+   "ini": 63.0,
+   "fim": 85.4,
+   "texto": "Cartier vendeu 695 mil relógios só no ano passado. Uma alta de quase 40% desde 2019. Por culpa desse cara aqui. A própria indústria chamou isso de efeito chalamet. Que também ajudou a disseminar a ideia de que você pode usar sim relógios de pulso. Na verdade, o relógio de pulso sempre foi coisa de mulher. Mas esse é outro vídeo. E isso deu a entender que agora as marcas de relógio, que se orgulham de serem antigas e de só falar com gente antiga, como eu, parecem ter descoberto como falar com jovens. Mas",
+   "resumo": "Traz dados de vendas da Cartier e o efeito de um ator famoso.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "VIRA",
+   "ini": 85.4,
+   "fim": 97.2,
+   "texto": "não é bem isso. As marcas de relógio estão falando para quem elas sempre falaram e como elas sempre falaram. Elas precisam continuar fazendo isso, inclusive. São os ídolos dos jovens é que estão mostrando como é que ia ser sexy agora. E isso, ainda bem, envolve usar relógio. Comprando",
+   "resumo": "Diz que as marcas falam como sempre; quem mostra o que é sexy são os ídolos jovens.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "SINT",
+   "ini": 97.2,
+   "fim": 100.0,
+   "texto": "o passado. Ou comprando o relógio. O que dá na mesma.",
+   "resumo": "Fecha igualando comprar o passado a comprar o relógio.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "DXA",
+ "gancho_fala": "Eles não podem comprar uma casa, trabalham em um escritório e estão perdendo emprego para a inteligência artificial.",
+ "legenda": {
+  "texto": "Amigos de verdade não deixam os amigos se envolverem com relógios (estou aceitando um Tag Huer 3147, ou um Serica 5303, ou um…).",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Amigos de verdade não deixam os amigos se envolverem com relógios (estou aceitando um Tag Huer 3147, ou um Serica 5303, ou um…)."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

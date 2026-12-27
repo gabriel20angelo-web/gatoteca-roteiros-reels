@@ -1,0 +1,133 @@
+{
+ "id": "ref-nataliadadaltopsi-DXut-a1Coc7",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DXut-a1Coc7",
+ "url": "https://www.instagram.com/reel/DXut-a1Coc7/",
+ "data": "2026-04-29",
+ "duracao_s": 91.4,
+ "palavras": 259,
+ "visualizacoes": 33593,
+ "curtidas": 659,
+ "comentarios": 19,
+ "seguidores_perfil": 457000,
+ "razao": 0.7907,
+ "alcance": 0.0735,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "apego-e-dependencia-afetiva",
+  "relacionamento-amoroso",
+  "autoestima"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "ANA",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Compara você e seu namorado a dois prédios para mostrar que ele tem várias estruturas de apoio e você só uma, o relacionamento.",
+ "tese": "Quem tem a identidade sustentada só pelo namoro desmorona quando ele balança; é preciso ter a própria base.",
+ "crenca_contestada": "Que os relacionamentos dão errado por causa do parceiro ou do relacionamento em si.",
+ "virada": "Quando passa do prédio dele, cheio de apoios, para o seu, apoiado só nele.",
+ "exemplo_central": "os dois prédios, o rosa e o azul, com suas estruturas",
+ "forma_central": "POS-5 | A identidade precisa de várias bases para ficar em pé, e se só o namoro a sustenta, ela cai junto com ele.",
+ "conceitos": [
+  "dependencia-emocional",
+  "identidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 7.3,
+   "texto": "Hoje eu vou explicar por que seus relacionamentos dão errado como se você fosse uma criança de 5 anos.",
+   "resumo": "Promete explicar de modo bem simples por que os relacionamentos dão errado.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ANAL",
+   "ini": 7.3,
+   "fim": 52.1,
+   "texto": "Você é esse prédio rosa aqui e o seu namorado é esse azul. E por trás de todo edifício existem estruturas que mantém esse prédio de pé. O seu namorado, ele tem várias estruturas que mantém ele com os pés no chão, mantém ele fiel a quem ele é, com a personalidade dele. Então ele tem um grupo de pagode, ele tem o grupo da altinha da praia, ele tem o grupo do churrasco, ele tem o grupo do terceirão, ele tem a família dele, tem os colegas de trabalho, tem os hobbies que ele não deixa de lado, tem o relacionamento amoroso também, tem os estudos, enfim, muita coisa sustenta ele como ele é hoje.",
+   "resumo": "Monta a analogia dos prédios e lista tudo o que sustenta a vida do namorado: grupos de amigos, família, trabalho e hobbies.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 52.1,
+   "fim": 81.5,
+   "texto": "Agora, você, o que te sustenta, o que baseia a sua identidade e a sua personalidade, é só ele, é só o relacionamento. E por isso, se algo acontecer com esse relacionamento, você cai, você está destruída. Agora, se a estrutura do relacionamento está dando muito desgaste, não está sendo legal, está tendo muito problema, ele não vai ser destruído, ele não vai cair, porque ele tem todas as outras estruturas que sustentam ele de pé. Então",
+   "resumo": "Mostra que a sua identidade se apoia só no relacionamento, então qualquer abalo a derruba, enquanto ele segue de pé.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 81.5,
+   "fim": 95.8,
+   "texto": "o que você tem que fazer não é tentar cortar todas as estruturas dele, mas sim que você tenha que ter a sua própria base para se manter firme, mesmo quando tem alguma questão no relacionamento. Se",
+   "resumo": "Conclui que o caminho é construir a própria base, em vez de tentar tirar as dele.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 95.8,
+   "fim": 100.0,
+   "texto": "você gostou desse conteúdo, já me segue para aprender mais.",
+   "resumo": "Convida a seguir o perfil.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Hojeeuvouexplicar",
+ "gancho_fala": "Hoje eu vou explicar por que seus relacionamentos dão errado como se você fosse uma criança de 5 anos.",
+ "legenda": {
+  "texto": "Já passou por isso? Me conta nos comentários!",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Já passou por isso? Me conta nos comentários!"
+   }
+  ],
+  "acrescenta": "Só convida a comentar a experiência; não soma conteúdo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

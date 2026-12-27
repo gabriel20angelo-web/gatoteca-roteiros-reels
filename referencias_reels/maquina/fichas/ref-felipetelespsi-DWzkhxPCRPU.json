@@ -1,0 +1,190 @@
+{
+ "id": "ref-felipetelespsi-DWzkhxPCRPU",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DWzkhxPCRPU",
+ "url": "https://www.instagram.com/reel/DWzkhxPCRPU/",
+ "data": "2026-04-06",
+ "duracao_s": 79.6,
+ "palavras": 238,
+ "visualizacoes": 5386,
+ "curtidas": 111,
+ "comentarios": 2,
+ "seguidores_perfil": 24000,
+ "razao": 0.5253,
+ "alcance": 0.2244,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "psicanalise",
+  "defesas-psiquicas",
+  "lacan-e-conceitos-lacanianos",
+  "inconsciente"
+ ],
+ "abordagens": [
+  "lacan",
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "sigmund-freud",
+   "papel": "base",
+   "trecho": "tá lá no Freud, etc., do quadro",
+   "nome": "Sigmund Freud"
+  },
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "trecho": "Psicanalista lacaniano tem uma diferença entre esqueci e recalquei",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Distingue esquecimento comum de recalque usando o caso freudiano do esquecimento do nome Signorelli.",
+ "tese": "Esquecer e recalcar são coisas diferentes: no recalque você sabe que o nome que lhe vem não é o certo.",
+ "crenca_contestada": "Recalcar é o mesmo que esquecer.",
+ "virada": "No exemplo de Signorelli, o fato de saber que Botticelli e Boltraffio estão errados mostra que o nome foi recalcado, não esquecido.",
+ "exemplo_central": "o esquecimento do nome Signorelli",
+ "forma_central": "OPO-4 | Esquecer e recalcar parecem o mesmo, mas no recalque o nome certo é conhecido por exclusão.",
+ "conceitos": [
+  "recalque",
+  "esquecimento-de-nome-proprio",
+  "signorelli"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 2.5,
+   "texto": "Qual é o mecanismo do recalque?",
+   "resumo": "Abre perguntando como funciona o recalque.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CONC",
+   "ini": 2.5,
+   "fim": 7.1,
+   "texto": "Eu não quero saber disso. Vou evitar isso e vou recalcar.",
+   "resumo": "Define o recalque como o ato de evitar saber de algo que não se quer encarar.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "DIST",
+   "ini": 7.1,
+   "fim": 34.0,
+   "texto": "Parênteses importantes. Psicanalista lacaniano, não vou falar psicanalista, mas psicanalista lacaniano tem uma diferença entre ah, isso eu esqueci, ah, isso eu recalquei. Não estou dizendo que o psicanalista não pode falar esqueci. Vocês falam o que vocês quiserem. Mas no sentido desse detalhe, vamos diferenciar nesse parênteses, recalque e esquecer. Por que a tradução não é Você esquece isso. Você deixa pra lá.",
+   "resumo": "Abre um parêntese para separar recalcar de esquecer, pois a tradução de um pelo outro é equivocada.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CASO",
+   "ini": 34.0,
+   "fim": 82.8,
+   "texto": "E aí, o melhor exemplo disso é o exemplo famoso do... Vou usar esse, vou usar esse. Do Signorelli, tá? Quem conhece essa história, tá lá no Freud, etc., do quadro. E aí tem um detalhe importante pra vocês lembrarem do recalque e do esquecimento. E vocês vão lembrar disso na análise de vocês e enquanto analista. Quando alguém diz assim, né? Como o Freud disse assim. Ah, tá vindo Botticelli na minha cabeça. Aí é o detalhe, né? O quadro é do... E ele fica... Esqueci. Esquecimento de nome próprio. Cenário 5. Putz, tá vendo Botticelli e Boltráfio Mas não é Botticelli e Boltráfio Eu sei que não é esse E aí tá o detalhe Se",
+   "resumo": "Ilustra com o caso freudiano do nome do pintor Signorelli, em que surgem Botticelli e Boltraffio como substitutos conhecidos como errados.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "PONTE",
+   "ini": 82.8,
+   "fim": 90.8,
+   "texto": "você não sabe qual é Como você sabe que não é esse? Porque você não esqueceu, você recalcou Isso",
+   "resumo": "Conclui que reconhecer o erro dos substitutos revela que houve recalque, não simples esquecimento.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "PROM",
+   "ini": 90.8,
+   "fim": 100.0,
+   "texto": "tem a ver com o terceiro movimento Que eu vou trazer daqui a pouco Detalhe, esquecimento e recalque são diferentes Voltando",
+   "resumo": "Anuncia um terceiro movimento a ser tratado adiante e reforça a diferença entre os dois processos.",
+   "funcao": "situar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "PROJETO LACANIANDO / AULARELAMPAGOABERTA / Nome do pai-\"Metafora paterna\" / Metafora / substituicao de / umNOVOEFEI / afirmagao imaginaria da castragao / BEHAJUNG / VERWERFUNG / Verdrangung / Verleugnung / foraclusao / recalque! / desmentido/] / NAOPOSSOPENSAR / metafora como ANALOGIA / \"ESTRUTURASCLINICAS/OINICIO\" / DISPONIVEL NO CANAL DO / YOUTUBE\"LACANIANDO\"E/OU / LINK NABIO @FELIPETELESPSI / DISPONiVEL ATE 10/04/26* / *NAO HA LIMITE DE TEMPO PARA / MEMBROS DO CANALNO YOUTUBE / @FELIPETELESPSI / umNOVOEFE / nao ha castracao / substituigao de / LINKNABIO @FELIPETELESPSI / MEMBROS DO CANALNOYOUTUBE",
+ "gancho_fala": "Qual é o mecanismo do recalque?",
+ "legenda": {
+  "texto": "AULA RELÂMPAGO ABERTA\n\nAula disponível por tempo limitado antes de ficar apenas para membros.\n\nEncontro do grupo de estudos - Lacaniando Fundamentos - Odisseia, de toda sexta feira às 14h.\n\nFoi o primeiro encontro.\n\nEstamos estudando as estruturas clínicas à partir dos livros:\n\n\"Lacan e as estruturas clínicas\" da Michele Roman Faria;\n\"O despertar do real\" - Luiz Botto\n\"Paixão do negativo\" do Vladimir Safatle\n\nMais informações sobre esse grupo ou os outros grupos e cursos no site felipetelespsi.com.br ou link na bio do instagram: @felipetelespsi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "AULA RELÂMPAGO ABERTA"
+   },
+   {
+    "b": "CTA",
+    "texto": "Aula disponível por tempo limitado antes de ficar apenas para membros."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Encontro do grupo de estudos - Lacaniando Fundamentos - Odisseia, de toda sexta feira às 14h."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Foi o primeiro encontro."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Estamos estudando as estruturas clínicas à partir dos livros:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "\"Lacan e as estruturas clínicas\" da Michele Roman Faria;"
+   },
+   {
+    "b": "FONTE",
+    "texto": "\"O despertar do real\" - Luiz Botto"
+   },
+   {
+    "b": "FONTE",
+    "texto": "\"Paixão do negativo\" do Vladimir Safatle"
+   },
+   {
+    "b": "CTA",
+    "texto": "Mais informações sobre esse grupo ou os outros grupos e cursos no site felipetelespsi.com.br ou link na bio do instagram: @felipetelespsi"
+   }
+  ],
+  "acrescenta": "Situa o vídeo como aula relâmpago de um grupo de estudos e lista os livros do curso e o site para saber mais.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Aula disponível por tempo limitado antes de ficar apenas para membros."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

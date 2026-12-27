@@ -1,0 +1,115 @@
+{
+ "id": "ref-rafaelcenson-C-V8a4mpbHd",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C-V8a4mpbHd",
+ "url": "https://www.instagram.com/reel/C-V8a4mpbHd/",
+ "data": "2024-08-06",
+ "duracao_s": 80.1,
+ "palavras": 161,
+ "visualizacoes": 13572,
+ "curtidas": 184,
+ "comentarios": 2,
+ "seguidores_perfil": 192000,
+ "razao": 0.8749,
+ "alcance": 0.0707,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "criacao-de-conteudo",
+  "escrita-e-oficio-do-conteudo"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 0,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Um convidado conta como começou a publicar textos em grupos e no Facebook até os textos viralizarem.",
+ "tese": "Primeiro você escreve, depois publica, e só então descobre onde isso leva.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o juiz que publicou textos numa comunidade fechada de concurso no Facebook",
+ "forma_central": "TEM-1 | Escrever, publicar e repetir, em passos que vão crescendo.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "RELATO",
+   "ini": 0.0,
+   "fim": 47.2,
+   "texto": "Eu não tinha pretensão alguma e eu já era juiz quando eu comecei a publicar textos, de maneira que eu era juiz e eu já tinha um curso preparatório para concurso público, que existe até hoje e vai bem, graças a Deus. Então, eu já era isso mesmo, sabe? Então, eu passei a escrever para publicar a minha maneira de pensar. Então, escrevi um texto, vou publicar esse texto. Mais ou menos essa é a ideia.",
+   "resumo": "Relata que já era juiz e tinha curso preparatório quando passou a escrever para expor seu modo de pensar.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "RELATO",
+   "ini": 47.2,
+   "fim": 100.0,
+   "texto": "E com algum frio na barriga, eu publiquei um texto numa comunidade fechada no Facebook, voltada para concurso público. E foi um alvoroço. E aí eu disse, nossa, então, que bacana. Vou publicar um segundo texto. E aí eu publiquei um segundo texto, também na comunidade fechada. Depois eu criei Coragem e publiquei no meu perfil no Facebook. No Instagram, pessoal, não tinha nada de ir. E eu fui lá e eu publiquei no Facebook e fui crescendo ali e os textos foram viralizando, sabe?",
+   "resumo": "Conta a progressão do grupo fechado ao perfil pessoal, com textos que ganharam alcance.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  }
+ ],
+ "gancho_tela": "SamerAgi / JUIZ",
+ "gancho_fala": "Eu não tinha pretensão alguma e eu já era juiz quando eu comecei a publicar textos, de maneira que eu era juiz e eu já tinha um curso preparatório para concurso público, que existe até hoje e vai bem, graças a Deus.",
+ "legenda": {
+  "texto": "Mais um convidado que confirma o que estamos sempre repetindo:\n\nPrimeiro você escreve. Depois você publica. Depois você repete.\n\nDescobrir “onde isso vai levar você” é privilégio de quem passou pelas primeiras etapas.\n\nO resultado para o @sameragi ? O homem simplesmente abriu mão de seu cargo de Juiz. \n\nPrecisamos falar muito mais?",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Mais um convidado que confirma o que estamos sempre repetindo:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Primeiro você escreve. Depois você publica. Depois você repete."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Descobrir “onde isso vai levar você” é privilégio de quem passou pelas primeiras etapas."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "O resultado para o @sameragi ? O homem simplesmente abriu mão de seu cargo de Juiz."
+   },
+   {
+    "b": "PERG",
+    "texto": "Precisamos falar muito mais?"
+   }
+  ],
+  "acrescenta": "Resume a lição em três etapas e cita que o convidado deixou o cargo de juiz.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

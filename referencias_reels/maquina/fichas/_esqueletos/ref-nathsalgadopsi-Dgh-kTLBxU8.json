@@ -1,0 +1,168 @@
+{
+ "id": "ref-nathsalgadopsi-Dgh-kTLBxU8",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "Dgh-kTLBxU8",
+ "url": "https://www.instagram.com/reel/Dgh-kTLBxU8/",
+ "data": "2026-12-04",
+ "duracao_s": 116.9,
+ "palavras": 323,
+ "visualizacoes": 17848,
+ "curtidas": 2330,
+ "comentarios": 46,
+ "seguidores_perfil": 28000,
+ "razao": 1.4887,
+ "alcance": 0.6374,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "EMO",
+ "temas": [],
+ "abordagens": [],
+ "formato": "REF",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 2
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 2.2,
+   "texto": "Será que é melhor falar ou morrer? Essa",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CIT",
+   "ini": 2.2,
+   "fim": 16.1,
+   "texto": "frase ficou muito famosa com o filme Me Chame Pelo Seu Nome, mas originalmente veio de um livro de 1558, e é muito interessante a gente pensar que desde que Mundo é Mundo existe esse conflito humano, esse dilema entre impulso, desejo e silêncio. E",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 16.1,
+   "fim": 28.2,
+   "texto": "quando a gente se pergunta, é melhor falar ou morrer? É muito natural que a nossa decisão fique atrelada a qual que vai ser, é qual que a gente acha que vai ser a resposta da outra pessoa. Mas",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "VIRA",
+   "ini": 28.2,
+   "fim": 41.8,
+   "texto": "falar não deveria ser uma coisa que a gente faz só pelo outro. Falar deveria ser uma coisa que nós fazemos por nós mesmos também. Falar é uma forma de nós não ficarmos reféns do nosso próprio silêncio dentro da nossa própria cabeça. E",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CIT",
+   "ini": 41.8,
+   "fim": 51.1,
+   "texto": "citando ela, Clarice, nossa mãe, Por falar, eu te assustarei e te perderei, mas se eu não te falar, eu me perderei, e por me perder, eu te perderia. Quer",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "CIT",
+   "ini": 51.1,
+   "fim": 57.0,
+   "texto": "dizer, tem um psiquiatra francês chamado Frantz Fanon, e ele escreveu, Falar é existir absolutamente para o outro. E",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "ARG",
+   "ini": 57.0,
+   "fim": 70.9,
+   "texto": "partindo um pouquinho dessa ideia, será que nós somos realmente vistos, conhecidos e amados pelas outras pessoas, se a gente então não falar, não aprender a se comunicar? Será que existir não implica em ser percebido? E para ser percebido, nós não precisamos falar? Então,",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "VIRA",
+   "ini": 70.9,
+   "fim": 81.4,
+   "texto": "será que a pergunta é melhor falar ou morrer? Na verdade, não é uma pergunta paradoxal, justamente porque talvez se a gente não fala, a gente também não está morrendo simbolicamente, mas morrendo.",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 9,
+   "b": "VALID",
+   "ini": 81.4,
+   "fim": 94.4,
+   "texto": "A verdade é que o medo de falar existe, porque nem sempre temos uma garantia de que nós seremos escutados, de que nós seremos acolhidos, principalmente pessoas que cresceram aprendendo a se calar. Só que o silêncio tem um custo muito caro.",
+   "resumo": "",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 10,
+   "b": "REFL",
+   "ini": 94.4,
+   "fim": 100.0,
+   "texto": "E aí eu te pergunto, é melhor falar ou morrer, ou não falar e continuar morrendo aos pouquinhos?",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Será que é melhor falar ou morrer?",
+ "legenda": {
+  "texto": "Por que agimos como se falar fosse algo que fazemos somente pelo outro?\n\nUm bololô de cinema, Clarice e vozes da minha cabeça. Sextou 🧑‍🩰🤩\n\n#callmebyyourname #mechamepeloseunome #cinemaepsicologia",
+  "blocos": [
+   {
+    "b": "TAGS",
+    "texto": "#callmebyyourname #mechamepeloseunome #cinemaepsicologia"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

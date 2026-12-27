@@ -1,0 +1,130 @@
+{
+ "id": "ref-nataliadadaltopsi-DdMUv4-qic2",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DdMUv4-qic2",
+ "url": "https://www.instagram.com/reel/DdMUv4-qic2/",
+ "data": "2026-09-12",
+ "duracao_s": 90.8,
+ "palavras": 269,
+ "visualizacoes": 125124,
+ "curtidas": 3814,
+ "comentarios": 354,
+ "seguidores_perfil": 457000,
+ "razao": 2.9451,
+ "alcance": 0.2738,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "POL",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 4.5,
+   "texto": "As pessoas estão tão ansiosas que o saudável tem se tornado errado. Parece",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CREN",
+   "ini": 4.5,
+   "fim": 19.0,
+   "texto": "que principalmente pras mulheres existe essa ideia de que se você tá num relacionamento, começando nesse relacionamento, mas ele não tá caminhando, você não tem uma certeza que você vai namorar com aquela pessoa, você tá perdendo tempo. Só",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 19.0,
+   "fim": 36.8,
+   "texto": "que a fase de ficante é exatamente o momento de você conhecer de fato alguém. Você tá descobrindo como que essa pessoa se comporta, se existe compatibilidade de verdade no dia a dia, se você gosta de estar com ela, isso não necessariamente precisa terminar num namoro.",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 36.8,
+   "fim": 58.7,
+   "texto": "Esse discurso de apressar as coisas é muito perigoso, principalmente pra nós. Porque a gente, mulher, precisa observar de fato se aquele homem é realmente quem ele diz ser, pra não cair numa cilada. Você já parou pra pensar que talvez ela nem queira namorar aquele cara? E que mulheres também podem se permitir aproveitar essa fase de ficante?",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 58.7,
+   "fim": 89.6,
+   "texto": "O problema é que quando a gente tem toda essa vontade de ser escolhida, ela fica tão grande que você começa a enxergar cada ficada como uma oportunidade de chegar ao namoro. E aí ao invés de você observar quem tá na sua frente, esse homem, né, e perceber se de fato ele faz sentido pra você, a sua atenção fica concentrada toda em observar os sinais de que ele tá interessado, em agradar ele, em descobrir se ele vai querer alguma coisa. Se",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "CTA",
+   "ini": 89.6,
+   "fim": 100.0,
+   "texto": "você quer parar de cair nessas regras que a internet inventa pra ter um relacionamento e quer construir algo com base na psicologia, já me segue aqui.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Ficante é / atraso de / vida. / Nada é tao / nossos sonhos / @laragodoili / aragodoili e dailysecretodalara / Seguir / CERTIFICADO / Esse post viralizou e fiquei / chocadaem quanta gente / nosso,quanto / ndo precisa de legenda / concordacom isso! / chocada em quanta gente",
+ "gancho_fala": "As pessoas estão tão ansiosas que o saudável tem se tornado errado.",
+ "legenda": {
+  "texto": "Quando você decide o FINAL antes de conhecer o personagem, entra em cena o viés de confirmação ⬇️\n\nseu cérebro começa a procurar evidências de que aquela pessoa combina com a fantasia e a ignorar o que ameaça o roteiro.\n\nE cai na armadilha: quanto mais você precisa que dê certo, menos você consegue enxergar se realmente é bom.\n\nTerapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi\n\nPost de @laragodoiii",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "E cai na armadilha: quanto mais você precisa que dê certo, menos você consegue enxergar se realmente é bom."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": [
+  "psicologia-cognitiva"
+ ]
+}

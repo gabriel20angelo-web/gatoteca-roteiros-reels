@@ -1,0 +1,124 @@
+{
+ "id": "ref-psimyrelaferracini-DZIGMGLuNyk",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DZIGMGLuNyk",
+ "url": "https://www.instagram.com/reel/DZIGMGLuNyk/",
+ "data": "2026-06-03",
+ "duracao_s": 57.6,
+ "palavras": 155,
+ "visualizacoes": 284163,
+ "curtidas": 28477,
+ "comentarios": 87,
+ "seguidores_perfil": 55000,
+ "razao": 12.1807,
+ "alcance": 5.1666,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "LIM",
+ "temas": [
+  "limites",
+  "conversa-dificil-no-casal",
+  "culpa-e-vergonha",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica que ao consolar quem nos magoou acabamos apagando a própria dor, e que dá para acolher o outro sem abandonar o que sentimos.",
+ "tese": "Não é sua responsabilidade fazer o outro se sentir melhor depois de ele te magoar.",
+ "crenca_contestada": "Que falar da mágoa é um ataque e que cabe a quem foi ferido aliviar o desconforto do outro.",
+ "virada": "Depois de descrever a cena de minimizar a própria dor, afirma que o desconforto do outro não é seu para resolver.",
+ "exemplo_central": "a pessoa que comunica a mágoa e depois tenta confortar quem a magoou",
+ "forma_central": "LIG-1 | Ao proteger o outro da culpa, você invalida o que sentiu.",
+ "conceitos": [
+  "invalidação-emocional",
+  "responsabilidade-emocional"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 9.0,
+   "texto": "Não é sua responsabilidade fazer o outro se sentir melhor depois de te magoar.",
+   "resumo": "Declara de saída que consolar quem magoou não é tarefa de quem foi magoado.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 9.0,
+   "fim": 43.2,
+   "texto": "Quantas vezes alguém fez algo que te magoou, você comunicou o que sentiu, e ao perceber que esse outro se sentiu desconfortável, você passou a tentar fazer com que ele se sentisse melhor. Assim, você acaba minimizando o que aconteceu e diminuindo o que você sentiu diante de algo que o outro fez.",
+   "resumo": "Reconstrói a cena em que a pessoa fala da mágoa, vê o desconforto do outro e passa a encolher o próprio sentimento.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 43.2,
+   "fim": 92.9,
+   "texto": "Mas é importante se lembrar que falar o que te feriu não é um ataque, e o desconforto e a culpa que esse outro pode sentir diante de perceber que te magoou não é sua responsabilidade resolver. Porque ao tentar proteger esse outro da culpa, você acaba por muitas vezes invalidando o que você sentiu. E existem outras formas dentro de uma relação de se acolher o que o outro sente sem abandonar o que você sente.",
+   "resumo": "Reenquadra: dizer o que feriu não agride, a culpa alheia não é problema seu, e há como acolher sem se abandonar.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 92.9,
+   "fim": 100.0,
+   "texto": "Porque a sua dor também merece ter espaço dentro dessa relação.",
+   "resumo": "Encerra afirmando que a dor de quem sofreu também tem lugar na relação.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Naoesua / responsabilidade",
+ "gancho_fala": "Não é sua responsabilidade fazer o outro se sentir melhor depois de te magoar.",
+ "legenda": {
+  "texto": "💭 existem outras formas dentro de uma relação de se acolher o que o outro sente, sem ser abandonando o que você sente!",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "💭 existem outras formas dentro de uma relação de se acolher o que o outro sente, sem ser abandonando o que você sente!"
+   }
+  ],
+  "acrescenta": "Repete a ideia final do vídeo em forma de reflexão para fixar a mensagem.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

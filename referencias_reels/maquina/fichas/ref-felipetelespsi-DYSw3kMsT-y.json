@@ -1,0 +1,120 @@
+{
+ "id": "ref-felipetelespsi-DYSw3kMsT-y",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DYSw3kMsT-y",
+ "url": "https://www.instagram.com/reel/DYSw3kMsT-y/",
+ "data": "2026-05-13",
+ "duracao_s": 42.3,
+ "palavras": 105,
+ "visualizacoes": 8460,
+ "curtidas": 316,
+ "comentarios": 16,
+ "seguidores_perfil": 24000,
+ "razao": 0.8251,
+ "alcance": 0.3525,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "transtornos-e-diagnosticos",
+  "sociedade-e-cultura",
+  "arte-literatura-e-cinema"
+ ],
+ "abordagens": [
+  "fenomenologia",
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "albert-camus",
+   "papel": "citado",
+   "nome": "Albert Camus"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Critica a mania de diagnosticar mostrando personagens de ficção que seriam reduzidos a rótulos.",
+ "tese": "Diagnosticar tira a subjetividade e dá ilusão de controle.",
+ "crenca_contestada": "Que dar um diagnóstico explica a pessoa e dá controle sobre ela.",
+ "virada": "Depois da lista de personagens diagnosticados, o vídeo passa a dizer que o diagnóstico só dá sensação ilusória de controle.",
+ "exemplo_central": "os personagens Magali, Cebolinha, Mônica e o do Estrangeiro, diagnosticados",
+ "forma_central": "SEN-5 | Personagens de ficção rotulados mostram o que o diagnóstico apaga.",
+ "conceitos": [
+  "diagnostico",
+  "subjetividade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "EXEM",
+   "ini": 0.0,
+   "fim": 73.3,
+   "texto": "Engraçado, né, que se dependesse de vocês, a Magali teria transtorno de ansiedade, o Cebolinha teria trauma, por isso ele fala errado, a Mônica teria aspectos de agressividade e Todd. O personagem do Camus, do estrangeiro, ainda bem que é um livro antigo, porque hoje em dia ele seria diagnosticado, psicose, eu tive e não teria livro nenhum, é isso. O personagem de Noites Brancas seria só um melancólico, a gente não precisa falar da história dele.",
+   "resumo": "Ironiza diagnósticos de personagens como Magali, Cebolinha, Mônica e o do Estrangeiro.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 73.3,
+   "fim": 100.0,
+   "texto": "tira toda a sua objetividade o que fica com essa porra de diagnóstico essa sensação ilusória de um controle que vocês querem ter, diagnosticando todo mundo ai, toma",
+   "resumo": "Argumenta que o diagnóstico tira a subjetividade e dá ilusão de controle.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Engraçado, né, que se dependesse de vocês, a Magali teria transtorno de ansiedade, o Cebolinha teria trauma, por isso ele fala errado, a Mônica teria aspectos de agressividade e Todd.",
+ "legenda": {
+  "texto": "Diagnóstico, diagnóstico, rótulos, nomes...\n\nE a subjetividade se perder em um encaixa no padrão social pra voltar em ser mais um.\n\nE eu não tô falando só da psiquiatria, psicanalistas também.\n\nDa uma olhada no texto \"onde estão os loucos hoje\", da Sônia Barros na revista Cult de abril.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Diagnóstico, diagnóstico, rótulos, nomes..."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "E a subjetividade se perder em um encaixa no padrão social pra voltar em ser mais um."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "E eu não tô falando só da psiquiatria, psicanalistas também."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Da uma olhada no texto \"onde estão os loucos hoje\", da Sônia Barros na revista Cult de abril."
+   }
+  ],
+  "acrescenta": "Estende a crítica a psicanalistas e indica um texto sobre onde estão os loucos hoje.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "fenomenologia"
+ ]
+}

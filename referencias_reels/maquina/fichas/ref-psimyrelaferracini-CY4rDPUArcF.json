@@ -1,0 +1,132 @@
+{
+ "id": "ref-psimyrelaferracini-CY4rDPUArcF",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "CY4rDPUArcF",
+ "url": "https://www.instagram.com/reel/CY4rDPUArcF/",
+ "data": "2022-01-18",
+ "duracao_s": 50.5,
+ "palavras": 170,
+ "visualizacoes": 6681,
+ "curtidas": 399,
+ "comentarios": 6,
+ "seguidores_perfil": 55000,
+ "razao": 0.2864,
+ "alcance": 0.1215,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "ansiedade",
+  "relacionamento-amoroso",
+  "ciume"
+ ],
+ "abordagens": [
+  "tcc"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra com um exemplo como a ansiedade leva a imaginar o pior do parceiro e provocar brigas.",
+ "tese": "A ansiedade não trabalhada gera pensamentos catastróficos que desgastam o relacionamento.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o parceiro que some e é imaginado como infiel",
+ "forma_central": "LIG-2 | A ansiedade gera pensamento catastrófico, que gera acusação, que gera briga e desgaste.",
+ "conceitos": [
+  "pensamento-catastrofico"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 7.1,
+   "texto": "Você sabe como a sua ansiedade pode estar atrapalhando o seu relacionamento? Então",
+   "resumo": "Pergunta como a ansiedade pode atrapalhar a relação.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PROM",
+   "ini": 7.1,
+   "fim": 11.8,
+   "texto": "vem comigo que eu vou te falar. Pessoas",
+   "resumo": "Promete explicar.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 11.8,
+   "fim": 29.4,
+   "texto": "ansiosas que não conhecem e não trabalham a sua ansiedade costumam ter pensamentos muito catastróficos e imaginam na maioria das vezes que o pior vai acontecer ou está acontecendo.",
+   "resumo": "Descreve o pensamento catastrófico de quem não trabalha a ansiedade.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "EXEM",
+   "ini": 29.4,
+   "fim": 84.1,
+   "texto": "Então, por exemplo, seu namorado ou sua namorada somem por um período de tempo, você não consegue falar com ele ou com ela. Automaticamente, a sua ansiedade faz com que você comece a imaginar que o pior está acontecendo, então que o outro está te traindo, por exemplo. E isso vai se tornando tão real que você passa a acreditar nesse pensamento. E quando você consegue falar com o outro, você já chega com um tom de acusação. E isso acaba gerando brigas, discussões, o que acaba desgastando cada vez mais o relacionamento.",
+   "resumo": "Ilustra com o parceiro que some, a suspeita de traição, a acusação e as brigas.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "APLIC",
+   "ini": 84.1,
+   "fim": 100.0,
+   "texto": "Por isso a importância de você buscar conhecer e trabalhar a sua ansiedade para que você consiga diferenciar o que é real e o que não é.",
+   "resumo": "Recomenda conhecer e trabalhar a ansiedade para distinguir real de imaginado.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "pode estar atrapalhando o seu / relacionamento?",
+ "gancho_fala": "Você sabe como a sua ansiedade pode estar atrapalhando o seu relacionamento?",
+ "legenda": {
+  "texto": "🦋 Você sabe como sua ansiedade pode estar atrapalhando o seu relacionamento?",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "🦋 Você sabe como sua ansiedade pode estar atrapalhando o seu relacionamento?"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

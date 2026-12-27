@@ -1,0 +1,124 @@
+{
+ "id": "ref-psimyrelaferracini-CitEgnBgQLz",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "CitEgnBgQLz",
+ "url": "https://www.instagram.com/reel/CitEgnBgQLz/",
+ "data": "2022-09-19",
+ "duracao_s": 34.9,
+ "palavras": 90,
+ "visualizacoes": 11877,
+ "curtidas": 520,
+ "comentarios": 10,
+ "seguidores_perfil": 55000,
+ "razao": 0.5091,
+ "alcance": 0.2159,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "limites",
+  "agradar-os-outros",
+  "autocobranca",
+  "familia"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "HIS",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga compartilha aprendizados pessoais sobre expectativas dos outros, limites e autocobrança.",
+ "tese": "Aprendi, como psicóloga, que não somos responsáveis por atender expectativas alheias, que limites incomodam só quem lucrava sem eles e que não dá para dar conta de tudo.",
+ "crenca_contestada": "Que somos responsáveis por corresponder às expectativas dos outros, inclusive dos pais, e por dar conta de tudo.",
+ "virada": null,
+ "exemplo_central": "os aprendizados da psicóloga na prática clínica",
+ "forma_central": "COM-1 | Uma lista de aprendizados: expectativas alheias, limites e autocobrança.",
+ "conceitos": [
+  "limites",
+  "expectativas-dos-outros"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "RELATO",
+   "ini": 0.0,
+   "fim": 23.3,
+   "texto": "Depois que me tornei psicóloga, pude evoluir e aprender muito, tanto com meus estudos, como com as vivências das minhas pacientes.",
+   "resumo": "Situa o relato: a evolução pessoal veio dos estudos e da vivência com as pacientes.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 23.3,
+   "fim": 50.0,
+   "texto": "Aprendi que nós não somos responsáveis em atingir as expectativas que o outro deposita em nós, mesmo que essas expectativas venham dos nossos pais.",
+   "resumo": "Defende que atender expectativas alheias, mesmo as dos pais, não é obrigação nossa.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 50.0,
+   "fim": 80.0,
+   "texto": "Consegui aprender que as únicas pessoas que se incomodam quando nós colocamos os nossos limites são aquelas que se beneficiavam de alguma maneira quando eles não existiam.",
+   "resumo": "Afirma que quem se incomoda com limites é quem ganhava com a sua ausência.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "VALID",
+   "ini": 80.0,
+   "fim": 100.0,
+   "texto": "E aprendi que não é possível dar conta de tudo, então não devemos nos cobrar como se fossem.",
+   "resumo": "Fecha validando que ninguém dá conta de tudo e que a autocobrança deve diminuir.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Depois que me tornei psicóloga, pude evoluir e aprender muito, tanto com meus estudos, como com as vivências das minhas pacientes.",
+ "legenda": {
+  "texto": "Alguns dos aprendizados que pude ter na minha caminhada até aqui, espero que faça sentido para vocês 🤍",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Alguns dos aprendizados que pude ter na minha caminhada até aqui, espero que faça sentido para vocês 🤍"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

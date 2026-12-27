@@ -1,0 +1,117 @@
+{
+ "id": "ref-psimyrelaferracini-C6erX-dP1uU",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "C6erX-dP1uU",
+ "url": "https://www.instagram.com/reel/C6erX-dP1uU/",
+ "data": "2024-05-02",
+ "duracao_s": 67.2,
+ "palavras": 185,
+ "visualizacoes": 10516,
+ "curtidas": 386,
+ "comentarios": 6,
+ "seguidores_perfil": 55000,
+ "razao": 0.4508,
+ "alcance": 0.1912,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "EMO",
+ "temas": [
+  "relacionamento-amoroso",
+  "emocoes-e-corpo",
+  "defesas-psiquicas"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica que quem foge das próprias emoções costuma ter dificuldade de acolher o parceiro, e sugere buscar ajuda.",
+ "tese": "Quem evita os próprios sentimentos tende a evitar os do outro, o que gera conflito na relação.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "a pessoa que evita os sentimentos no relacionamento",
+ "forma_central": "LIG-1 | Evitar as próprias emoções leva a evitar as do outro e a conflitos.",
+ "conceitos": [
+  "evitacao-emocional",
+  "empatia"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 5.9,
+   "texto": "Pessoas que evitam os próprios sentimentos, provavelmente evitarão os seus também.",
+   "resumo": "Enuncia que evitar os próprios sentimentos leva a evitar os alheios.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 5.9,
+   "fim": 71.4,
+   "texto": "Normalmente, pessoas que têm dificuldade de lidar com as próprias emoções, sentem que é desconfortável lidar com as emoções dos outros, porque elas têm uma dificuldade de acolher e compreender aquilo que o outro sente. E isso pode resultar numa falta de empatia, ou até mesmo numa tentativa de sempre evitar situações que ela vai ter que entrar em contato com aquilo que o outro sente. E isso dentro de uma relação traz muitos conflitos. Porque normalmente, quando você se relaciona com uma pessoa que tem a tendência a evitar aquilo que sente e aquilo que o outro sente também, como você vai se sentir acolhida e ouvida quando você precisa compartilhar aquilo que você está sentindo em relação àquele relacionamento? E",
+   "resumo": "Descreve como a dificuldade com as próprias emoções afeta a empatia e o acolhimento no casal.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 71.4,
+   "fim": 100.0,
+   "texto": "aí a importância de se uma pessoa se sente extremamente desconfortável com o que ela sente, com o que o outro sente, de buscar por uma ajuda para conseguir compreender o que é que está por trás dessa dificuldade e dessa tentativa de sempre evitar entrar em contato com o que sente.",
+   "resumo": "Recomenda buscar ajuda para entender o que há por trás da evitação.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Pessoas que evitam os / proprios sentimentos / provavelmente evitarao / os seus também.",
+ "gancho_fala": "Pessoas que evitam os próprios sentimentos, provavelmente evitarão os seus também.",
+ "legenda": {
+  "texto": "vi essa frase em um post da @capivarinhapantaneira e na hora pensei em fazer um vídeo sobre isso, porque é algo extremamente comum acontecer dentro de relacionamentos e também extremamente conflituoso. \n\nme conta se você já se relacionou com alguém que tem dificuldade em lidar com os próprios sentimentos e por isso evita os seus e como você se sentiu ❤️‍🩹",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "vi essa frase em um post da @capivarinhapantaneira e na hora pensei em fazer um vídeo sobre isso, porque é algo extremamente comum acontecer dentro de relacionamentos e também extremamente conflituoso."
+   },
+   {
+    "b": "PERG",
+    "texto": "me conta se você já se relacionou com alguém que tem dificuldade em lidar com os próprios sentimentos e por isso evita os seus e como você se sentiu ❤️‍🩹"
+   }
+  ],
+  "acrescenta": "Cita a origem da frase e convida o público a contar sua experiência.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

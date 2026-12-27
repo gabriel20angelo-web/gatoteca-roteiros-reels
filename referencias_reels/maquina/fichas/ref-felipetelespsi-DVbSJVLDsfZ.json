@@ -1,0 +1,156 @@
+{
+ "id": "ref-felipetelespsi-DVbSJVLDsfZ",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DVbSJVLDsfZ",
+ "url": "https://www.instagram.com/reel/DVbSJVLDsfZ/",
+ "data": "2026-03-03",
+ "duracao_s": 152.4,
+ "palavras": 457,
+ "visualizacoes": 9292,
+ "curtidas": 271,
+ "comentarios": 7,
+ "seguidores_perfil": 24000,
+ "razao": 0.9063,
+ "alcance": 0.3872,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "tecnica-clinica",
+  "psicanalise"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "trecho": "o analista faz semblante de objeto a, porque o objeto a não tem sentido",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Explica, com o exemplo de quem não quer ser igual à mãe, como o analista responde sem dar sentido ao que o paciente diz, para o desejo aparecer.",
+ "tese": "Fazer semblante de objeto a é devolver sentido vazio, questionando a lógica do discurso do paciente sem completá-lo com sentido de fora.",
+ "crenca_contestada": "Que o analista deve ajudar o paciente dando sentido, concordando ou interpretando o que ele diz.",
+ "virada": "Do exemplo da mãe chata, em que o analista seria tentado a concordar, para a explicação de que fazer semblante é questionar a lógica do discurso.",
+ "exemplo_central": "o paciente que não quer ser igual à mãe chata",
+ "forma_central": "OPO-2 | Dar sentido ao que o paciente diz de um lado, devolver sentido vazio do outro: o primeiro fecha o discurso, o segundo faz o fantasma reaparecer.",
+ "conceitos": [
+  "semblante",
+  "objeto-a",
+  "sentido-vazio",
+  "fantasma"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "EXEM",
+   "ini": 0.0,
+   "fim": 5.7,
+   "texto": "Bom, a questão é que eu não quero ser igual a minha mãe. Sem glã, sentido branco, sentido vazio. Como eu faço sentido vazio na prática? Como",
+   "resumo": "Abre com a dúvida de como aplicar na prática o sentido vazio, usando o caso de alguém que rejeita se parecer com a mãe.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "APLIC",
+   "ini": 5.7,
+   "fim": 25.2,
+   "texto": "eu faço sentido vazio, que é alguém falar alguma coisa, e você devolver um sentido vazio. Devolver um não entendi. Fala de novo. Isso não tem sentido. Isso não ficou claro pra mim. Só que o que a gente precisa fazer é não sentido lógico. Como se a gente estivesse dizendo, mas isso não faz lógica. Não faz lógica com o conteúdo que você recebeu. Se você precisar pegar um conteúdo de fora e incluir para fazer sentido, quer dizer que você está fazendo o contrário de semblante. Que",
+   "resumo": "Mostra a técnica: responder com não entendi ou pedir que repita, apontando falta de lógica interna e evitando importar conteúdo alheio.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 25.2,
+   "fim": 56.0,
+   "texto": "é algo como, eu não quero ser igual a minha mãe. A analista pensa assim, né? Bom, aqui teve uma sessão que ela disse que a mãe é muito chata. Não quero ser igual a minha mãe porque minha mãe é chata. Não quero ser chata. Aí o analista pode fazer, por quê? Qual o problema de ser chata? Se o cara da Polícia Federal não for chato no aeroporto com tal coisa, se eu não for chato, se eu não for minucioso, isso não pode ser um trabalho. Só que o que o analista faz nesta posição? Ele pode ter a ideia de, cara, eu concordo que não é legal ser chato. Mas se eu estou trabalhando com significante, eu vou lembrar que aquela articulação de fala está trazendo um chato para mim, para eu me dar por satisfeito.",
+   "resumo": "Desenvolve o caso da mãe chata, em que o analista resiste a concordar e se apega ao significante que o paciente trouxe.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 56.0,
+   "fim": 84.9,
+   "texto": "Então, o que é fazer semblante? Mas qual é a questão de ser chato? Qual é a questão de ser igual a sua mãe? Então eu só vou fazendo o outro perceber que ele construiu essa ideia de não ser chato, que ele colocou, criou essa realidade, se eu questionar a lógica do discurso. Eu não quero ser mãe da minha mãe. Analista pode ficar bom. Eu quero ser mãe da minha mãe porque eu não quero cuidar da minha mãe. Eu estou entendendo de propósito. Eu estou substituindo no meu entendimento, eu estou dando sentido. Estou pegando de outro lugar Para além do discurso do próprio paciente Que é um discurso lógico Eu estou indo para além disso, voltando Substituindo item que são metáforas Eu estou perdendo o real da coisa",
+   "resumo": "Define semblante como questionar a lógica do discurso e contrasta com substituir por metáforas, o que faz perder o real.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 84.9,
+   "fim": 100.0,
+   "texto": "E por que o analista faz semblante de objeto A? Porque o objeto A não tem objeto Ele não tem sentido É aquilo que causa com que o outro Tente preenchê-lo Quando você indaga o outro em alguma coisa O famoso Fale mais sobre isso Aí eu faço semblante de objeto A e vejo a operação do fantasma acontecer de novo com o mesmo objeto, nessa mesma posição.",
+   "resumo": "Fecha ligando a técnica ao objeto a, que não tem sentido e faz o outro tentar preenchê-lo, revelando de novo o fantasma.",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "semblante / 'sens-blanc\" (sentido branco/vazio) / Lacan- Seminario 22-RSI / (1974-1975)",
+ "gancho_fala": "Bom, a questão é que eu não quero ser igual a minha mãe.",
+ "legenda": {
+  "texto": "Pensar o semblante de Lacan pela via da lógica ajuda em pensar nele no ato da análise.\n\nNão se trata só de fazer cara de poste, tem toda uma teoria da linguagem e do ato analítico por trás.\n\nPensando nisso que falei, lembre-se agora que Lacan fala que o analista faz semblante de objeto a.\n\nDiscurso do analista lá no Seminário 17 e 18 amarram bem essa teoria também. \n\nFaz sentido??",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Pensar o semblante de Lacan pela via da lógica ajuda em pensar nele no ato da análise."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Não se trata só de fazer cara de poste, tem toda uma teoria da linguagem e do ato analítico por trás."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Pensando nisso que falei, lembre-se agora que Lacan fala que o analista faz semblante de objeto a."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Discurso do analista lá no Seminário 17 e 18 amarram bem essa teoria também."
+   },
+   {
+    "b": "PERG",
+    "texto": "Faz sentido??"
+   }
+  ],
+  "acrescenta": "Situa a técnica numa teoria da linguagem e do ato analítico e indica os Seminários 17 e 18 para aprofundar.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

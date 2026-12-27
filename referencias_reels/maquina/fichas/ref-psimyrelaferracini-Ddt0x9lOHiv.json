@@ -1,0 +1,134 @@
+{
+ "id": "ref-psimyrelaferracini-Ddt0x9lOHiv",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "Ddt0x9lOHiv",
+ "url": "https://www.instagram.com/reel/Ddt0x9lOHiv/",
+ "data": "2026-09-25",
+ "duracao_s": 86.7,
+ "palavras": 221,
+ "visualizacoes": 63325,
+ "curtidas": 2359,
+ "comentarios": 19,
+ "seguidores_perfil": 55000,
+ "razao": 2.7144,
+ "alcance": 1.1514,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "EMO",
+ "temas": [
+  "ressentimento-e-perdao",
+  "termino-e-separacao",
+  "sofrimento-emocional"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica que o ressentimento prende a uma versão da história e que sair dele exige olhar para o que está nas suas mãos agora.",
+ "tese": "Enquanto estiver presa ao ressentimento, é muito difícil seguir em frente; seguir é recuperar a própria responsabilidade.",
+ "crenca_contestada": "Que ter a dor validada e provar que o outro errou basta para superar.",
+ "virada": "Admite que o outro pode ter sido injusto, mas diz que validar a dor nem sempre basta para sair dela.",
+ "exemplo_central": null,
+ "forma_central": "OPO-3 | O outro pode ter errado de fato, mas olhar para a sua parte pesa mais para seguir em frente.",
+ "conceitos": [
+  "ressentimento",
+  "elaboração",
+  "narrativa"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 5.9,
+   "texto": "Enquanto você estiver presa ao ressentimento, vai ser muito difícil seguir em frente. Isso",
+   "resumo": "Afirma que o ressentimento dificulta seguir adiante.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 5.9,
+   "fim": 43.9,
+   "texto": "porque o ressentimento nos prende numa versão muito específica dessa história. Uma versão que a gente revisita por diversas vezes em relação àquilo que aconteceu, àquilo que nos feriu, àquilo que o outro fez. E quanto mais essa narrativa se repete, mais difícil fica se desvincular dela. E muitas vezes, enquanto você está presa ali, começa a procurar por pessoas que confirmem essa versão. De que você estava certa, de que o que o outro fez foi injusto, e talvez realmente tenha sido. Mas",
+   "resumo": "Mostra como se revisita sempre a mesma versão dos fatos e se buscam pessoas que a confirmem.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 43.9,
+   "fim": 62.9,
+   "texto": "só validar a dor nem sempre é o suficiente para conseguir sair dela. Porque chega em um momento que para além de reconhecer aquilo que o outro fez, você precisa parar para olhar para aquilo que está nas suas mãos agora. E",
+   "resumo": "Vira dizendo que validar a dor não basta e é preciso olhar para o que está ao alcance.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 62.9,
+   "fim": 80.5,
+   "texto": "se questionar, o que eu faço com essa história daqui para frente? O que eu preciso elaborar? O que eu ainda preciso aceitar? Que escolha eu preciso fazer hoje para não continuar vivendo em função daquilo que aconteceu?",
+   "resumo": "Propõe perguntas sobre o que elaborar, aceitar e escolher hoje.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 80.5,
+   "fim": 100.0,
+   "texto": "Seguir em frente não é sobre apagar a responsabilidade do outro, mas sim sobre recuperar a sua. Porque enquanto toda a sua energia estiver voltada em provar o quanto você foi ferida, sobra pouco espaço para conseguir olhar para aquilo que vem depois.",
+   "resumo": "Conclui que seguir não apaga a culpa alheia, mas devolve a própria responsabilidade.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Enguanto / presaao",
+ "gancho_fala": "Enquanto você estiver presa ao ressentimento, vai ser muito difícil seguir em frente.",
+ "legenda": {
+  "texto": "para se aprofundar mais nessa reflexão indico o curso “Luto, Rejeição e Abandono” da @casadosaber — 10% com 🏷️MYRELAOFF",
+  "blocos": [
+   {
+    "b": "PUBLI",
+    "texto": "para se aprofundar mais nessa reflexão indico o curso “Luto, Rejeição e Abandono” da @casadosaber — 10% com 🏷️MYRELAOFF"
+   }
+  ],
+  "acrescenta": "Indica um curso sobre luto, rejeição e abandono com cupom.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

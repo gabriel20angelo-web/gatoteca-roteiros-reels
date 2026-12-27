@@ -1,0 +1,202 @@
+{
+ "id": "ref-felipetelespsi-DOdkxVuDo5s",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DOdkxVuDo5s",
+ "url": "https://www.instagram.com/reel/DOdkxVuDo5s/",
+ "data": "2025-09-11",
+ "duracao_s": 62.2,
+ "palavras": 169,
+ "visualizacoes": 19221,
+ "curtidas": 684,
+ "comentarios": 30,
+ "seguidores_perfil": 24000,
+ "razao": 1.8747,
+ "alcance": 0.8009,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "tecnica-clinica",
+  "inconsciente"
+ ],
+ "abordagens": [
+  "lacan",
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "ferdinand-de-saussure",
+   "papel": "base",
+   "obra": "Curso de Linguística Geral",
+   "nome": "Ferdinand de Saussure"
+  },
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "obra": "A instância da letra no inconsciente ou a razão desde Freud",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Explica com a palavra \"culpa\" como o analista escuta um termo como significante, afastando o sentido para ouvir associações pelo som.",
+ "tese": "Algo só é significante pelo manejo do analista: ao dar sentido à culpa, ela deixa de ser significante, então é preciso ouvir o som sem amarrar o significado.",
+ "crenca_contestada": "Que dar nome de sentimento ao que o paciente diz ajude a tratá-lo como significante.",
+ "virada": "Mostra que ao chamar culpa de sentimento, o analista a transforma em signo e perde o significante.",
+ "exemplo_central": "a palavra culpa associada a vulva",
+ "forma_central": "OPO-4 | Significante e signo soam iguais, mas o sentido atribuído ao som desfaz o significante.",
+ "conceitos": [
+  "significante",
+  "signo",
+  "escuta-analitica",
+  "arbitrariedade-do-signo"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "EXEM",
+   "ini": 0.0,
+   "fim": 30.8,
+   "texto": "Alguém diz assim numa clínica, essa culpa que eu percebo aparece toda vez que acontece tal coisa. E aí o analista pensa assim, construindo o caso. Bom, vou apostar em culpa como significante. Notei aqui do lado, S1, S2, o que eu quiser. Vamos separar para ver se isso funciona como significante. E",
+   "resumo": "Dá o caso de analista que, ao ouvir culpa recorrente, aposta nela como significante.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 30.8,
+   "fim": 74.6,
+   "texto": "aí ele faz um manejo do tipo assim, quando você sente essa culpa, essa pergunta faz algo muito natural também, que é a gente colocar alguma coisa para significante e quando vamos apontar como significante, isso deixa de ser significante. Porque quando eu estou dizendo para o outro, quando você sente culpa, eu estou chamando culpa de sentimento. Se você está dando sentido para o som culpa, automaticamente isso deixa de ser significante. Então",
+   "resumo": "Argumenta que nomear culpa como sentimento lhe dá sentido e tira dela o estatuto de significante.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 74.6,
+   "fim": 82.2,
+   "texto": "o que define também alguma coisa como significante é o seu manejo.",
+   "resumo": "Afirma que o manejo é o que define algo como significante.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 82.2,
+   "fim": 100.0,
+   "texto": "O analista tem que ser capaz de ouvir culpa de uma forma que culpa pode fazer associação com vulva. E aí o som me ajuda a não amarrar o significado.",
+   "resumo": "Pede ouvir culpa pelo som, de modo que associe a outra palavra sem fixar significado.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / numa clinica ne / Como que \"eleva\" algo para significante???",
+ "gancho_fala": "Alguém diz assim numa clínica, essa culpa que eu percebo aparece toda vez que acontece tal coisa.",
+ "legenda": {
+  "texto": "Ao \"elevar ao estatuto de significante\" um conteúdo da análise o analista aposta em quebrar a linearidade e arbitrariedade do signo linguistico (Saussure).\n\nTá, mas tá em Lacanês, vamos melhorar:\n\nImagina que alguém te diz \"Eu viu tribola hoje\".\nVocê entendeu?\nEu não.\nPois é.\nA ideia (meramente didática aqui) é que você tome algo como significante e faça esse esforço de desentende-la assim como o \"tribola\" ali em cima.\n\nNaturalmente, vamos amarrar significado ao que escutamos e ta tudo bem, analista não tem o poder mágico de escutar significante, por isso a gente escuta, ok, tira o sentido de propósito e volta.\n\nÉ uma escuta dupla, duas direções pelo menos e não excludente.\nApostar em algo como significante não ESCUTAR DIFERENTE  do natural, é estudar ALÉM,  escutar MAIS...\n\nPor aí...\n\n😘\n\nReferências boas para p assunto:\n\n- Curso de Linguística Geral - Saussure \n- Instância da letra e a razão desde Freud - Lacan\n- Baco Exu do Blues, Djonga, Chico Buarque, Liniker e/ou qualquer músico e/ou poeta que saiba dançar com as palavras.\n\n🎥@fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Ao \"elevar ao estatuto de significante\" um conteúdo da análise o analista aposta em quebrar a linearidade e arbitrariedade do signo linguistico (Saussure)."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Tá, mas tá em Lacanês, vamos melhorar:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Imagina que alguém te diz \"Eu viu tribola hoje\"."
+   },
+   {
+    "b": "PERG",
+    "texto": "Você entendeu?"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Eu não."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Pois é."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "A ideia (meramente didática aqui) é que você tome algo como significante e faça esse esforço de desentende-la assim como o \"tribola\" ali em cima."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Naturalmente, vamos amarrar significado ao que escutamos e ta tudo bem, analista não tem o poder mágico de escutar significante, por isso a gente escuta, ok, tira o sentido de propósito e volta."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "É uma escuta dupla, duas direções pelo menos e não excludente."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Apostar em algo como significante não ESCUTAR DIFERENTE  do natural, é estudar ALÉM,  escutar MAIS..."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Por aí..."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "😘"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Referências boas para p assunto:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "- Curso de Linguística Geral - Saussure"
+   },
+   {
+    "b": "FONTE",
+    "texto": "- Instância da letra e a razão desde Freud - Lacan"
+   },
+   {
+    "b": "FONTE",
+    "texto": "- Baco Exu do Blues, Djonga, Chico Buarque, Liniker e/ou qualquer músico e/ou poeta que saiba dançar com as palavras."
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥@fernandaestessi"
+   }
+  ],
+  "acrescenta": "Traduz o jargão com o exemplo \"tribola\" e indica leituras e artistas para estudar o tema.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "id": "ref-felipetelespsi-DffyZfusKYe",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DffyZfusKYe",
+ "url": "https://www.instagram.com/reel/DffyZfusKYe/",
+ "data": "2026-11-08",
+ "duracao_s": 175.3,
+ "palavras": 544,
+ "visualizacoes": 9069,
+ "curtidas": 597,
+ "comentarios": 36,
+ "seguidores_perfil": 24000,
+ "razao": 0.8845,
+ "alcance": 0.3779,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "habitos-e-repeticao",
+  "arte-literatura-e-cinema"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  },
+  {
+   "slug": "edgar-allan-poe",
+   "papel": "base",
+   "nome": "Edgar Allan Poe"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-carta-roubada",
+   "tipo": "estudo",
+   "titulo": "Seminário sobre A carta roubada"
+  },
+  {
+   "slug": "poe-a-carta-roubada",
+   "tipo": "livro",
+   "titulo": "A carta roubada"
+  }
+ ],
+ "em_uma_frase": "Usa o conto de Poe lido por Lacan para mostrar que as posições se repetem mesmo quando os personagens trocam de lugar.",
+ "tese": "No conto da carta roubada, quem ocupa cada lugar é definido pela relação com a carta, e não pelo personagem, o que ilustra a repetição.",
+ "crenca_contestada": "O personagem define a própria posição na estrutura.",
+ "virada": "Dupin troca a carta e as posições se invertem: é a carta que determina cada lugar.",
+ "exemplo_central": "a carta roubada pelo ministro",
+ "forma_central": "SEN-4 | Os personagens mudam, mas a mesma estrutura de três lugares em torno da carta se repete.",
+ "conceitos": [
+  "automatismo-de-repetição",
+  "significante",
+  "estrutura"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 4.0,
+   "texto": "O Lacan usa o conto da carta roubada de Edgar Allan Poe para explicar como funciona o automatismo de repetição. Vamos lá.",
+   "resumo": "Apresenta a promessa: usar o conto de Poe para explicar a repetição em Lacan.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CASO",
+   "ini": 4.0,
+   "fim": 17.5,
+   "texto": "Então, nesse conto, basicamente, no começo, a rainha recebe uma carta. E quando a rainha recebe uma carta, o rei entra em cena e o rei não sabe de nada. E, aparentemente, o rei não pode saber dessa carta. O ministro entra na sala e percebe toda essa cena e pega e troca a carta. A rainha não pode fazer nada, afinal, ela vai fazer um alarme e o rei vai ficar sabendo. O",
+   "resumo": "Narra a cena inicial: a rainha recebe a carta, o rei não pode saber e o ministro a troca por outra.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 17.5,
+   "fim": 31.6,
+   "texto": "Lacan vai explicar que os três personagens se posicionam em três estruturas. O rei fica na posição de quem não sabe da carta. A rainha fica na posição de quem sabe o que o rei não sabe. E ela tem a carta. E o ministro, na verdade, ele sabe de toda a cena. Ele sabe da carta, sabe o que o rei não sabe e sabe o que a rainha não quer que o rei saiba.",
+   "resumo": "Distribui três posições: quem nada sabe, quem sabe o que o outro ignora e quem enxerga a cena toda.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CASO",
+   "ini": 31.6,
+   "fim": 46.1,
+   "texto": "Então, diante desse roubo, a rainha chama a polícia e pede ajuda. A polícia passa meses e meses em todos os lugares no escritório do ministro e nunca acha a carta. Procura dentro de livros em todo lugar. Diante disso, a polícia pede ajuda para Dupin, o detetive. Dupin vai até o ministro, até o lugar dele e percebe que a carta está ali destacada, à vista de todos. E ela está tão óbvia que a polícia não percebeu.",
+   "resumo": "Conta a busca inútil da polícia e a descoberta de Dupin de que a carta estava exposta à vista.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 46.1,
+   "fim": 67.1,
+   "texto": "E então, Lacan posiciona novamente os personagens em três posições na estrutura. Dessa vez, é a polícia que não sabe da carta, no lugar do rei. O ministro sabe que a polícia não sabe. E, portanto, deixa a carta óbvia e à vista. E o Dupin, nessa cena, é o que sabe de tudo. Pensa como pensa o ministro. Em determinada cena, o Dupin troca as cartas enganando o ministro sem ele perceber. Com isso, o ministro fica na posição de que não sabe de nada. Dessa vez, é Dupin que tem a carta e, portanto, é ele quem sabe. E as estruturas mudam. É sempre a carta que define a estrutura do todo. Ou",
+   "resumo": "Redistribui os papéis com Dupin no lugar de quem sabe tudo e conclui que a carta comanda a estrutura.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "PONTE",
+   "ini": 67.1,
+   "fim": 72.6,
+   "texto": "seja, o personagem não define a sua própria estrutura. É a carta que define as posições de cada um. Então, todos são ou não são em relação à carta.",
+   "resumo": "Reforça que ninguém define o próprio lugar, que depende da relação com a carta.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "MEC",
+   "ini": 72.6,
+   "fim": 84.9,
+   "texto": "Bom, Lacan vai destacar que uma carta sempre chega ao seu destino. E isso é uma parte importante do texto. Fazendo com que toda essa repetição tenha um objetivo que independe dos personagens. As outras vão se repetir, não importa quantas vezes. Bom, ele vai explicar isso também matematicamente, usando algo que ele vai chamar de repartitório. Mas isso fica para um outro vídeo. Para você pesquisar...",
+   "resumo": "Cita a ideia de que a carta chega ao destino e adia a formalização matemática.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "APLIC",
+   "ini": 84.9,
+   "fim": 91.7,
+   "texto": "Para você pesquisar mais sobre isso, eu sugiro o livro Lacan e a estrutura da cadeia significante, da psicanalista Lucena Salon. E o próprio texto do Lacan. O seminário da carta roubada que está lá nos escritos.",
+   "resumo": "Indica leituras: um livro de Salum e o próprio seminário.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 9,
+   "b": "PUBLI",
+   "ini": 91.7,
+   "fim": 100.0,
+   "texto": "Vamos ver mais desse conto da carta, o repartitório e vários outros itens que usam a lógica. O novo curso de lógica que vai começar dia 17. A lógica e o tempo em Lacan. Mais informações no link ou só manda mensagem. Até a próxima.",
+   "resumo": "Anuncia o curso de lógica em Lacan com data.",
+   "funcao": "vender",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "LACANIANDO·@felipetelespsi / O seminario sobreAcarta roubada / JacquesLacan·Escritos",
+ "gancho_fala": "O Lacan usa o conto da carta roubada de Edgar Allan Poe para explicar como funciona o automatismo de repetição.",
+ "legenda": {
+  "texto": "Uma rainha recebe uma carta. O rei entra na sala e não pode saber dela. O ministro percebe tudo e rouba a carta bem diante dos olhos da rainha.\n\nÉ com esse conto de Edgar Allan Poe que Lacan abre os Escritos, no Seminário sobre A carta roubada. Ele mostra que a cena tem três lugares:\n\n👁 quem não vê nada\n👁 quem vê que o outro não vê e se acha escondido\n👁 quem vê o que os dois deixam à mostra\n\nOs personagens mudam, a estrutura se mantém. Quem ocupa cada lugar não é definido pelo personagem, e sim pela relação dele com a carta. É assim que Lacan lê o automatismo de repetição: a carta é um significante, e é o deslocamento dela que determina os sujeitos.\n\nE, como diz Lacan, uma carta sempre chega ao seu destino.\n\n📚 Para saber mais:\n• Lacan e a estrutura da cadeia significante, de Luciana Salum - @lucianakpsalum\n@toro.editora \n• O seminário sobre A carta roubada, de Jacques Lacan, nos Escritos\n\n🎓 Quer ir além? No curso ao vivo A lógica e o tempo em Lacan vamos estudar a carta roubada e o repartitório, o sofisma dos três prisioneiros, o tempo lógico e muito mais.\n\n🗓 De 17/11 a 15/12, às terças, 20h\n💻 Ao vivo pelo Zoom, com gravação\n🎁 Bônus: e-book Lógica para Lacanianos\n👉 Inscrições: lacaniando.com.br/cursos ou me mande uma mensagem\n\nMúsica: “Sneaky Snitch”, Kevin MacLeod (incompetech.com), licença CC BY 4.0",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Uma rainha recebe uma carta. O rei entra na sala e não pode saber dela. O ministro percebe tudo e rouba a carta bem diante dos olhos da rainha."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "É com esse conto de Edgar Allan Poe que Lacan abre os Escritos, no Seminário sobre A carta roubada. Ele mostra que a cena tem três lugares:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "👁 quem não vê nada"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "👁 quem vê que o outro não vê e se acha escondido"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "👁 quem vê o que os dois deixam à mostra"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Os personagens mudam, a estrutura se mantém. Quem ocupa cada lugar não é definido pelo personagem, e sim pela relação dele com a carta. É assim que Lacan lê o automatismo de repetição: a carta é um significante, e é o deslocamento dela que determina os sujeitos."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "E, como diz Lacan, uma carta sempre chega ao seu destino."
+   },
+   {
+    "b": "FONTE",
+    "texto": "📚 Para saber mais:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "• Lacan e a estrutura da cadeia significante, de Luciana Salum - @lucianakpsalum"
+   },
+   {
+    "b": "FONTE",
+    "texto": "@toro.editora"
+   },
+   {
+    "b": "FONTE",
+    "texto": "• O seminário sobre A carta roubada, de Jacques Lacan, nos Escritos"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "🎓 Quer ir além? No curso ao vivo A lógica e o tempo em Lacan vamos estudar a carta roubada e o repartitório, o sofisma dos três prisioneiros, o tempo lógico e muito mais."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "🗓 De 17/11 a 15/12, às terças, 20h"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "💻 Ao vivo pelo Zoom, com gravação"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "🎁 Bônus: e-book Lógica para Lacanianos"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "👉 Inscrições: lacaniando.com.br/cursos ou me mande uma mensagem"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Música: “Sneaky Snitch”, Kevin MacLeod (incompetech.com), licença CC BY 4.0"
+   }
+  ],
+  "acrescenta": "Descreve os três lugares como olhares e afirma que a carta é um significante cujo deslocamento determina os sujeitos; acrescenta detalhes do curso.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

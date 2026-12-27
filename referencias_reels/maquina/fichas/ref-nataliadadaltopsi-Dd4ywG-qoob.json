@@ -1,0 +1,127 @@
+{
+ "id": "ref-nataliadadaltopsi-Dd4ywG-qoob",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "Dd4ywG-qoob",
+ "url": "https://www.instagram.com/reel/Dd4ywG-qoob/",
+ "data": "2026-09-29",
+ "duracao_s": 41.1,
+ "palavras": 144,
+ "visualizacoes": 853827,
+ "curtidas": 60938,
+ "comentarios": 111,
+ "seguidores_perfil": 457000,
+ "razao": 20.0971,
+ "alcance": 1.8683,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "conversa-dificil-no-casal",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "ANA",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Usa a história de dois que dividem um limão ao meio para mostrar que perguntar a necessidade do outro evita desperdício e frustração.",
+ "tese": "No relacionamento a gente supõe em vez de perguntar o que o outro precisa, e por isso divide mal e desperdiça.",
+ "crenca_contestada": "Que dividir meio a meio é a solução mais justa e prática.",
+ "virada": "Revela que cada um precisava de uma parte diferente do limão e que a divisão igual desperdiçou tudo.",
+ "exemplo_central": "o limão cortado ao meio",
+ "forma_central": "SEN-2 | O limão dividido é como o casal que supõe necessidades em vez de perguntar.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ANAL",
+   "ini": 0.0,
+   "fim": 23.6,
+   "texto": "Se nós dois precisamos de um limão, mas a gente só tem esse, qual que é a solução mais prática? Cortar no meio. Pois é, metade pra cada um e fim de papo, né?",
+   "resumo": "Propõe a cena de duas pessoas com um só limão e a saída aparentemente prática de cortá-lo ao meio.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 23.6,
+   "fim": 76.4,
+   "texto": "Só que a sua metade, você usou pra fazer a polpa do suco e jogou a casca fora. E na minha metade, eu só raspei a casca pra fazer uma receita e joguei a polpa fora. Ou seja, a gente tinha 100% do que cada um precisava no mesmo limão. Mas como nenhum dos dois teve a paciência de perguntar pra que você vai usar o limão, a gente dividiu mal, desperdiçou e ainda saiu frustrado. O",
+   "resumo": "Mostra que cada um usava uma parte diferente, então a divisão igual desperdiçou o que ambos precisavam e gerou frustração.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 76.4,
+   "fim": 88.9,
+   "texto": "problema no relacionamento é que a gente supõe, antes de perguntar e entender as necessidades do outro. Se",
+   "resumo": "Liga a história ao casal: supõe-se a necessidade do outro antes de perguntar.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CTA",
+   "ini": 88.9,
+   "fim": 100.0,
+   "texto": "você quer aprender a se comunicar no relacionamento de forma mais saudável, me segue aqui.",
+   "resumo": "Convida a seguir o perfil para aprender comunicação mais saudável na relação.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Se nós dois precisamos de um limão, mas a gente só tem esse, qual que é a solução mais prática?",
+ "legenda": {
+  "texto": "Supor menos, comunicar mais! ⬇️\n\n Terapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi \n\nIb: @junior.damazio",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Supor menos, comunicar mais! ⬇️"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Terapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Ib: @junior.damazio"
+   }
+  ],
+  "acrescenta": "Só resume a ideia (supor menos, comunicar mais) e divulga a clínica.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

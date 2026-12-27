@@ -1,0 +1,124 @@
+{
+ "id": "ref-nathsalgadopsi-DfmwNULB1hU",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DfmwNULB1hU",
+ "url": "https://www.instagram.com/reel/DfmwNULB1hU/",
+ "data": "2026-11-11",
+ "duracao_s": 64.8,
+ "palavras": 223,
+ "visualizacoes": 13547,
+ "curtidas": 586,
+ "comentarios": 22,
+ "seguidores_perfil": 28000,
+ "razao": 1.13,
+ "alcance": 0.4838,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "ciume",
+  "relacionamento-amoroso",
+  "apego-e-dependencia-afetiva"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "REA",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 4,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "O vídeo propõe que o ciúme pode esconder a dificuldade de aceitar a autonomia do outro, e convida a distinguir ser amado de ser indispensável.",
+ "tese": "Ciúme nem sempre é medo de perder: muitas vezes é o incômodo de ver que o outro vive alegrias sem nós e sem depender de nós.",
+ "crenca_contestada": "Ciúme é sempre medo de perder a pessoa amada.",
+ "virada": "Passa de 'ciúme é medo de perder' para 'talvez seja incômodo com a liberdade do outro', e fecha perguntando se queremos amor ou prova de que somos necessários.",
+ "exemplo_central": "a pessoa que sente incômodo ao saber que o parceiro vive alegrias sem a sua participação",
+ "forma_central": "OPO-4 | Parece medo de perder, mas pode ser incômodo com a liberdade do outro; querer fazer parte da vida dele é diferente de exigir que ela gire em torno de nós.",
+ "conceitos": [
+  "autonomia-do-outro",
+  "insegurança",
+  "dependência-afetiva"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 11.7,
+   "texto": "Nem sempre ciúmes é medo de perder. Às vezes pode ser um incômodo insuportável de saber que o outro pode viver alegrias sem a nossa participação. E",
+   "resumo": "Abre negando que ciúme seja sempre medo de perder e sugere outra origem: o desconforto com a felicidade do outro vivida sem nós.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 11.7,
+   "fim": 59.2,
+   "texto": "aí, será que você realmente tem ciúme dessa pessoa? Ou você só se incomoda com a liberdade que ela tem de viver sem depender de você? Talvez uma das partes mais difíceis de uma relação seja aprender conviver com a autonomia do outro sem interpretar isso como uma ameaça ou um perigo para o relacionamento. É importante a gente entender que nem tudo que a gente faz em nome do amor e do cuidado vem de fato de um lugar saudável. E amar alguém também envolve aprender a lidar com o fato de que essa pessoa tem uma vida que não depende da nossa presença. E",
+   "resumo": "Questiona se o sentimento é mesmo ciúme ou rejeição da liberdade alheia, e defende que amar exige tolerar a vida independente do parceiro, sem ver nela ameaça.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VALID",
+   "ini": 59.2,
+   "fim": 90.6,
+   "texto": "tudo bem que isso desperte algumas inseguranças às vezes. Mas existe uma diferença entre você querer fazer parte da vida de alguém e querer que essa pessoa compartilhe a vida dela com você com você precisar sentir que a vida dessa pessoa precisa girar em torno de você. A gente não precisa ocupar todos os espaços da vida de uma pessoa para sentir que somos importantes na vida dela. Afinal,",
+   "resumo": "Reconhece que surjam inseguranças, mas separa o desejo de participar da vida do outro da necessidade de que ela gire em torno de nós; importância não exige ocupar todos os espaços.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 4,
+   "b": "REFL",
+   "ini": 90.6,
+   "fim": 100.0,
+   "texto": "será que nós queremos ser amados? Ou queremos uma garantia de que o outro não consegue viver sem a gente?",
+   "resumo": "Fecha com uma pergunta que contrapõe ser amado a obter a certeza de que o outro seria incapaz de viver sem nós.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "BrunoFariasPsicologo / X.com / @FariasPsicologo / NemsempreciumeséMEDODEPERDER / Asvezes,podeseroincomodoINSUPORTAVEL / de saber que o outro podeviver alegrias sem / nossaparticipacao / desaberqueooutropodeviveralegriassem",
+ "gancho_fala": "Nem sempre ciúmes é medo de perder.",
+ "legenda": {
+  "texto": "Será que você realmente sente ciúmes dessa pessoa, ou você só se incomoda com a liberdade que ela tem de viver sem depender de você?",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Será que você realmente sente ciúmes dessa pessoa, ou você só se incomoda com a liberdade que ela tem de viver sem depender de você?"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

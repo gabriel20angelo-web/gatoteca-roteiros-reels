@@ -1,0 +1,96 @@
+{
+ "id": "ref-felipetelespsi-Da3CxFnxDml",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "Da3CxFnxDml",
+ "url": "https://www.instagram.com/reel/Da3CxFnxDml/",
+ "data": "2026-07-16",
+ "duracao_s": 115.3,
+ "palavras": 363,
+ "visualizacoes": 26724,
+ "curtidas": 1472,
+ "comentarios": 53,
+ "seguidores_perfil": 24000,
+ "razao": 2.6065,
+ "alcance": 1.1135,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [],
+ "abordagens": [],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "EXEM",
+   "ini": 0.0,
+   "fim": 34.2,
+   "texto": "A gente vai fazer, quando a gente faz um cilindro, por exemplo, a gente vai pegar como se fosse uma folha de papel e a gente enrola essa folha de uma forma sem fazer nenhuma torção. E aí isso forma um determinado cilindro. E o importante é, né, quando o Lacan tá usando isso, porque se você usa necessariamente um cilindro, você vai poder ter a ideia de um dentro e um fora. Então nessa animação aqui você consegue ver, eu tenho uma bolinha, por exemplo, que ela vai porcorrendo todo lado de fora. Aí nessa visão, nesse ângulo, eu posso ter uma bolinha na parte de dentro e uma de fora. Ou seja, eu tenho a ideia de um dentro e um fora. Agora,",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CONC",
+   "ini": 34.2,
+   "fim": 79.6,
+   "texto": "por isso que o Lacan usa e chama o sujeito moebiano. Quando a gente tá falando de uma banda de mébios, é como se a gente tivesse a mesma fita, só que em vez da gente fazer aquele círculo, a gente faz essa semitorção que tá acontecendo aqui nesse momento. E aí ela se fecha juntando as duas pontas. E aí quando ela se cruza aqui, ela monta essa que se chama a banda de mébios, ou fita de mébios. E aí, vamos supor que você tenha essa fita de mébios, né? Se eu fizer a mesma bolinha dando a volta, ou seja, eu vou fazer ela percorrer todo o caminho, e eu vou acompanhando ela por todo o caminho, né? Ou seja, eu não tenho um dentro e um fora, eu tô arriscando no mesmo lado, tô passando pelo mesmo lugar, e o que vai acontecer é que elas vão se encontrar. Ou seja, eu não tenho mais um dentro e um fora.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 79.6,
+   "fim": 100.0,
+   "texto": "Isso é importante pra Lacan, desse ponto de vista, porque aí eu consigo falar de um sujeito moebiano, no sentido de que eu não tenho mais um dentro e um fora, um consciente e um inconsciente. Eu não posso falar de duas coisas. Se eu estiver falando de um consciente e um inconsciente como separados, eu estaria separando dessa forma, como se fosse um cilindro. Mas eu não tenho esta possibilidade, né? Obrigado. Obrigado.",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "O QUE E O SUJEITO / Explicacao no audio / ACANIANDO:O CILINDRO(COMPARACAO COMAMODIUS) / Do retangulo ao cilindro / fita reta, sem torgio nenhuma / @felipetelespsi / Vaifazer quando a gente / faz um cilindro por / exemplo a gente vai / pegar como sefosse / uma / MOEBIANO EMLACAN / base de fta (oufra borda) / topo datta (umaberda)",
+ "gancho_fala": "A gente vai fazer, quando a gente faz um cilindro, por exemplo, a gente vai pegar como se fosse uma folha de papel e a gente enrola essa folha de uma forma sem fazer nenhuma torção.",
+ "legenda": {
+  "texto": "O Sujeito moebiano ajuda entender como a ideia de sujeito em Lacan parte da ideia do inconsciente freudiano mas separa consciente e inconsciente,  sujeito e outro,  etc.\n\nA topologia ajuda a visualizar e entender essa não separação essencial para inclusive o manejo clínico de NÃO separação. \n\nAnimações feitas para o Grupo Fundamentos Odisseia e Fundamentos Ilíada,  sexta e segundas.\n\n+informações e acesso às aulas em LACANIANDO.COM.BR\n\nReferências: Seminários 9, 10 e 11",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "+informações e acesso às aulas em LACANIANDO.COM.BR"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

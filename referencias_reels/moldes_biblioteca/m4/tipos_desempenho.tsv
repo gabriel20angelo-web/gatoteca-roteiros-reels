@@ -1,0 +1,40 @@
+cod	nome	n_reels	n_proprios	n_perfis	mediana_razao	acima_de_2	n_com_razao	mediana_alcance	n_com_alcance	maior_perfil	maior_perfil_n	sem_molde_n	marca	catalogo_antigo
+ENIGMA	Pergunta de por quê com causas contadas	14	1	8	47.992	12	13	5.402	11	rafaelcenson	7	0		PERG > MEC e PERG > ITEM
+PADRAO	Padrão provado em série de exemplos	6	0	1	31.579	6	6		0	narrativafeminina	6	0	estilo de um perfil	PERG > ARG, com EXEM em série
+LEIT	Leitura de texto alheio	6	0	5	25.192	6	6	32.043	2	brunamartiolli	2	6		novo (o catálogo antigo não separava leitura)
+DITO	Frase famosa lida do jeito certo	6	0	3	24.941	6	6	5.229	5	mariabaderna_	3	0		novo (mais perto: CREN > VIRA)
+TESEOBJ	Tese estranha, objeção e mecanismo	9	1	6	24.482	7	8	2.483	5	_edfran	3	0		TESE > MEC, com o bloco OBJ no meio
+SINAIS	Alerta com sinais para reconhecer	9	0	7	23.075	7	9	1.092	3	hermano.castro_	2	0		PROM > ITEM, com APLIC
+EXPER	Experimento com quem assiste	9	0	7	21.852	8	9	3.02	4	daixps	2	0		novo (mais perto: PERG > CENA)
+REAGE	Reação a fala alheia	15	0	6	20.504	15	15	2.436	4	terapiafeminista	6	0		MOSTRA > MEC
+CENA	Cena encenada e diagnóstico	8	1	6	18.839	7	7	4.717	3	casadosaber	2	0		CENA > MEC, com ENCEN
+COMPARA	Comparação de dois lados	8	0	6	18.514	7	8	3.43	4	ajuvichagas	2	0		novo (mais perto: MEC > DIST)
+PROVAS	Tese e provas em escalada	8	1	6	18.321	6	7	0.863	1	_mareana	2	0		TESE > ARG e TESE > CASO, com DADO
+FORMULA	Fórmula repetida com quebra	11	0	8	15.168	11	11	1.662	9	leticiabelop	3	1		novo
+TESE	Tese direta, explicação e conselho	24	0	16	14.76	20	24	3.888	14	tiocris.psi	5	0		TESE > MEC
+CREDLISTA	Credencial e lista de técnicas	5	0	1	13.977	5	5		0	prof.hel	5	0	estilo de um perfil	PROM > ITEM
+REFUTA	Refutação de um discurso em alta	7	0	6	13.134	7	7	4.0	3	esquizodevir.crianca	2	0		CREN > VIRA e TESE > ARG
+OBRA	Obra usada como espelho	16	0	12	12.678	14	16	2.974	7	daixps	2	0		CASO > MEC (enredo)
+ANUNCIO	Convocação ou anúncio	3	0	3	11.307	3	3	8.558	1	analiticahoje	1	0		PROM > PUBLI (o mais perto; aqui não é venda)
+SENT	Sentimento renomeado e devolvido	28	0	17	10.721	21	28	7.818	14	byrebeccalopez_	5	0		CENA > MEC, com VALID e REFL
+HIST	História curiosa ou retrato	6	0	5	10.619	6	6	2.858	3	brunamartiolli	2	0		PROM > CASO
+REDEF	Palavra redefinida	7	0	5	9.523	5	7	3.983	1	chrisdunker	2	1		novo (o bloco DIST existe, mas não como formato)
+CASOREGRA	Caso com virada que vira regra	17	4	9	8.866	13	13	2.214	9	proprio	4	0		PERG > CASO e CASO > MEC, com VIRA
+COBRANCA	Cobrança à própria categoria	6	0	4	7.926	6	6	3.114	4	leticiabelop	3	1		novo (mais perto: TESE > ARG)
+TUT	Passo a passo de uma prática	8	0	7	7.878	7	8	3.069	5	felipetelespsi	2	0		PROM > ITEM e PROM > MEC
+PERG	Pergunta ou dilema respondido pela troca do critério	16	2	12	7.71	13	14	1.456	8	ana_suy	2	0		PERG > MEC e PERG > ARG
+VOZES	Mais de uma voz: entrevista ou rodada	5	0	5	7.682	5	5	3.797	3	brunamartiolli	1	0		novo
+REPLICA	Resposta a crítica ou objeção recebida	9	1	9	7.478	8	8	3.247	4	ajuvichagas	1	0		novo (o bloco OBJ existe, mas como passo e não como formato)
+DIST	Distinção entre parecidos	5	0	4	7.22	5	5	0.962	1	ana_suy	2	0		DIST (bloco) e MEC > DIST
+DIAG	Diagnóstico de um comportamento coletivo	10	0	9	7.039	8	10	1.584	5	psi.yasminsabino	2	0		TESE > MEC
+LISTA	Lista anunciada e percorrida	19	0	15	6.852	15	19	1.475	13	ajuvichagas	2	7		PROM > ITEM
+CRENCA	Crença comum desmontada	25	0	18	6.302	25	25	1.498	13	nataliadadaltopsi	4	0		CREN > VIRA
+CONC	Experiência explicada por conceito	25	2	16	6.193	18	23	2.933	16	psi.jeanlucas	5	0		CENA > CONC e CONC > MEC
+CASOVOLTA	Abertura que volta relida	15	2	10	5.397	10	13	2.439	7	luisacompsi	3	0		novo (o catálogo antigo não registra a volta ao começo)
+METAFORA	Metáfora ou fábula que carrega o argumento	9	0	8	5.192	8	9	2.2	6	tintimpedro	2	0		ANAL > PONTE
+CIT	Citação que abre e é desdobrada	15	0	10	5.032	13	15	1.873	11	psi.micheledomenicali	4	0		CIT > MEC e CIT > PONTE
+INDICA	Indicação de obra	6	0	2	4.989	6	6		0	livresenhas	5	0		novo (mais perto: PROM > CASO)
+PESSOAL	Relato pessoal que vira reflexão	7	1	6	4.932	3	6	3.013	2	ana_suy	2	1		RELATO (PROM > RELATO e TESE > RELATO)
+AUTORES	Ideia de um autor posta à prova por outro	6	3	4	4.445	2	3		0	proprio	3	0		CIT > MEC e TESE > CIT
+PARADOXO	A defesa que produz o que teme	9	0	7	3.025	6	9	0.634	5	bleicker	3	0		novo (mais perto: TESE > MEC com VIRA)
+SOLTA	Fala solta ou recorte de aula	15	1	10	2.784	10	14	0.664	6	iago_psievolucionista	3	15		TESE > MEC (o mais perto, sem fecho)

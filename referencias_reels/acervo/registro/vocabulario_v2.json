@@ -1,0 +1,763 @@
+{
+ "versao": "v2", "estado": "proposto", "data": "2026-12-16",
+ "regras_gerais": [
+  "Só conta o que está no Reel: fala, texto de tela e legenda são conteúdo do Reel. Nunca inferir pelo perfil, pelo histórico do autor ou pelo que o perfil costuma postar.",
+  "Vazio quer dizer que o Reel não dá base para decidir; nao_se_aplica quer dizer que a faceta não existe para este Reel. Nunca chutar para não deixar vazio.",
+  "Reel sem fala própria: as facetas de descrição saem da tela e da legenda; as que dependem da fala (gancho_fala_forma, tela_x_fala, bloco_que_paga, curiosidade_tipo) ficam nao_se_aplica.",
+  "Nas listas, no máximo o max da faceta, o valor mais forte primeiro; o segundo só entra se ocupa uma parte visível do Reel, não uma menção de passagem.",
+  "Só slug da lista. Valor que falta vai para o campo sugestao da ficha, com uma linha de porquê; nunca se inventa slug dentro da faceta.",
+  "Modo complemento: se o campo indicado em ja_na_ficha_livre já traz o texto, a passada não reescreve; só escolhe o slug a partir dele e do pacote.",
+  "Índice de frase aponta para a frase numerada do pacote. A passada nunca devolve texto do autor em faceta fechada, lista ou índice.",
+  "O valor gravado pela regra (OS 04) é proposta: a passada pode trocar, e a troca fica marcada como correção da regra, que é o que a prova mede.",
+  "Entre dois vizinhos, decide o nao_confundir_com; se a dúvida continua, vale o valor mais específico que o Reel sustenta inteiro.",
+  "Os blocos só se preenchem quando cabem (cabe_se). Fora disso o bloco inteiro fica ausente, não vazio campo a campo."
+ ],
+ "facetas": {
+  "natureza": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "reflexao", "define": "O Reel desenvolve uma ideia, uma tese ou uma leitura de comportamento, com fala própria.", "exemplo": "Alguém explica por que adiar uma conversa difícil aumenta o medo dela.", "nao_confundir_com": "obra, quando a ideia nasce de um livro ou filme que é o assunto"},
+    {"slug": "obra", "define": "Indicação, resenha ou leitura de uma obra (livro, filme, série, música) que é o assunto do Reel.", "exemplo": "Três romances curtos para quem largou a leitura no meio do ano.", "nao_confundir_com": "reflexao que só usa uma obra como exemplo"},
+    {"slug": "atualidade", "define": "Comentário de notícia, caso viral ou fato do momento, que é o motivo do Reel existir.", "exemplo": "A reação a uma nova lei de aplicativos de entrega, comentada no dia.", "nao_confundir_com": "reflexao que cita um fato antigo de passagem"},
+    {"slug": "humor", "define": "O objetivo principal é fazer rir: esquete, paródia, piada encenada.", "exemplo": "Uma esquete do terapeuta que responde tudo com outra pergunta.", "nao_confundir_com": "reflexao com tom irônico"},
+    {"slug": "publi", "define": "Anúncio pago de terceiro ou peça cuja razão de ser é vender algo.", "exemplo": "Um aplicativo de meditação apresentado com cupom na legenda.", "nao_confundir_com": "reflexao com chamada de curso no fim (vai para comercial)"},
+    {"slug": "vlog", "define": "Registro do dia, rotina ou bastidor pessoal, sem tese a defender.", "exemplo": "Um dia de atendimentos mostrado do café até a última sessão.", "nao_confundir_com": "tutorial de rotina, que ensina a fazer"},
+    {"slug": "tutorial", "define": "Ensina a fazer algo prático, passo a passo.", "exemplo": "Como montar uma planilha de estudos para a prova de residência.", "nao_confundir_com": "reflexao do tipo como lidar, que não tem passos"},
+    {"slug": "sem_fala_propria", "define": "Não há fala do dono: só música, texto na tela, clipe alheio sem comentário.", "exemplo": "Uma frase sobre saudade escrita sobre imagens de chuva, com música.", "nao_confundir_com": "texto lido, quando o dono lê em voz alta"}
+   ],
+   "vazio_permitido": false, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "",
+   "fonte": ["plano 2.3", "facetas.tsv natureza_v1", "grupos naturezas_top2 em todos os campos"],
+   "estado": "proposto", "porque": "Mesmos 8 valores de natureza_v1, que os grupos confirmam; só ganham definição e vizinhos."
+  },
+  "origem": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "fala_direta", "define": "O dono fala para a câmera, gravado para este Reel.", "exemplo": "Ela olha para a lente e diz o que pensa sobre ciúme.", "nao_confundir_com": "corte_de_aula_ou_podcast"},
+    {"slug": "corte_de_aula_ou_podcast", "define": "Trecho recortado de aula, palestra, live, entrevista ou podcast mais longo.", "exemplo": "Dois minutos de uma palestra com o logotipo do evento no canto.", "nao_confundir_com": "fala_direta com cenário de estúdio"},
+    {"slug": "reacao_a_clipe", "define": "O dono comenta um vídeo ou post alheio que aparece no Reel.", "exemplo": "Um print de conselho amoroso na tela e a psicóloga comentando ao lado.", "nao_confundir_com": "resposta_a_pergunta"},
+    {"slug": "resposta_a_pergunta", "define": "O vídeo atende a dúvida enviada por seguidor (caixinha, comentário), mostrada ou lida.", "exemplo": "A caixinha pergunta se dá para voltar com ex, e o vídeo responde.", "nao_confundir_com": "pergunta retórica do próprio autor no gancho"},
+    {"slug": "texto_lido", "define": "O dono lê em voz alta um texto escrito, dele ou de outro.", "exemplo": "Ele lê uma carta que escreveu para o pai, sem improviso.", "nao_confundir_com": "narracao_sobre_imagens"},
+    {"slug": "encenacao", "define": "Cena representada, com personagem ou diálogo encenado.", "exemplo": "Ela faz as duas vozes de um casal discutindo pela louça.", "nao_confundir_com": "humor, que é natureza, não origem"},
+    {"slug": "narracao_sobre_imagens", "define": "Voz em off sobre imagens que não mostram quem fala.", "exemplo": "Uma voz conta a história de um pintor sobre fotos de quadros.", "nao_confundir_com": "texto_lido com o rosto do dono"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {"fala direta": "fala_direta", "corte de aula ou podcast": "corte_de_aula_ou_podcast", "reacao a clipe": "reacao_a_clipe", "resposta a pergunta": "resposta_a_pergunta", "texto lido": "texto_lido", "encenacao": "encenacao"},
+   "ja_na_ficha_livre": "",
+   "fonte": ["plano 2.3", "grupo tela_x_fala#11 (pergunta de seguidor, 42 perfis)", "grupo exemplo_central#29"],
+   "estado": "proposto", "porque": "Lista do plano mantida; os grupos confirmam resposta a pergunta como forma frequente."
+  },
+  "estrutura": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "ideia_unica", "define": "Uma ideia desenvolvida do começo ao fim, sem partes contadas.", "exemplo": "Um minuto inteiro sobre por que o tédio ajuda a criar.", "nao_confundir_com": "circular"},
+    {"slug": "lista", "define": "Itens contados ou separados (três sinais, cinco livros), anunciados ou não.", "exemplo": "Quatro frases que parecem carinho e são controle.", "nao_confundir_com": "comparacao de só dois itens"},
+    {"slug": "comparacao", "define": "Dois lados postos frente a frente: antes e depois, isto e aquilo.", "exemplo": "O que muda entre pedir desculpa e se justificar.", "nao_confundir_com": "lista"},
+    {"slug": "narrativa", "define": "Uma história contada em sequência, com começo, meio e fim.", "exemplo": "Ela conta o dia em que perdeu o emprego e o que veio depois.", "nao_confundir_com": "exemplo curto dentro de uma ideia única"},
+    {"slug": "pergunta_e_resposta", "define": "Abre com uma pergunta e o corpo inteiro a responde.", "exemplo": "Por que sonhamos com a escola anos depois? E segue a resposta.", "nao_confundir_com": "gancho em pergunta seguido de outra coisa"},
+    {"slug": "circular", "define": "O fim volta à frase ou imagem do começo, agora com outro sentido.", "exemplo": "Abre com uma porta fechada e termina com a mesma porta aberta.", "nao_confundir_com": "ideia_unica"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {"lista": "lista", "comparacao": "comparacao", "pergunta e resposta": "pergunta_e_resposta", "narrativa": "narrativa", "circular": "circular"},
+   "ja_na_ficha_livre": "forma_livre",
+   "fonte": ["plano 2.3", "grupos forma_livre#21, #33"],
+   "estado": "proposto", "porque": "Lista do plano mantida; a regra não grava ideia_unica, que a passada marca."
+  },
+  "assunto_tipo": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "uma_ideia", "define": "O assunto é uma ideia, sentimento ou comportamento.", "exemplo": "Por que a gente se apega a quem some.", "nao_confundir_com": "uma_obra usada como exemplo"},
+    {"slug": "uma_obra", "define": "O assunto é uma obra: o Reel existe para falar dela.", "exemplo": "Uma leitura do final de um filme de terror recente.", "nao_confundir_com": "uma_ideia ilustrada por uma cena"},
+    {"slug": "uma_pessoa", "define": "O assunto é uma pessoa real: autor, figura pública, pensador.", "exemplo": "Quem foi a primeira mulher a clinicar no país.", "nao_confundir_com": "um_fato envolvendo uma pessoa"},
+    {"slug": "um_fato", "define": "O assunto é um acontecimento, notícia, caso viral ou dado.", "exemplo": "O vídeo viral do casamento cancelado no altar.", "nao_confundir_com": "uma_pessoa"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "exemplo_central",
+   "fonte": ["plano 2.3", "grupos exemplo_central#2, #4, #10, #15"],
+   "estado": "proposto", "porque": "Decide se cabe o bloco obra_assunto; os grupos de exemplo mostram os quatro tipos."
+  },
+  "tema_macro": {
+   "tipo": "fechada",
+   "base": "os 14 códigos de tema_v1 em registro/de_para.tsv continuam valendo; abaixo, só os acréscimos",
+   "valores": [
+    {"slug": "genero_e_feminismo", "define": "Papel de gênero, machismo, violência contra mulher, maternidade como questão social.", "exemplo": "Por que a carga mental da casa ainda cai sobre a mãe.", "nao_confundir_com": "relacionamento amoroso sem recorte de gênero"},
+    {"slug": "oficio_do_psicologo", "define": "A profissão vista por dentro: formação, clínica, conduta, mercado, carreira.", "exemplo": "Por que a terapeuta evita dar conselho na sessão.", "nao_confundir_com": "terapia vista pelo paciente"},
+    {"slug": "redes_e_tecnologia", "define": "Redes sociais, algoritmo, inteligência artificial e vida digital.", "exemplo": "O que o feed faz com a sua autoimagem.", "nao_confundir_com": "atualidade que só passou na rede"},
+    {"slug": "estudo_e_metodo", "define": "Como estudar, pesquisar, organizar a formação intelectual.", "exemplo": "Como ler um clássico de filosofia sem desistir na página dez.", "nao_confundir_com": "oficio_do_psicologo"},
+    {"slug": "politica_e_polarizacao", "define": "Política partidária, eleição, polarização e debate público.", "exemplo": "O que a briga de família na eleição diz sobre pertencimento.", "nao_confundir_com": "filosofia_politica"},
+    {"slug": "filosofia_politica", "define": "Ideias sobre poder, justiça e sociedade, sem disputa partidária do momento.", "exemplo": "O que um pensador antigo diria sobre liberdade e obediência.", "nao_confundir_com": "politica_e_polarizacao"},
+    {"slug": "trabalho_e_burnout", "define": "Trabalho, esgotamento, produtividade e jornada.", "exemplo": "Quando a folga vira culpa por não estar produzindo.", "nao_confundir_com": "oficio_do_psicologo"},
+    {"slug": "saude_mental_publica", "define": "Saúde mental como política, serviço público, acesso e estigma.", "exemplo": "Por que a fila do atendimento público dura meses.", "nao_confundir_com": "preco_e_plataformas_de_terapia"},
+    {"slug": "preco_e_plataformas_de_terapia", "define": "Quanto custa a terapia, valor social, plataformas e convênios.", "exemplo": "O que acontece quando o aplicativo paga pouco ao terapeuta.", "nao_confundir_com": "saude_mental_publica"},
+    {"slug": "lingua_e_linguagem", "define": "Palavras, etimologia, gramática, o jeito de falar.", "exemplo": "De onde vem a palavra saudade e por que ela viaja mal.", "nao_confundir_com": "etimologia usada só como exemplo"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "temas_livres",
+   "fonte": ["plano 2.3 (valores que faltaram)", "grupos temas_livres#11, #33, #49, #66 (gênero)", "temas_livres#46, #50, #61 (ofício)", "temas_livres#10, #89 e pergunta_plantada#25 (redes e IA)", "temas_livres#35 (estudo)"],
+   "estado": "proposto", "porque": "Os 14 códigos ficam; entram os acréscimos do plano e três que os grupos mostram (gênero, ofício, estudo), a conferir contra os 14."
+  },
+  "temas": {
+   "tipo": "lista", "max": 2,
+   "base": "slugs de maquina/vocab/temas.tsv; abaixo, só os acréscimos",
+   "valores": [
+    {"slug": "politica_e_polarizacao", "define": "Política e polarização, quando é o tema e não pano de fundo.", "exemplo": "A amizade que acabou por causa de um voto.", "nao_confundir_com": "filosofia_politica"},
+    {"slug": "burnout_e_trabalho", "define": "Esgotamento e relação com o trabalho.", "exemplo": "O cansaço que não passa nas férias.", "nao_confundir_com": "ansiedade em geral"},
+    {"slug": "saude_mental_publica", "define": "Acesso, serviço público, estigma social da doença mental.", "exemplo": "A falta de leitos de saúde mental numa cidade média.", "nao_confundir_com": "preco_e_plataformas_de_terapia"},
+    {"slug": "preco_e_plataformas_de_terapia", "define": "Preço da sessão, plataformas, convênio e valor social.", "exemplo": "Cobrar menos para caber no bolso do paciente vale a pena?", "nao_confundir_com": "saude_mental_publica"},
+    {"slug": "filosofia_politica", "define": "Ideias de poder, justiça, Estado, liberdade.", "exemplo": "Por que obedecemos a regras que ninguém votou.", "nao_confundir_com": "politica_e_polarizacao"},
+    {"slug": "lingua", "define": "Palavra, etimologia, jeito de falar como tema.", "exemplo": "O sentido antigo da palavra paciência.", "nao_confundir_com": "recurso etimológico dentro de outro tema"},
+    {"slug": "redes_sociais", "define": "Uso, efeito e cultura das redes.", "exemplo": "Comparar a vida com o recorte dos outros.", "nao_confundir_com": "inteligencia_artificial"},
+    {"slug": "inteligencia_artificial", "define": "IA na vida emocional, no trabalho, na terapia.", "exemplo": "Desabafar com um robô substitui um amigo?", "nao_confundir_com": "redes_sociais"},
+    {"slug": "limites", "define": "Pôr, sustentar ou respeitar limites nas relações.", "exemplo": "Dizer não ao irmão que sempre pede dinheiro.", "nao_confundir_com": "controle"},
+    {"slug": "genero", "define": "Papéis de gênero, machismo, masculinidade, feminilidade.", "exemplo": "O homem que não sabe chorar na frente do filho.", "nao_confundir_com": "relacionamento sem recorte de gênero"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "temas_livres",
+   "fonte": ["plano 2.3", "grupos temas_livres#10, #42, #53, #89, #11, #39", "pergunta_plantada#25"],
+   "estado": "proposto", "porque": "temas.tsv segue como base; acréscimos do plano e os que os grupos com 30 ou mais perfis mostram."
+  },
+  "gancho_fala_forma": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "pergunta", "define": "A primeira frase falada é uma pergunta.", "exemplo": "Você já sentiu falta de alguém que nunca foi seu?", "nao_confundir_com": "afirmacao com tom de dúvida"},
+    {"slug": "afirmacao", "define": "A primeira frase é uma afirmação, tese ou constatação.", "exemplo": "Ninguém esquece quem nunca explicou por que foi embora.", "nao_confundir_com": "confissao"},
+    {"slug": "ordem", "define": "Abre com imperativo dirigido a quem assiste.", "exemplo": "Para de pedir desculpa por sentir.", "nao_confundir_com": "lista_prometida"},
+    {"slug": "cena", "define": "Abre descrevendo uma situação concreta, como quem começa uma história.", "exemplo": "Sexta à noite, celular na mão, a mensagem visualizada e sem resposta.", "nao_confundir_com": "confissao"},
+    {"slug": "citacao", "define": "Abre com frase de outra pessoa, dita como citação.", "exemplo": "Um poeta escreveu que amar é mudar a alma de casa.", "nao_confundir_com": "afirmacao própria"},
+    {"slug": "lista_prometida", "define": "Anuncia uma quantidade de itens que virão.", "exemplo": "Três coisas que eu não faria no primeiro encontro.", "nao_confundir_com": "ordem"},
+    {"slug": "confissao", "define": "Abre revelando algo pessoal do próprio falante.", "exemplo": "Eu passei dois anos fingindo que gostava do meu trabalho.", "nao_confundir_com": "cena contada em terceira pessoa"},
+    {"slug": "nenhum", "define": "Não há frase de abertura identificável: começa no meio ou é só música.", "exemplo": "O corte pega a palestra já andando, sem início de frase.", "nao_confundir_com": "afirmacao fraca, que ainda é afirmação"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": true,
+   "de_para_regra": {"pergunta": "pergunta", "afirmacao": "afirmacao", "ordem": "ordem", "cena": "cena", "citacao": "citacao", "lista prometida": "lista_prometida", "confissao": "confissao", "nenhum": "nenhum"},
+   "ja_na_ficha_livre": "gancho",
+   "fonte": ["plano 2.3", "facetas.tsv gancho_fala_forma"],
+   "estado": "proposto", "porque": "Lista do plano; nao_se_aplica no Reel sem fala própria."
+  },
+  "gancho_tela_forma": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "pergunta", "define": "O primeiro texto de tela é uma pergunta.", "exemplo": "Tela: por que a gente sabota o que dá certo?", "nao_confundir_com": "rotulo"},
+    {"slug": "afirmacao", "define": "O primeiro texto de tela é uma frase com verbo que afirma algo.", "exemplo": "Tela: carinho também se aprende adulto.", "nao_confundir_com": "rotulo, que não tem frase"},
+    {"slug": "ordem", "define": "Texto de tela em imperativo.", "exemplo": "Tela: assista antes de mandar aquela mensagem.", "nao_confundir_com": "lista_prometida"},
+    {"slug": "cena", "define": "Texto de tela que descreve uma situação.", "exemplo": "Tela: quando ele visualiza e posta story logo depois.", "nao_confundir_com": "afirmacao"},
+    {"slug": "citacao", "define": "Texto de tela com frase atribuída a outra pessoa.", "exemplo": "Tela: frase de uma escritora com o nome dela embaixo.", "nao_confundir_com": "afirmacao própria"},
+    {"slug": "lista_prometida", "define": "Texto de tela que anuncia itens.", "exemplo": "Tela: 5 sinais de que você virou o terapeuta do grupo.", "nao_confundir_com": "ordem"},
+    {"slug": "confissao", "define": "Texto de tela que revela algo pessoal do autor.", "exemplo": "Tela: eu chorei no estacionamento antes da sessão.", "nao_confundir_com": "cena"},
+    {"slug": "rotulo", "define": "Só título de tema, nome do quadro, nome ou credencial de quem fala, sem frase.", "exemplo": "Tela: Ciúme | Dra. Fulana, psicanalista.", "nao_confundir_com": "afirmacao"},
+    {"slug": "nenhum", "define": "Não há texto de tela no início, ou só o arroba do perfil.", "exemplo": "Só o rosto e a legenda automática da fala.", "nao_confundir_com": "rotulo"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {"pergunta": "pergunta", "afirmacao": "afirmacao", "ordem": "ordem", "cena": "cena", "citacao": "citacao", "lista prometida": "lista_prometida", "confissao": "confissao", "nenhum": "nenhum"},
+   "ja_na_ficha_livre": "tela_x_fala",
+   "fonte": ["plano 2.3", "grupos tela_x_fala#2, #10, #12, #15 (título e credencial, cerca de 2.500 Reels, 48 perfis)"],
+   "estado": "proposto", "porque": "Entra rotulo: cerca de um quarto das telas é só título ou crédito, que a regra hoje conta como afirmação."
+  },
+  "mecanismo_de_atencao": {
+   "tipo": "lista", "max": 2,
+   "valores": [
+    {"slug": "polemica", "define": "Toma posição contra opinião comum ou contra alguém, para dividir quem assiste.", "exemplo": "Terapia de casal salva menos casamentos do que dizem.", "nao_confundir_com": "indignacao"},
+    {"slug": "curiosidade", "define": "Abre uma lacuna de informação que só o resto do vídeo fecha.", "exemplo": "Existe um motivo para você lembrar só das brigas.", "nao_confundir_com": "promessa"},
+    {"slug": "identificacao", "define": "Descreve algo que quem assiste reconhece em si.", "exemplo": "Você que responde rápido para não parecer chateada.", "nao_confundir_com": "confissao do autor"},
+    {"slug": "promessa", "define": "Promete um ganho a quem ficar: aprender, resolver, saber.", "exemplo": "Em um minuto você para de travar em entrevista.", "nao_confundir_com": "curiosidade"},
+    {"slug": "medo_ou_alerta", "define": "Avisa de um risco ou erro que quem assiste pode estar cometendo.", "exemplo": "Esse hábito noturno está estragando seu sono.", "nao_confundir_com": "promessa"},
+    {"slug": "humor", "define": "Prende pelo riso.", "exemplo": "A mãe que manda áudio de oito minutos para dizer ok.", "nao_confundir_com": "tom irônico em Reel sério"},
+    {"slug": "beleza_da_frase", "define": "Prende pela frase bem feita, poética ou memorável.", "exemplo": "Tem gente que é casa, tem gente que é rodoviária.", "nao_confundir_com": "identificacao"},
+    {"slug": "indignacao", "define": "Prende pela revolta diante de injustiça ou absurdo.", "exemplo": "Ela foi demitida por estar grávida, e ninguém achou estranho.", "nao_confundir_com": "polemica"},
+    {"slug": "fofura", "define": "Prende por bicho, criança ou cena terna.", "exemplo": "O cachorro que espera a dona na porta da clínica.", "nao_confundir_com": "humor"},
+    {"slug": "carona_em_assunto_do_momento", "define": "Prende porque o assunto está em alta agora.", "exemplo": "O que a final do reality diz sobre ciúme.", "nao_confundir_com": "atualidade como natureza"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "gancho",
+   "fonte": ["plano 2.3"],
+   "estado": "proposto", "porque": "Lista do plano; os grupos da ficha livre não descrevem mecanismo, então nada a fundir nem cortar com base neles."
+  },
+  "tom": {
+   "tipo": "lista", "max": 2,
+   "valores": [
+    {"slug": "acolhedor", "define": "Fala baixa e cuidadosa, que valida quem assiste.", "exemplo": "Tudo bem não ter dado conta este mês.", "nao_confundir_com": "confessional"},
+    {"slug": "provocador", "define": "Cutuca, desafia, quer tirar do lugar.", "exemplo": "Talvez o problema não seja o outro.", "nao_confundir_com": "bronca"},
+    {"slug": "didatico", "define": "Explica com calma e ordem, como aula.", "exemplo": "Primeiro, o que é apego; depois, os tipos.", "nao_confundir_com": "acolhedor"},
+    {"slug": "confessional", "define": "Fala de si, da própria vida, em primeira pessoa.", "exemplo": "Eu demorei a perceber que estava triste.", "nao_confundir_com": "acolhedor"},
+    {"slug": "ironico", "define": "Diz o contrário do que quer dizer, para criticar.", "exemplo": "Claro, porque mulher feliz é a que nunca reclama.", "nao_confundir_com": "humor como natureza"},
+    {"slug": "indignado", "define": "Revolta declarada.", "exemplo": "Isso é inaceitável e a gente precisa falar.", "nao_confundir_com": "bronca"},
+    {"slug": "lirico", "define": "Linguagem poética, imagens, ritmo.", "exemplo": "Saudade é a casa vazia que ainda tem cheiro.", "nao_confundir_com": "confessional"},
+    {"slug": "bronca", "define": "Repreende quem assiste, de cima para baixo.", "exemplo": "Para de reclamar e vai fazer.", "nao_confundir_com": "provocador"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "",
+   "fonte": ["plano 2.3"],
+   "estado": "proposto", "porque": "Lista do plano mantida."
+  },
+  "intencao": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "explicar", "define": "Fazer entender um conceito, um mecanismo ou um porquê.", "exemplo": "Como funciona a memória de uma briga.", "nao_confundir_com": "convencer"},
+    {"slug": "convencer", "define": "Mudar a opinião de quem assiste sobre algo.", "exemplo": "Ciúme não é prova de amor.", "nao_confundir_com": "explicar"},
+    {"slug": "consolar", "define": "Aliviar quem sofre.", "exemplo": "Seu luto não tem prazo.", "nao_confundir_com": "explicar"},
+    {"slug": "indicar", "define": "Recomendar obra, lugar, ferramenta.", "exemplo": "Leia este conto antes de dormir.", "nao_confundir_com": "vender"},
+    {"slug": "vender", "define": "Levar à compra ou inscrição.", "exemplo": "As vagas da turma abrem amanhã.", "nao_confundir_com": "indicar"},
+    {"slug": "divertir", "define": "Fazer rir ou entreter.", "exemplo": "Os tipos de paciente no primeiro dia.", "nao_confundir_com": "convencer com ironia"},
+    {"slug": "convocar", "define": "Chamar para uma ação coletiva ou causa.", "exemplo": "Vamos assinar a petição pelo piso.", "nao_confundir_com": "vender"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "",
+   "fonte": ["plano 2.3"],
+   "estado": "proposto", "porque": "Lista do plano mantida."
+  },
+  "quem_fala": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "dono", "define": "Quem fala é o dono do perfil.", "exemplo": "A psicóloga do perfil fala da cozinha dela.", "nao_confundir_com": "convidado"},
+    {"slug": "convidado", "define": "Fala um convidado identificado por nome ou ofício.", "exemplo": "Tela: Prof. Sicrano, historiador, em entrevista ao perfil.", "nao_confundir_com": "clipe_alheio"},
+    {"slug": "clipe_alheio", "define": "A fala é de vídeo de outra pessoa, sem o dono falando.", "exemplo": "Trecho de entrevista de TV de um cantor, repostado.", "nao_confundir_com": "convidado"},
+    {"slug": "personagem_de_obra", "define": "Fala de personagem de filme, série ou peça.", "exemplo": "A cena da mãe brigando com a filha na série.", "nao_confundir_com": "clipe_alheio"},
+    {"slug": "misto", "define": "Dono e outra voz dividem o Reel.", "exemplo": "O clipe da série e, depois, o dono comentando.", "nao_confundir_com": "dono com print na tela"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {"dono": "dono", "convidado": "convidado", "clipe alheio": "clipe_alheio", "personagem de obra": "personagem_de_obra", "misto": "misto"},
+   "ja_na_ficha_livre": "",
+   "fonte": ["plano 2.3"],
+   "estado": "proposto", "porque": "Lista do plano; a fração de fala própria é número, por script, fora do vocabulário."
+  },
+  "porta": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "voce", "define": "O Reel se dirige a quem assiste, em segunda pessoa.", "exemplo": "Você não precisa responder na hora.", "nao_confundir_com": "geral"},
+    {"slug": "eu", "define": "O falante fala de si.", "exemplo": "Eu aprendi a pedir ajuda tarde.", "nao_confundir_com": "voce"},
+    {"slug": "terceiro", "define": "Fala de outra pessoa ou grupo: ele, ela, eles.", "exemplo": "Tem gente que some quando você mais precisa.", "nao_confundir_com": "paciente"},
+    {"slug": "paciente", "define": "Fala de paciente, atendimento ou consultório.", "exemplo": "Um paciente me perguntou se terapia tem fim.", "nao_confundir_com": "terceiro"},
+    {"slug": "geral", "define": "Fala impessoal, sobre a gente, as pessoas, o mundo.", "exemplo": "A saudade é uma memória que dói.", "nao_confundir_com": "voce"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {"voce": "voce", "eu": "eu", "terceiro": "terceiro", "paciente": "paciente", "geral": "geral"},
+   "ja_na_ficha_livre": "",
+   "fonte": ["plano 2.3", "Unificado 5.1"],
+   "estado": "proposto", "porque": "Valores da regra mantidos, agora com definição. Porta paciente não é risco: só risco.caso_clinico barra."
+  },
+  "onde_mora_o_conteudo": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "fala", "define": "A ideia principal está no que é dito.", "exemplo": "Tirando o som, não sobra nada do Reel.", "nao_confundir_com": "texto_na_tela com legenda da fala"},
+    {"slug": "texto_na_tela", "define": "A ideia está escrita na tela, além da fala ou sem ela.", "exemplo": "Os cinco sinais aparecem escritos e a fala só comenta.", "nao_confundir_com": "legenda automática da fala"},
+    {"slug": "legenda", "define": "O texto do post traz o conteúdo que o vídeo só anuncia.", "exemplo": "O vídeo é uma cena muda e a legenda explica tudo.", "nao_confundir_com": "legenda que só repete"},
+    {"slug": "video_alheio", "define": "O conteúdo está no clipe de outra pessoa.", "exemplo": "Dois minutos de cena de filme e uma frase do dono.", "nao_confundir_com": "reacao com comentário longo"},
+    {"slug": "musica", "define": "A música carrega o sentido.", "exemplo": "A letra cantada é a mensagem sobre imagens de viagem.", "nao_confundir_com": "trilha de fundo"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "legenda_rotulos",
+   "fonte": ["plano 2.3", "grupo legenda_rotulos#1 (EXPANDE em 4.491 Reels, 54 perfis)"],
+   "estado": "proposto", "porque": "Lista do plano; o grupo EXPANDE mostra que a legenda guarda conteúdo com frequência."
+  },
+  "validade_no_tempo": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "perene", "define": "Vale igual daqui a cinco anos.", "exemplo": "Por que a culpa paralisa.", "nao_confundir_com": "de_epoca"},
+    {"slug": "de_epoca", "define": "Fala de um costume ou fase que dura anos, mas passa.", "exemplo": "Namoro na era dos aplicativos.", "nao_confundir_com": "perecivel"},
+    {"slug": "perecivel", "define": "Depende de notícia ou viral que esfria em semanas.", "exemplo": "A briga de ontem entre dois influenciadores.", "nao_confundir_com": "de_epoca"},
+    {"slug": "calendario", "define": "Volta todo ano numa data.", "exemplo": "A tristeza que aparece no fim de ano.", "nao_confundir_com": "perene"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "",
+   "fonte": ["plano 2.3", "lente gestao-clinica (calendário)"],
+   "estado": "proposto", "porque": "Lista do plano; calendário liga com o calendário da profissão."
+  },
+  "alvo": {
+   "tipo": "lista", "max": 2,
+   "valores": [
+    {"slug": "crenca", "define": "O Reel ataca uma ideia ou crença, sem nomear quem a tem.", "exemplo": "Desmonta a crença popular de que paixão dispensa esforço.", "nao_confundir_com": "grupo"},
+    {"slug": "grupo", "define": "Ataca ou critica um grupo de pessoas.", "exemplo": "Os homens que se dizem desconstruídos e somem.", "nao_confundir_com": "crenca"},
+    {"slug": "pessoa_real_nomeada", "define": "Critica pessoa real identificada por nome ou imagem.", "exemplo": "O cantor que disse aquilo no podcast.", "nao_confundir_com": "grupo"},
+    {"slug": "colega_de_profissao", "define": "Critica colegas da mesma área: outra abordagem, formação ou conduta.", "exemplo": "Quem vende formação de analista em fim de semana.", "nao_confundir_com": "instituicao"},
+    {"slug": "instituicao", "define": "Critica conselho, governo, empresa, plataforma, escola.", "exemplo": "O aplicativo que paga pouco por sessão.", "nao_confundir_com": "colega_de_profissao"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "crenca_contestada",
+   "fonte": ["plano 2.3", "grupos crenca_contestada#9, #16 (grupo)", "crenca_contestada#22, #23 (colegas, 32 e 37 perfis)"],
+   "estado": "proposto", "porque": "Lista do plano; os grupos de crença confirmam colega de profissão e grupo como alvos frequentes."
+  },
+  "risco": {
+   "tipo": "lista", "max": 2,
+   "valores": [
+    {"slug": "partidario", "define": "Toma partido em disputa eleitoral ou de partido.", "exemplo": "Pede voto ou ataca um candidato.", "nao_confundir_com": "tema político sem lado"},
+    {"slug": "acusacao_a_pessoa_real", "define": "Acusa pessoa real identificável de crime, abuso ou má conduta.", "exemplo": "Diz que um famoso é abusador.", "nao_confundir_com": "crítica de opinião"},
+    {"slug": "caso_clinico", "define": "Narra caso de paciente real, mesmo disfarçado. Caso típico inventado e declarado como tal não conta.", "exemplo": "Atendi uma moça que descobriu a traição pelo relógio do marido.", "nao_confundir_com": "porta paciente genérica, sem história de alguém"},
+    {"slug": "tema_sensivel", "define": "Suicídio, automutilação, abuso, violência grave, transtorno alimentar.", "exemplo": "Relato de tentativa de suicídio de um parente.", "nao_confundir_com": "tristeza ou ansiedade comuns"},
+    {"slug": "promessa_de_renda", "define": "Promete renda, agenda lotada ou faturamento a quem seguir o método.", "exemplo": "Com isso você enche a agenda em trinta dias.", "nao_confundir_com": "relato de uso sem promessa"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "exemplo_central",
+   "fonte": ["plano 2.3", "lente gestao-clinica riscos_barrados", "grupos exemplo_central#12, #13 (paciente que chega, 43 perfis)"],
+   "estado": "proposto", "porque": "Entra promessa_de_renda, que a lente barra e nenhuma faceta guardava; caso clínico ganha a linha da lente."
+  },
+  "frase_citavel": {
+   "tipo": "indice",
+   "valores": [],
+   "define_indice": "Índice da frase numerada do pacote que se sustenta sozinha fora do Reel. Uma só, a melhor.",
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "",
+   "fonte": ["plano 2.3"],
+   "estado": "proposto", "porque": "Só índice; o texto sai do pacote por script, e a atribuição vai na faceta ao lado."
+  },
+  "frase_citavel_atribuicao": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "propria", "define": "A frase é do falante.", "exemplo": "Dita como pensamento próprio, sem citar ninguém.", "nao_confundir_com": "cunhada_por_terceiro"},
+    {"slug": "de_autor", "define": "O falante atribui a frase a um autor nomeado.", "exemplo": "Como dizia tal filósofa, e segue a frase.", "nao_confundir_com": "cunhada_por_terceiro"},
+    {"slug": "cunhada_por_terceiro", "define": "Frase de domínio comum ou de outro não nomeado, dita como se fosse própria ou como ditado.", "exemplo": "Um ditado de avó repetido sem dizer de onde veio.", "nao_confundir_com": "propria"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": true,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "",
+   "fonte": ["plano 2.3"],
+   "estado": "proposto", "porque": "nao_se_aplica quando frase_citavel está vazia; se a atribuição foi conferida é script."
+  },
+  "recurso": {
+   "tipo": "lista", "max": 2,
+   "valores": [
+    {"slug": "metafora_mae", "define": "Uma imagem ou objeto organiza o Reel inteiro.", "exemplo": "O relacionamento como um vaso trincado, do começo ao fim.", "nao_confundir_com": "analogia"},
+    {"slug": "analogia", "define": "Comparação explícita de passagem: isto é como aquilo.", "exemplo": "Ansiedade é como alarme de carro que dispara com vento.", "nao_confundir_com": "metafora_mae"},
+    {"slug": "anafora", "define": "Repete o mesmo começo de frase em série.", "exemplo": "Tem dias que... tem dias que... tem dias que...", "nao_confundir_com": "lista"},
+    {"slug": "narradora_que_se_entrega", "define": "O narrador revela no fim que a história era dele.", "exemplo": "Essa moça da história era eu, aos vinte anos.", "nao_confundir_com": "revelacao_tardia_do_autor"},
+    {"slug": "revelacao_tardia_do_autor", "define": "Só no fim se revela quem escreveu a frase ou obra citada.", "exemplo": "E quem escreveu isso foi um adolescente de quinze anos.", "nao_confundir_com": "narradora_que_se_entrega"},
+    {"slug": "parodia_de_formato", "define": "Imita um formato conhecido (tutorial, telejornal, trend) para outro fim.", "exemplo": "Um tutorial de maquiagem que vira aula sobre autoestima.", "nao_confundir_com": "encenacao"},
+    {"slug": "classico_em_giria", "define": "Conta obra ou ideia clássica em gíria de internet.", "exemplo": "Édipo explicado como se fosse fofoca de grupo.", "nao_confundir_com": "parodia_de_formato"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "exemplo_central",
+   "fonte": ["plano 2.3", "grupos exemplo_central#21 (comparações, 38 perfis)", "exemplo_central#28 (objeto-imagem, 37 perfis)"],
+   "estado": "proposto", "porque": "Entra analogia (os grupos separam bem da metáfora-mãe); sai estrutura_circular, que já mora em estrutura."
+  },
+  "comercial": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "nenhuma", "define": "Nada é vendido, nem na fala, nem na tela, nem na legenda.", "exemplo": "Reflexão sem link, cupom ou curso.", "nao_confundir_com": "produto_proprio_embutido discreto na legenda"},
+    {"slug": "produto_proprio_embutido", "define": "O autor cita produto próprio (livro, curso, consulta) dentro do conteúdo, sem ser o assunto.", "exemplo": "No meu livro eu conto isso melhor, diz no meio da fala.", "nao_confundir_com": "chamada_de_curso"},
+    {"slug": "publi_de_terceiro", "define": "Anúncio pago de marca alheia.", "exemplo": "Esse vídeo é patrocinado por um app de terapia.", "nao_confundir_com": "indicação espontânea de obra"},
+    {"slug": "chamada_de_curso", "define": "Convida a comprar ou entrar em curso, formação, mentoria.", "exemplo": "Inscrições abertas para a turma de março, link na bio.", "nao_confundir_com": "convite_para_evento"},
+    {"slug": "convite_para_evento", "define": "Convida para evento, live, palestra, lançamento.", "exemplo": "Sábado tem live às 20h no meu perfil.", "nao_confundir_com": "chamada_de_curso"}
+   ],
+   "vazio_permitido": false, "nao_se_aplica": false,
+   "de_para_regra": {"nenhuma": "nenhuma", "produto proprio embutido": "produto_proprio_embutido", "publi de terceiro": "publi_de_terceiro", "chamada de curso": "chamada_de_curso", "convite para evento": "convite_para_evento"},
+   "ja_na_ficha_livre": "legenda_rotulos",
+   "fonte": ["plano 2.3", "grupo legenda_rotulos#7 (PUBLI na legenda com comercial nenhuma em 750 de 1.759 Reels)"],
+   "estado": "proposto", "porque": "Lista do plano; a legenda conta, e o grupo PUBLI mostra que a regra perde venda que só está na legenda."
+  },
+  "publico": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "leigo", "define": "Fala a qualquer pessoa, sem supor que é paciente, estudante ou colega.", "exemplo": "Por que a gente lembra mais das críticas que dos elogios.", "nao_confundir_com": "paciente"},
+    {"slug": "paciente", "define": "Fala a quem faz ou vai fazer terapia, sobre o processo.", "exemplo": "O que fazer quando dá vontade de largar a terapia.", "nao_confundir_com": "leigo"},
+    {"slug": "estudante", "define": "Fala a estudante de psicologia ou de formação clínica.", "exemplo": "O que eu queria saber no primeiro estágio.", "nao_confundir_com": "psicologo_iniciante"},
+    {"slug": "psicologo_iniciante", "define": "Fala a quem começou a atender há pouco: primeiros pacientes, primeiro preço.", "exemplo": "Quanto cobrar quando a agenda ainda está vazia.", "nao_confundir_com": "estudante"},
+    {"slug": "psicologo_estabelecido", "define": "Fala a quem já tem clínica andando: reajuste, sobrecarga, supervisão.", "exemplo": "Como reajustar o valor de quem atende há anos.", "nao_confundir_com": "dono_de_clinica"},
+    {"slug": "dono_de_clinica", "define": "Fala a quem tem equipe, sala, contratos, outros profissionais.", "exemplo": "Contrato com psicólogo que aluga horário na sua sala.", "nao_confundir_com": "psicologo_estabelecido"},
+    {"slug": "leitor_ou_cinefilo", "define": "Fala a quem gosta de livro, filme ou série, pela obra.", "exemplo": "Para quem terminou a série e ficou com raiva do final.", "nao_confundir_com": "leigo"},
+    {"slug": "adolescente", "define": "Fala a adolescentes, com linguagem e situações deles.", "exemplo": "Quando seus pais leem suas mensagens.", "nao_confundir_com": "leigo"},
+    {"slug": "misto", "define": "Fala ao mesmo tempo a colegas e a pacientes ou leigos, sem que um domine.", "exemplo": "Ética do sigilo explicada para paciente e terapeuta juntos.", "nao_confundir_com": "leigo"}
+   ],
+   "vazio_permitido": false, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "de_para_ficha_livre": {"leigo": "decidir entre leigo, paciente, leitor_ou_cinefilo, adolescente", "psicólogo": "decidir entre estudante, psicologo_iniciante, psicologo_estabelecido, dono_de_clinica, misto"},
+   "ja_na_ficha_livre": "publico",
+   "fonte": ["plano 2.3", "lente gestao-clinica publico_aceito_na_faceta", "grupo publico#2 (psicólogo, 485 Reels, 26 perfis)"],
+   "estado": "proposto", "porque": "Os 9 slugs da lente, sem troca; a ficha livre só separa leigo e psicólogo, então a passada refina dentro de cada lado."
+  },
+  "tela_x_fala": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "repete", "define": "O escrito copia o começo falado (frase ou pergunta), inteiro, em parte ou em destaque.", "exemplo": "Ela diz: ninguém te avisa disso. A tela mostra as mesmas palavras.", "nao_confundir_com": "completa_titulo quando a tela resume em outras palavras"},
+    {"slug": "completa_titulo", "define": "A tela dá título, tema ou a tese resumida em palavras próprias; pode trazer também quem fala.", "exemplo": "Tela: Inveja | psicanalista Beltrana. A fala começa contando um caso.", "nao_confundir_com": "so_identificacao"},
+    {"slug": "completa_pergunta", "define": "Na tela vem a dúvida enviada por seguidor, ou a questão que motiva a fala, e a fala não a lê.", "exemplo": "Tela: meu marido não quer terapia, o que faço? A fala responde.", "nao_confundir_com": "repete uma pergunta que o falante também diz"},
+    {"slug": "completa_outro", "define": "A tela traz informação que a fala não diz: dado, print, nome de obra ou pessoa, aviso.", "exemplo": "Na tela, a manchete do jornal; na fala, o comentário sem ler a manchete.", "nao_confundir_com": "contradiz"},
+    {"slug": "contradiz", "define": "A tela diz o contrário da fala, de propósito: o post que a fala vai desmontar, ironia.", "exemplo": "Tela: homem que é homem não chora. A fala desmonta a frase.", "nao_confundir_com": "completa_outro"},
+    {"slug": "so_identificacao", "define": "A tela só traz arroba, marca ou nome do canal, alheio ao assunto falado.", "exemplo": "Só o nome do canal no canto durante todo o vídeo.", "nao_confundir_com": "completa_titulo"},
+    {"slug": "sem_tela", "define": "Não há texto de tela no começo, além da legenda automática da fala.", "exemplo": "Rosto e fala, nada escrito.", "nao_confundir_com": "repete, quando a legenda automática é a única tela"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": true,
+   "de_para_regra": {},
+   "de_para_ficha_livre": {"repete": "repete", "completa": "completa_titulo, completa_pergunta ou completa_outro, pelo texto da ficha", "contradiz": "contradiz", "nada": "sem_tela ou so_identificacao, pelo texto da ficha"},
+   "ja_na_ficha_livre": "tela_x_fala",
+   "fonte": ["PENSAR 2.2", "grupos tela_x_fala#1 a #15", "tela_x_fala raros (contradiz)"],
+   "estado": "proposto", "porque": "Completa se divide em três (título, pergunta, outro) e nada em dois, como os 15 grupos mostram; legenda automática da fala não conta como tela."
+  },
+  "pergunta_plantada": {
+   "tipo": "texto_curto", "max_palavras": 20,
+   "valores": [],
+   "define_texto": "Uma linha, em palavras da passada: o que a abertura faz a pessoa querer saber. Termina em ponto de interrogação.",
+   "vazio_permitido": true, "nao_se_aplica": true,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "pergunta_plantada",
+   "fonte": ["PENSAR 2.2", "grupos pergunta_plantada"],
+   "estado": "proposto", "porque": "Fica texto; o tipo de curiosidade vai em curiosidade_tipo. Vazio quando a abertura não deixa nada em aberto."
+  },
+  "curiosidade_tipo": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "definicao", "define": "Quer saber o que uma coisa é ou significa de fato.", "exemplo": "O que é, afinal, um ato falho?", "nao_confundir_com": "redefinicao"},
+    {"slug": "redefinicao", "define": "Nega a ideia comum e guarda para depois a resposta sobre a natureza da coisa.", "exemplo": "Se perdão não é esquecer, o que ele é?", "nao_confundir_com": "definicao"},
+    {"slug": "mito_em_xeque", "define": "Pergunta se uma crença comum é verdade.", "exemplo": "Chorar no trabalho é mesmo falta de profissionalismo?", "nao_confundir_com": "redefinicao"},
+    {"slug": "causa_do_paradoxo", "define": "Por que algo produz o contrário do esperado, ou por que se insiste no que faz mal.", "exemplo": "Por que quem mais quer agradar é quem mais é deixado?", "nao_confundir_com": "causa_de_fenomeno"},
+    {"slug": "causa_de_fenomeno", "define": "Por que algo acontece, ou o que acontece quando, sem paradoxo; inclui fenômeno social.", "exemplo": "Por que a insônia piora em dezembro?", "nao_confundir_com": "causa_do_paradoxo"},
+    {"slug": "como_fazer", "define": "Como lidar, como fazer, o que fazer quando: quer um caminho prático.", "exemplo": "Como sair de um grupo de amigas sem drama?", "nao_confundir_com": "causa_de_fenomeno"},
+    {"slug": "leitura_de_caso", "define": "O que uma cena, obra, notícia ou figura pública revela.", "exemplo": "O que o vilão do desenho diz sobre inveja?", "nao_confundir_com": "historia_de_alguem"},
+    {"slug": "historia_de_alguem", "define": "O que aconteceu com uma pessoa e por quê; a curiosidade é a história.", "exemplo": "Por que ela largou a medicina no último ano?", "nao_confundir_com": "leitura_de_caso"},
+    {"slug": "bastidor_do_oficio", "define": "Por que o profissional faz ou não faz algo; como é por dentro uma profissão.", "exemplo": "Por que a terapeuta não conta nada da vida dela?", "nao_confundir_com": "definicao"},
+    {"slug": "indicacao", "define": "Qual obra, autor ou recurso serve para algo.", "exemplo": "Que filme ver depois de um término?", "nao_confundir_com": "como_fazer"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": true,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "pergunta_plantada",
+   "fonte": ["grupos pergunta_plantada#1, #20, #22 (definição)", "#19 (redefinição)", "#5 (mito)", "#6, #8, #9, #12, #15 (paradoxo)", "#7, #14, #23 (fenômeno)", "#2, #11, #13, #24 (como)", "#3, #4, #16 (caso)", "#17 (história)", "#10 (ofício)", "#18, #21 (indicação)"],
+   "estado": "proposto", "porque": "Faceta nova: os 25 grupos da pergunta plantada cabem em 10 tipos, todos com 13 ou mais perfis; deixa buscar ganchos pelo tipo de curiosidade."
+  },
+  "bloco_que_paga": {
+   "tipo": "indice",
+   "valores": [],
+   "define_indice": "Índice da frase numerada do pacote onde a pergunta plantada recebe resposta. O script converte em % do vídeo.",
+   "conta_como_pagar": "A frase entrega a resposta, a revelação ou o item prometido que a abertura deixou em aberto. Retomar a pergunta, prometer de novo ou dar contexto não paga.",
+   "vazio_quando": "pergunta_plantada vazia; a abertura nunca é respondida; ou a resposta vem espalhada sem uma frase que a feche. Lista prometida: índice do último item.",
+   "vazio_permitido": true, "nao_se_aplica": true,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "bloco_que_paga.bloco",
+   "fonte": ["PENSAR 2.2", "ficha livre bloco_que_paga (bloco e pos_pct)"],
+   "estado": "proposto", "porque": "Só índice, nunca texto; a ficha livre já traz bloco e posição, então no modo complemento só se confere."
+  },
+  "molde_da_tese": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "inversao_da_aparencia", "define": "O que parece uma coisa é, na verdade, outra.", "exemplo": "A pressa em responder parece interesse e é medo de ser esquecido.", "nao_confundir_com": "efeito_contrario"},
+    {"slug": "efeito_contrario", "define": "Buscar algo produz o oposto; inclui quanto mais, menos.", "exemplo": "Quanto mais você vigia o parceiro, menos sabe dele.", "nao_confundir_com": "inversao_da_aparencia"},
+    {"slug": "distincao", "define": "Separa duas coisas que se confundem, ou junta duas que parecem opostas.", "exemplo": "Solidão e solitude parecem iguais e pedem coisas diferentes.", "nao_confundir_com": "inversao_da_aparencia"},
+    {"slug": "desmascarar", "define": "Algo vendido como bom serve a outro interesse ou esconde dano.", "exemplo": "A sinceridade que é só licença para ofender.", "nao_confundir_com": "inversao_da_aparencia sem interesse por trás"},
+    {"slug": "raiz_antiga", "define": "Uma reação de hoje repete uma marca do passado ou da infância.", "exemplo": "O pânico com atraso do chefe repete a espera pelo pai.", "nao_confundir_com": "raiz_comum"},
+    {"slug": "raiz_comum", "define": "Problemas que parecem diferentes têm a mesma origem.", "exemplo": "Comer demais e comprar demais tapam o mesmo buraco.", "nao_confundir_com": "raiz_antiga"},
+    {"slug": "dentro_nao_fora", "define": "Mudar fora (lugar, pessoa, formato) não resolve o que se repete dentro.", "exemplo": "Trocar de cidade e levar a mesma briga na mala.", "nao_confundir_com": "efeito_contrario"},
+    {"slug": "caminho_que_transforma", "define": "Uma prática ou percepção muda a pessoa ou a relação.", "exemplo": "Escrever a raiva antes de falar muda a conversa.", "nao_confundir_com": "passo_a_passo"},
+    {"slug": "cena_reveladora", "define": "Uma cena comum do dia revela algo maior.", "exemplo": "Quem pede a sobremesa de quem diz muito sobre o casal.", "nao_confundir_com": "leitura_de_obra"},
+    {"slug": "chamado_ou_posicionamento", "define": "Toma posição pública ou convoca, e a tese é a posição.", "exemplo": "Psicólogo também precisa dizer de que lado está.", "nao_confundir_com": "desmascarar"},
+    {"slug": "leitura_de_obra", "define": "A tese é uma leitura de obra: o que ela diz, a quem fala.", "exemplo": "O romance mostra que a família também adoece junto.", "nao_confundir_com": "cena_reveladora"},
+    {"slug": "lista_comentada", "define": "A tese é a soma de itens comentados ou indicados.", "exemplo": "Quatro livros para entender o luto, um por fase.", "nao_confundir_com": "passo_a_passo"},
+    {"slug": "passo_a_passo", "define": "Ensina a fazer em etapas.", "exemplo": "Três passos para montar a rotina de estudos.", "nao_confundir_com": "caminho_que_transforma"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": true,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "forma_livre",
+   "fonte": ["grupos forma_livre#3, #4, #15, #16, #26, #27, #30 (inversão)", "#6, #8, #11, #12, #13, #17, #19, #23, #35, #36 (efeito contrário)", "#1, #21, #22, #37 (distinção)", "#2, #7, #24, #39 (desmascarar)", "#9, #20, #40 (raiz antiga)", "#10 (raiz comum)", "#29 (dentro)", "#5 (caminho)", "#34 (cena)", "#31 (posição)", "#25, #28, #38 (obra)", "#33 (lista)", "#18 (passo a passo)", "plano 2.3 tipo_reflexao"],
+   "estado": "proposto", "porque": "Faceta nova que substitui tipo_reflexao: os 40 grupos da forma livre caem em 13 moldes; nao_se_aplica quando o Reel não tem tese."
+  },
+  "exemplo_tipo": {
+   "tipo": "lista", "max": 2,
+   "valores": [
+    {"slug": "cena_do_cotidiano", "define": "Situação comum do dia a dia, contada de forma geral.", "exemplo": "Apagar a mensagem antes de enviar.", "nao_confundir_com": "relato_proprio"},
+    {"slug": "relato_proprio", "define": "Episódio da vida do falante.", "exemplo": "Quando eu fui demitida por e-mail.", "nao_confundir_com": "cena_do_cotidiano"},
+    {"slug": "caso_de_consultorio", "define": "Situação de atendimento, real ou típica. Se for paciente real, marcar também risco.caso_clinico.", "exemplo": "O paciente que chega dizendo que está bem.", "nao_confundir_com": "cena_do_cotidiano"},
+    {"slug": "noticia_ou_viral", "define": "Fato público, notícia ou vídeo que circulou.", "exemplo": "O vídeo da noiva que cancelou a festa.", "nao_confundir_com": "obra_ou_personagem"},
+    {"slug": "obra_ou_personagem", "define": "Cena, livro, filme, série, personagem.", "exemplo": "A mãe da série que controla tudo.", "nao_confundir_com": "mito_ou_fabula"},
+    {"slug": "mito_ou_fabula", "define": "Mito, fábula, lenda ou relato religioso.", "exemplo": "Ícaro e a cera derretendo.", "nao_confundir_com": "obra_ou_personagem"},
+    {"slug": "imagem_ou_objeto", "define": "Um objeto ou imagem usado como figura.", "exemplo": "O elástico que estica e volta.", "nao_confundir_com": "comparacao"},
+    {"slug": "comparacao", "define": "Comparação explícita entre duas coisas para explicar uma delas.", "exemplo": "Terapia é academia, não pronto-socorro.", "nao_confundir_com": "imagem_ou_objeto"},
+    {"slug": "etimologia", "define": "Origem ou sentido de uma palavra.", "exemplo": "Desastre vem de estrela fora do lugar.", "nao_confundir_com": "definicao de conceito"},
+    {"slug": "dado_ou_pesquisa", "define": "Número, estudo, experimento.", "exemplo": "Uma pesquisa com mil casais sobre brigas.", "nao_confundir_com": "noticia_ou_viral"},
+    {"slug": "pergunta_de_seguidor", "define": "Pergunta ou relato enviado por seguidor.", "exemplo": "A caixinha que pergunta se é normal não sentir saudade.", "nao_confundir_com": "relato_proprio"},
+    {"slug": "lista_de_indicacoes", "define": "Várias obras ou recursos indicados.", "exemplo": "Cinco podcasts para ouvir no trânsito.", "nao_confundir_com": "obra_ou_personagem"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "exemplo_central",
+   "fonte": ["Unificado 5.1 exemplos.tipo", "plano 2.3 (metáfora e etimologia)", "grupos exemplo_central#1 a #30"],
+   "estado": "proposto", "porque": "Os 30 grupos do exemplo central cabem em 12 tipos; metáfora-mãe vira imagem_ou_objeto aqui e fica em recurso quando organiza o Reel."
+  },
+  "profundidade": {
+   "tipo": "fechada",
+   "valores": [
+    {"slug": "senso_comum", "define": "Opinião ou conselho sem base declarada.", "exemplo": "Quem ama cuida, e pronto.", "nao_confundir_com": "fundamentado"},
+    {"slug": "fundamentado", "define": "Apoia-se em estudo, experiência clínica dita ou argumento encadeado.", "exemplo": "Estudos com gêmeos mostram que...", "nao_confundir_com": "teorico"},
+    {"slug": "teorico", "define": "Usa conceitos de uma teoria ou autor, nomeados.", "exemplo": "Para a teoria do apego, isso se chama...", "nao_confundir_com": "fundamentado"},
+    {"slug": "poetico_ou_literario", "define": "O valor está na linguagem e na imagem, não no argumento.", "exemplo": "Um texto sobre ausência lido sobre piano.", "nao_confundir_com": "senso_comum"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "",
+   "fonte": ["plano 2.3"],
+   "estado": "proposto", "porque": "Lista do plano mantida."
+  },
+  "abordagens": {
+   "tipo": "lista", "max": 2,
+   "valores": [
+    {"slug": "psicanalise", "define": "Psicanálise sem escola nomeada, ou de Freud.", "exemplo": "O sintoma como mensagem do inconsciente.", "nao_confundir_com": "psicanalise_lacaniana"},
+    {"slug": "psicanalise_lacaniana", "define": "Psicanálise com conceitos ou nome de Lacan.", "exemplo": "O desejo é o desejo do Outro.", "nao_confundir_com": "psicanalise"},
+    {"slug": "psicanalise_outras_escolas", "define": "Winnicott, Klein, Ferenczi, Bion e outras escolas nomeadas.", "exemplo": "A mãe suficientemente boa.", "nao_confundir_com": "psicanalise"},
+    {"slug": "psicologia_analitica", "define": "Jung e psicologia analítica.", "exemplo": "A sombra e o arquétipo do herói.", "nao_confundir_com": "psicanalise"},
+    {"slug": "comportamental_e_cognitiva", "define": "Análise do comportamento, TCC, terapias contextuais.", "exemplo": "Reforço e esquiva explicados no namoro.", "nao_confundir_com": "neurociencia_e_psiquiatria"},
+    {"slug": "neurociencia_e_psiquiatria", "define": "Cérebro, medicação, diagnóstico psiquiátrico como base.", "exemplo": "O que a dopamina faz com o celular.", "nao_confundir_com": "comportamental_e_cognitiva"},
+    {"slug": "feminista", "define": "Psicologia, terapia ou teoria feminista como lente declarada.", "exemplo": "A culpa materna como produto social.", "nao_confundir_com": "tema gênero sem lente declarada"},
+    {"slug": "filosofia", "define": "Filosofia como base: existencialismo, estoicismo, fenomenologia, política.", "exemplo": "Camus e o absurdo da segunda-feira.", "nao_confundir_com": "humanista"},
+    {"slug": "esquizoanalise", "define": "Deleuze, Guattari e clínica esquizoanalítica.", "exemplo": "O desejo como produção, não falta.", "nao_confundir_com": "psicanalise"},
+    {"slug": "outras_psicologias", "define": "Psicologia social, evolutiva, do esporte, humanista, teoria do apego e outras.", "exemplo": "O apego ansioso explicado pela infância.", "nao_confundir_com": "comportamental_e_cognitiva"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "ja_na_ficha_livre": "abordagem_livre",
+   "fonte": ["plano 2.3 (deixa de ser obrigatória)", "grupos abordagem_livre#1 a #20"],
+   "estado": "proposto", "porque": "Os 20 grupos fundem em 10; escolas com menos de 4 perfis (esporte, psiquiatria isolada) vão para o vizinho. Vazio na maioria."
+  },
+  "legenda_rotulos": {
+   "tipo": "lista", "max": 4,
+   "valores": [
+    {"slug": "abre", "define": "A legenda abre com frase que chama para o vídeo.", "exemplo": "Assiste até o fim antes de julgar.", "nao_confundir_com": "perg"},
+    {"slug": "expande", "define": "A legenda acrescenta conteúdo que o vídeo não diz.", "exemplo": "Três parágrafos que aprofundam a ideia do vídeo.", "nao_confundir_com": "abre"},
+    {"slug": "tags", "define": "Hashtags ou marcações.", "exemplo": "Seis hashtags no fim.", "nao_confundir_com": "fonte"},
+    {"slug": "fonte", "define": "Crédito, referência, livro, autor ou trecho de origem.", "exemplo": "Trecho da aula completa no canal.", "nao_confundir_com": "cta"},
+    {"slug": "cta", "define": "Pede ação: comentar, salvar, seguir, clicar.", "exemplo": "Salva para ver depois.", "nao_confundir_com": "publi"},
+    {"slug": "perg", "define": "Faz pergunta ao público.", "exemplo": "E você, já passou por isso?", "nao_confundir_com": "cta"},
+    {"slug": "publi", "define": "Marca parceria, patrocínio ou venda.", "exemplo": "Parceria paga com a marca tal.", "nao_confundir_com": "cta"}
+   ],
+   "vazio_permitido": true, "nao_se_aplica": false,
+   "de_para_regra": {},
+   "de_para_ficha_livre": {"ABRE": "abre", "EXPANDE": "expande", "TAGS": "tags", "FONTE": "fonte", "CTA": "cta", "PERG": "perg", "PUBLI": "publi"},
+   "ja_na_ficha_livre": "legenda_rotulos",
+   "fonte": ["grupos legenda_rotulos#1 a #7"],
+   "estado": "proposto", "porque": "Faceta nova, copiada dos 7 rótulos que a ficha livre já grava; serve à busca e a corrigir comercial pela legenda."
+  }
+ },
+ "blocos": {
+  "profissional": {
+   "cabe_se": "publico em estudante, psicologo_iniciante, psicologo_estabelecido ou dono_de_clinica; ou publico misto com um pilar claro. Nunca por perfil.",
+   "campos": {
+    "pilar": {
+     "tipo": "lista", "max": 2,
+     "valores": [
+      {"slug": "dinheiro", "define": "Preço, valor da sessão, renda, reajuste.", "exemplo": "Quanto cobrar na primeira consulta.", "nao_confundir_com": "pagamento"},
+      {"slug": "pagamento", "define": "Como e quando se recebe: atraso, falta paga, calote, recibo ao paciente.", "exemplo": "O paciente que paga sempre com uma semana de atraso.", "nao_confundir_com": "dinheiro"},
+      {"slug": "agenda", "define": "Horários, encaixe, faltas, desmarcação, lista de espera.", "exemplo": "Quantos pacientes por dia sem se esgotar.", "nao_confundir_com": "desgaste"},
+      {"slug": "enquadre", "define": "Contrato terapêutico, frequência, duração, regras combinadas.", "exemplo": "Combinar o que acontece com a sessão faltada.", "nao_confundir_com": "pagamento"},
+      {"slug": "registro", "define": "Prontuário, documentos, laudos, guarda de registros.", "exemplo": "Por quanto tempo guardar o prontuário.", "nao_confundir_com": "etica_e_regra"},
+      {"slug": "fiscal", "define": "Imposto, nota fiscal, CNPJ, carnê-leão, contador.", "exemplo": "Pessoa física ou jurídica para quem atende sozinha.", "nao_confundir_com": "dinheiro"},
+      {"slug": "captacao", "define": "Conseguir pacientes: divulgação, indicação, redes.", "exemplo": "De onde vêm os primeiros pacientes.", "nao_confundir_com": "canal_de_trabalho"},
+      {"slug": "canal_de_trabalho", "define": "Onde se atende: plataforma, convênio, online, consultório, clínica social.", "exemplo": "Vale a pena entrar num convênio no começo?", "nao_confundir_com": "captacao"},
+      {"slug": "carreira", "define": "Rumo profissional: especialização, formação, mudança de área.", "exemplo": "Fazer pós antes ou depois de atender.", "nao_confundir_com": "estudante como estágio"},
+      {"slug": "desgaste", "define": "Cansaço, sobrecarga, solidão de quem atende.", "exemplo": "O terapeuta que chega exausto na última sessão.", "nao_confundir_com": "agenda"},
+      {"slug": "etica_e_regra", "define": "Código de ética, sigilo, conselho, o que pode e não pode.", "exemplo": "Pode atender amigo de paciente?", "nao_confundir_com": "registro"},
+      {"slug": "politica_da_profissao", "define": "Piso, regulamentação, disputa entre categorias, rumo da profissão.", "exemplo": "Regulamentar a psicoterapia muda o quê.", "nao_confundir_com": "etica_e_regra"},
+      {"slug": "equipe", "define": "Contratar, dividir sala, sócios, supervisionados.", "exemplo": "Como repassar valor a quem atende na sua clínica.", "nao_confundir_com": "dinheiro"}
+     ],
+     "vazio_permitido": false, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "temas_livres",
+     "fonte": ["plano 4.8", "lente gestao-clinica bloco_profissional"], "estado": "proposto", "porque": "Os 13 da lente, sem troca de grafia."
+    },
+    "estagio": {
+     "tipo": "lista", "max": 2,
+     "valores": [
+      {"slug": "estudante", "define": "Ainda na graduação ou em estágio.", "exemplo": "O primeiro estágio na clínica-escola.", "nao_confundir_com": "recem_formado"},
+      {"slug": "recem_formado", "define": "Formado há pouco, sem clínica montada.", "exemplo": "Peguei o registro, e agora?", "nao_confundir_com": "estudante"},
+      {"slug": "em_convenio_ou_plataforma", "define": "Atende principalmente por convênio ou plataforma.", "exemplo": "Atender 30 pessoas por semana no aplicativo.", "nao_confundir_com": "particular_enchendo_agenda"},
+      {"slug": "particular_enchendo_agenda", "define": "Atende particular e ainda tem horário vago.", "exemplo": "Seis pacientes e querendo chegar a quinze.", "nao_confundir_com": "agenda_cheia_sobrecarregado"},
+      {"slug": "agenda_cheia_sobrecarregado", "define": "Agenda cheia, com sobrecarga.", "exemplo": "Lista de espera e cansaço no fim do dia.", "nao_confundir_com": "dono_de_clinica_com_equipe"},
+      {"slug": "dono_de_clinica_com_equipe", "define": "Tem clínica com outros profissionais.", "exemplo": "Três salas e cinco colegas atendendo.", "nao_confundir_com": "agenda_cheia_sobrecarregado"},
+      {"slug": "nao_e_psicologo", "define": "O Reel fala de psicologia a quem não é da área.", "exemplo": "O paciente que quer entender por que paga a falta.", "nao_confundir_com": "estudante"}
+     ],
+     "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "publico",
+     "fonte": ["plano 4.8", "lente gestao-clinica bloco_profissional"], "estado": "proposto", "porque": "Os 7 da lente, sem troca de grafia; vazio se o Reel fala a todos os estágios."
+    },
+    "funcao": {
+     "tipo": "fechada",
+     "valores": [
+      {"slug": "alcance", "define": "Peça para chegar a quem ainda não segue: tema amplo, polêmico ou do momento.", "exemplo": "A polêmica do psicólogo que posta dança.", "nao_confundir_com": "autoridade"},
+      {"slug": "autoridade", "define": "Peça que mostra domínio do assunto.", "exemplo": "Os três erros de contrato que mais vejo em supervisão.", "nao_confundir_com": "alcance"},
+      {"slug": "relacionamento", "define": "Peça de bastidor, rotina, conversa com quem já segue.", "exemplo": "Minha manhã antes do primeiro paciente.", "nao_confundir_com": "venda"},
+      {"slug": "venda", "define": "Peça que leva à compra.", "exemplo": "Como a planilha mudou meu fechamento do mês.", "nao_confundir_com": "relacionamento"}
+     ],
+     "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "",
+     "fonte": ["plano 4.8", "lente gestao-clinica funil"], "estado": "proposto", "porque": "As 4 funções do funil da lente."
+    },
+    "prova": {
+     "tipo": "lista", "max": 2,
+     "valores": [
+      {"slug": "relato_proprio", "define": "O falante conta o que viveu na própria clínica.", "exemplo": "Quando eu parei de aceitar pagamento atrasado.", "nao_confundir_com": "caso_tipico"},
+      {"slug": "numero", "define": "Conta, valor, porcentagem.", "exemplo": "Com 20 sessões a 150, sobra quanto depois do imposto.", "nao_confundir_com": "estudo_citado"},
+      {"slug": "noticia_ou_norma", "define": "Resolução, lei, notícia.", "exemplo": "A resolução sobre atendimento online diz que...", "nao_confundir_com": "autoridade_de_terceiro"},
+      {"slug": "estudo_citado", "define": "Pesquisa nomeada.", "exemplo": "Um levantamento com psicólogos sobre renda.", "nao_confundir_com": "numero"},
+      {"slug": "demonstracao_de_tela", "define": "Mostra sistema, planilha ou documento na tela.", "exemplo": "A tela do sistema de agenda sendo preenchida.", "nao_confundir_com": "numero"},
+      {"slug": "caso_tipico", "define": "Situação típica inventada, sem paciente real.", "exemplo": "Imagine uma paciente que desmarca toda segunda.", "nao_confundir_com": "relato_proprio"},
+      {"slug": "autoridade_de_terceiro", "define": "Apoia-se em nome conhecido da área.", "exemplo": "Como um grande supervisor dizia sobre honorário.", "nao_confundir_com": "noticia_ou_norma"}
+     ],
+     "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "exemplo_central",
+     "fonte": ["plano 4.8", "lente gestao-clinica bloco_profissional"], "estado": "proposto", "porque": "Os 7 da lente."
+    },
+    "oferta": {
+     "tipo": "lista", "max": 2,
+     "valores": [
+      {"slug": "nenhuma", "define": "Nada é oferecido.", "exemplo": "Reflexão sobre honorário sem link.", "nao_confundir_com": "evento_gratuito"},
+      {"slug": "curso", "define": "Curso pago.", "exemplo": "Curso de precificação para psicólogos.", "nao_confundir_com": "pos_graduacao"},
+      {"slug": "mentoria_ou_supervisao", "define": "Mentoria, supervisão ou consultoria.", "exemplo": "Supervisão em grupo, vagas abertas.", "nao_confundir_com": "curso"},
+      {"slug": "pos_graduacao", "define": "Pós, especialização, formação longa.", "exemplo": "Especialização em clínica de casal.", "nao_confundir_com": "curso"},
+      {"slug": "ebook_ou_manual", "define": "Material escrito, gratuito ou pago.", "exemplo": "Guia de contrato terapêutico em PDF.", "nao_confundir_com": "planilha"},
+      {"slug": "evento_gratuito", "define": "Live, aula aberta, congresso gratuito.", "exemplo": "Aula aberta na quinta.", "nao_confundir_com": "curso"},
+      {"slug": "sistema_de_gestao", "define": "Software de agenda, prontuário ou cobrança.", "exemplo": "O sistema que manda lembrete ao paciente.", "nao_confundir_com": "planilha"},
+      {"slug": "contabilidade", "define": "Serviço contábil para psicólogos.", "exemplo": "Contador que cuida do carnê-leão.", "nao_confundir_com": "sistema_de_gestao"},
+      {"slug": "planilha", "define": "Planilha pronta.", "exemplo": "Planilha de fluxo de caixa da clínica.", "nao_confundir_com": "ebook_ou_manual"},
+      {"slug": "comunidade_ou_clube", "define": "Grupo pago, assinatura, clube.", "exemplo": "Clube mensal de psicólogos empreendedores.", "nao_confundir_com": "mentoria_ou_supervisao"},
+      {"slug": "cupom_de_terceiro", "define": "Desconto de marca parceira.", "exemplo": "Cupom no sistema de prontuário.", "nao_confundir_com": "sistema_de_gestao"}
+     ],
+     "vazio_permitido": false, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "legenda_rotulos",
+     "fonte": ["plano 4.8", "lente gestao-clinica bloco_profissional"], "estado": "proposto", "porque": "Os 11 da lente; a chamada fica no campo ao lado."
+    },
+    "chamada": {
+     "tipo": "lista", "max": 2,
+     "valores": [
+      {"slug": "comente_a_palavra", "define": "Pede para comentar uma palavra e receber algo.", "exemplo": "Comenta AGENDA que eu te mando.", "nao_confundir_com": "link_na_bio"},
+      {"slug": "link_na_bio", "define": "Manda para o link do perfil.", "exemplo": "Inscrição no link da bio.", "nao_confundir_com": "lista_de_espera"},
+      {"slug": "lista_de_espera", "define": "Pede para entrar em lista antes de abrir vagas.", "exemplo": "Entra na lista para saber primeiro.", "nao_confundir_com": "link_na_bio"}
+     ],
+     "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "legenda_rotulos",
+     "fonte": ["plano 4.8", "lente gestao-clinica bloco_profissional"], "estado": "proposto", "porque": "As 3 da lente; vazio quando não há chamada."
+    },
+    "e_publi": {
+     "tipo": "fechada",
+     "valores": [
+      {"slug": "sim", "define": "Há anúncio pago de terceiro.", "exemplo": "Parceria paga marcada na legenda.", "nao_confundir_com": "oferta própria"},
+      {"slug": "nao", "define": "Não há anúncio pago de terceiro.", "exemplo": "Só o curso do próprio autor.", "nao_confundir_com": "sim"}
+     ],
+     "vazio_permitido": false, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "legenda_rotulos",
+     "fonte": ["plano 4.8", "lente gestao-clinica bloco_profissional"], "estado": "proposto", "porque": "Sim ou não; quem anuncia vai em publi_de_quem."
+    },
+    "publi_de_quem": {
+     "tipo": "texto_curto", "max_palavras": 6,
+     "valores": [],
+     "vazio_permitido": true, "nao_se_aplica": true, "de_para_regra": {}, "ja_na_ficha_livre": "",
+     "fonte": ["lente gestao-clinica bloco_profissional"], "estado": "proposto", "porque": "Nome do anunciante como aparece; nao_se_aplica se e_publi é nao."
+    },
+    "disputa": {
+     "tipo": "fechada",
+     "valores": [
+      {"slug": "valor_social", "define": "Cobrar menos para dar acesso, sim ou não.", "exemplo": "Valor social desvaloriza a categoria?", "nao_confundir_com": "plataforma_e_convenio"},
+      {"slug": "plataforma_e_convenio", "define": "Atender por plataforma ou convênio vale a pena?", "exemplo": "O aplicativo explora ou abre portas?", "nao_confundir_com": "valor_social"},
+      {"slug": "agenda_lotada_como_meta", "define": "Encher a agenda é o objetivo certo?", "exemplo": "Agenda cheia não é sinônimo de sucesso.", "nao_confundir_com": "psicologo_influenciador"},
+      {"slug": "psicologo_influenciador", "define": "Psicólogo deve ou não produzir conteúdo e se expor.", "exemplo": "Terapeuta dançando em vídeo perde autoridade?", "nao_confundir_com": "agenda_lotada_como_meta"},
+      {"slug": "neutralidade", "define": "O psicólogo deve se posicionar em público?", "exemplo": "Ficar calado na eleição também é posição.", "nao_confundir_com": "regulamentar_a_psicoterapia"},
+      {"slug": "regulamentar_a_psicoterapia", "define": "Quem pode fazer psicoterapia; regulamentação.", "exemplo": "Coach pode chamar o que faz de terapia?", "nao_confundir_com": "formacao_aligeirada"},
+      {"slug": "gravar_sessao", "define": "Gravar ou usar sessões e pacientes em conteúdo.", "exemplo": "Mostrar trecho de atendimento com autorização vale?", "nao_confundir_com": "neutralidade"},
+      {"slug": "formacao_aligeirada", "define": "Formação rápida ou online basta para clinicar?", "exemplo": "Analista formado num curso de seis meses.", "nao_confundir_com": "regulamentar_a_psicoterapia"}
+     ],
+     "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "crenca_contestada",
+     "fonte": ["plano 4.8", "lente gestao-clinica bloco_profissional", "grupos crenca_contestada#22, #23 (formação, 32 e 37 perfis)"], "estado": "proposto", "porque": "As 7 da lente mais formação aligeirada, que dois grupos grandes de crença mostram."
+    },
+    "disputa_posicao": {
+     "tipo": "fechada",
+     "valores": [
+      {"slug": "a_favor", "define": "Defende o lado nomeado na disputa.", "exemplo": "Sim, valor social é responsabilidade da categoria.", "nao_confundir_com": "pondera"},
+      {"slug": "contra", "define": "Rejeita o lado nomeado.", "exemplo": "Não, plataforma achata o honorário.", "nao_confundir_com": "pondera"},
+      {"slug": "pondera", "define": "Pesa os dois lados sem fechar.", "exemplo": "Depende da fase da carreira.", "nao_confundir_com": "a_favor"}
+     ],
+     "vazio_permitido": true, "nao_se_aplica": true, "de_para_regra": {}, "ja_na_ficha_livre": "",
+     "fonte": ["plano 4.8", "lente gestao-clinica bloco_profissional"], "estado": "proposto", "porque": "nao_se_aplica quando disputa vazia."
+    }
+   }
+  },
+  "obra_assunto": {
+   "cabe_se": "assunto_tipo uma_obra, ou natureza obra. Obra só citada como exemplo não abre o bloco.",
+   "campos": {
+    "obra": {"tipo": "texto_curto", "max_palavras": 12, "valores": [], "vazio_permitido": false, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "obras", "fonte": ["plano 2.4", "maquina/vocab/obras.tsv"], "estado": "proposto", "porque": "Nome padronizado por obras.tsv; várias obras vão separadas por ponto e vírgula."},
+    "autor": {"tipo": "texto_curto", "max_palavras": 8, "valores": [], "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "autores", "fonte": ["plano 2.4", "maquina/vocab/autores.tsv"], "estado": "proposto", "porque": "Nome padronizado por autores.tsv."},
+    "obra_tipo": {
+     "tipo": "fechada",
+     "valores": [
+      {"slug": "livro", "define": "Romance, conto, ensaio, não ficção.", "exemplo": "Um romance de formação.", "nao_confundir_com": "poesia"},
+      {"slug": "poesia", "define": "Poema ou livro de poemas.", "exemplo": "Um soneto lido inteiro.", "nao_confundir_com": "livro"},
+      {"slug": "filme", "define": "Longa ou curta.", "exemplo": "Um drama de tribunal.", "nao_confundir_com": "serie"},
+      {"slug": "serie", "define": "Série ou minissérie, inclusive reality.", "exemplo": "Uma série médica.", "nao_confundir_com": "filme"},
+      {"slug": "animacao_ou_quadrinho", "define": "Anime, desenho, mangá, HQ.", "exemplo": "Um anime de ninjas.", "nao_confundir_com": "serie"},
+      {"slug": "musica", "define": "Canção ou álbum.", "exemplo": "Uma música dos anos 80.", "nao_confundir_com": "poesia"},
+      {"slug": "jogo", "define": "Videogame ou jogo de mesa.", "exemplo": "Um jogo de mundo aberto.", "nao_confundir_com": "filme"},
+      {"slug": "arte_visual", "define": "Pintura, foto, escultura.", "exemplo": "Um quadro renascentista.", "nao_confundir_com": "mito_ou_texto_antigo"},
+      {"slug": "mito_ou_texto_antigo", "define": "Mito, epopeia, texto sagrado ou clássico antigo.", "exemplo": "Uma tragédia grega.", "nao_confundir_com": "livro"}
+     ],
+     "vazio_permitido": false, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "",
+     "fonte": ["plano 2.4", "grupos exemplo_central#4, #11, #15, #22", "pergunta_plantada#18, #21"], "estado": "proposto", "porque": "Tipos que os grupos de exemplo e de pergunta mostram."
+    },
+    "forma_de_falar": {
+     "tipo": "fechada",
+     "valores": [
+      {"slug": "indicacao", "define": "Recomenda, com pouco detalhe.", "exemplo": "Leia este, você vai gostar.", "nao_confundir_com": "resenha"},
+      {"slug": "resenha", "define": "Avalia a obra, com opinião e motivos.", "exemplo": "O meio é lento, mas o final compensa.", "nao_confundir_com": "indicacao"},
+      {"slug": "leitura_de_trecho", "define": "Lê ou mostra trecho e comenta.", "exemplo": "Ela lê o primeiro parágrafo e para.", "nao_confundir_com": "resenha"},
+      {"slug": "analise_de_personagem", "define": "Lê um personagem ou cena por dentro.", "exemplo": "Por que a vilã age assim.", "nao_confundir_com": "resenha"},
+      {"slug": "lista_de_obras", "define": "Várias obras numa peça.", "exemplo": "Cinco livros para o verão.", "nao_confundir_com": "indicacao"},
+      {"slug": "reacao", "define": "Reação emocional à obra, mais que avaliação.", "exemplo": "Terminei e chorei no ônibus.", "nao_confundir_com": "resenha"}
+     ],
+     "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "forma_livre",
+     "fonte": ["plano 2.4", "grupos forma_livre#28, #33, #38"], "estado": "proposto", "porque": "Os grupos de forma sobre obra separam indicação, lista, trecho e reação."
+    },
+    "personagem": {"tipo": "texto_curto", "max_palavras": 6, "valores": [], "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "exemplo_central", "fonte": ["plano 2.4"], "estado": "proposto", "porque": "Nome do personagem central, se há."},
+    "tema_humano": {"tipo": "texto_curto", "max_palavras": 8, "valores": [], "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "temas_livres", "fonte": ["plano 2.4"], "estado": "proposto", "porque": "O sentimento ou conflito humano que a obra trata, em poucas palavras."},
+    "situacao_do_leitor": {"tipo": "texto_curto", "max_palavras": 12, "valores": [], "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "", "fonte": ["plano 2.4", "grupo pergunta_plantada#18"], "estado": "proposto", "porque": "Para quem ou para que momento a obra é indicada."},
+    "pergunta_de_debate": {"tipo": "texto_curto", "max_palavras": 15, "valores": [], "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "", "fonte": ["plano 2.4"], "estado": "proposto", "porque": "A pergunta que a obra deixa para discutir, em palavras da passada."},
+    "trecho_citado": {
+     "tipo": "fechada",
+     "valores": [
+      {"slug": "sim", "define": "Lê ou mostra trecho da obra.", "exemplo": "A página aparece na tela.", "nao_confundir_com": "cena_citada"},
+      {"slug": "nao", "define": "Nenhum trecho.", "exemplo": "Só comenta.", "nao_confundir_com": "sim"}
+     ],
+     "vazio_permitido": false, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "", "fonte": ["plano 2.4"], "estado": "proposto", "porque": "Sim ou não; o texto nunca entra."
+    },
+    "cena_citada": {
+     "tipo": "fechada",
+     "valores": [
+      {"slug": "sim", "define": "Mostra ou descreve uma cena específica.", "exemplo": "A cena do jantar em família.", "nao_confundir_com": "trecho_citado"},
+      {"slug": "nao", "define": "Fala da obra em geral.", "exemplo": "Comenta o enredo sem cena.", "nao_confundir_com": "sim"}
+     ],
+     "vazio_permitido": false, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "", "fonte": ["plano 2.4"], "estado": "proposto", "porque": "Sim ou não."
+    },
+    "spoiler": {
+     "tipo": "fechada",
+     "valores": [
+      {"slug": "nenhum", "define": "Não revela o enredo além da premissa.", "exemplo": "Conta só o começo.", "nao_confundir_com": "leve"},
+      {"slug": "leve", "define": "Revela virada do meio, não o fim.", "exemplo": "Conta que o irmão volta.", "nao_confundir_com": "pesado"},
+      {"slug": "pesado", "define": "Revela o final ou a grande virada.", "exemplo": "Conta quem morre no fim.", "nao_confundir_com": "leve"}
+     ],
+     "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "", "fonte": ["plano 2.4", "grupo tela_x_fala raros (aviso de spoiler)"], "estado": "proposto", "porque": "Três graus bastam para busca."
+    },
+    "veredito": {
+     "tipo": "fechada",
+     "valores": [
+      {"slug": "recomenda", "define": "Indica sem ressalva.", "exemplo": "Leia já.", "nao_confundir_com": "recomenda_com_ressalva"},
+      {"slug": "recomenda_com_ressalva", "define": "Indica com aviso.", "exemplo": "Bom, mas pesado para quem está de luto.", "nao_confundir_com": "recomenda"},
+      {"slug": "nao_recomenda", "define": "Desaconselha.", "exemplo": "Perdi meu tempo.", "nao_confundir_com": "sem_veredito"},
+      {"slug": "sem_veredito", "define": "Analisa sem dizer se vale.", "exemplo": "Só lê o personagem.", "nao_confundir_com": "recomenda"}
+     ],
+     "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "", "fonte": ["plano 2.4"], "estado": "proposto", "porque": "Quatro valores cobrem o que a resenha faz."
+    },
+    "estado_da_leitura": {
+     "tipo": "fechada",
+     "valores": [
+      {"slug": "lendo", "define": "Ainda está lendo ou vendo.", "exemplo": "Estou na metade.", "nao_confundir_com": "terminou"},
+      {"slug": "terminou", "define": "Terminou há pouco.", "exemplo": "Acabei ontem.", "nao_confundir_com": "releitura"},
+      {"slug": "releitura", "define": "Volta a uma obra já lida.", "exemplo": "Reli dez anos depois.", "nao_confundir_com": "terminou"}
+     ],
+     "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "", "fonte": ["plano 2.4"], "estado": "proposto", "porque": "Vazio quando o Reel não diz."
+    },
+    "porta_de_entrada": {
+     "tipo": "fechada",
+     "valores": [
+      {"slug": "sim", "define": "Indica a obra como primeira do autor ou do tema.", "exemplo": "Comece por este antes dos outros.", "nao_confundir_com": "nao"},
+      {"slug": "nao", "define": "Não trata a obra como começo.", "exemplo": "Para quem já leu os anteriores.", "nao_confundir_com": "sim"}
+     ],
+     "vazio_permitido": true, "nao_se_aplica": false, "de_para_regra": {}, "ja_na_ficha_livre": "", "fonte": ["plano 2.4", "grupos pergunta_plantada#18, #24 (por onde começar)"], "estado": "proposto", "porque": "Por onde começar é pergunta frequente nos grupos de obra."
+    }
+   }
+  }
+ }
+}

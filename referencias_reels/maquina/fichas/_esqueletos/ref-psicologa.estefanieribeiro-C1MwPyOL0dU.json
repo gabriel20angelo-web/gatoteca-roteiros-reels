@@ -1,0 +1,108 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-C1MwPyOL0dU",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "C1MwPyOL0dU",
+ "url": "https://www.instagram.com/reel/C1MwPyOL0dU/",
+ "data": "2023-12-23",
+ "duracao_s": 76.8,
+ "palavras": 228,
+ "visualizacoes": 32368,
+ "curtidas": 829,
+ "comentarios": 19,
+ "seguidores_perfil": 55000,
+ "razao": 1.425,
+ "alcance": 0.5885,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [],
+ "abordagens": [],
+ "formato": "TUT",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 35.1,
+   "texto": "Talvez você já tenha pensado em escrever algo para o seu eu do futuro. Eu particularmente gosto muito de usar a escrita, principalmente nesses finais de ano ou mudanças de ciclo. Mas talvez você, assim como eu, tenha um certo receio de escrever, por exemplo, uma carta e perder essa carta. Ou guardar essa carta tão bem guardada que depois você nunca mais encontre. Ou até, quem sabe, de esquecer a data que você se programou para abrir essa carta. Então",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PROM",
+   "ini": 35.1,
+   "fim": 50.4,
+   "texto": "hoje eu quero indicar para vocês um site que vai resolver esse problema. O site se chama futureme.org e aqui você consegue escrever uma carta ou um e-mail na realidade para você.",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 50.4,
+   "fim": 93.0,
+   "texto": "Clicando ali em inspire me, você recebe algumas sugestões de coisas que você pode escrever nessa sua carta ou neste seu e-mail. Logo aqui embaixo a gente tem o prazo. Então você vai escolher daqui quanto tempo você quer receber essa carta ou este e-mail. Seis meses, um ano, três, cinco, dez. Ou você pode escolher também uma data específica se você quiser. Escolheu a data certinho, logo ali embaixo você escolhe se você quer que seja privada ou pública e anônima. Coloca ali o seu e-mail e clica em send to the future. E",
+   "resumo": "",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CTA",
+   "ini": 93.0,
+   "fim": 100.0,
+   "texto": "se você gostou, compartilha nos seus stories para que mais pessoas conheçam também essa ferramenta.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "talvez voce ja tenha / pensado em escrever",
+ "gancho_fala": "Talvez você já tenha pensado em escrever algo para o seu eu do futuro.",
+ "legenda": {
+  "texto": "Já salva esse reels pra escrever sua carta de intenções ou agradecimentos para o seu eu do futuro 🤎🌟",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Já salva esse reels pra escrever sua carta de intenções ou agradecimentos para o seu eu do futuro 🤎🌟"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

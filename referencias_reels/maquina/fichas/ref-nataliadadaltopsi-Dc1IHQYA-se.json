@@ -1,0 +1,145 @@
+{
+ "id": "ref-nataliadadaltopsi-Dc1IHQYA-se",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "Dc1IHQYA-se",
+ "url": "https://www.instagram.com/reel/Dc1IHQYA-se/",
+ "data": "2026-09-03",
+ "duracao_s": 59.5,
+ "palavras": 200,
+ "visualizacoes": 82762,
+ "curtidas": 1567,
+ "comentarios": 16,
+ "seguidores_perfil": 457000,
+ "razao": 1.948,
+ "alcance": 0.1811,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "apego-e-dependencia-afetiva",
+  "relacao-toxica",
+  "termino-e-separacao"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "ANA",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Usa a imagem da faca na mão para explicar por que sair de uma relação ruim exige antes construir condições.",
+ "tese": "Mandar alguém terminar não adianta enquanto ela não tem segurança, apoio e autonomia para soltar o que a fere.",
+ "crenca_contestada": "Sair de uma relação que machuca é só questão de coragem.",
+ "virada": "Não é falta de vontade de se salvar; é preciso construir segurança antes de soltar.",
+ "exemplo_central": "a faca na mão",
+ "forma_central": "SEN-2 | Largar a relação é como soltar a faca que corta: precisa de condições.",
+ "conceitos": [
+  "rede-de-apoio",
+  "dependencia-emocional"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ANAL",
+   "ini": 0.0,
+   "fim": 9.5,
+   "texto": "Se eu pedisse pra você puxar essa faca da minha mão, você puxaria mesmo sabendo que iria me cortar?",
+   "resumo": "Abre com a pergunta sobre puxar uma faca que vai cortar.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PONTE",
+   "ini": 9.5,
+   "fim": 50.0,
+   "texto": "É exatamente isso que acontece em alguns relacionamentos. Você pode saber que essa relação te machuca. Pode saber que você precisa terminar. Você pode ouvir de todo mundo o que deveria ir embora. Mas se você é dependente dele, se você não tem uma rede de apoio, se tem medo do que vai acontecer depois, se acha que você vai ficar sozinha, então falar pra pessoa, termina, não vai adiantar. Porque você ainda não consegue abrir a mão e se soltar.",
+   "resumo": "Liga a imagem à relação que machuca, onde dependência e medo impedem de soltar apesar dos conselhos.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 50.0,
+   "fim": 80.0,
+   "texto": "E isso não significa que você não queira se salvar. Significa que antes de abrir mão, talvez você precise construir segurança, autonomia, apoio e recurso pra conseguir fazer isso sem se destruir no processo. Às vezes, ajudar alguém não é arrancar a faca da mão. É ajudar a criar condições pra que um dia ela consiga abrir a mão sozinha.",
+   "resumo": "Vira: o problema não é querer se salvar, e sim faltar segurança e recursos.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 80.0,
+   "fim": 92.5,
+   "texto": "Porque sair de uma relação não é apenas tomar coragem. Muitas vezes é construir uma vida na qual você consiga se sustentar depois de sair.",
+   "resumo": "Conclui que sair exige uma vida que sustente depois.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 92.5,
+   "fim": 100.0,
+   "texto": "E se você precisa se fortalecer pra soltar aquilo que te fere, me segue aqui.",
+   "resumo": "Convida quem precisa se fortalecer a seguir.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Se eu pedisse pra você puxar essa faca da minha mão, você puxaria mesmo sabendo que iria me cortar?",
+ "legenda": {
+  "texto": "ANTES de se cobrar para terminar, ir embora e ser feliz sozinha, comece pelo básico: ⬇️\n\nconstrua sua rede de apoio, resgate suas amizades, se aproxime de pessoas e volte a fazer coisas que te fazem bem. \n\nA força que você tanto espera não aparece do nada. Ela é construída, um pequeno passo de cada vez.\n\nTerapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "ANTES de se cobrar para terminar, ir embora e ser feliz sozinha, comece pelo básico: ⬇️"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "construa sua rede de apoio, resgate suas amizades, se aproxime de pessoas e volte a fazer coisas que te fazem bem."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "A força que você tanto espera não aparece do nada. Ela é construída, um pequeno passo de cada vez."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Terapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": "Dá passos práticos: rede de apoio, amizades e atividades prazerosas.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

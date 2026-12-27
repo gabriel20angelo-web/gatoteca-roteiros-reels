@@ -1,0 +1,138 @@
+{
+ "id": "ref-nathsalgadopsi-DR19Hx7DtAu",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DR19Hx7DtAu",
+ "url": "https://www.instagram.com/reel/DR19Hx7DtAu/",
+ "data": "2025-12-04",
+ "duracao_s": 62.9,
+ "palavras": 188,
+ "visualizacoes": 33232,
+ "curtidas": 2143,
+ "comentarios": 35,
+ "seguidores_perfil": 28000,
+ "razao": 2.7719,
+ "alcance": 1.1869,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "funcionamento-da-mente",
+  "sofrimento-emocional",
+  "arte-literatura-e-cinema"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "rubem-alves",
+   "papel": "base",
+   "trecho": "Nós não vemos o que vemos, nós vemos o que somos.",
+   "nome": "Rubem Alves"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Usa uma frase de Rubem Alves para mostrar que o estado interno, como medo ou exaustão, molda o que conseguimos enxergar de bom lá fora.",
+ "tese": "Só vemos a beleza do mundo se houver beleza dentro de nós, porque percebemos o que somos.",
+ "crenca_contestada": "A beleza e a paz estão lá fora e basta encontrá-las.",
+ "virada": "Passa da citação literária para explicar como medo, desamparo e autocrítica distorcem a percepção do mundo.",
+ "exemplo_central": "o paraíso dentro e fora, na frase de Rubem Alves",
+ "forma_central": "PAR-4 | o mundo interno aparece projetado no modo como vemos o mundo de fora",
+ "conceitos": [
+  "mundo-interno",
+  "percepção"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 32.4,
+   "texto": "Tem uma frase do Rubem Alves que diz exatamente assim. As pessoas que não têm o paraíso dentro delas, não conseguem ver o paraíso fora delas. É preciso ter o paraíso dentro para ver o paraíso fora. Nós não vemos o que vemos, nós vemos o que somos. Só vem as belezas do mundo, aqueles que têm belezas dentro de si.",
+   "resumo": "Apresenta a fala de Rubem Alves de que só enxerga o paraíso quem o carrega dentro.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PONTE",
+   "ini": 32.4,
+   "fim": 51.6,
+   "texto": "Mais um dia misturando psicologia e literatura. A forma como a gente percebe o mundo, as relações e até os momentos bonitos acabam passando muito pelo nosso mundo interno, por como a gente está se sentindo. Se",
+   "resumo": "Conecta a frase à psicologia: a percepção de relações e momentos passa pelo que sentimos por dentro.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 51.6,
+   "fim": 92.0,
+   "texto": "internamente existe muito medo, desamparo, autocrítica, exaustão, frustração, eventualmente isso vai refletir em como a gente está vendo o mundo, não importa o quanto de beleza exista lá fora, às vezes a gente não vai ser capaz de enxergar. Às vezes a gente está buscando por paz, beleza, propósito, mas tudo isso precisa de um terreno interno, preparado para ser percebido. E aí a partir disso o mundo lá fora começa a ter mais sentido.",
+   "resumo": "Explica que medo, exaustão e frustração tingem o olhar, e que buscar paz exige um terreno interno preparado.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CIT",
+   "ini": 92.0,
+   "fim": 100.0,
+   "texto": "E finalizando com uma frase de Kike Gard, a porta da felicidade abre para dentro.",
+   "resumo": "Encerra com a imagem de que a porta da felicidade se abre para dentro.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "tem uma frase do Rubem Alves / que diz exatamente assim:",
+ "gancho_fala": "Tem uma frase do Rubem Alves que diz exatamente assim.",
+ "legenda": {
+  "texto": "“Nós não vemos o que vemos. Vemos o que somos.”\n\nMais um dia misturando psicologia, filosofia e literatura 🧠📖\n\n🏷️ #psicologia #filosofia #literatura #terapia",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "“Nós não vemos o que vemos. Vemos o que somos.”"
+   },
+   {
+    "b": "ABRE",
+    "texto": "Mais um dia misturando psicologia, filosofia e literatura 🧠📖"
+   },
+   {
+    "b": "TAGS",
+    "texto": "🏷️ #psicologia #filosofia #literatura #terapia"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,237 @@
+{
+ "id": "ref-rafaelcenson-DecwijXhG3S",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DecwijXhG3S",
+ "url": "https://www.instagram.com/reel/DecwijXhG3S/",
+ "data": "2026-10-13",
+ "duracao_s": 177.7,
+ "palavras": 681,
+ "visualizacoes": 2823153,
+ "curtidas": 292665,
+ "comentarios": 7647,
+ "seguidores_perfil": 192000,
+ "razao": 181.998,
+ "alcance": 14.7039,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "consumo-e-propaganda",
+  "sociedade-e-cultura",
+  "homens-e-mulheres-no-amor"
+ ],
+ "abordagens": [
+  "psicologia-social",
+  "psicologia-cognitiva"
+ ],
+ "formato": "ENC",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Usa a compra de uma cadeira de escritório para mostrar três padrões masculinos de consumo que servem para evitar erro.",
+ "tese": "O homem compra como quem caça: transforma a compra em missão com alvo, domínio e equipamento especial, para nunca errar nem precisar comprar de novo.",
+ "crenca_contestada": "O homem odeia comprar ou compra mais por impulso do que a mulher.",
+ "virada": "Mostra que a pesquisa exaustiva seguida de compra rápida não é contradição, é a mesma missão.",
+ "exemplo_central": "a cadeira de escritório do Matheus",
+ "forma_central": "SEN-4 | Três hábitos de compra diferentes têm o mesmo fim: garantir que ele não erre.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 1.6,
+   "texto": "Por que o homem transforma toda a compra em uma missão?",
+   "resumo": "Abre com a pergunta sobre por que o homem faz da compra uma missão.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PERS",
+   "ini": 1.6,
+   "fim": 20.9,
+   "texto": "Esse é o Matheus. O Matheus precisa comprar uma cadeira de escritório. O homem precisa proteger aquilo que é mais precioso pra ele. O trabalho, é claro. Então ele pesquisa melhor cadeira ergonômica de 2026. Encosto, inclinação, apoio de lombar, apoio de braços, tipos de espuma, cadeira gamer, Herman Miller. Não era a marca de carro? Três semanas e 50 reviews depois, o Matheus já pode achar defeitos em todas as opções de cadeira que a sua namorada mandou. É um investimento importante, você sabe. Ele atrasou o projeto, mas agora o Matheus sabe mais sobre cadeiras do que qualquer pessoa num raio de 70 quilômetros. Agora ele vai entrar na loja, comprar e sair em 5 minutos, para a irritação de todo mundo. 50 horas pesquisando e 5 minutos comprando. Parece",
+   "resumo": "Apresenta o Matheus e sua pesquisa de semanas por uma cadeira, seguida de compra em cinco minutos.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "TESE",
+   "ini": 20.9,
+   "fim": 25.1,
+   "texto": "uma contradição, mas não é. O homem não odeia comprar, o homem odeia fazer compras. Ele só queria uma cadeira e agora ele tem uma opinião sobre cadeiras.",
+   "resumo": "Enuncia a tese de que ele não odeia comprar, odeia fazer compras, e acaba opinando sobre cadeiras.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "PROM",
+   "ini": 25.1,
+   "fim": 29.2,
+   "texto": "E você deve se perguntar, por que os homens fazem isso? Porque o homem compra como quem caça, como quem tem uma missão. E ela tem três padrões.",
+   "resumo": "Promete três padrões da compra como caça.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ITEM",
+   "ini": 29.2,
+   "fim": 35.2,
+   "texto": "A primeira é um alvo. O homem tende a transformar a compra em uma missão com um objetivo claro. Ele só precisa de cadeira de escritório agora. E qualquer coisa que não seja uma cadeira de escritório, não existe para ele.",
+   "resumo": "Descreve o primeiro padrão, o alvo único, sem espaço para nada fora dele.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "EXEM",
+   "ini": 35.2,
+   "fim": 40.4,
+   "texto": "É a mesma coisa no supermercado. A esposa pede, traz pão, leite e o que estiver faltando. Ele volta com pão e leite, se você tiver sorte. O que estiver faltando não é um alvo. A",
+   "resumo": "Ilustra com o supermercado, onde ele traz só o que foi nomeado.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "ITEM",
+   "ini": 40.4,
+   "fim": 54.5,
+   "texto": "segunda tendência de compra masculina é o domínio. Alguém pergunta, por que essa cadeira? E o Matheus responde, por que essa melhor? Você sabia que a sua lombar hoje, o Matheus não queria uma cadeira apenas? Ele queria a cadeira. E queria explicar por que ela é melhor de todas. Toda vez que alguém perguntar por que você pagou tão caro nesse negócio. Para a esposa, para o sócio, para ele mesmo às duas da manhã, quando ele estiver olhando a fatura do cartão. E a prova é que ele não para depois de comprar. Uns",
+   "resumo": "Detalha o segundo padrão, o domínio: querer a melhor opção e poder justificá-la sempre.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "DADO",
+   "ini": 54.5,
+   "fim": 64.3,
+   "texto": "psicólogos descobriram em 1957, que os homens que tinham acabado de comprar um carro continuavam vendo mais anúncios desse mesmo carro. Só para confirmar que a missão deu certo. Há poucas coisas que os homens odeiam mais do que eu paguei mais barato do que isso na semana passada. Para o Matheus, toda aquela pesquisa só serviu para ele chegar na melhor decisão, no melhor momento.",
+   "resumo": "Cita pesquisa antiga mostrando que quem acabou de comprar um carro segue vendo anúncios dele.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 9,
+   "b": "ITEM",
+   "ini": 64.3,
+   "fim": 68.3,
+   "texto": "E a última é um equipamento especial. Ele não compra o que ele vai usar ou o que ele precisa. Ele compra o que o profissional usa. Ele",
+   "resumo": "Apresenta o terceiro padrão, o equipamento de profissional.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 10,
+   "b": "EXEM",
+   "ini": 68.3,
+   "fim": 79.6,
+   "texto": "não compra um espremedor de laranja. Ele compra um espremedor industrial de inox. E já que vai ter espremedor, ele vai ao Seasa e vai comprar 10 quilos de laranja. Compensa mais, amor. O mesmo vale para o tênis de maratona que ele compra para correr apenas aos sábados. A furadeira de impacto, para pendurar um quadro. Torto. A câmera de cinema, para tirar foto sem foco. Se o profissional usa, não tem como ser ruim. E",
+   "resumo": "Dá exemplos de produtos exagerados para uso comum.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 11,
+   "b": "SINT",
+   "ini": 79.6,
+   "fim": 88.0,
+   "texto": "é isso que une os três padrões de compra do homem. O alvo garante que ele não erre o caminho. O domínio garante que ele não erre a escolha. E o equipamento garante que se der errado, a culpa não é dele. Até os melhores erram. É o que os chefes de Estrela Michelin usam, cara. Por",
+   "resumo": "Une os três padrões: caminho, escolha e culpa protegidos contra o erro.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 12,
+   "b": "RESS",
+   "ini": 88.0,
+   "fim": 92.7,
+   "texto": "isso, o homem não é mais racional que a mulher na hora da compra. A diferença é como ele se explica depois. O homem compra para nunca mais ter que comprar. O",
+   "resumo": "Conclui que a diferença está em como o homem se explica depois e que ele compra para nunca mais comprar.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 13,
+   "b": "SINT",
+   "ini": 92.7,
+   "fim": 97.5,
+   "texto": "Matheus não comprou uma cadeira. Ele comprou a última cadeira da vida dele. Agora ele pode descansar em paz, sabendo que fez a escolha certa. Missão cumprida. Até a versão de 2027.",
+   "resumo": "Fecha a história com o Matheus convencido de ter comprado a última cadeira.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 14,
+   "b": "REFL",
+   "ini": 97.5,
+   "fim": 100.0,
+   "texto": "Agora me diz, isso é culpa da cultura ou da natureza? E faz diferença para o marketing?",
+   "resumo": "Termina perguntando se a causa é cultura ou natureza e se isso importa ao marketing.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "Como o homem compra",
+ "gancho_fala": "Por que o homem transforma toda a compra em uma missão?",
+ "legenda": {
+  "texto": "Em geral é assim que o homem compra. Você concorda?\n\nReferências:\n\n*Kruger, D. J. & Byker, D. (2009). “Evolved foraging psychology underlies sex differences in shopping experiences and behaviors.” Journal of Social, Evolutionary, and Cultural Psychology, 3(4), 315–327.\n\nWharton School, Jay H. Baker Retailing Initiative & The Verde Group (2007). He Buys, She Shops: A Study of Gender Differences in the Retail Experience.\n\nMeyers-Levy, J. (1989). “Gender differences in information processing: A selectivity interpretation.” In P. Cafferata & A. Tybout (orgs.), Cognitive and Affective Responses to Advertising (pp. 219–260). Lexington Books.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Em geral é assim que o homem compra. Você concorda?"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Referências:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "*Kruger, D. J. & Byker, D. (2009). “Evolved foraging psychology underlies sex differences in shopping experiences and behaviors.” Journal of Social, Evolutionary, and Cultural Psychology, 3(4), 315–327."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Wharton School, Jay H. Baker Retailing Initiative & The Verde Group (2007). He Buys, She Shops: A Study of Gender Differences in the Retail Experience."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Meyers-Levy, J. (1989). “Gender differences in information processing: A selectivity interpretation.” In P. Cafferata & A. Tybout (orgs.), Cognitive and Affective Responses to Advertising (pp. 219–260). Lexington Books."
+   }
+  ],
+  "acrescenta": "Lista as referências acadêmicas sobre diferenças de gênero em compras que sustentam o vídeo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

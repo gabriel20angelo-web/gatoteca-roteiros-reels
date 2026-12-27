@@ -1,0 +1,183 @@
+{
+ "id": "ref-rafaelcenson-DcJ8IWlh_pu",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DcJ8IWlh_pu",
+ "url": "https://www.instagram.com/reel/DcJ8IWlh_pu/",
+ "data": "2026-08-17",
+ "duracao_s": 163.0,
+ "palavras": 538,
+ "visualizacoes": 17858,
+ "curtidas": 1348,
+ "comentarios": 50,
+ "seguidores_perfil": 192000,
+ "razao": 1.1512,
+ "alcance": 0.093,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "consumo-e-propaganda",
+  "autoestima",
+  "tecnologia-e-vida-digital"
+ ],
+ "abordagens": [
+  "psicologia-social"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Defende que jovens amam perfumes porque são uma identidade invisível, na qual dá para errar em privado.",
+ "tese": "O perfume virou o jeito mais seguro de a geração Z experimentar identidade e buscar aprovação sem ser julgada.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o perfume como armadura invisível do jovem",
+ "forma_central": "LIG-5 | o jovem usa perfume para experimentar quem é sem se expor a julgamento",
+ "conceitos": [
+  "identidade",
+  "aprovação-social"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 12.6,
+   "texto": "Você já percebeu que o jovem agora não quer mais Playstation de presente? Ele quer perfumes? E a geração Z não quer mais um caiaque pra sair e um Axie pra jogar bola. A geração Z quer dois perfumes para o verão, cinco perfumes para o inverno, seis perfumes pra usar bermuda e um perfume pra quando ele for capaz de comprar o primeiro imóvel com 70 anos.",
+   "resumo": "Abre notando que jovens pedem perfumes em vez de videogames e vão acumulando vários.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "TESE",
+   "ini": 12.6,
+   "fim": 20.1,
+   "texto": "A questão é por quê? Minha teoria é que o perfume virou uma das formas mais seguras do jovem descobrir como é ser alguém sem ser julgado. É o melhor truque para aprovação social dentro e fora das redes sociais. Pensa",
+   "resumo": "Propõe a tese de que perfume deixa descobrir quem se é sem ser julgado.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 20.1,
+   "fim": 34.2,
+   "texto": "em moda. Quando você compra um tênis ou uma camisa, as pessoas podem olhar pra você e já classificarem o tipo de pessoa que você é. Isso é muito básico. Isso é old money. Isso é coisa de bicheiro. Na escrita é pior ainda. Você escreve o que você acha que pensou e o professor mostra que você pensou muito pouco. E nada separa as pessoas quanto o tipo de música ruim que elas escutam.",
+   "resumo": "Compara com moda, escrita e música, nas quais os outros classificam você de imediato.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 34.2,
+   "fim": 52.4,
+   "texto": "A questão é que você não consegue se desenvolver sem se expor. Todas essas outras áreas obrigam você a expor aquilo que você está descobrindo, aquilo que você é, aquilo que você está experimentando. E quando você se expõe, as pessoas querem saber por que você fez essa escolha. E você vai tentar explicar inutilmente para um idiota por que você escolheu esse sapato e não aquele outro sapato. Não olha pro pé dele, filho. Você não tem linguagem para explicar as suas decisões porque afinal você acabou de entrar nesse novo hobby. Você é só um menino.",
+   "resumo": "Explica que desenvolver-se exige exposição e que o jovem ainda não tem palavras para justificar escolhas.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 52.4,
+   "fim": 61.9,
+   "texto": "Só o perfume permite isso. Ninguém consegue olhar pra você e descobrir qual perfume você está usando. Pra alguém te julgar, essa pessoa precisa chegar perto de você. E na maioria das vezes, ninguém nem vai sentir ou falar nada. É muito difícil competir com o cheiro de bacon na chapa. Por",
+   "resumo": "Mostra que perfume escapa disso, pois só quem chega perto percebe.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "CONC",
+   "ini": 61.9,
+   "fim": 72.5,
+   "texto": "isso que eu acho que o perfume funciona como um tipo de identidade invisível. É como se fosse uma maquiagem da aura. Você pode comprar uma personalidade inteira engarrafada. Cheiro de bilionário. Cheiro de homem misterioso. Cheiro de homem limpo. Cheiro de verão europeu. O que quer que isso queira dizer? Sem precisar nem saber nada. Mas",
+   "resumo": "Define o perfume como identidade invisível que se compra engarrafada.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "ARG",
+   "ini": 72.5,
+   "fim": 81.6,
+   "texto": "o melhor benefício, na minha opinião, é que você pode errar em privado. Você compra um perfume horrível. Usa duas vezes. Ninguém vai comentar. Ninguém ficou sabendo. Não precisa justificar a sua escolha. Você simplesmente tenta outro. É um espaço de experimentação sem correr nenhum risco de reputação. É",
+   "resumo": "Destaca a vantagem de errar em privado, sem custo de reputação.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "SINT",
+   "ini": 81.6,
+   "fim": 100.0,
+   "texto": "por isso que o perfume pro jovem é o truque definitivo da aprovação social. As pessoas quase nunca comentam o cheiro dos outros. Então se ninguém notar ou gostar, nada vai acontecer. Mas se alguém gostar e te elogiar, você vai se sentir mais confiante. Você pode cometer erros à vontade sem nunca correr nenhum risco. Quer coisa mais geração Z do que isso? Pra uma geração cronicamente online, sem noção de privacidade e acuada pelo medo da comparação, a perfumaria é essa armadura invisível pra ele experimentar sem se comprometer. Porque você está no controle e cheiroso.",
+   "resumo": "Fecha chamando o perfume de armadura para uma geração online e temerosa da comparação.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "pSone / AOXD / PlayStation de presente?",
+ "gancho_fala": "Você já percebeu que o jovem agora não quer mais Playstation de presente?",
+ "legenda": {
+  "texto": "Seja bem-vindo à legenda, o reino encantado das pessoas inteligentes. \n\nSim, você pode gostar de perfumes por outros motivos. Sim, isso também se aplica a adultos, Mas por que a obsessão foi justo com o cheiro nessa geração? É um mercado em crescimento e as redes sociais e os influenciadores fazem parte disso. Mas qual é o comportamento que explica isso? O que eu acho:\n\nPrimeiro porque comprar perfume é necessariamente querer cheirar diferente (do cheiro da sua pele), então é um fato de identidade.\n\nPorque ser jovem hoje é viver sob uma auditoria pública permanente. Seu estilo de roupa é rotulado de cringe, seu gosto musical é brega e sua estética inteira é basic só de a pessoa te ver.\n\nExceto o seu cheiro.  O “seu cheiro” é pessoal.  É o jeito mais seguro de buscar aprovação (todo mundo quer um perfume “elogiável”) e saber o que se espera de você em ambientes (daí as infinitas ocasiões” para cada um) sem precisar dar satisfação racional para ninguém. \nO que você acha?",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Seja bem-vindo à legenda, o reino encantado das pessoas inteligentes."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Sim, você pode gostar de perfumes por outros motivos. Sim, isso também se aplica a adultos, Mas por que a obsessão foi justo com o cheiro nessa geração? É um mercado em crescimento e as redes sociais e os influenciadores fazem parte disso. Mas qual é o comportamento que explica isso? O que eu acho:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Primeiro porque comprar perfume é necessariamente querer cheirar diferente (do cheiro da sua pele), então é um fato de identidade."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Porque ser jovem hoje é viver sob uma auditoria pública permanente. Seu estilo de roupa é rotulado de cringe, seu gosto musical é brega e sua estética inteira é basic só de a pessoa te ver."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Exceto o seu cheiro.  O “seu cheiro” é pessoal.  É o jeito mais seguro de buscar aprovação (todo mundo quer um perfume “elogiável”) e saber o que se espera de você em ambientes (daí as infinitas ocasiões” para cada um) sem precisar dar satisfação racional para ninguém."
+   },
+   {
+    "b": "PERG",
+    "texto": "O que você acha?"
+   }
+  ],
+  "acrescenta": "Ressalva que há outros motivos e amplia o argumento para a ideia de auditoria pública permanente.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

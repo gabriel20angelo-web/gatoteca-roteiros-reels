@@ -1,0 +1,124 @@
+{
+ "id": "ref-psimyrelaferracini-DgFg3rsBqTW",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DgFg3rsBqTW",
+ "url": "https://www.instagram.com/reel/DgFg3rsBqTW/",
+ "data": "2026-11-23",
+ "duracao_s": 78.2,
+ "palavras": 348,
+ "visualizacoes": 28236,
+ "curtidas": 1253,
+ "comentarios": 9,
+ "seguidores_perfil": 55000,
+ "razao": 1.2103,
+ "alcance": 0.5134,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "apego-e-dependencia-afetiva",
+  "relacionamento-amoroso",
+  "autoestima"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "O vídeo mostra como esperar uma forma exata de carinho faz a pessoa ignorar outras demonstrações e duvidar do próprio lugar na relação.",
+ "tese": "Quem exige provas o tempo todo de que é amada sente que nenhuma demonstração basta, porque só aceita um tipo específico de sinal.",
+ "crenca_contestada": "Que a falta do sinal esperado significa que a pessoa não é querida.",
+ "virada": "Depois de dizer que não se trata de se convencer de um carinho inexistente, o vídeo passa a perguntar se a pessoa consegue reconhecer as formas como a querem por perto.",
+ "exemplo_central": "o sinal de afeto esperado de um jeito específico",
+ "forma_central": "OPO-4 | Parecem iguais, mas faltar o sinal esperado é diferente de faltar carinho.",
+ "conceitos": [
+  "prova-de-amor",
+  "insegurança-afetiva",
+  "reciprocidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 14.9,
+   "texto": "Quando você precisa de provas o tempo todo para acreditar que é amada, corre o risco de sentir que nenhuma demonstração é o suficiente. Às vezes fica difícil reconhecer que você pertence porque você está buscando sinais muito específicos numa determinada maneira ou exatamente da forma como você gostaria de recebê-los.",
+   "resumo": "Apresenta a ideia de que exigir provas constantes de amor deixa qualquer gesto insuficiente, pois só um modo de receber é aceito.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 14.9,
+   "fim": 33.9,
+   "texto": "Você espera que as pessoas demonstrem de um jeito específico e quando elas demonstram de outro, aquilo parece não contar. E a ausência do sinal que você esperava acaba sendo interpretado como uma rejeição. E aos poucos o que não aconteceu ganha mais peso do que todas as outras demonstrações que já existiram. E com isso você passa a duvidar do seu lugar dentro dessa relação.",
+   "resumo": "Descreve o mecanismo: o gesto diferente do esperado é descartado, a ausência vira rejeição e pesa mais que tudo o que foi dado, abalando o sentimento de pertencer.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "RESS",
+   "ini": 33.9,
+   "fim": 38.5,
+   "texto": "Isso não significa que você precisa se convencer de que existe carinho onde não há reciprocidade.",
+   "resumo": "Faz uma ressalva para não confundir o argumento com forçar-se a enxergar afeto onde não existe troca.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "REFL",
+   "ini": 38.5,
+   "fim": 100.0,
+   "texto": "Mas vale se perguntar, eu tenho conseguido perceber como essas pessoas demonstram que me querem por perto? Ou só consigo acreditar quando fazem exatamente o que eu espero? Porque quando só uma forma de demonstrar afeto vale, outras formas de ser querida podem passar desapercebidas. Será que está faltando espaço para você dentro dessa relação? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe? Ou está sendo confiar no espaço que já existe? Ou está sendo difícil confiar no espaço que já existe?",
+   "resumo": "Propõe questionar se a pessoa reconhece outras maneiras de ser querida ou só valida um gesto único, e fecha com a pergunta sobre falta de lugar versus dificuldade de confiar nele, repetida em loop.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "Ouandovoce / precisa de provas",
+ "gancho_fala": "Quando você precisa de provas o tempo todo para acreditar que é amada, corre o risco de sentir que nenhuma demonstração é o suficiente.",
+ "legenda": {
+  "texto": "𖦹 será que está faltando espaço para você dentro dessa relação ou tem sido difícil confiar no espaço que já existe?",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "𖦹 será que está faltando espaço para você dentro dessa relação ou tem sido difícil confiar no espaço que já existe?"
+   }
+  ],
+  "acrescenta": "Só repete a pergunta final do vídeo, sem acrescentar conteúdo novo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

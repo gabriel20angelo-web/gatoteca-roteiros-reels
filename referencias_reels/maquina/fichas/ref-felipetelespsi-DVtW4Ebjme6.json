@@ -1,0 +1,152 @@
+{
+ "id": "ref-felipetelespsi-DVtW4Ebjme6",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DVtW4Ebjme6",
+ "url": "https://www.instagram.com/reel/DVtW4Ebjme6/",
+ "data": "2026-03-10",
+ "duracao_s": 110.7,
+ "palavras": 287,
+ "visualizacoes": 6561,
+ "curtidas": 128,
+ "comentarios": 12,
+ "seguidores_perfil": 24000,
+ "razao": 0.6399,
+ "alcance": 0.2734,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "psicanalise",
+  "inconsciente"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Usa o exemplo de Lacan sobre o céu e o mar na Gênesis para mostrar que a separação cria os dois lados e que o tempo é lógico.",
+ "tese": "Na criação da Gênesis, um corte cria os dois lados ao mesmo tempo, e assim o simbólico cria o real, sem tempo anterior.",
+ "crenca_contestada": "Que haja uma criação a partir do nada ou algo inato que exista antes da separação.",
+ "virada": null,
+ "exemplo_central": "a criação do céu e do mar na Gênesis por um corte",
+ "forma_central": "LIG-1 | Um único corte é a causa de os dois lados passarem a existir.",
+ "conceitos": [
+  "corte",
+  "simbólico",
+  "real",
+  "tempo-lógico"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 41.5,
+   "texto": "O exemplo que o Lacan vai usar da Gênesis é o seguinte. Deus vai lá e faz um grande fundo azul. E eu não lembro o que é primeiro, se é o mar, se é o céu, mas se o pão é que seja o céu. A terra era um vazio e estava coberta por um mar profundo. E aí ele vai lá e pensa, bom, ao invés de se construir um mar em relação ao céu, o que ele faz é uma divisão. Que haja no meio da água uma divisão para separá-la em duas partes. E ao fazer essa divisão, cria-se o mar e o céu. E assim aconteceu. Criação dupla, um feito de corte. A",
+   "resumo": "Conta a passagem da Gênesis em que a divisão das águas cria céu e mar.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 41.5,
+   "fim": 55.1,
+   "texto": "partir do momento que se faz essa cisão, cria-se os dois lados ao mesmo tempo. Eu não criei o segundo. Um único ato separa. E a separação é o que cria. Deus pôs o nome de céu. O",
+   "resumo": "Destaca que o corte cria os dois lados num só ato.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 55.1,
+   "fim": 72.1,
+   "texto": "que ele está dizendo é que o real não tem uma separação, não tem uma distinção. E principalmente não tem uma distinção prévia. Não é que o real era algo antes e passou a ser outra coisa. Não. O uso que se faz do simbólico atribui o real.",
+   "resumo": "Diz que o real não tem distinção prévia e que o simbólico lhe atribui forma.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ANAL",
+   "ini": 72.1,
+   "fim": 86.1,
+   "texto": "É como se eu estivesse fazendo, por exemplo, um quadrado vermelho. Ao criar este quadrado, eu estou criando o conteúdo azul. O importante para a gente é que esse azul antes não existia. Eu não posso pensar nessa relação temporal. Por",
+   "resumo": "Compara com um quadrado vermelho que cria o conteúdo azul, que antes não existia.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "PONTE",
+   "ini": 86.1,
+   "fim": 100.0,
+   "texto": "isso a frase emblemática e tão batida do Lacan de que o tempo é lógico. Isso quer dizer que o tempo, na psicanálise, respeita uma lógica para funcionar. Lembrando que a gente tem o tempo real, imaginário e simbólico.",
+   "resumo": "Liga ao tempo lógico e aos três tempos, real, imaginário e simbólico.",
+   "funcao": "virar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Sabia que a Biblia (do cristianismo) é uma / das maiores referencias usadas por Lacan? / Segue um exemplo de Genesis... / oexemploqueoLacan / Criacao dupla por efeito de corte..",
+ "gancho_fala": "O exemplo que o Lacan vai usar da Gênesis é o seguinte.",
+ "legenda": {
+  "texto": "Criação dupla por efeito de corte impede de pensar em uma criação do nada, ex nihilo ou inata.\n\nAssim como sujeito não é inato e sim um efeito.\n\nNesse exemplo que Lacan apresenta no texto \"Instância da letra e a razão desde Freud\" dá pra perceber o que isso quer dizer, como o processo criacionista não parte de um vazio e sim o vazio que irá partir de algo.\n\nSugiro a leitura do texto citado e do texto \"tempo lógico e a asserção da certeza antecipada\" para entender a relação de respeitar a lógica que citei.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Criação dupla por efeito de corte impede de pensar em uma criação do nada, ex nihilo ou inata."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Assim como sujeito não é inato e sim um efeito."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Nesse exemplo que Lacan apresenta no texto \"Instância da letra e a razão desde Freud\" dá pra perceber o que isso quer dizer, como o processo criacionista não parte de um vazio e sim o vazio que irá partir de algo."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Sugiro a leitura do texto citado e do texto \"tempo lógico e a asserção da certeza antecipada\" para entender a relação de respeitar a lógica que citei."
+   }
+  ],
+  "acrescenta": "Indica o texto de Lacan sobre a instância da letra e o do tempo lógico, e liga ao sujeito como efeito, não inato.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise",
+  "lacan"
+ ]
+}

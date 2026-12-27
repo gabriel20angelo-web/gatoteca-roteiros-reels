@@ -1,0 +1,161 @@
+{
+ "id": "ref-felipetelespsi-DXg5oCHjkKU",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DXg5oCHjkKU",
+ "url": "https://www.instagram.com/reel/DXg5oCHjkKU/",
+ "data": "2026-04-24",
+ "duracao_s": 173.7,
+ "palavras": 582,
+ "visualizacoes": 3594,
+ "curtidas": 79,
+ "comentarios": 4,
+ "seguidores_perfil": 24000,
+ "razao": 0.3505,
+ "alcance": 0.1497,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "psicanalise",
+  "lacan-e-conceitos-lacanianos"
+ ],
+ "abordagens": [
+  "psicanalise",
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "narrativo",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  },
+  {
+   "slug": "elisabeth-roudinesco",
+   "papel": "base",
+   "nome": "Elisabeth Roudinesco"
+  },
+  {
+   "slug": "gilles-deleuze",
+   "papel": "citado",
+   "nome": "Gilles Deleuze"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-seminario-11",
+   "tipo": "livro",
+   "titulo": "Seminário 11 (Os quatro conceitos fundamentais)"
+  }
+ ],
+ "em_uma_frase": "Conta como os seminários de Lacan passaram de falas a livros publicados.",
+ "tese": "Os seminários de Lacan foram estenografados, gravados e só publicados quando Miller convenceu Lacan.",
+ "crenca_contestada": null,
+ "virada": "Miller convence Lacan a publicar e comercializar.",
+ "exemplo_central": "o seminário 11",
+ "forma_central": "TEM-2 | Os seminários vão de falas a estenografias, gravações e publicação.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 7.7,
+   "texto": "E aí pessoal, tudo bem? Queria contar pra vocês, hoje a história dos seminários do Lacan, né, da publicação. Muito resumidamente, tem um capítulo exclusivo sobre isso, muito bom, um livro da Rodinez, que eu vou deixar nas referências. Mas vou falar muito rapidamente, tá?",
+   "resumo": "Anuncia a história da publicação dos seminários.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CASO",
+   "ini": 7.7,
+   "fim": 50.9,
+   "texto": "Bom, o primeiro seminário do Lacan, em 1953, ele não é o primeiro seminário, porque o Lacan começou ali. Lacan já vinha fazendo seminários sobre os textos de Freud, mas eles não eram estenografados. Lacan começa a estenografar em 1953 Por isso que lá na frente vai começar a partir de 1953 Mas antes ele já tinha feito, por exemplo, o que a gente tem minimamente publicado Hoje em dia, nesta versão aqui, nos confins Você tem breves relatos, trechos, não tem na íntegra Que é a partir de anotações do Seminário do Homem dos Lobos Um texto do Freud ao qual Lacan comenta E um dos mais famosos, que a gente chama de Seminário Zero O do Homem dos Lobos a gente chama de Menos Um é o mito individual do neurótico, quando ele fala sobre o texto do Homem dos Ratos, do Freud, beleza? E aí ele começa a estenografar em 1953, e a ideia dele, na verdade, depois é publicado, não publicado efetivamente, mas estenografado, e fica disponível ali para algumas pessoas da escola dele. Depois de um tempo é criado uma biblioteca, onde fica lá dentro, etc, etc. Muitas pessoas, inclusive, compartilhavam isso, isso lá na frente vai virar processo judicial do Miller, mas depois eu conto sobre isso. Bom, e depois de um tempo Em 62, 62, 1962 A gente tá falando o que? De seminário 9 Mais ou menos, aí ele começa a ser gravado Então a gente tem o áudio até hoje disso Beleza? Bom,",
+   "resumo": "Explica seminários antes de 1953, estenografia, biblioteca e gravações.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 50.9,
+   "fim": 69.9,
+   "texto": "depois de um tempo 73, se não me falo a memória, 72 73, Lacan pede Pro Jacques Nassif Pra fazer Esse trabalho, né? Ele começa a fazer, se eu não me engano De um outro a um outro, pra começar a estenografar E escrever a partir do áudio Mas não dá certo, inclusive um parênteses rápido aqui o Nassif tem uma fala excelente no Seminário 15, que ele faz um breve resumo de alguns conceitos, principalmente do 14, que não está na versão do Seminário 15 da Zahar, mas é muito bom esse texto. Dica-se de passagem, fecha parênteses, porque se não falar eu fico com dor de garganta.",
+   "resumo": "Mostra a tentativa de Nassif de transcrever a partir do áudio.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "CASO",
+   "ini": 69.9,
+   "fim": 100.0,
+   "texto": "Bom, dito isso, ali em 73, mais ou menos, o Miller, né, Genro do Lacan naquele momento, 73, Miller está ali com uns 28 anos, mais ou menos, ele começa a ver o sucesso que estava fazendo um antiédipo do Deleuze Guattari na publicação e tudo mais, que também foi uma aula feita a partir de uma estenografia, e vê que está fazendo um sucesso e tal, fica ali convencendo Lacan a fazer uma publicação e comercializar isso, o que a princípio Lacan não queria e tudo mais, porque tem toda uma questão teórica, do fato de ser uma fala, etc, etc, não é o foco aqui. Bom, Lacan concorda, é feito todo um contrato, Miller pega o texto, vai para a Itália, em um mês ele passa o primeiro seminário, que é o Seminário 11, eu vou falar porquê. Seminário 11 está aqui, Fundamentos da Psicanálise, em 1964. E aí ele volta, começou o Lacan, eles definem o nome, o seminário de Jacques Lacan, o título, o número, definem esses detalhes e tudo mais.",
+   "resumo": "Descreve Miller convencendo Lacan e começando pelo seminário 11.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  }
+ ],
+ "gancho_tela": "felipetelespsi / LOVEIS LOVE",
+ "gancho_fala": "E aí pessoal, tudo bem?",
+ "legenda": {
+  "texto": "SEXTA QUE LÁ VEM HISTORIA - 6:\n\nA HISTÓRIA DOS SEMINÁRIOS DO LACAN | PARTE 1\n\n(Mas Felipe, pq não fez uma parte só? Pq o Instagram impede vídeos de mais de 3 min :/ )\n\nReferências:\n\nLivro: \"Jacques Lacan, esboço de uma vida...\" - Roudinesco\n\nSite da AMP - Associações Mundial de Psicanálise",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "SEXTA QUE LÁ VEM HISTORIA - 6:"
+   },
+   {
+    "b": "ABRE",
+    "texto": "A HISTÓRIA DOS SEMINÁRIOS DO LACAN | PARTE 1"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "(Mas Felipe, pq não fez uma parte só? Pq o Instagram impede vídeos de mais de 3 min :/ )"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Referências:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Livro: \"Jacques Lacan, esboço de uma vida...\" - Roudinesco"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Site da AMP - Associações Mundial de Psicanálise"
+   }
+  ],
+  "acrescenta": "Explica que o corte vem do limite de três minutos do Instagram.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise",
+  "lacan"
+ ]
+}

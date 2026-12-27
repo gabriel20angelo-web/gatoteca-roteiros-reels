@@ -1,0 +1,148 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DYkEiF6RKaG",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DYkEiF6RKaG",
+ "url": "https://www.instagram.com/reel/DYkEiF6RKaG/",
+ "data": "2026-05-20",
+ "duracao_s": 119.3,
+ "palavras": 323,
+ "visualizacoes": 14541,
+ "curtidas": 490,
+ "comentarios": 28,
+ "seguidores_perfil": 55000,
+ "razao": 0.6402,
+ "alcance": 0.2644,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [],
+ "abordagens": [],
+ "formato": "LIS",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 0,
+  "sociedade_ideias": 2
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 4.6,
+   "texto": "Coisas para você fazer nas telas que não seja ficar na rede social, parte 2.",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ITEM",
+   "ini": 4.6,
+   "fim": 13.9,
+   "texto": "Jogos de raciocínio, xadrez, palavras cruzadas, sudoku, termo, um jogo que eu gosto bastante, um jogo online que você pode jogar no seu navegador, não precisa nem baixar nenhum aplicativo.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 13.9,
+   "fim": 24.1,
+   "texto": "Aprender um idioma, então tem gente que já está usando aí o chat APT para fazer isso, mas tem também o famoso Duolingo que você pode baixar e utilizar gratuitamente no seu celular.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 24.1,
+   "fim": 40.2,
+   "texto": "Digital Declutter, ou no bom e velho português, uma faxina digital. O seu celular agradece, porque eu sei que a memória dele está quase explodindo. Então a gente pode e deve tirar um tempinho para limpar a nossa galeria, para dar uma limpezinha ali no nosso e-mail, uma organizada, pastas, né?",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 40.2,
+   "fim": 49.2,
+   "texto": "Enfim, se quiser receber um PDF de checklist para fazer uma faxinazinha completa no seu celular, comenta, eu quero que eu te envio o meu PDF de faxina digital.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 6,
+   "b": "ITEM",
+   "ini": 49.2,
+   "fim": 70.9,
+   "texto": "Tour e visitas guiadas em museus. Você sabia que você pode fazer uma visita à distância em vários museus famosos do mundo todo? O Louvre tem essa possibilidade, a casa da Anne Frank, existe uma plataforma também do Google que oferece um tour virtual em mais de 2.500 museus e instituições culturais de todo o mundo. Como eu falei para vocês, global. Tá, então vai lá, dá umas apiadas. E",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "ITEM",
+   "ini": 70.9,
+   "fim": 89.5,
+   "texto": "por último, colagem ou scrapbooking digital. Sim, você pode fazer isso, por exemplo, no Canva, né? Que é uma plataforma que hoje em dia quase todo mundo tem acesso. Você consegue baixar imagens, fazer colagens. E tem como fazer isso dentro do próprio Pinterest também. Então não é desculpa para não exercitar a sua criatividade. Por hoje é isso. Se",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "CTA",
+   "ini": 89.5,
+   "fim": 100.0,
+   "texto": "você quiser que tenha uma parte 3, comenta aqui que eu tento trazer novas ideias e sugestões do que a gente pode fazer nas telas, que não seja ficar na rede social. Beijo!",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "nas telas que nao seja / Coisas pra vocé fazer",
+ "gancho_fala": "Coisas para você fazer nas telas que não seja ficar na rede social, parte 2.",
+ "legenda": {
+  "texto": "Já que você não consegue ou não quer nesse momento largar o celular, dá pra tentar usar melhor.\nTem diferença entre usar como ferramenta (pra aprender, trabalhar, se organizar) e usar como anestesia nas redes sociais. Elas prendem, mas dispersam e cansam a mente.\nRedução de danos é isso: já que você vai usar, escolha o que te ajuda a desenvolver algo mais significativo, não só que te traz mais desgaste mental.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Já que você não consegue ou não quer nesse momento largar o celular, dá pra tentar usar melhor.\nTem diferença entre usar como ferramenta (pra aprender, trabalhar, se organizar) e usar como anestesia nas redes sociais. Elas prendem, mas dispersam e cansam a mente.\nRedução de danos é isso: já que você vai usar, escolha o que te ajuda a desenvolver algo mais significativo, não só que te traz mais desgaste mental."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

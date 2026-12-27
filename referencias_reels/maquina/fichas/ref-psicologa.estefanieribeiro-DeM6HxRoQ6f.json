@@ -1,0 +1,189 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DeM6HxRoQ6f",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DeM6HxRoQ6f",
+ "url": "https://www.instagram.com/reel/DeM6HxRoQ6f/",
+ "data": "2026-10-07",
+ "duracao_s": 199.6,
+ "palavras": 550,
+ "visualizacoes": 122817,
+ "curtidas": 4890,
+ "comentarios": 279,
+ "seguidores_perfil": 55000,
+ "razao": 5.4071,
+ "alcance": 2.233,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "profissao-do-psicologo",
+  "sociedade-e-cultura",
+  "etica-do-psicologo"
+ ],
+ "abordagens": [
+  "gestalt",
+  "psicanalise",
+  "fenomenologia",
+  "psicologia-social"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 5
+ },
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "sigmund-freud",
+   "papel": "citado",
+   "trecho": "Freud precisou deixar Viena em 1938 depois da ascensão do nazismo.",
+   "nome": "Sigmund Freud"
+  },
+  {
+   "slug": "fritz-perls",
+   "papel": "citado",
+   "trecho": "Fritz Perls, judeu alemão, precisou sair da Alemanha e construiu a abordagem na África do Sul.",
+   "nome": "Fritz Perls"
+  },
+  {
+   "slug": "viktor-frankl",
+   "papel": "citado",
+   "trecho": "Viktor Frankl sobreviveu aos campos de concentração nazistas.",
+   "nome": "Viktor Frankl"
+  },
+  {
+   "slug": "nise-da-silveira",
+   "papel": "citado",
+   "trecho": "Nise da Silveira foi presa no governo Vargas e depois revolucionou a psiquiatria brasileira.",
+   "nome": "Nise da Silveira"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Ela usa as trajetórias de Freud, Perls, Frankl e Nise da Silveira, e o papel da psicologia na ditadura, para dizer que a clínica não é neutra.",
+ "tese": "Não existe psicologia neutra: a história da área é atravessada por política, perseguição e resistência, e o sofrimento também é social.",
+ "crenca_contestada": "Que a psicologia é neutra e separada do político e do social.",
+ "virada": "Ela lembra que parte da psicologia brasileira também colaborou com a ditadura, não só foi vítima.",
+ "exemplo_central": "as perseguições e exílios de fundadores da psicologia e de Nise da Silveira",
+ "forma_central": "OPO-1 | A psicologia não é neutra nem separada da política, ao contrário do que se diz.",
+ "conceitos": [
+  "psicologia-neutra",
+  "sofrimento-social"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ARG",
+   "ini": 0.0,
+   "fim": 8.0,
+   "texto": "Eu acho curioso quando eu vejo pessoas falando sobre psicologia neutra porque parece que as pessoas esquecem ou não sei se não tiveram aquela disciplina lá no comecinho da graduação sobre a história da psicologia que a psicologia não nasceu de um contexto neutro",
+   "resumo": "Estranha o discurso de psicologia neutra e lembra que a área nasceu em contextos políticos.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CASO",
+   "ini": 8.0,
+   "fim": 33.8,
+   "texto": "Freud precisou deixar a Viena lá em 1938 depois da ascensão do nazismo a casa dele, a editora dele foram invadidas os livros dele foram queimados ele morreu exilado em Londres Fritz Perls, que foi um dos fundadores da Gestalt terapia foi um judeu alemão ele também precisou sair da Alemanha e ir para a África do Sul onde ele começou a construir a abordagem Victor Frankl, que vocês adoram falar sobre ele, citar colocar quotes e frases bonitas sobreviveu aos campos de concentração nazistas, toda a experiência que ele viveu atravessou profundamente a obra dele Wilhelm Reich teve também seus livros queimados pelos nazistas foi perseguido também depois, posteriormente a gente não precisa nem olhar também só para a história da Europa, para essa psicologia europeia, digamos assim no Brasil, a história da psicologia também é atravessada por perseguições censura, resistência",
+   "resumo": "Percorre exílios, perseguições e censura que atingiram figuras europeias da psicologia e marcaram a história brasileira.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 33.8,
+   "fim": 47.5,
+   "texto": "Nisa da Silveira conhece Nisa da Silveira? então, foi presa durante o governo Vargas acusada de envolvimento com comunismo ela permaneceu 16 meses na prisão e depois ela revolucionou a psiquiatria brasileira quando ela começou a se opor às práticas que eram violentas eletrochoque, lobotomia, confinamento defendia a liberdade de expressão a criatividade e a dignidade daquelas pessoas com quem ela trabalhava durante a ditadura militar brasileira entre 1964 e 1985 muitos psicólogos foram perseguidos mas",
+   "resumo": "Conta a prisão de Nise da Silveira e sua oposição a práticas violentas na psiquiatria.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "VIRA",
+   "ini": 47.5,
+   "fim": 62.5,
+   "texto": "tem também uma outra parte dessa história que eu acho que é talvez até mais importante que seja lembrada que é o fato de que a psicologia brasileira também não foi só vítima da ditadura houve muitos profissionais que colaboraram com o regime que se associaram a instituições naquele período que se associaram a agência da ditadura o próprio CFP reconheceu isso quando agora recentemente em 2024 revogou títulos de membros honorários que foram concedidos lá na época para agentes do regime",
+   "resumo": "Vira para a cumplicidade de profissionais com a ditadura e o reconhecimento disso pelo conselho em 2024.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "PONTE",
+   "ini": 62.5,
+   "fim": 65.8,
+   "texto": "ou seja, a história da psicologia é uma história de disputas é uma história de pessoas que resistiram",
+   "resumo": "Resume a história da área como feita de disputas e de resistência.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "ARG",
+   "ini": 65.8,
+   "fim": 88.0,
+   "texto": "por isso que eu acho que é extremamente perigoso imaginar que possa existir uma psicologia que seja separada do político e do social o sofrimento que chega aí no seu consultório que você escuta no âmbito privado ele não nasce no vácuo ele não vem do nada ele não é intrapsíquico ele não é meramente cerebral químico, fisiológico ele também é atravessado por pobreza por racismo por violência pelo trabalho pelas condições precárias de trabalho pela desigualdade por políticas públicas precárias enfim, gente por muitas coisas a clínica, obviamente ela não precisa virar palanque nem deve virar palanque de defesa de políticos mas a psicologia também não pode não deveria, pelo menos ser neutra diante daquilo que está ameaçando a dignidade humana",
+   "resumo": "Argumenta que o sofrimento atendido na clínica vem também de desigualdade e violência, e que a psicologia não deve ser neutra diante da dignidade humana.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "APLIC",
+   "ini": 88.0,
+   "fim": 100.0,
+   "texto": "acho que é importante às vezes a gente pegar e reler o nosso código de ética a história da nossa profissão já mostra o que acontece quando a gente esquece que antes da gente ser simplesmente técnico a gente está trabalhando ali com pessoas pessoas com vidas e pessoas vivem e são atravessadas pelo contexto histórico cultural, social e político tá bom? é isso um beijo",
+   "resumo": "Sugere reler o código de ética e lembrar que se trabalha com pessoas inseridas num contexto histórico.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Eu acho curioso quando eu vejo pessoas falando sobre psicologia neutra porque parece que as pessoas esquecem ou não sei se não tiveram aquela disciplina lá no comecinho da graduação sobre a história da psicologia que a psicologia não nasceu de um contexto neutro Freud precisou deixar a Viena lá em 1938 depois da ascensão do nazismo a casa dele, a editora dele foram invadidas os livros dele foram queimados ele morreu exilado em Londres Fritz Perls, que foi um dos fundadores da Gestalt terapia foi um judeu alemão ele também precisou sair da Alemanha e ir para a África do Sul onde ele começou a construir a abordagem Victor Frankl, que vocês adoram falar sobre ele, citar colocar quotes e frases bonitas sobreviveu aos campos de concentração nazistas, toda a experiência que ele viveu atravessou profundamente a obra dele Wilhelm Reich teve também seus livros queimados pelos nazistas foi perseguido também depois, posteriormente a gente não precisa nem olhar também só para a história da Europa, para essa psicologia europeia, digamos assim no Brasil, a história da psicologia também é atravessada por perseguições censura, resistência Nisa da Silveira conhece Nisa da Silveira?",
+ "legenda": {
+  "texto": "Freud, Perls, Frankl, Nise da Silveira e tantos outros nos lembram que a Psicologia nunca esteve separada da política. Muitos foram perseguidos, exilados, presos, silenciados e muitos foram resistência.\n\nConhecer essa história é lembrar que nossa profissão não existe em um vazio político e social. Cuidar do sujeito também exige olhar para o mundo em que esse sujeito vive.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Freud, Perls, Frankl, Nise da Silveira e tantos outros nos lembram que a Psicologia nunca esteve separada da política. Muitos foram perseguidos, exilados, presos, silenciados e muitos foram resistência."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Conhecer essa história é lembrar que nossa profissão não existe em um vazio político e social. Cuidar do sujeito também exige olhar para o mundo em que esse sujeito vive."
+   }
+  ],
+  "acrescenta": "Resume o argumento e acrescenta que cuidar do sujeito exige olhar para o mundo em que ele vive.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "gestalt",
+  "psicanalise",
+  "fenomenologia"
+ ]
+}

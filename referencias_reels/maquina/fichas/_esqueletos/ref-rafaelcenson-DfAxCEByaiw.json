@@ -1,0 +1,160 @@
+{
+ "id": "ref-rafaelcenson-DfAxCEByaiw",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DfAxCEByaiw",
+ "url": "https://www.instagram.com/reel/DfAxCEByaiw/",
+ "data": "2026-10-27",
+ "duracao_s": 161.0,
+ "palavras": 576,
+ "visualizacoes": 299989,
+ "curtidas": 27185,
+ "comentarios": 352,
+ "seguidores_perfil": 192000,
+ "razao": 19.3392,
+ "alcance": 1.5624,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [],
+ "abordagens": [],
+ "formato": "ENC",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 4
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 1.6,
+   "texto": "Por que toda mulher faz essas poses no Instagram? Hoje",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PERS",
+   "ini": 1.6,
+   "fim": 21.7,
+   "texto": "a Fernanda vai sair, então é hora do fit check. Primeiro ela inclina a cabeça, como se tivesse perdido um brinco. Depois outra com o joelho dobrado, aquela perninha de flamingo. Outra com a ponta dos dedos encostando no colar, como se ele estivesse quente. E aquela clássica, com a mão na cintura formando uma alça, dizem que emagrece. E outra com o olhar pro horizonte, como se ela não tivesse nenhum boleto pra pagar. 47 fotos depois, ela finalmente conseguiu uma espontânea. Mas o inútil do seu namorado não acertou uma. Tá bom, amor, ficou boa. Não, ficou. Ela é quem decide o qual ficou boa. Agora você pergunta, quem ensinou isso pra ela?",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 21.7,
+   "fim": 30.6,
+   "texto": "E eu te digo que em 1976, um sociólogo chamado Erwin Goffman fez uma coisa muito esquisita. Ele abriu centenas de revistas e catalogou todas as poses masculinas e femininas que apareciam nas propagandas. Uma por uma. E ela parece a galeria sua de foto depois que você pinta o cabelo. A",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 30.6,
+   "fim": 66.0,
+   "texto": "cabeça inclinada? Pra ele, quem inclina a cabeça fica mais baixo do que todo mundo. Inclusive de você. A perna de flamingo? Ele chama de joelho tímido. Que fofo. Segundo ele, é a pose de quem não pretende sair correndo nem brigar com ninguém. E os dedinhos no colar? Esse é bem curioso. Ele percebeu que a mulher da propaganda nunca segura nada. Ela encosta. Ela contorna. Ela levita. O homem pega o perfume. A mulher faz carinho no perfume. E o padrão mais esquisito que ele encontrou foi o do chão. Nas propagandas, a mulher costuma aparecer deitada no chão. E se sua mãe te educou muito bem quando era criança, você sabe que o chão é o lugar onde a gente deixa o cachorro, o lixo, o cesto de roupa suja e aquelas meias viradas pro avesso pra sua mulher tropeçar e xingar você? E o homem da propaganda é quase sempre mais alto do que a mulher. Quando ele era mais baixo, adivinha? Ele era o garçom. São pequenos gestos calculados pra dizer, relaxa, eu não sou uma ameaça. E se você quiser fazer uma coisinha depois? Mas isso foi em 1976, Rafael. Hoje é bem diferente, né? Não é? Em",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "DADO",
+   "ini": 66.0,
+   "fim": 77.1,
+   "texto": "2016, pesquisadores alemães analisaram 500 selfies usando essas mesmas categorias. E veja só o que eles encontraram. Das selfies com o corpo inclinado, 86% eram de mulheres. Nas revistas, 59%. Quem fazia biquinho, 83% das vezes eram mulheres. E fotos mostrando bíceps. 100% homens. Quem diria, né? Em 4 das 6 categorias, as selfies eram ainda mais estereotipadas do que as da propaganda. Por",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "CONC",
+   "ini": 77.1,
+   "fim": 84.7,
+   "texto": "quê? O Goffman tinha um nome pra isso. Ele chamava de hiperritualização. A propaganda pega um gesto real, exagera, edita e padroniza. Depois a vida copia a propaganda. E hoje a propaganda copia a selfie, que copiou a propaganda, que copiou a vida.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "MEC",
+   "ini": 84.7,
+   "fim": 91.5,
+   "texto": "E por que todo mundo continua fazendo igual? Porque funciona. E funcionar no Instagram significa números. E o algoritmo mostra a foto que mais foi curtida. Então todo mundo vê mais perna de Flamingo, com mais números. E copia. E",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "VIRA",
+   "ini": 91.5,
+   "fim": 97.2,
+   "texto": "você pode achar que a conclusão é, as mulheres foram doutrinadas pela publicidade. Mas ninguém está sendo enganado. O algoritmo espalha o que funcionou e todo mundo copia o que viu funcionando.",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 9,
+   "b": "SINT",
+   "ini": 97.2,
+   "fim": 100.0,
+   "texto": "A Fer sabe exatamente o que está fazendo. Ou será que é só um ângulo bom?",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Pose ou / posicionamento? / DXA",
+ "gancho_fala": "Por que toda mulher faz essas poses no Instagram?",
+ "legenda": {
+  "texto": "Ou é só um ângulo bom?\n\nAntes, quem montava essa imagem era uma agência de marketing.\n\nHoje, cada pessoa com um celular é a própria agência.\n\nE isso vale pra quem trabalha com marketing: quantas dessas poses estão nos seus anúncios agora, sem que você tenha percebido?\n\nMe segue pra mais vídeos sobre a psicologia por trás do que a gente consome, posta e compra.\n\nReferências:\n\nGoffman, E. (1976/1979). Gender Advertisements. Harper & Row.\nDöring, N., Reif, A. & Poeschl, S. (2016). How gender-stereotypical are selfies? A content analysis and comparison with magazine adverts. Computers in Human Behavior, 55.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Me segue pra mais vídeos sobre a psicologia por trás do que a gente consome, posta e compra."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": [
+  "psicologia-social"
+ ]
+}

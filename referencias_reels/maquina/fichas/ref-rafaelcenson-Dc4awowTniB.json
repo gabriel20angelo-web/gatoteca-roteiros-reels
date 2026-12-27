@@ -1,0 +1,172 @@
+{
+ "id": "ref-rafaelcenson-Dc4awowTniB",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "Dc4awowTniB",
+ "url": "https://www.instagram.com/reel/Dc4awowTniB/",
+ "data": "2026-09-04",
+ "duracao_s": 149.7,
+ "palavras": 384,
+ "visualizacoes": 26617,
+ "curtidas": 2245,
+ "comentarios": 60,
+ "seguidores_perfil": 192000,
+ "razao": 1.7159,
+ "alcance": 0.1386,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "consumo-e-propaganda",
+  "escrita-e-oficio-do-conteudo"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 0,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica que a queda dos jingles veio da troca por músicas famosas e defende que eles continuam eficazes.",
+ "tese": "Os jingles sumiram por uma decisão do mercado depois de Michael Jackson na Pepsi, não por cansaço do público, e ainda funcionam.",
+ "crenca_contestada": "Os jingles acabaram porque as pessoas se cansaram deles.",
+ "virada": "Quando afirma que jingles originais ainda funcionam e quem se cansou foram os anunciantes.",
+ "exemplo_central": "o anúncio da Pepsi com Michael Jackson em 1984",
+ "forma_central": "OPO-1 | os jingles não morreram por cansaço do público, e sim por escolha do mercado",
+ "conceitos": [
+  "jingle",
+  "distintividade-de-marca"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 2.1,
+   "texto": "Você lembra desse jingle? PONEN MALDITOS E desse? E",
+   "resumo": "Abre com jingles conhecidos para despertar memória do público.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "TESE",
+   "ini": 2.1,
+   "fim": 5.7,
+   "texto": "se eu te contar que o Michael Jackson é quem matou os jingles?",
+   "resumo": "Lança a tese provocativa de que Michael Jackson matou os jingles.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "DADO",
+   "ini": 5.7,
+   "fim": 10.9,
+   "texto": "Em 1998, cerca de 12% dos anúncios usavam jingles. Mas em 2011, apenas 2% usavam jingles. O que que aconteceu?",
+   "resumo": "Dá o dado: de 12% dos anúncios em 1998 para 2% em 2011.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "CREN",
+   "ini": 10.9,
+   "fim": 19.0,
+   "texto": "Você pode achar que os jingles sumiram porque as pessoas se cansaram de músicas chatinhas, repetitivas e cafonas. O povo aguenta coisa muito pior. A morte do jingle tradicional foi encomendada.",
+   "resumo": "Rejeita a explicação do cansaço do público e sugere uma morte encomendada.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CASO",
+   "ini": 19.0,
+   "fim": 30.5,
+   "texto": "No anúncio da Pepsi de 1984, o Michael Jackson adapta a música Billie Jean para vender o refrigerante, que é um pouco pior do que a coca. Deu muito certo. E como nós somos empresários, é melhor não mexer no time que está ganhando. O",
+   "resumo": "Conta o anúncio da Pepsi em que Jackson adapta um hit para vender refrigerante.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 6,
+   "b": "MEC",
+   "ini": 30.5,
+   "fim": 60.7,
+   "texto": "mercado concluiu que não era mais necessário compor uma música original para vender um produto. Bastava você comprar uma música popular para vender qualquer produto. E assim, o negócio se espalhou entre outras marcas. E é melhor, se você quiser manter o seu emprego, você não insistir muito no assunto. Bastava uma celebridade parodiando um hit cultural seu para vender um produto. Agora se tornou mais eficiente pegar uma música grudenta e grudar o seu produto nela. Até a música não colar mais, claro. Que seja eterna enquanto dure o hype. Você assim tinha o famoso Pague 1 e leve 2. A imagem do artista famoso e a música famosa desse artista ao mesmo tempo. Mas",
+   "resumo": "Mostra o mercado concluindo que bastava licenciar música popular em vez de compor.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "VIRA",
+   "ini": 60.7,
+   "fim": 67.4,
+   "texto": "não se engane. Os jingles originais e o brand sonoro ainda funcionam e funcionam muito. Somos nós que estamos cansados deles. Mas o público não.",
+   "resumo": "Vira ao dizer que jingles originais ainda funcionam e quem está cansado é o setor.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "EXEM",
+   "ini": 67.4,
+   "fim": 90.6,
+   "texto": "Por exemplo. Jingles fazem as pessoas responderem melhor a mensagens. Jingles aumentam tanto a distintividade da marca, ou seja, ela não é confundida com outras marcas da mesma categoria. Quanto a velocidade do reconhecimento da marca nos primeiros segundos. Sem precisar de gente famosa. Mas jingles tornam você mais famoso porque o jingle torna você memorável e compartilhável. Mesmo quando as pessoas estão distraídas e com 10 abas abertas e com o celular na mão. Você pode desviar o olhar do anúncio, mas você não pode tapar os ouvidos.",
+   "resumo": "Lista benefícios: resposta à mensagem, distintividade, reconhecimento rápido e memória sem som ligado.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 9,
+   "b": "SINT",
+   "ini": 90.6,
+   "fim": 100.0,
+   "texto": "Mas ninguém mais está fazendo isso, Rafael. Pra mim, soa como uma oportunidade. A temporada de jingles no Brasil começou. Que Deus nos proteja. Que Deus nos proteja. Que Deus nos proteja. Que Deus nos proteja.",
+   "resumo": "Fecha vendo oportunidade, pois ninguém mais faz jingles, e pede proteção divina.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Você lembra desse jingle?",
+ "legenda": {
+  "texto": "Começou a temporada dos jingles.Que Deus nos proteja.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Começou a temporada dos jingles.Que Deus nos proteja."
+   }
+  ],
+  "acrescenta": "Só reforça em tom de brincadeira que a temporada dos jingles começou.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

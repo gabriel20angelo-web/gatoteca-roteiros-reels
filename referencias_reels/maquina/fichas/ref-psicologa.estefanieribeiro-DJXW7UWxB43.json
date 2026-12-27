@@ -1,0 +1,149 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DJXW7UWxB43",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DJXW7UWxB43",
+ "url": "https://www.instagram.com/reel/DJXW7UWxB43/",
+ "data": "2025-05-07",
+ "duracao_s": 135.2,
+ "palavras": 341,
+ "visualizacoes": 22623,
+ "curtidas": 553,
+ "comentarios": 20,
+ "seguidores_perfil": 55000,
+ "razao": 0.996,
+ "alcance": 0.4113,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "tecnologia-e-vida-digital",
+  "genero-e-feminismo",
+  "sociedade-e-cultura"
+ ],
+ "abordagens": [
+  "filosofia-sociedade",
+  "psicologia-social"
+ ],
+ "formato": "REA",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Usa uma polêmica de influencers adolescentes para mostrar a pressão, a exposição e o machismo que recaem sobre meninas na fama precoce.",
+ "tese": "A treta das influencers adolescentes revela uma cultura que lucra com a exposição infantil e pesa mais sobre as meninas, alimentada pelo machismo estrutural.",
+ "crenca_contestada": "A treta das influencers é só fofoca para consumir como entretenimento.",
+ "virada": "Da polêmica de internet para o problema sério de crianças virando marca e conteúdo.",
+ "exemplo_central": "a treta das influencers adolescentes e o documentário Má Influência",
+ "forma_central": "LIG-1 | uma cultura machista que lucra com a exposição joga o peso do julgamento nas meninas",
+ "conceitos": [
+  "machismo-estrutural",
+  "rivalidade-feminina",
+  "exposicao-infantil"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MOSTRA",
+   "ini": 0.0,
+   "fim": 12.6,
+   "texto": "Não sei se você viu aí a treta das influencers team que tá rolando. E hoje de manhã eu acordei e só tinha isso no meu Twitter. E enquanto a gente tem assistido aí de camarote, né? As pessoas têm consumido esse conteúdo.",
+   "resumo": "Parte da polêmica do momento nas redes e do consumo coletivo dessa fofoca.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PROM",
+   "ini": 12.6,
+   "fim": 17.9,
+   "texto": "Tem uma coisa muito séria por trás disso que eu acho importante trazer aqui pra gente pensar juntos. Se",
+   "resumo": "Anuncia que há algo grave por trás e pede reflexão conjunta.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 17.9,
+   "fim": 54.3,
+   "texto": "você é 30 mais, 25 mais, assim como eu, talvez você nem seja sabendo dessa história. Mas são meninas, né? Grupos aí de meninas, influencers de 3, 14, 15, 16 anos. Que já estão, inclusive, né? Nesse trabalho há algum tempo. Crescendo sobre os holofotes, exposta a contratos, fã-clube, haters. E também uma cobrança constante de ter que dar conta de tudo com uma postura de adulta. Esses dias eu tava assistindo na Netflix um documentário novo que saiu chamado Má Influência. que escancara exatamente isso que a gente tem fingido não ver. Que é o lado sombrio da fama infantil, né? Porque as crianças, os adolescentes viram marcas. E essa criança, esse adolescente vira conteúdo. Tem mais ainda pra gente pensar. Por",
+   "resumo": "Descreve meninas de poucos anos viradas em marca, com pressão adulta, e cita o documentário da Netflix sobre fama infantil.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 54.3,
+   "fim": 63.6,
+   "texto": "que que nessas situações, nessas fofocas que saem aí, só as meninas são detonadas, expostas, canceladas. Tem meninos envolvidos nas fofocas, mas o peso do julgamento cai quase sempre sobre elas.",
+   "resumo": "Observa que, mesmo com meninos envolvidos, o julgamento e o cancelamento caem sobre as meninas.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 63.6,
+   "fim": 91.8,
+   "texto": "Então, a gente vê também que essa rivalidade feminina é alimentada desde cedo. É o machismo estrutural, né? Que ensina que menina tem que competir com outras meninas, tem que se atacar, tem que ser perfeita. Porque a gente vê também várias dessas meninas que já estão nesse trabalho de influencers, desde novas, buscando muitas vezes procedimentos estéticos, cirurgias plásticas, desde muito novas, enquanto os meninos escapam ilesos. Isso é reflexo de uma cultura que lucra com essa exposição infantil, né? E desses adolescentes. E ensina essas meninas a se destruírem e não a se apoiarem. Então,",
+   "resumo": "Liga o fato ao machismo que estimula rivalidade, perfeição e cirurgias precoces numa cultura que lucra com isso.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "APLIC",
+   "ini": 91.8,
+   "fim": 100.0,
+   "texto": "assim, assiste My Influencia, esse documentário da Netflix, e pensa sobre o que a gente tem consumido, e mais ainda, sobre o que a gente tem normalizado.",
+   "resumo": "Recomenda assistir ao documentário e questionar o que se consome e se normaliza.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Não sei se você viu aí a treta das influencers team que tá rolando.",
+ "legenda": {
+  "texto": "Adolescentes que criam conteúdo estão sob uma pressão invisível e intensa. E o cérebro deles nem está totalmente pronto pra lidar com tudo isso. A parte responsável pelo controle emocional, tomada de decisão e autorregulação só termina de se desenvolver por volta dos 25 anos.\nExpor, cobrar e julgar adolescentes como se fossem adultos é não entender que eles ainda estão em formação. Preservar a saúde mental deles é urgente.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Adolescentes que criam conteúdo estão sob uma pressão invisível e intensa. E o cérebro deles nem está totalmente pronto pra lidar com tudo isso. A parte responsável pelo controle emocional, tomada de decisão e autorregulação só termina de se desenvolver por volta dos 25 anos."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Expor, cobrar e julgar adolescentes como se fossem adultos é não entender que eles ainda estão em formação. Preservar a saúde mental deles é urgente."
+   }
+  ],
+  "acrescenta": "Traz o argumento do desenvolvimento cerebral: o autocontrole só amadurece por volta dos 25 anos.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

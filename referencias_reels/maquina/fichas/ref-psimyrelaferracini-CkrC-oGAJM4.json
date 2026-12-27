@@ -1,0 +1,119 @@
+{
+ "id": "ref-psimyrelaferracini-CkrC-oGAJM4",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "CkrC-oGAJM4",
+ "url": "https://www.instagram.com/reel/CkrC-oGAJM4/",
+ "data": "2022-11-07",
+ "duracao_s": 51.5,
+ "palavras": 141,
+ "visualizacoes": 2801,
+ "curtidas": 168,
+ "comentarios": 2,
+ "seguidores_perfil": 55000,
+ "razao": 0.1201,
+ "alcance": 0.0509,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "conversa-dificil-no-casal",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "O Reel lembra que dialogar no relacionamento não é simples para todo mundo e convida a reconhecer essa dificuldade junto com o parceiro.",
+ "tese": "Falar de diálogo na relação é comum, mas esquecemos que para algumas pessoas expressar o que sentem é difícil, e reconhecer isso ajuda o casal.",
+ "crenca_contestada": "Que basta dialogar para a relação funcionar, como se falar do que se sente fosse fácil para todos.",
+ "virada": "Depois de defender o diálogo, o Reel muda para a dificuldade real de algumas pessoas em falar o que sentem.",
+ "exemplo_central": "a pessoa que cresceu em um ambiente sem diálogo",
+ "forma_central": "OPO-3 | O diálogo é valorizado, mas a dificuldade de expressar o que se sente pesa e precisa ser reconhecida.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 24.1,
+   "texto": "Hoje em dia, muito se fala sobre a importância do diálogo dentro das relações. Mas às vezes, nos esquecemos de mencionar de como pode ser difícil para algumas pessoas expressarem aquilo que elas sentem.",
+   "resumo": "Abre reconhecendo que se exalta muito o diálogo nas relações, mas se ignora o quanto expressar sentimentos custa a certas pessoas.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 24.1,
+   "fim": 58.2,
+   "texto": "Isso pode acontecer por vários motivos e razões. Entre eles, ter crescido dentro de um lado em que o diálogo não era algo que existia. Ou ter passado por situações e relacionamentos que fizeram a pessoa ir criando um bloqueio e uma dificuldade em dizer como se sente. Independente",
+   "resumo": "Aponta origens possíveis do bloqueio: infância sem conversa ou vivências em relações anteriores que travaram a fala.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 58.2,
+   "fim": 85.1,
+   "texto": "dos motivos, reconhecer essa dificuldade dentro do seu relacionamento é de extrema importância. Porque assim, você e seu parceiro ou sua parceira conseguem encontrar uma maneira que faça sentido para ambos em dialogar dentro do seu relacionamento.",
+   "resumo": "Propõe que perceber essa limitação permite ao casal construir um jeito de conversar que sirva aos dois.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "REFL",
+   "ini": 85.1,
+   "fim": 100.0,
+   "texto": "E aí, você é uma pessoa que tem facilidade ou dificuldade em falar como você se sente dentro do seu relacionamento?",
+   "resumo": "Fecha perguntando ao espectador se, no próprio namoro ou casamento, expressar sentimentos lhe é fácil ou penoso.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "hoje em dia muito se fala sobre a importancia / do dialogo dentro das relacoes",
+ "gancho_fala": "Hoje em dia, muito se fala sobre a importância do diálogo dentro das relações.",
+ "legenda": {
+  "texto": "depois de um tempinho sem postar voltei com uma reflexão sobre ✨dificuldade do diálogo dentro dos relacionamentos✨",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "depois de um tempinho sem postar voltei com uma reflexão sobre ✨dificuldade do diálogo dentro dos relacionamentos✨"
+   }
+  ],
+  "acrescenta": "Nada além de apresentar o tema do vídeo e avisar que o perfil voltou a postar.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

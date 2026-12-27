@@ -1,0 +1,143 @@
+{
+ "id": "ref-nataliadadaltopsi-DY40wBwxrh6",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DY40wBwxrh6",
+ "url": "https://www.instagram.com/reel/DY40wBwxrh6/",
+ "data": "2026-05-28",
+ "duracao_s": 84.3,
+ "palavras": 226,
+ "visualizacoes": 60245,
+ "curtidas": 1054,
+ "comentarios": 26,
+ "seguidores_perfil": 457000,
+ "razao": 1.418,
+ "alcance": 0.1318,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacao-toxica",
+  "ciume",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "LIS",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Em formato de lista, mostra três situações comuns de casal (senha do celular, foto junto, ciúme) e explica quando cada uma vira tóxica ou continua saudável.",
+ "tese": "O mesmo comportamento pode ser tóxico ou saudável dependendo do uso que se faz dele e do contexto.",
+ "crenca_contestada": "Que certos comportamentos, como saber a senha do parceiro ou sentir ciúme, são tóxicos em si mesmos.",
+ "virada": "Em cada item, o 'mas/porém' separa o uso saudável do uso tóxico da mesma situação.",
+ "exemplo_central": "a senha do celular do parceiro",
+ "forma_central": "OPO-4 | Comportamentos que parecem iguais são saudáveis ou tóxicos conforme a intenção e o uso que se faz deles.",
+ "conceitos": [
+  "relacao-toxica",
+  "ciume-saudavel",
+  "controle",
+  "privacidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 2.7,
+   "texto": "É tóxico ou saudável? Pode falar. Ter",
+   "resumo": "Abre com a pergunta que organiza o vídeo, convidando a julgar o que é tóxico e o que é saudável.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ITEM",
+   "ini": 2.7,
+   "fim": 29.2,
+   "texto": "a senha do celular do seu parceiro. É tóxico se você usa essa senha pra fuxicar as conversas, pra invadir a privacidade, pra sempre questionar o relacionamento, desconfiar, vai ser tóxico. Mas pode ser saudável se vocês compartilham a senha aí e pegam o celular um do outro, colocar uma música, pedir um iFood, pedir um Uber, super saudável.",
+   "resumo": "Primeiro item: compartilhar a senha do celular é nocivo quando serve para vigiar e desconfiar, e saudável quando facilita tarefas do dia a dia.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 29.2,
+   "fim": 60.2,
+   "texto": "Não postar foto com a parceira. Pode ser saudável se você é um cara low profile, que não mexe muito no Instagram, não tem foto de nada. Então aí é normal que você não poste foto com a parceira. Porém, vai ser tóxico se você posta tudo da sua vida, menos foto com a sua namorada. Aí provavelmente ela vai entender que você tá escondendo ela. Então é meio complicado. Sentir",
+   "resumo": "Segundo item: evitar expor a companheira nas redes depende do perfil da pessoa; vira sinal de ocultação se ele publica todo o resto da vida.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 60.2,
+   "fim": 97.3,
+   "texto": "ciúmes do seu parceiro ou parceira. Sentir ciúme é saudável, é normal, na verdade. Mais aquele ciúme que é coerente. Então quando existe aí alguma amiga que tá muito intensa, você sente que o vínculo tá ameaçado, o ciúme é um sentimento como qualquer outro, como alegria, felicidade, a tristeza. Mas é tóxico a partir do que você faz com esse sentimento. Se você usa o ciúme pra controlar o seu parceiro, pra anular, pra brigar, pra ficar questionando, aí vai ser tóxico.",
+   "resumo": "Terceiro item: o ciúme é uma emoção normal diante de vínculo ameaçado; o problema está em usá-lo para controlar, anular e brigar.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 97.3,
+   "fim": 100.0,
+   "texto": "Deixe aqui sua opinião nos comentários.",
+   "resumo": "Chama o público a opinar nos comentários.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "toxico",
+ "gancho_fala": "É tóxico ou saudável?",
+ "legenda": {
+  "texto": "Matheus bem animado pra gravar comigo HAHAHA o que acharam da participação dele? \n\nTerapia focada em relacionamentos com meu time de confiança e valores variados na bio! ✅ \n\nPra ter um amor saudável de verdade já me segue @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Matheus bem animado pra gravar comigo HAHAHA o que acharam da participação dele?"
+   },
+   {
+    "b": "CTA",
+    "texto": "Terapia focada em relacionamentos com meu time de confiança e valores variados na bio! ✅"
+   },
+   {
+    "b": "CTA",
+    "texto": "Pra ter um amor saudável de verdade já me segue @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": "Pouco: apresenta o convidado e divulga a terapia focada em relacionamentos e o perfil.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Terapia focada em relacionamentos com meu time de confiança e valores variados na bio! ✅"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

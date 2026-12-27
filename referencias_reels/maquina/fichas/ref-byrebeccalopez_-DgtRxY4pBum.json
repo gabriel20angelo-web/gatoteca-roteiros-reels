@@ -1,0 +1,126 @@
+{
+ "id": "ref-byrebeccalopez_-DgtRxY4pBum",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DgtRxY4pBum",
+ "url": "https://www.instagram.com/reel/DgtRxY4pBum/",
+ "data": "2026-12-08",
+ "duracao_s": 38.9,
+ "palavras": 142,
+ "visualizacoes": 1553,
+ "curtidas": 3,
+ "comentarios": 0,
+ "seguidores_perfil": 271,
+ "razao": 0.8063,
+ "alcance": 5.7306,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "MEN",
+ "temas": [
+  "vieses-cognitivos",
+  "desejo-e-escolhas",
+  "mudanca-de-vida"
+ ],
+ "abordagens": [
+  "psicologia-cognitiva"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "identificacao",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Usa a falácia do custo irrecuperável para mostrar que insistir no que já não se quer é perder ainda mais vida.",
+ "tese": "O tempo já gasto não deve prender você ao que não quer mais, porque ficar só desperdiça mais tempo.",
+ "crenca_contestada": "Que, depois de tanto tempo e energia investidos, é mais fácil e mais lógico ficar.",
+ "virada": "Corrige o rótulo: o custo parece irrecuperável, mas o tempo que resta é recuperável.",
+ "exemplo_central": "ficar num lugar ou com uma pessoa que já não se quer por causa do tempo investido",
+ "forma_central": "OPO-1 | Parece que o tempo investido prende, mas o que pesa é o tempo que ainda resta.",
+ "conceitos": [
+  "falácia-do-custo-irrecuperável"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 28.2,
+   "texto": "Sabe quando a gente não quer mais uma coisa, só que a gente não consegue largar ela? Porque a gente pensa que já depostou tempo demais, já investiu energia demais naquilo, e agora não vale mais a pena ir embora? É",
+   "resumo": "Descreve a situação de quem não quer mais algo, mas não larga por causa do tempo e da energia investidos.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "CONC",
+   "ini": 28.2,
+   "fim": 37.3,
+   "texto": "a típica falácia do custo irrecuperável, só que na verdade é recuperável.",
+   "resumo": "Dá o nome técnico do viés e já o reformula como recuperável.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 37.3,
+   "fim": 69.7,
+   "texto": "A gente fica pensando nos dias que a gente já gastou. Mas nossa, já faz tantos anos, é mais fácil ficar ali. Não, não é mais fácil. Já passou, sim, muito tempo, mas ainda falta muito tempo. Quando você insiste, você só adiciona mais tempo desperdiçado.",
+   "resumo": "Argumenta que o passado não torna ficar mais fácil, pois insistir só soma tempo perdido.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 69.7,
+   "fim": 100.0,
+   "texto": "Sim, mudar e sair do lugar é muito mais difícil do que escolher ficar. Mas se eu quero pensar em questão de desperdício, eu ainda vou continuar desperdiçando a minha vida, ficando no lugar ou com alguma pessoa que eu não quero mais.",
+   "resumo": "Admite que sair é mais difícil, mas diz que permanecer é que continua desperdiçando a vida.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Sabe quando a gente não quer mais uma coisa, só que a gente não consegue largar ela?",
+ "legenda": {
+  "texto": "as vezes a dor da mudança é o melhor⭐️ \n#psicologia#autoconhecimento#reflexão#explore",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "as vezes a dor da mudança é o melhor⭐️"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicologia#autoconhecimento#reflexão#explore"
+   }
+  ],
+  "acrescenta": "Defende que a dor da mudança pode ser o melhor caminho.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

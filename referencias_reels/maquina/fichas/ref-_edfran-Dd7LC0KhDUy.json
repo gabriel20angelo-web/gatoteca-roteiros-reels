@@ -1,0 +1,146 @@
+{
+ "id": "ref-_edfran-Dd7LC0KhDUy",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "_edfran",
+ "codigo": "Dd7LC0KhDUy",
+ "url": "https://www.instagram.com/reel/Dd7LC0KhDUy/",
+ "data": "2026-09-30",
+ "duracao_s": 48.1,
+ "palavras": 150,
+ "visualizacoes": 3109,
+ "curtidas": 235,
+ "comentarios": 0,
+ "seguidores_perfil": 2406,
+ "razao": 1.1252,
+ "alcance": 1.2922,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "MEN",
+ "temas": [
+  "habitos-e-repeticao",
+  "autossabotagem",
+  "emocoes-e-corpo",
+  "inconsciente"
+ ],
+ "abordagens": [
+  "psicanalise",
+  "neurociencia"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "sigmund-freud",
+   "papel": "base",
+   "obra": "interpretacao-dos-sonhos",
+   "nome": "Sigmund Freud"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "interpretacao-dos-sonhos",
+   "tipo": "livro",
+   "titulo": "A interpretação dos sonhos"
+  }
+ ],
+ "em_uma_frase": "O vídeo diz que repetimos pessoas e situações ruins porque o corpo se acostumou a esses estados e prefere o conhecido ao imprevisível.",
+ "tese": "Voltamos a situações que nos fazem mal porque o corpo se condicionou ao familiar, e mudar exige descondicionar o corpo, não força de vontade.",
+ "crenca_contestada": "A crença de que mudar depende de força de vontade e de boa intenção.",
+ "virada": "Passa de um problema de azar ou vontade para o corpo viciado na emoção antiga.",
+ "exemplo_central": "a briga arrumada do nada",
+ "forma_central": "LIG-2 | Anos de estresse viciam o corpo, o cérebro rejeita o novo, e a pessoa se sabota para voltar ao conhecido.",
+ "conceitos": [
+  "compulsao-a-repeticao",
+  "condicionamento",
+  "subconsciente"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 12.7,
+   "texto": "Por que você insiste em voltar para aqueles pensamentos, pessoas ou situações que você sabe que te faz mal? Em",
+   "resumo": "Abre perguntando por que voltamos ao que sabemos que nos faz mal.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CIT",
+   "ini": 12.7,
+   "fim": 32.0,
+   "texto": "A Interpretação dos Sonhos, Freud explica que o nosso subconsciente não trabalha com o que é bom ou ruim, mas sim com o que é reprimido e familiar.",
+   "resumo": "Atribui a Freud a ideia de que o inconsciente pesa o reprimido e o familiar, não o bom ou o ruim.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 32.0,
+   "fim": 86.7,
+   "texto": "Quando você passa anos vivendo sob estresse, rejeição, escassez, a neurociência comprova que o seu corpo vicia quimicamente nesses estados. E aí, quando você tenta mudar, o seu cérebro entra em pânico. Ele rejeita o que é imprevisível e prefere a miséria conhecida. E é por isso que de forma inconsciente você arruma uma briga, se auto-sabota ou busca um problema do nada. E isso não é azar, é o seu corpo pedindo de volta a dose diária da emoção antiga. Obter",
+   "resumo": "Descreve o corpo viciado em estresse e rejeição, o cérebro que foge do novo e a sabotagem como busca da emoção antiga.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 86.7,
+   "fim": 100.0,
+   "texto": "mudanças claras na sua vida é mais sobre descondicionar o seu corpo do passado do que força de vontade.",
+   "resumo": "Conclui que mudar é descondicionar o corpo do passado mais do que usar força de vontade.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Por que voce insiste em",
+ "gancho_fala": "Por que você insiste em voltar para aqueles pensamentos, pessoas ou situações que você sabe que te faz mal?",
+ "legenda": {
+  "texto": "Se você sente que a sua mente quer progredir, mas o seu comportamento te puxa de volta para o mesmo lugar, o problema não é a sua intenção. É o ondicionamento do seu corpo.\n\nEnquanto você não aprender a sentir a emoção do seu futuro antes dele acontecer, o seu subconsciente continuará te levando de volta para o conforto do drama antigo.",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Se você sente que a sua mente quer progredir, mas o seu comportamento te puxa de volta para o mesmo lugar, o problema não é a sua intenção. É o ondicionamento do seu corpo."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Enquanto você não aprender a sentir a emoção do seu futuro antes dele acontecer, o seu subconsciente continuará te levando de volta para o conforto do drama antigo."
+   }
+  ],
+  "acrescenta": "Propõe sentir a emoção do futuro antes dele acontecer como saída do conforto do drama antigo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "neurociencia",
+  "psicanalise"
+ ]
+}

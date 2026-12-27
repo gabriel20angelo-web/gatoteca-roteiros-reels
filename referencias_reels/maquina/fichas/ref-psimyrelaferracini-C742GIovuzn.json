@@ -1,0 +1,113 @@
+{
+ "id": "ref-psimyrelaferracini-C742GIovuzn",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "C742GIovuzn",
+ "url": "https://www.instagram.com/reel/C742GIovuzn/",
+ "data": "2024-06-06",
+ "duracao_s": 59.2,
+ "palavras": 180,
+ "visualizacoes": 10712,
+ "curtidas": 373,
+ "comentarios": 9,
+ "seguidores_perfil": 55000,
+ "razao": 0.4592,
+ "alcance": 0.1948,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "tecnologia-e-vida-digital",
+  "desejo-e-escolhas",
+  "comparacao-e-felicidade"
+ ],
+ "abordagens": [
+  "psicologia-social"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Convida a refletir se as experiências que buscamos são nossas ou foram influenciadas pelo que os outros postam.",
+ "tese": "Muitas experiências são escolhidas pelo desejo de mostrá-las nas redes e não porque fazem sentido para quem as vive.",
+ "crenca_contestada": "Que o que desejamos viver é sempre desejo genuíno nosso.",
+ "virada": null,
+ "exemplo_central": "o destino de viagem e o restaurante que agradam a uns e não a outros",
+ "forma_central": "OPO-4 | Escolher pelo que faz sentido para mim parece igual a escolher pelo que posto, mas não é.",
+ "conceitos": [
+  "desejo-mimético",
+  "influência-social"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 22.8,
+   "texto": "Você iria querer fazer as mesmas coisas, ir nos mesmos lugares, se não pudesse postar nas redes sociais? Será que você deseja mesmo viver essa experiência ou apenas deseja viver ela para que as outras pessoas saibam que você está vivendo? Hoje",
+   "resumo": "Abre com perguntas sobre fazer as coisas mesmo sem poder postar, questionando o motivo do desejo.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 22.8,
+   "fim": 75.6,
+   "texto": "em dia é muito comum as pessoas viverem experiências diferentes e postarem nas redes sociais. E é claro que isso faz com que a gente seja influenciado pelas experiências que as outras pessoas estão vivendo. Mas a verdade é que nem todas as experiências fazem sentido para todas as pessoas da mesma forma. Até porque um destino de viagem pode ser muito interessante para um perfil de pessoa e para outras não. Assim como a comida de um restaurante pode ser muito gostosa para o paladar de algumas pessoas e para outras também não. Então",
+   "resumo": "Reconhece a influência das redes e lembra que viagem ou comida agradam gostos diferentes.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "REFL",
+   "ini": 75.6,
+   "fim": 100.0,
+   "texto": "se você parar para pensar o quanto das suas experiências você está escolhendo a partir daquilo que faz sentido para você ou o quanto você está escolhendo a partir das experiências que as outras pessoas compartilham e com isso você também deseja compartilhar.",
+   "resumo": "Fecha pedindo que o espectador avalie quanto das suas escolhas vem de si e quanto do desejo de compartilhar.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "VOCE IRIA QUERER / FAZER ASMESMAS / LUGARES SE NAO / PUDESSE POSTAR NAS / REDES SOCIAIS? / COISAS E IRNOS MESMO / VOCEIRIA QUERER",
+ "gancho_fala": "Você iria querer fazer as mesmas coisas, ir nos mesmos lugares, se não pudesse postar nas redes sociais?",
+ "legenda": {
+  "texto": "Já parou para pensar nisso? Qual a sua resposta? 🤔",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Já parou para pensar nisso? Qual a sua resposta? 🤔"
+   }
+  ],
+  "acrescenta": "Só devolve a pergunta ao leitor.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

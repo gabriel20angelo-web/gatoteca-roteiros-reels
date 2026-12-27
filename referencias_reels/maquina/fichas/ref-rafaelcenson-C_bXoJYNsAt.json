@@ -1,0 +1,147 @@
+{
+ "id": "ref-rafaelcenson-C_bXoJYNsAt",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C_bXoJYNsAt",
+ "url": "https://www.instagram.com/reel/C_bXoJYNsAt/",
+ "data": "2024-09-02",
+ "duracao_s": 59.4,
+ "palavras": 148,
+ "visualizacoes": 2085,
+ "curtidas": 73,
+ "comentarios": 3,
+ "seguidores_perfil": 192000,
+ "razao": 0.1344,
+ "alcance": 0.0109,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "consumo-e-propaganda",
+  "escrita-e-oficio-do-conteudo",
+  "sociedade-e-cultura"
+ ],
+ "abordagens": [
+  "filosofia-sociedade"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Uma crítica ao marketing digital, que bajula gente bem apresentada e vende a ideia de 'narrativa' sem rigor nem prova.",
+ "tese": "O mercado digital aceita sem crítica qualquer pessoa de aparência bem-sucedida e usa 'narrativa' como palavra mágica vazia.",
+ "crenca_contestada": "Quem aparenta sucesso no marketing e fala de narrativa sabe do que está falando.",
+ "virada": "A régua não está subindo, está sumindo: a falta de crítica elimina o critério.",
+ "exemplo_central": "o marqueteiro digital e seu uso de 'narrativa' como abracadabra",
+ "forma_central": "OPO-1 | não é que o padrão suba, é que o critério desaparece",
+ "conceitos": [
+  "narrativa",
+  "primeira-impressao"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 48.6,
+   "texto": "A solidariedade com que tratamos qualquer pessoa que se apresente vagamente como bem-sucedida no marketing é vexaminosa. Basta estar bem limpinho e num cenário arrumadinho para que ofereçamos toda a lealdade canina ao desconhecido mal engravatado. E ainda damos a patinha. O que em muitos lugares é apenas sinal de normalidade é que vira sinal de excepcionalidade. Aqueles que duvidam um pouco do poder da primeira impressão são invejosos e perdedores.",
+   "resumo": "Denuncia a submissão do público a qualquer um que pareça próspero em cenário arrumado.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 48.6,
+   "fim": 64.2,
+   "texto": "Mas nunca criticar, nunca rejeitar abertamente uma ideia ou alguém por medo ou por conveniência é não ter nenhum rigor e nenhuma moral. A",
+   "resumo": "Diz que não criticar por medo ou conveniência é abrir mão de rigor e de moral.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 64.2,
+   "fim": 70.3,
+   "texto": "régua não está subindo. A régua está sumindo. Nada",
+   "resumo": "Condensa a ideia numa imagem: o padrão de exigência está desaparecendo, não subindo.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 70.3,
+   "fim": 100.0,
+   "texto": "indica tão bem essa passividade como a humildade cerebral que o marqueteiro digital tem diante do conceito de narrativa. Na mão de marqueteiro vira um tipo de abracadabra capaz de abrir as carteiras mais resistentes do público. Isso nas hipóteses mais bem intencionadas.",
+   "resumo": "Aponta o marqueteiro como pouco exigente ao tratar narrativa como fórmula mágica que abre carteiras.",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / EstupidezcomoStorytelling / A solidariedade com que tratamos / vagamentecomo / qualquer pessoa que se apresente",
+ "gancho_fala": "A solidariedade com que tratamos qualquer pessoa que se apresente vagamente como bem-sucedida no marketing é vexaminosa.",
+ "legenda": {
+  "texto": "Entre os cretinos digitais “narrativa” virou um tipo de narcótico: vicia e alicia.\n\nEles apresentam narrativa de uma forma que não seria aceito nem em prova de ensino médio, mas no mercado digital centenas de pessoas pagam milhares de reais para aprender como “construir narrativas que vendem”.\n\nPoucas se perguntam “por que” ou “o que é” e menos ainda “como o senhor pode provar que foi a narrativa que vendeu”. Ninguém liga contanto que seja diferente de tudo e mais fácil do que tudo.\n\nComo eu tenho algo a ganhar não só com a confusão — pois os confusos viram péssimos profissionais — mas com o esclarecimento — os confusos se frustram e querem aprender — me vejo na obrigação de agir como um sabotador de narrativas. Verdade seja dita: não é apenas no marketing, mas os gurus do cinema também são assim. \n\nAfinal, de onde veio essa peste narrativa?\n\nCONTINUA NA NEWSLETTER DE HOJE:\n\nEstupidez como Storytelling. Link na bio.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Entre os cretinos digitais “narrativa” virou um tipo de narcótico: vicia e alicia."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Eles apresentam narrativa de uma forma que não seria aceito nem em prova de ensino médio, mas no mercado digital centenas de pessoas pagam milhares de reais para aprender como “construir narrativas que vendem”."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Poucas se perguntam “por que” ou “o que é” e menos ainda “como o senhor pode provar que foi a narrativa que vendeu”. Ninguém liga contanto que seja diferente de tudo e mais fácil do que tudo."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Como eu tenho algo a ganhar não só com a confusão — pois os confusos viram péssimos profissionais — mas com o esclarecimento — os confusos se frustram e querem aprender — me vejo na obrigação de agir como um sabotador de narrativas. Verdade seja dita: não é apenas no marketing, mas os gurus do cinema também são assim."
+   },
+   {
+    "b": "PERG",
+    "texto": "Afinal, de onde veio essa peste narrativa?"
+   },
+   {
+    "b": "CTA",
+    "texto": "CONTINUA NA NEWSLETTER DE HOJE:"
+   },
+   {
+    "b": "CTA",
+    "texto": "Estupidez como Storytelling. Link na bio."
+   }
+  ],
+  "acrescenta": "Detalha que pessoas pagam caro por cursos de narrativa sem pedir prova e declara a posição do autor como 'sabotador de narrativas'.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "CONTINUA NA NEWSLETTER DE HOJE:"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,250 @@
+{
+ "id": "ref-psimyrelaferracini-CDPV_5cnC8V",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "CDPV_5cnC8V",
+ "url": "https://www.instagram.com/reel/CDPV_5cnC8V/",
+ "data": "2020-07-29",
+ "duracao_s": 468.7,
+ "palavras": 1380,
+ "visualizacoes": 409,
+ "curtidas": 43,
+ "comentarios": 3,
+ "seguidores_perfil": 55000,
+ "razao": 0.0175,
+ "alcance": 0.0074,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "sociedade-e-cultura",
+  "transtornos-e-diagnosticos",
+  "tecnologia-e-vida-digital",
+  "autoestima"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 2,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Uma nutricionista e uma psicóloga explicam por que corpo magro e definido não prova saúde e dão três dicas para lidar com a insatisfação corporal.",
+ "tese": "O corpo padrão não é sinônimo de corpo saudável, e a busca por ele costuma vir de imposição externa, não de desejo próprio.",
+ "crenca_contestada": "Quem tem corpo magro e sarado é necessariamente uma pessoa saudável.",
+ "virada": "Depois de mostrar como o corpo padrão é vendido como saúde, o vídeo lembra que saúde vai além de peso e gordura e inclui a saúde mental, e que esse corpo muitas vezes nasce de comportamentos transtornados.",
+ "exemplo_central": "a blogueira fitness que mandou mastigar o chocolate e cuspir",
+ "forma_central": "OPO-4 | Corpo padrão e corpo saudável parecem a mesma coisa, mas não são.",
+ "conceitos": [
+  "insatisfação-corporal",
+  "corpo-padrão",
+  "comportamento-transtornado",
+  "transtorno-alimentar"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 5.2,
+   "texto": "Oi pessoal, tudo bem com vocês? Meu nome é Marielle, eu sou nutricionista e recentemente eu fiz um vídeo com a psicóloga Mirella falando sobre insatisfação corporal. A parte 1 do vídeo tá no meu IGTV e hoje a gente vai falar mais um pouquinho sobre esse assunto, né? Então a gente vai começar, né, retomando esse assunto, falando um pouquinho sobre corpo padrão, né, e será que ele é saudável mesmo?",
+   "resumo": "Apresentação da nutricionista, que retoma uma conversa anterior com a psicóloga sobre insatisfação corporal e propõe questionar se o corpo padrão é saudável.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 5.2,
+   "fim": 9.4,
+   "texto": "O corpo padrão, hoje em dia, ele é vendido atrelado à imagem de saúde, né? Então além de muitas outras coisas que ele é vendido atrelado, ele também passa muito essa imagem de saúde. Então quando a gente vê uma pessoa com um corpo magro e sarado, a gente logo pensa, poxa, essa pessoa ela é super saudável.",
+   "resumo": "Explica que a imagem do corpo ideal vem colada à ideia de saúde, de modo que um corpo magro e definido faz pensar em alguém muito saudável.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 9.4,
+   "fim": 13.0,
+   "texto": "E aí se a gente pega um caso, por exemplo, de uma blogueira fitness aí famosa, né, e polêmica, que falou pras pessoas mastigarem o chocolate, comerem o chocolate e depois cuspirem, né, pra não comerem o chocolate. E na nutrição, né, a gente considera isso um comportamento transtornado. E",
+   "resumo": "Traz o caso de uma influenciadora fitness que recomendou mastigar doce e jogar fora, algo que a nutrição enxerga como conduta alimentar disfuncional.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 13.0,
+   "fim": 19.6,
+   "texto": "hoje em dia existe, né, um crescente número aí de pessoas desenvolvendo transtornos alimentares, como a anorexia, como a bulimia ou como a compulsão alimentar, né, que se dá, né, justamente um dos gatilhos pra pessoa desenvolver a compulsão alimentar é a prática de dietas restritivas, né, essas dietas em que a pessoa realmente morre de pavor de, por exemplo, comer um chocolate. Então não pode comer chocolate, não pode comer carboidrato, né, a pessoa realmente se restringe de muitas coisas e aí ela pode acabar desenvolvendo essa compulsão alimentar, né.",
+   "resumo": "Relaciona o aumento de anorexia, bulimia e compulsão alimentar às dietas restritivas, que geram medo de certos alimentos e podem disparar a compulsão.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ARG",
+   "ini": 19.6,
+   "fim": 26.6,
+   "texto": "Então quando a gente observa essa dica que essa blogueira deu pras pessoas, ela provavelmente deu essa dica, gente, não porque ela tava querendo ajudar os outros, ela, né, pensou em uma coisa que não foi uma solução muito legal. Muito provavelmente ela deu essa dica porque é uma coisa que ela mesmo faz. Então quando a gente olha pro corpo dela, a gente até pode achar que ela é uma pessoa saudável. E pelo que ela mostra no Instagram, a gente também pode achar que ela tem o dia a dia de uma pessoa saudável. Só",
+   "resumo": "Argumenta que a dica da influenciadora provavelmente reflete a rotina dela, e que aparência e vida postada podem enganar sobre o que de fato acontece.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "VIRA",
+   "ini": 26.6,
+   "fim": 33.6,
+   "texto": "que quando a gente pensa em saúde, não é só o percentual de gordura e não é só o peso na balança que importa, né, outras coisas também compõem o todo que a saúde representa, né, inclusive a saúde mental. Então até que ponto a mente dessa pessoa não está altamente perturbada, né, e o comportamento alimentar dessa pessoa não é altamente transtornado pra que ela tenha esse corpo. Então isso é uma coisa muito importante que a gente tem que ter em mente. Muitas vezes, corpos padrões são conquistados a partir de comportamentos transtornados, né.",
+   "resumo": "Muda o foco: saúde não se mede só por peso e gordura, envolve a mente, e muitos corpos padrão são obtidos à custa de comportamentos alimentares perturbados.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "ARG",
+   "ini": 33.6,
+   "fim": 43.8,
+   "texto": "E também, hoje em dia, a gente tem o corpo padrão evoluindo aí pra um corpo sarado. E a gente sabe que hoje em dia muitas pessoas utilizam anabolizantes pra poder chegar naquilo que a gente considera hoje como um corpo padrão, né. Então até que ponto os caminhos que essa pessoa trilhou pra chegar naquele corpo foi realmente um caminho de práticas saudáveis, né. Então tudo isso a gente tem que considerar e a gente tem que realmente parar de atrelar o corpo, né. Então o corpo à saúde, o percentual de gordura do corpo, a definição do corpo atrelado à saúde, porque não tem nada a ver. É necessário avaliar outros aspectos. Somente olhando pro corpo de uma pessoa, você não consegue falar se ela é saudável ou não. Pode ser que sim e pode ser que não. Então",
+   "resumo": "Soma o uso de anabolizantes ao caminho para o corpo sarado e conclui que só olhando um corpo não se sabe se há saúde.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "SINT",
+   "ini": 43.8,
+   "fim": 45.3,
+   "texto": "tentem realmente começar a desvincular, né, essa ideia que vocês têm de que o corpo padrão é o corpo saudável. Oi,",
+   "resumo": "Fecha a parte da nutrição pedindo que o público separe a ideia de corpo padrão da ideia de corpo saudável.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 9,
+   "b": "PROM",
+   "ini": 45.3,
+   "fim": 48.7,
+   "texto": "meu nome é Mirela, sou psicóloga. Essa é a segunda parte do nosso IGTV sobre insatisfação corporal e a busca pelo corpo padrão. E eu vim completar novamente o que a Moura iniciou dizendo sobre essas questões, dando algumas dicas de como lidar com isso, né. Então",
+   "resumo": "A psicóloga se apresenta e anuncia que completa o tema com orientações práticas para lidar com a insatisfação.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 10,
+   "b": "ITEM",
+   "ini": 48.7,
+   "fim": 63.9,
+   "texto": "a primeira dica, eu acho que a gente prestar atenção em que pessoas nós estamos seguindo nossas redes sociais, que tipo de conteúdo nós estamos consumindo, porque isso está totalmente atrelado a essas questões, né. Está totalmente atrelado a nossa insatisfação corporal e essa busca pelo corpo padrão. Porque às vezes uma simples foto, né, de uma pessoa que a gente segue faz a gente questionar o nosso corpo, faz a gente questionar sobre o nosso estilo de vida. Então é importante a gente prestar atenção nisso. Como as pessoas estão nos influenciando e como elas estão fazendo com a que a gente nos sinta em relação ao nosso corpo, em relação a nós mesmos, né. Porque às vezes a gente não para pra prestar atenção nisso. E quando a gente olha pra isso, a gente vê que na verdade eles estão fazendo a gente se sentir mal, estão fazendo a gente nos questionar em relação ao nosso corpo, em relação à nossa vida. Então é importante a gente prestar atenção nisso, buscar fazer uma limpa aí nas redes sociais, né. E buscar seguir pessoas que acrescentam questões positivas, né, e fazem vocês se sentirem melhores em relação a vocês mesmos, em relação ao corpo de vocês, tá bom.",
+   "resumo": "Primeira dica: observar quem se segue e o que se consome nas redes, pois fotos alheias fazem questionar o próprio corpo, e então fazer uma faxina nos perfis.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 11,
+   "b": "ITEM",
+   "ini": 63.9,
+   "fim": 76.9,
+   "texto": "A segunda dica que também está atrelada a isso é a gente prestar atenção ao porquê e para quem nós estamos querendo buscar esse corpo padrão, né, o porquê dessa insatisfação corporal. Porque assim, às vezes uma questão muito simples, postar uma foto de biquíni, postar uma foto sem camisa, né, já faz a gente pensar em todo mundo menos como nós nos sentimos, né. Faz a questão a gente refletir sobre os julgamentos que nós vamos receber, se nós estamos bem naquela foto, o que os outros vão dizer, o que os outros vão pensar. E na verdade deveria ser como nós nos sentimos, como nós nos vemos, se a gente acha que tá bonito, se a gente acha que tá bonita, então a gente posta. Mas na verdade não é isso, a gente pensa o que o outro vai julgar, o que o outro vai achar. Então, buscar refletir sobre isso, para quem, né, nós estamos buscando esse corpo, quem nós estamos buscando satisfazer, né, porque deveria ser a nós, nós deveríamos satisfazer somente a nós mesmos. O",
+   "resumo": "Segunda dica: perguntar para quem e por que se busca esse corpo, já que muita gente pensa no julgamento alheio antes de pensar em como se sente.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 12,
+   "b": "ITEM",
+   "ini": 76.9,
+   "fim": 87.8,
+   "texto": "terceiro passo aí, a terceira dica também, que tá totalmente atrelada a essas, é buscar mesmo, prestar atenção como nós estamos procurando lidar com essas questões. Porque como a gente disse na primeira parte do IGTV, às vezes a gente procura por caminhos mais artificiais, caminhos mais simples, mais fáceis, entre aspas, né, como procedimentos estéticos, cirurgias plásticas, que isso vai acabar resolvendo essa insatisfação corporal, mas a pequeno prazo aí, né, não a longo prazo e não realmente. Porque, como eu disse, essas questões, elas estão, na maioria das vezes, ligadas a muito mais sentimentos, questões, pensamentos internos do que externos. Então, é importante a gente procurar mesmo, pensar, né, como nós estamos lidando com isso, para que a gente realmente entenda de onde que isso vem, e a partir disso a gente lide, né, com essas questões, e não procurar lidar de uma forma artificial, tá bom? Então,",
+   "resumo": "Terceira dica: notar se a solução buscada é artificial, como cirurgias e procedimentos, que aliviam por pouco tempo, quando a causa é interna e precisa ser entendida.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 13,
+   "b": "RESS",
+   "ini": 87.8,
+   "fim": 96.9,
+   "texto": "gostaria de encerrar esse IGTV, deixando claro que eu e a Muri, nós em momento nenhum somos contra cirurgias plásticas, procedimentos estéticos, pessoas que fizeram isso, ou que fazem isso, ou tem vontade de fazer isso, não é essa a questão, né, nós não somos contra o corpo padrão. Mas o que nós queremos trazer aqui, com esses dois IGTVs, é talvez uma reflexão, né, como isso é imposto para a gente, como às vezes a gente acredita nisso, a gente traz, transforma isso como sendo o nosso, e na verdade é muito mais uma imposição do outro, muito mais uma imposição da sociedade, e a gente não para para prestar atenção nisso, né, e às vezes acaba sofrendo bastante com essas questões, tá bom? Espero",
+   "resumo": "Esclarece que não há crítica a cirurgias nem a quem quer o corpo padrão, e sim um convite a ver o quanto isso é imposição social tomada como desejo próprio.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 14,
+   "b": "CTA",
+   "ini": 96.9,
+   "fim": 100.0,
+   "texto": "que vocês tenham gostado, deixem nos comentários de vocês, enviem esse vídeo na IGTV para as pessoas que vocês acham que vai ser importante assistir, e qualquer sugestão, qualquer dúvida, a gente está totalmente à disposição de vocês, tá bom? Muito obrigada!",
+   "resumo": "Encerra pedindo comentários, compartilhamento com quem precisa ver e disponibilidade para dúvidas e sugestões.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Oi pessoal, tudo bem com vocês?",
+ "legenda": {
+  "texto": "✨ Insatisfação Corporal e a busca pelo Corpo Padrão - Parte II ✨⁣\n⁣\nEu e a @murielyverdin.nutri nesse IGTV abordamos novamente esse tema trazendo questões como da ideia, que na maioria das vezes é  equivocada, de que o corpo magro está atrelado à saúde, dietas restritivas e dicas que podem auxiliar vocês a lidarem melhor com a insatisfação corporal e repensar a ideia e busca pelo corpo padrão.⁣\n⁣\nNão deixem de comentar, contar o que acharam, dúvidas ou sugestões. Compartilhem também com quem vocês acreditam que precisa assistir esse vídeo e a também a parte I que está lá no perfil da Mury 🥰⁣\n⁣\nEsperamos que vocês gostem 💖",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "✨ Insatisfação Corporal e a busca pelo Corpo Padrão - Parte II ✨⁣"
+   },
+   {
+    "b": "ABRE",
+    "texto": "⁣"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Eu e a @murielyverdin.nutri nesse IGTV abordamos novamente esse tema trazendo questões como da ideia, que na maioria das vezes é  equivocada, de que o corpo magro está atrelado à saúde, dietas restritivas e dicas que podem auxiliar vocês a lidarem melhor com a insatisfação corporal e repensar a ideia e busca pelo corpo padrão.⁣"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "⁣"
+   },
+   {
+    "b": "CTA",
+    "texto": "Não deixem de comentar, contar o que acharam, dúvidas ou sugestões. Compartilhem também com quem vocês acreditam que precisa assistir esse vídeo e a também a parte I que está lá no perfil da Mury 🥰⁣"
+   },
+   {
+    "b": "CTA",
+    "texto": "⁣"
+   },
+   {
+    "b": "CTA",
+    "texto": "Esperamos que vocês gostem 💖"
+   }
+  ],
+  "acrescenta": "Resume os temas do vídeo e indica que a parte I está no perfil da nutricionista, além de pedir comentários e compartilhamento.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Não deixem de comentar, contar o que acharam, dúvidas ou sugestões. Compartilhem também com quem vocês acreditam que precisa assistir esse vídeo e a também a parte I que está lá no perfil da Mury 🥰⁣"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

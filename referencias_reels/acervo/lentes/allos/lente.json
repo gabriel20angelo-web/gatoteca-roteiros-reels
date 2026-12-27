@@ -1,0 +1,606 @@
+{
+  "lente": "allos",
+  "versao": 2,
+  "data": "2026-12-17",
+  "feita_por": "OS O5 LENTES DESENHO (juízo opus medium) + OS O5 D3 (campos do gerador, 17/12)",
+  "formato": "E:/PerfilGabriel/referencias_reels/acervo/lentes/LEIA_LENTE.md",
+  "nota_da_lente": "E:/PerfilGabriel/referencias_reels/acervo/lentes/allos/nota.md",
+  "regra_desta_lente": "Reproduz o que o código faz hoje com --linha allos. A fonte de estilo é o Cartão Allos; o GUIA da Raposa não vale aqui, salvo os ids que o próprio código reusa por escrito (ROT-1, ROT-6, ROT-9, REL-4), que vão citados como estão no montar_regras.py.",
+  "pontos": {
+    "publico_e_naturezas": {
+      "publico_alvo": {
+        "estado": "pronto",
+        "valor": [
+          "estudante",
+          "psicologo_iniciante",
+          "psicologo_estabelecido"
+        ],
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/plano/acervo_geral_1312/PLANO_ACERVO_GERAL.md",
+            "onde": "seção 2.11, tabela das quatro lentes, linha allos"
+          }
+        ]
+      },
+      "publico_no_codigo": {
+        "estado": "pronto",
+        "valor": {
+          "esquema": "publico binário leigo ou psicólogo",
+          "uso_no_gerador": "nenhum filtro; o conferir_pd --publico confere a fala"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/esquema/ficha_gerada.schema.json",
+            "onde": "linha 20"
+          }
+        ]
+      },
+      "publico_aceito_na_faceta": {
+        "estado": "proposto",
+        "valor": {
+          "faceta": "publico",
+          "aceitos": [
+            "estudante",
+            "psicologo_iniciante",
+            "psicologo_estabelecido"
+          ],
+          "meio_ponto": [
+            "misto",
+            "paciente"
+          ],
+          "sem_ponto": [
+            "leigo",
+            "leitor_ou_cinefilo",
+            "adolescente"
+          ]
+        },
+        "porque": "O código não pontua público. Paciente leva meio ponto porque o assunto (o processo da terapia) é material de formação clínica; leigo não derruba."
+      },
+      "naturezas_aceitas": {
+        "estado": "pronto",
+        "valor": {
+          "aceitas": [
+            "reflexao",
+            "tutorial"
+          ],
+          "faceta_lida": "natureza"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/plano/acervo_geral_1312/PLANO_ACERVO_GERAL.md",
+            "onde": "seção 2.11, linha allos (reflexão; tutorial)"
+          }
+        ]
+      }
+    },
+    "pesos_e_riscos": {
+      "pesos_de_tema": {
+        "estado": "proposto",
+        "valor": {
+          "faceta": "temas",
+          "padrao": 1.0,
+          "excecoes": {}
+        },
+        "porque": "O código não pesa tema (sorteio uniforme). Neutro até o efeito em views_z sair por script."
+      },
+      "riscos_barrados": {
+        "caso_clinico": {
+          "estado": "pronto",
+          "valor": {
+            "regra": "caso clínico nunca entra; nome de professor não é citado em roteiro de curso",
+            "na_nota": "derruba",
+            "no_roteiro": "barra pelo conferir_pd --publico (graves)"
+          },
+          "fonte": [
+            {
+              "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/montar_regras.py",
+              "onde": "linha 111"
+            },
+            {
+              "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+              "onde": "linhas 100 a 116, checar_pd"
+            }
+          ]
+        },
+        "identidade_da_raposa": {
+          "estado": "pronto",
+          "valor": {
+            "regra": "nada de raposa nem de elementos da Raposa Analítica",
+            "no_roteiro": "sem script; primeira revisão dele"
+          },
+          "fonte": [
+            {
+              "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/montar_regras.py",
+              "onde": "linha 108"
+            }
+          ]
+        },
+        "partidario": {
+          "estado": "proposto",
+          "valor": {
+            "na_nota": "derruba"
+          },
+          "porque": "Voz institucional de escola não toma partido; sem linha de código."
+        },
+        "acusacao_a_pessoa_real": {
+          "estado": "proposto",
+          "valor": {
+            "na_nota": "derruba"
+          },
+          "porque": "Mesmo motivo."
+        }
+      }
+    },
+    "regras_de_escrita": {
+      "canal_e_guia": {
+        "estado": "pronto",
+        "valor": {
+          "canal": "Allos Motion",
+          "guia": "E:/PerfilGabriel/producao/allos_identidade/CARTAO_ALLOS_MOTION.md",
+          "secoes_lidas": [
+            "1b",
+            "8 (MAIÚSCULA)",
+            "linha Tom sério"
+          ],
+          "nao_herda": "o GUIA da Raposa não é a fonte; os ids ROT-1, ROT-6, ROT-9 e REL-4 entram só pelo texto fixo do código"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/montar_regras.py",
+            "onde": "linhas 7 e 83 a 100"
+          }
+        ]
+      },
+      "regras": {
+        "estado": "pronto",
+        "valor": {
+          "itens_da_secao_1b": [
+            "Estrutura",
+            "Duração",
+            "Passagem",
+            "Apresentadora",
+            "Sem vício",
+            "Estrutura antes",
+            "Teto medido"
+          ],
+          "tetos_de_caracteres": {
+            "Sem vício": 1500,
+            "Estrutura antes": 1500,
+            "demais da 1b": 700,
+            "Tom sério": 500,
+            "MAIÚSCULA": 400
+          },
+          "blocos_fixos": [
+            "cacoetes vigiados (CTX-3, aviso)",
+            "roteiro curto, só frase com função",
+            "reuso ROT-1, ROT-6, ROT-9 e REL-4",
+            "identidade própria",
+            "fora dos acervos (D5)",
+            "o que devolver"
+          ],
+          "gerado_em": "E:/PerfilGabriel/referencias_reels/maquina/prompts/regras_allos.md",
+          "molde": "allos",
+          "guia": "E:/PerfilGabriel/producao/allos_identidade/CARTAO_ALLOS_MOTION.md"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/montar_regras.py",
+            "onde": "linhas 83 a 117, allos()"
+          }
+        ]
+      },
+      "teto_de_caracteres": {
+        "estado": "pronto",
+        "valor": {
+          "por_item": "ver regras.valor.tetos_de_caracteres",
+          "corte": "cortar(), em fim de frase"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/montar_regras.py",
+            "onde": "linhas 38 a 43, 95, 98 e 100"
+          }
+        ]
+      },
+      "fala": {
+        "estado": "pronto",
+        "valor": {
+          "palavras_por_segundo": 2.86,
+          "piso_de_duracao": "nenhum",
+          "legenda": "REL-4"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/montar_regras.py",
+            "onde": "linhas 105, 107 e 116"
+          }
+        ]
+      }
+    },
+    "conferidores": {
+      "teto_de_duracao": {
+        "estado": "pronto",
+        "valor": {
+          "segundos": 180,
+          "efeito": "aviso, não barra",
+          "modo": "aviso"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "linhas 125 e 126"
+          }
+        ]
+      },
+      "regra_de_fecho": {
+        "estado": "pronto",
+        "valor": {
+          "barra": "nada específico da Allos (checar_rot4 só vale para raposa)",
+          "legenda": "REL-4 comum",
+          "sem_cta": false
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "linhas 162 a 164"
+          }
+        ]
+      },
+      "regra_de_voz": {
+        "estado": "pronto",
+        "valor": {
+          "conferidor_de_voz": "nenhum (checar_fala_indireta só vale para raposa)",
+          "fala_indireta": false
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "linhas 217 a 220"
+          }
+        ]
+      },
+      "conferidor_de_acervo": {
+        "estado": "pronto",
+        "valor": {
+          "comando": "conferir_pd.py <fala> --publico",
+          "graves": "barram",
+          "avisos": "avisam",
+          "citacao_jung": "a mesma conferência da Raposa, se houver id de Jung"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "linhas 19 e 100 a 116"
+          },
+          {
+            "caminho": "C:/Users/gabri/transcricoes-allos/_processamento/navegacao/conferir_pd.py",
+            "onde": "o conferidor do vault Prática deliberada"
+          }
+        ]
+      },
+      "comuns_as_duas_linhas": {
+        "estado": "pronto",
+        "valor": [
+          "validar_ficha",
+          "conferir_copia",
+          "conferir_pd --publico",
+          "maiúscula do texto de tela",
+          "legenda REL-4"
+        ],
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "linhas 233 a 247"
+          }
+        ]
+      },
+      "cacoetes": {
+        "estado": "pronto",
+        "valor": {
+          "lista": "C:/Users/gabri/ferramentas_producao/anti_vicio/cacoetes.txt",
+          "coluna_da_linha": "ambos ou allos",
+          "efeito": "aviso CTX-3",
+          "historico": "últimas 5 peças de maquina/historico_allos.jsonl",
+          "canais": [
+            "ambos",
+            "allos"
+          ]
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "linhas 170 a 209"
+          }
+        ]
+      },
+      "conferidor_de_publico_pd": {
+        "estado": "pronto",
+        "valor": {
+          "comando": "conferir_pd.py --publico",
+          "efeito": "graves barram"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "conferir(): conferir_pd --publico"
+          }
+        ]
+      }
+    },
+    "lastro": {
+      "vault_pratica_deliberada": {
+        "estado": "pronto",
+        "valor": {
+          "pasta": "G:/Meu Drive/Obsidian/Prática deliberada/00 - Para a IA",
+          "colecoes": [
+            "pd:ideia",
+            "pd:tese",
+            "pd:conceito"
+          ],
+          "busca": "pesquisa_pd.py"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/sortear.py",
+            "onde": "linhas 24, 25, 130 a 155 e 232 e 233"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/dossie.py",
+            "onde": "linhas 27 e 404 e 405"
+          }
+        ]
+      },
+      "fichas_de_referencia": {
+        "estado": "pronto",
+        "valor": {
+          "colecao": "ref",
+          "pasta": "E:/PerfilGabriel/referencias_reels/maquina/fichas"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/sortear.py",
+            "onde": "linhas 169 a 190 e 223"
+          }
+        ]
+      },
+      "pool_do_dossie_mistura_os_dois_vaults": {
+        "estado": "pronto",
+        "valor": "o pool e a ponte incluem verbetes de Jung também na Allos; a lente reproduz isso até o degrau 3",
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/dossie.py",
+            "onde": "linhas 493 a 523 e 568 a 656"
+          }
+        ]
+      },
+      "colecoes_do_sorteio": {
+        "estado": "pronto",
+        "valor": [
+          "ref",
+          "pd:ideia",
+          "pd:tese",
+          "pd:conceito",
+          "pd:dica",
+          "pd:citacao",
+          "tema",
+          "abordagem",
+          "autor",
+          "obra",
+          "gancho",
+          "proprio",
+          "gerado",
+          "jung:verbete",
+          "jung:passagem"
+        ],
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/sortear.py",
+            "onde": "COLECOES e RECEITAS (nomes das colecoes que o sorteio de hoje aceita)"
+          }
+        ]
+      }
+    },
+    "receitas_de_sorteio": {
+      "receita": {
+        "estado": "pronto",
+        "valor": {
+          "nome": "allos",
+          "modo": "par",
+          "colecoes": [
+            "ref",
+            "pd:ideia|pd:tese|pd:conceito"
+          ],
+          "peso": "uniforme"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/sortear.py",
+            "onde": "linha 33 (RECEITAS)"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/roteiro_do_dia.py",
+            "onde": "linha 15 (RECEITA)"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/dossie.py",
+            "onde": "linha 184: sorteio com receita allos vira linha allos"
+          }
+        ]
+      },
+      "outras": {
+        "estado": "pronto",
+        "valor": {
+          "conversa": {
+            "modo": "par",
+            "colecoes": [
+              "ref"
+            ]
+          }
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/sortear.py",
+            "onde": "RECEITAS"
+          }
+        ]
+      },
+      "estrutura": {
+        "estado": "pronto",
+        "valor": {
+          "canal": "allos",
+          "restringir": {}
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/producao/roteiros/_vicio_1712/CATALOGO_ESTRUTURA.json",
+            "onde": "os 39 moldes do catalogo"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/producao/roteiros/_vicio_1712/sortear.py",
+            "onde": "sortear_estrutura"
+          }
+        ],
+        "observacao": "restringir vazio = os 39 moldes, como hoje"
+      },
+      "moldes_de_outro_canal": {
+        "estado": "espera",
+        "espera_de": "decisão do Gabriel",
+        "opcoes": [
+          "os 39 moldes do catálogo, como hoje",
+          "só os moldes de Linha Raposa no catálogo (o catálogo marca em \"como_funciona\" qual é de qual linha)"
+        ],
+        "proposta": "Manter os 39 até ele decidir; o sorteio de estrutura não muda o que a Raposa e a Allos fazem hoje."
+      }
+    },
+    "ponte_entre_sementes": {
+      "estrategia": {
+        "estado": "proposto",
+        "valor": {
+          "nome": "nenhuma",
+          "observacao": "OS_F_CANAL_GUIA 17/12: ponte de Jung só na raposa; a allos fica sem PMI de Jung (só a pergunta da ponte) e a Prática deliberada continua entrando como semente pelo pool, tesauro e pesquisa. Provisório.",
+          "tesauros": [
+            "temas",
+            "pd"
+          ],
+          "pool": [
+            "fichas",
+            "pd"
+          ],
+          "pesquisa": [
+            "pd"
+          ],
+          "pergunta": "Em que ponto a prática deliberada (treino com devolutiva) liga as duas sementes?",
+          "regras_do_dossie": "padrao"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/dossie.py",
+            "onde": "linhas 568 a 656 (tese_de lê linha_pd na 652)"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/dossie.py",
+            "onde": "tags_de, construir_pool, pesquisa_jung e pesquisa_pd (o comportamento de hoje)"
+          }
+        ],
+        "porque": "Regra dura 6 (Raposa e Allos separados): o método de Jung é da Raposa. Escolha provisória entre \"ponte da Prática deliberada\" e \"nenhuma\": nenhuma ponte de PMI; fica só a pergunta, com a PD no pool."
+      }
+    },
+    "adaptacao_dos_formatos": {
+      "por_formato": {
+        "estado": "pronto",
+        "valor": {
+          "campo": "escrito.adaptacao_allos",
+          "formatos_com_campo": 8,
+          "lido_pelo_gerador": false
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/formatos/formatos.json",
+            "onde": "adaptacao_allos"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/formatos_escrever.py",
+            "onde": "linhas 13 a 16"
+          }
+        ]
+      }
+    },
+    "destino": {
+      "historico": {
+        "estado": "pronto",
+        "valor": "E:/PerfilGabriel/referencias_reels/maquina/historico_allos.jsonl",
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/roteiro_do_dia.py",
+            "onde": "linha 50"
+          }
+        ]
+      },
+      "notas": {
+        "estado": "pronto",
+        "valor": {
+          "onde": "tabela aproveitamento, lente allos (hoje sem nenhuma linha)"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/CONTRATO.md",
+            "onde": "tabela aproveitamento"
+          }
+        ]
+      },
+      "paginas": {
+        "estado": "proposto",
+        "valor": "acervo/paginas/allos",
+        "caminho_a_criar": "E:/PerfilGabriel/referencias_reels/acervo/paginas/allos",
+        "porque": "Mesma regra das outras lentes, até o vault de conteúdo."
+      }
+    },
+    "vocabulario_extra": {
+      "blocos": {
+        "estado": "proposto",
+        "valor": {
+          "usa": [],
+          "talvez": "profissional (pilar carreira e etica_e_regra falam ao estudante e ao iniciante)"
+        },
+        "porque": "O gerador de hoje usa só o vocabulário de psicologia; ligar o bloco profissional à Allos é escolha dele."
+      }
+    }
+  },
+  "extras": {
+    "campos_da_nota": {
+      "estado": "proposto",
+      "valor": {
+        "natureza": "natureza",
+        "publico": "publico",
+        "risco": "risco",
+        "comercial": "comercial",
+        "assunto": "temas",
+        "assunto_tipo": "tema",
+        "views_z": "views_z",
+        "maduro": "maduro",
+        "posicao": null
+      },
+      "porque": "Nome exato das facetas lidas (NOTA_LENTE_SPEC.md)."
+    },
+    "parametros_da_nota": {
+      "estado": "proposto",
+      "valor": {
+        "multiplicador_do_assunto": 2,
+        "ponto_publico_aceito": 1,
+        "ponto_publico_misto": 0.5,
+        "multiplicador_views_z": 0.5,
+        "views_z_limite": 2,
+        "ponto_de_posicao": 0,
+        "teto_de_molde": 2.0,
+        "corte": 2.5,
+        "comerciais_molde": [
+          "publi_de_terceiro",
+          "produto_proprio_embutido",
+          "chamada_de_curso",
+          "convite_para_evento"
+        ]
+      },
+      "porque": "Os mesmos números das outras lentes, para comparar. A chamada de curso entra como molde: a Allos vende curso, e estudar a chamada dos outros serve, sem copiar."
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+ "id": "ref-_edfran-DdYzWNcRpfS",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "_edfran",
+ "codigo": "DdYzWNcRpfS",
+ "url": "https://www.instagram.com/reel/DdYzWNcRpfS/",
+ "data": "2026-09-17",
+ "duracao_s": 60.3,
+ "palavras": 179,
+ "visualizacoes": 236400,
+ "curtidas": 27606,
+ "comentarios": 50,
+ "seguidores_perfil": 2406,
+ "razao": 85.5592,
+ "alcance": 98.2544,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "PSI",
+ "temas": [
+  "sonhos",
+  "inconsciente",
+  "psicanalise"
+ ],
+ "abordagens": [
+  "psicanalise"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 4,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "sigmund-freud",
+   "papel": "base",
+   "obra": "interpretacao-dos-sonhos",
+   "trecho": "Freud fez uma afirmação bastante radical em A Interpretação dos Sonhos.",
+   "nome": "Sigmund Freud"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "interpretacao-dos-sonhos",
+   "tipo": "livro",
+   "titulo": "A interpretação dos sonhos"
+  }
+ ],
+ "em_uma_frase": "Explica a ideia de Freud de que sonhar é realizar um desejo e por que o sonho lembrado disfarça esse desejo.",
+ "tese": "Para Freud todo sonho realiza um desejo, mas o que lembramos do sonho não mostra esse desejo diretamente.",
+ "crenca_contestada": "Que sonhos assustadores não podem expressar desejo algum.",
+ "virada": "Depois de apresentar o estranhamento de sonhos de perda e perseguição, o vídeo passa a dizer que o desejo está por trás do conteúdo lembrado.",
+ "exemplo_central": "sonhos assustadores como perder alguém ou ser perseguido",
+ "forma_central": "POS-3 | O sonho lembrado é a face visível que esconde o desejo reprimido por trás.",
+ "conceitos": [
+  "realizacao-de-desejo",
+  "desejo-inconsciente",
+  "recalque"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 12.3,
+   "texto": "Freud fez uma afirmação bastante radical em A Interpretação dos Sonhos. Ele afirma que todo sonho é a realização de um desejo. E",
+   "resumo": "Apresenta a afirmação radical de Freud de que sonhar é realizar um desejo.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "OBJ",
+   "ini": 12.3,
+   "fim": 27.4,
+   "texto": "à primeira vista isso parece bem estranho, porque você pode sonhar com situações assustadoras. Perder alguém, ser perseguido, fracassar, e aonde que está o desejo nisso? Mas",
+   "resumo": "Levanta a objeção de que sonhos de medo e perda parecem contradizer a ideia.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PROM",
+   "ini": 27.4,
+   "fim": 34.1,
+   "texto": "é justamente nesse ponto que o estudo começa a ficar interessante. Para",
+   "resumo": "Sinaliza que o ponto estranho é justamente onde o estudo ganha interesse.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 34.1,
+   "fim": 49.7,
+   "texto": "Freud, aquilo que aparece nos sonhos nem sempre mostra diretamente o que está sendo realizado. Pode aparecer uma história completamente diferente daquela que deu origem a ele.",
+   "resumo": "Diz que o conteúdo do sonho pode contar uma história diferente da que o originou.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "DIST",
+   "ini": 49.7,
+   "fim": 74.9,
+   "texto": "Por isso existe uma diferença fundamental daquilo que lembramos quando acordamos dos nossos sonhos, e aquilo que Freud procura por trás dessa lembrança. O sonho que você consegue se lembrar e conta é uma coisa, mas o desejo que está por trás dele é outra. E",
+   "resumo": "Separa o sonho lembrado e relatado do desejo que Freud busca atrás dele.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "MEC",
+   "ini": 74.9,
+   "fim": 100.0,
+   "texto": "existe uma razão para isso tudo. Nem todos os nossos desejos inconscientes seriam aceitos pela nossa consciência. Então durante o sono, aquilo que foi reprimido dentro de nós, ele tenta encontrar uma maneira de aparecer, mas não da forma que você gostaria de ver.",
+   "resumo": "Justifica o disfarce: desejos inconscientes inaceitáveis só emergem de forma transformada durante o sono.",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Freud fez uma afirmacao",
+ "gancho_fala": "Freud fez uma afirmação bastante radical em A Interpretação dos Sonhos.",
+ "legenda": {
+  "texto": "A tese freudiana não é simplesmente “sonhar é desejar”.\n\nA questão está na transformação desse desejo durante a formação do sonho.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "A tese freudiana não é simplesmente “sonhar é desejar”."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "A questão está na transformação desse desejo durante a formação do sonho."
+   }
+  ],
+  "acrescenta": "Reforça que o ponto está na transformação do desejo na formação do sonho, não em equacionar sonhar e desejar.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise"
+ ]
+}

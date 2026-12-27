@@ -1,0 +1,98 @@
+{
+ "id": "ref-rafaelcenson-C8c575yNRbx",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C8c575yNRbx",
+ "url": "https://www.instagram.com/reel/C8c575yNRbx/",
+ "data": "2024-06-20",
+ "duracao_s": 44.9,
+ "palavras": 101,
+ "visualizacoes": 2079,
+ "curtidas": 59,
+ "comentarios": 1,
+ "seguidores_perfil": 192000,
+ "razao": 0.134,
+ "alcance": 0.0108,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "MEN",
+ "temas": [],
+ "abordagens": [],
+ "formato": "EXP",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 10.9,
+   "texto": "Chamar alguém de manipulador é uma crítica ao caráter dessa pessoa. Dizer",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 10.9,
+   "fim": 67.3,
+   "texto": "que você foi manipulado é, ao mesmo tempo, uma forma de acusar o manipulador e atestar a sua inocência. Seja lá o que te induziram a fazer, não foi com a consciência de quem avaliou racionalmente os argumentos e tomou uma atitude razoável. A manipulação é, na melhor das hipóteses, duvidosa e, na pior, totalmente imoral.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PERG",
+   "ini": 67.3,
+   "fim": 100.0,
+   "texto": "Mas por quê? Os seres humanos influenciam uns aos outros o tempo todo e de todas as maneiras. Mas o que diferencia a manipulação de outras influências e o que a torna imoral?",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / ANovaCienciada Manipulacao / critica ao carater dessa pessoa. / Chamar alguém de manipulador é uma",
+ "gancho_fala": "Chamar alguém de manipulador é uma crítica ao caráter dessa pessoa.",
+ "legenda": {
+  "texto": "Considere este caso:\n\nAmanda planeja fazer uma viagem, mas Mário quer que ela invista esse dinheiro. Mário tentou, sem sucesso, fornecer a Amanda razões para investir em vez de viajar. Se Mário não estiver disposto a recorrer à coerção ou à força, ele poderá utilizar qualquer uma das seguintes táticas para tentar influenciar a escolha de Amanda. Por exemplo, Mário pode…\n\nExagerar as vantagens de investir e as desvantagens de fazer viajar, e/ou subestimar as desvantagens de investir e as vantagens de viajar.\n\nFazer Amanda se sentir culpada por preferir viajar.\n\nInduzir Amanda a um estado emocional que faça investir parecer mais apropriado do que realmente é.\n\nSalientar que preferir viajar fará com que Amanda pareça menos digna e atraente para seus amigos.\n\nFazer Amanda se sentir mal consigo mesma e retratar viajar como uma escolha que confirmará ou exacerbará esse sentimento, e/ou retratar investir como uma escolha que irá afastar esse sentimento.\n\nFazer um pequeno favor a Amanda antes de pedir que ela invista, para que ela se sinta obrigada a retribuir desistindo de viajar e preferindo investir.\n\nFazer Amanda duvidar de seu próprio julgamento para que ela confie no conselho de Mário para investir.\n\nDeixar claro para Amanda que se ela viajar em vez de investir, Mário não será mais seu amigo ou ficará decepcionado com ela, dando a entender que ela não o merece.\n\nConcentrar a atenção de Amanda em algum aspecto de viajar que Amanda teme, como ser assaltada, e aumentar esse medo para fazê-la mudar de ideia sobre viajar.\n\nSeduzir Amanda a acreditar que se ela investir ela vai agradar Mário, a quem ela ama.\n\nCada uma dessas táticas poderia ser chamada de manipulação. Mas o que distinguiria essas táticas de outras táticas mais respeitáveis de persuasão?\n\nEsse é o tema da newsletter de hoje. Link na bio. Gratuita até domingo.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Esse é o tema da newsletter de hoje. Link na bio. Gratuita até domingo."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

@@ -1,0 +1,114 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DXKnfmLCFV6",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DXKnfmLCFV6",
+ "url": "https://www.instagram.com/reel/DXKnfmLCFV6/",
+ "data": "2026-04-15",
+ "duracao_s": 54.1,
+ "palavras": 158,
+ "visualizacoes": 38701,
+ "curtidas": 1883,
+ "comentarios": 48,
+ "seguidores_perfil": 55000,
+ "razao": 1.7038,
+ "alcance": 0.7037,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "inteligencia-artificial",
+  "criacao-de-conteudo",
+  "divulgacao-do-psicologo",
+  "etica-do-psicologo"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "ordem_alerta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 0,
+  "sociedade_ideias": 3
+ },
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Alerta psicólogos de que usar IA para criar todo o conteúdo não prepara para atender, palestrar ou debater fora das redes.",
+ "tese": "Delegar toda a criação de conteúdo ao ChatGPT compromete o profissional, que precisa sustentar conhecimento e postura fora das redes.",
+ "crenca_contestada": "Usar o ChatGPT para criar conteúdo é só um atalho prático sem consequências.",
+ "virada": "Do alerta duro para a concessão de que se pode usar a ferramenta, mas com sabedoria.",
+ "exemplo_central": "psicólogos usando o ChatGPT durante o atendimento",
+ "forma_central": "LIG-1 | terceirizar o conteúdo para a IA deixa o profissional sem base fora da rede",
+ "conceitos": [
+  "autenticidade",
+  "delegacao-a-ia"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 17.1,
+   "texto": "Vou falar uma coisa aqui pra vocês. Vocês ficam usando o chat GPT pra criar conteúdo. Vocês esquecem que o trabalho de vocês é fora daqui, né? Porque,",
+   "resumo": "Provoca quem usa o ChatGPT para criar conteúdo e lembra que o trabalho real acontece fora da rede.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 17.1,
+   "fim": 81.6,
+   "texto": "assim, depois a gente vai precisar sustentar isso, essa postura, essa fala, essa comunicação, esse conhecimento fora da rede social. E aí, se você tá criando todo o seu conteúdo, gravando todos os seus vídeos com base em algo que não foi criado por você, como você vai prestar um bom atendimento? Como você vai dar uma palestra? Como você vai participar de um debate fora das redes sociais onde você não pode usar o chat GPT? Você vai usar o chat GPT? Igual a gente viu aí, né, que estourou essa semana, psicólogos usando o chat GPT durante o atendimento?",
+   "resumo": "Questiona como atender, palestrar ou debater sem a IA e cita o caso viral do uso em consulta.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 81.6,
+   "fim": 100.0,
+   "texto": "Então, assim, gente, vamos utilizar com sabedoria a ferramenta. Não tô dizendo que a gente não possa usar, mas não delegar completamente a criação de conteúdo pra inteligência artificial.",
+   "resumo": "Modera o recado: dá para usar a ferramenta com sabedoria, sem entregar toda a criação.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Voces ficamusando o / conteudo e voces / esquecemqueo / chatGPTpracriar",
+ "gancho_fala": "Vou falar uma coisa aqui pra vocês.",
+ "legenda": {
+  "texto": "Usar inteligência artificial para criar conteúdo pode parecer prático, mas, na vida, sem o apoio da IA, o seu trabalho precisa ser autêntico e se sustentar. Invista no seu conhecimento, na sua autenticidade, para que o seu trabalho realmente se sustente a longo prazo e fora do online",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Usar inteligência artificial para criar conteúdo pode parecer prático, mas, na vida, sem o apoio da IA, o seu trabalho precisa ser autêntico e se sustentar. Invista no seu conhecimento, na sua autenticidade, para que o seu trabalho realmente se sustente a longo prazo e fora do online"
+   }
+  ],
+  "acrescenta": "Reforça o argumento da autenticidade e do investimento em conhecimento próprio para sustentar o trabalho offline.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

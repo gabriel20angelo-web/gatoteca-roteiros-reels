@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "molde.schema.json",
+  "title": "Molde de um Reel ou roteiro",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "nome_provisorio", "em_uma_linha", "passos", "laco", "exige", "fecho", "estilo_da_fala", "sem_molde"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1, "description": "O id do texto, igual ao da entrada."},
+    "nome_provisorio": {"type": "string", "minLength": 3, "maxLength": 80, "description": "3 a 6 palavras, pela forma, sem o assunto do texto."},
+    "em_uma_linha": {"type": "string", "minLength": 10, "maxLength": 240, "description": "O que o molde faz com quem assiste, em uma frase, sem o assunto."},
+    "passos": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["n", "forma", "ex", "posicao", "relacao"],
+        "properties": {
+          "n": {"type": "integer", "minimum": 1, "description": "Número do passo, de 1 em diante, sem pular."},
+          "forma": {"type": "string", "minLength": 8, "maxLength": 260, "description": "O que o passo faz, sem citar o assunto; serviria a outro tema."},
+          "ex": {"type": "string", "minLength": 3, "maxLength": 200, "description": "O objeto deste texto neste passo, curto, com palavras de quem extrai."},
+          "posicao": {"type": "integer", "minimum": 0, "maximum": 100, "description": "Em que % do texto o passo começa. O passo 1 começa em 0."},
+          "relacao": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["passo", "tipo", "como"],
+            "properties": {
+              "passo": {"type": "integer", "minimum": 0, "description": "Número do passo anterior a que este se liga. 0 se nenhum."},
+              "tipo": {"type": "string", "enum": ["", "retoma", "revela", "contradiz", "paga", "escala", "concede"], "description": "Vazio se nenhuma."},
+              "como": {"type": "string", "maxLength": 200, "description": "Como se liga, pela forma. Vazio se nenhuma."}
+            }
+          }
+        }
+      }
+    },
+    "laco": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["abre", "paga_no_passo"],
+      "properties": {
+        "abre": {"type": "string", "maxLength": 240, "description": "O que a abertura deixa em aberto. Vazio se a abertura não deixa nada em aberto."},
+        "paga_no_passo": {"type": "integer", "minimum": 0, "description": "Número do passo que paga. 0 se não há laço ou se o texto não paga."}
+      }
+    },
+    "exige": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {"type": "string", "minLength": 5, "maxLength": 200},
+      "description": "O material sem o qual o molde não se faz, dito pela forma."
+    },
+    "fecho": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tipo", "nota"],
+      "properties": {
+        "tipo": {"type": "string", "enum": ["aforismo", "pergunta", "instrucao", "chamada", "volta_ao_comeco", "outro"]},
+        "nota": {"type": "string", "maxLength": 200, "description": "Obrigatória se o tipo for outro; nos demais, opcional."}
+      }
+    },
+    "estilo_da_fala": {"type": "string", "maxLength": 420, "description": "Até 3 linhas, só o que se vê no texto."},
+    "sem_molde": {"type": "boolean", "description": "Verdadeiro quando o texto é fala solta, sem estrutura além de abrir, explicar e fechar."}
+  }
+}

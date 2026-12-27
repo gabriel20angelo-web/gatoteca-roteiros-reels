@@ -1,0 +1,127 @@
+{
+ "id": "ref-psimyrelaferracini-DScr_UcjkLO",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DScr_UcjkLO",
+ "url": "https://www.instagram.com/reel/DScr_UcjkLO/",
+ "data": "2025-12-19",
+ "duracao_s": 82.0,
+ "palavras": 207,
+ "visualizacoes": 8965,
+ "curtidas": 229,
+ "comentarios": 1,
+ "seguidores_perfil": 55000,
+ "razao": 0.3843,
+ "alcance": 0.163,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "autocobranca",
+  "tempo-e-envelhecimento",
+  "autoestima"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Questiona o balanço de fim de ano feito como autopunição e lembra tudo o que se atravessou e cresceu sem ser contado.",
+ "tese": "O que pesa no fim do ano não é o que vivemos, e sim o que achamos que deveríamos ter vivido.",
+ "crenca_contestada": "Que o balanço do ano deve medir metas cumpridas e falhas, e que poderíamos ter feito mais.",
+ "virada": "Pergunta se o balanço é mesmo tão simples e passa a contar o que não entra na conta: sobreviver, atravessar e crescer.",
+ "exemplo_central": "o balanço de dezembro",
+ "forma_central": "OPO-1 | Não é só metas e resultados; viver um ano também é sobreviver e crescer sem notar.",
+ "conceitos": [
+  "autopunição",
+  "balanço-do-ano"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MEC",
+   "ini": 0.0,
+   "fim": 38.2,
+   "texto": "Porque existe uma tendência muito forte da gente olhar pra dezembro como uma espécie de balanço final. O que eu fiz? O que eu consegui? Onde eu falhei? Onde eu deveria ter feito mais? E é tão fácil transformar esse balanço em autopunição, sabe? A gente pega tudo aquilo que não saiu como planejado e usa como argumento pra reforçar aquela velha narrativa interna de que poderia ter feito melhor, poderia ter feito mais, não me dediquei o suficiente. Mas",
+   "resumo": "Descreve a tendência de ver dezembro como balanço final e de transformá-lo em autopunição pelo que não saiu como planejado.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 38.2,
+   "fim": 42.5,
+   "texto": "será mesmo? Será que é tão simples assim?",
+   "resumo": "Questiona se a conta é mesmo tão simples.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VALID",
+   "ini": 42.5,
+   "fim": 87.9,
+   "texto": "A gente esquece que viver um ano inteiro não é só sobre cumprir metas, sobre bater objetivos, sobre transformar sonhos em resultados. Viver um ano também é sobre sobreviver a ele, sobre lidar com tudo aquilo que não estava no esperado e no nosso controle, sobre atravessar dias difíceis, perdas, mudanças, imprevistos, cansaços emocionais, fases confusas e mesmo assim continuar. E muitas vezes a gente não contabiliza isso. A gente não coloca no balanço final o quanto cresceu sem perceber, o quanto aprendeu mesmo quando doeu, o quanto se fortaleceu dentro das pequenas coisas.",
+   "resumo": "Lembra o que fica fora do balanço: sobreviver a imprevistos, perdas e cansaços, e o crescimento silencioso.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 87.9,
+   "fim": 100.0,
+   "texto": "Porque o que pesa mais no final desse ano não é o que vivemos. Por muitas vezes é o que achamos que deveríamos ter vivido.",
+   "resumo": "Fecha dizendo que pesa mais o que achamos que devíamos ter vivido do que o vivido.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "do podcast desse ano / trecho do ultimo episodio / Porqueexiste / muito forte da",
+ "gancho_fala": "Porque existe uma tendência muito forte da gente olhar pra dezembro como uma espécie de balanço final.",
+ "legenda": {
+  "texto": "Último episódio do podcast desse ano e espero que chegue como um abraço para vocês assim como tirar o projeto do podcast do papel esse ano, gravar cada episódio e ver como foram atravessando vocês, foi para mim 🫂\n\nComo digo em todo final de cada episódio: eu espero que esse episódio e esse podcast seja um espaço pra você sentir, se escutar e assim complicar um pouco menos, porque às vezes a gente que complica demais 💘",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Último episódio do podcast desse ano e espero que chegue como um abraço para vocês assim como tirar o projeto do podcast do papel esse ano, gravar cada episódio e ver como foram atravessando vocês, foi para mim 🫂"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Como digo em todo final de cada episódio: eu espero que esse episódio e esse podcast seja um espaço pra você sentir, se escutar e assim complicar um pouco menos, porque às vezes a gente que complica demais 💘"
+   }
+  ],
+  "acrescenta": "Situa o vídeo como último episódio do podcast do ano e traz o desejo de que o espaço ajude a sentir e complicar menos.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

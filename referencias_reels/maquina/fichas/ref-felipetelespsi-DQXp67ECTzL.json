@@ -1,0 +1,139 @@
+{
+ "id": "ref-felipetelespsi-DQXp67ECTzL",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DQXp67ECTzL",
+ "url": "https://www.instagram.com/reel/DQXp67ECTzL/",
+ "data": "2025-10-28",
+ "duracao_s": 42.9,
+ "palavras": 159,
+ "visualizacoes": 12579,
+ "curtidas": 492,
+ "comentarios": 8,
+ "seguidores_perfil": 24000,
+ "razao": 1.2269,
+ "alcance": 0.5241,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "supervisao-e-pratica-deliberada",
+  "tecnica-clinica"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "argumentativo",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Um psicanalista diz que sair de uma supervisão com o caso perfeitamente encaixado é sinal de problema, pois a supervisão deveria deixar pontas abertas.",
+ "tese": "A supervisão serve para abrir caminhos de pesquisa sobre o caso, não para entregar um sentido final encaixado.",
+ "crenca_contestada": "Que boa supervisão é a que dá respostas e fecha o caso.",
+ "virada": "Depois de descrever o caso encaixado perfeitamente, corta com ironia e diz que isso é um problema.",
+ "exemplo_central": "o caso que sai da supervisão com tudo encaixado",
+ "forma_central": "OPO-1 | A supervisão não deve fechar o caso com respostas, e sim deixar reticências e caminhos a pesquisar.",
+ "conceitos": [
+  "supervisão",
+  "real",
+  "reticências"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 30.8,
+   "texto": "É a mesma lógica de quando você vai numa supervisão, espero que vocês não passem por isso, você sai de lá com o caso assim, ó, isso encaixa com isso, que encaixa com isso, que encaixa com isso, perfeitinho. Com o perdão da palavra, mentira, eu tô sendo erônico.",
+   "resumo": "Descreve com ironia a saída de uma supervisão com o caso todo encaixado e admite que está sendo irônico.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 30.8,
+   "fim": 50.3,
+   "texto": "Aí fudeu. Porque a ideia de uma supervisão é você conseguir amarrar e pensar, bom, isso aqui eu não vi ainda, isso aqui eu preciso pesquisar, isso aqui eu vou atrás.",
+   "resumo": "Vira dizendo que isso é um problema, pois a supervisão deve apontar o que falta ver e pesquisar.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 50.3,
+   "fim": 88.7,
+   "texto": "E aí às vezes a gente vai numa supervisão e de fato do lado do supervisionando isso pode acontecer. A gente quer respostas, né? Claro, quero saber o que está acontecendo, o que eu faço. Mas a ideia é que a supervisão dê um pouco mais de reticências, qual o caminho que eu pesquiso e não o resultado da coisa, sabe? Acho",
+   "resumo": "Reconhece que o supervisionando quer respostas, mas defende que a supervisão deixe caminhos em aberto.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 88.7,
+   "fim": 100.0,
+   "texto": "que é um jeito também de mostrar isso, que não tem a ver com a significação final.",
+   "resumo": "Fecha ligando essa abertura à ideia de não buscar uma significação final.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / GRUPODEESTUDOS ODISSEIA / O QUE  /  ESPERAR DE UMA / SUPERVISAO LACANIANA?",
+ "gancho_fala": "É a mesma lógica de quando você vai numa supervisão, espero que vocês não passem por isso, você sai de lá com o caso assim, ó, isso encaixa com isso, que encaixa com isso, que encaixa com isso, perfeitinho.",
+ "legenda": {
+  "texto": "Trecho do grupo de estudos Lacaniando Fundamentos - Odisseia onde estamos falando da direção do tratamento da neurose orientada para o real e como isso aparece na supervisão inclusive.\n\nSugestões:\n\"Não há formalização sem resto\" do Gilson Iannini\nOs capítulos sobre Agalma e Traço Unário do livro \"despertar do real...\" do @lfbotto\nE o último curso sobre o real da @mariannaflamarion.psi (que espero que ela esteja vendendo, rs)\n\n🎥@fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Trecho do grupo de estudos Lacaniando Fundamentos - Odisseia onde estamos falando da direção do tratamento da neurose orientada para o real e como isso aparece na supervisão inclusive."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Sugestões:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "\"Não há formalização sem resto\" do Gilson Iannini"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Os capítulos sobre Agalma e Traço Unário do livro \"despertar do real...\" do @lfbotto"
+   },
+   {
+    "b": "FONTE",
+    "texto": "E o último curso sobre o real da @mariannaflamarion.psi (que espero que ela esteja vendendo, rs)"
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥@fernandaestessi"
+   }
+  ],
+  "acrescenta": "Situa o trecho num grupo de estudos sobre a direção do tratamento orientada ao real e indica leituras e curso.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

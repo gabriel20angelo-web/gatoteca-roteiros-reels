@@ -1,0 +1,128 @@
+{
+ "id": "ref-rafaelcenson-C9aPJUrJEFc",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C9aPJUrJEFc",
+ "url": "https://www.instagram.com/reel/C9aPJUrJEFc/",
+ "data": "2024-07-14",
+ "duracao_s": 51.2,
+ "palavras": 139,
+ "visualizacoes": 16521,
+ "curtidas": 191,
+ "comentarios": 1,
+ "seguidores_perfil": 192000,
+ "razao": 1.065,
+ "alcance": 0.086,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "criacao-de-conteudo",
+  "escrita-e-oficio-do-conteudo",
+  "habitos-e-repeticao"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Um escritor explica que fazer muito volume só funciona quando você analisa o que produz, e assim encontra sua voz.",
+ "tese": "Melhora-se escrevendo com volume mais análise do que se fez.",
+ "crenca_contestada": "Que só a prática diária faz a pessoa melhorar automaticamente.",
+ "virada": null,
+ "exemplo_central": "comparar qual vídeo funcionou mais que os outros",
+ "forma_central": "LIG-3 | Volume mais análise juntos levam a melhorar e achar a própria voz",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 33.1,
+   "texto": "Você é um cara do volume, né, assim, você é um cara que, pela insistência ali na prática diária, você acredita que a pessoa vai melhorar de qualquer jeito, assim, se a pessoa fizer todos os dias, ela vai inevitavelmente melhorar, como você vê essa questão? Eu",
+   "resumo": "Pergunta ao convidado se acredita que a prática diária garante melhora.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "TESE",
+   "ini": 33.1,
+   "fim": 41.0,
+   "texto": "penso o seguinte, eu penso que é volume mais análise,",
+   "resumo": "Responde que o caminho é volume somado a análise.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 41.0,
+   "fim": 88.5,
+   "texto": "então eu faço muito volume porque, primeiro, eu acho que dá muito material de análise, segundo, eu não simplesmente saio fazendo todo dia igual um maluco, eu faço e a análise, mesmo que ela não seja objetiva, nossa, esse vídeo funcionou mais que os outros, sempre tem algum tipo de análise subjetiva que eu percebo, cara, eu tô me aproximando mais do que eu queria fazer. Por",
+   "resumo": "Explica que o volume gera material para analisar e que mesmo a análise subjetiva mostra se está se aproximando do que quer.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 88.5,
+   "fim": 100.0,
+   "texto": "isso que eu falo que eu tô começando a encontrar a minha voz nos textos.",
+   "resumo": "Conclui que por isso sente estar achando sua voz nos textos.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "AKG",
+ "gancho_fala": "Você é um cara do volume, né, assim, você é um cara que, pela insistência ali na prática diária, você acredita que a pessoa vai melhorar de qualquer jeito, assim, se a pessoa fizer todos os dias, ela vai inevitavelmente melhorar, como você vê essa questão?",
+ "legenda": {
+  "texto": "Uma unanimidade no vasto quórum composto pelos dois convidados que já recebemos no podcast “Como Você Escreve”, além de nós mesmos:\n\nSó se melhora a escrita, escrevendo.\n\nO link para o podcast está na bio.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Uma unanimidade no vasto quórum composto pelos dois convidados que já recebemos no podcast “Como Você Escreve”, além de nós mesmos:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Só se melhora a escrita, escrevendo."
+   },
+   {
+    "b": "CTA",
+    "texto": "O link para o podcast está na bio."
+   }
+  ],
+  "acrescenta": "Diz que há consenso entre os convidados do podcast: só se melhora escrevendo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "O link para o podcast está na bio."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

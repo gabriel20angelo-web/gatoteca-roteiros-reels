@@ -1,0 +1,115 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-CRRZun3lzT6",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "CRRZun3lzT6",
+ "url": "https://www.instagram.com/reel/CRRZun3lzT6/",
+ "data": "2021-07-13",
+ "duracao_s": 30.0,
+ "palavras": 87,
+ "visualizacoes": 16967,
+ "curtidas": 752,
+ "comentarios": 21,
+ "seguidores_perfil": 55000,
+ "razao": 0.747,
+ "alcance": 0.3085,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "criacao-de-conteudo",
+  "tecnologia-e-vida-digital"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "TUT",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 0,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Ensina passo a passo como colocar legendas automáticas em vídeos usando o CapCut.",
+ "tese": "Dá para criar legendas automáticas nos vídeos usando o aplicativo CapCut.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o aplicativo CapCut",
+ "forma_central": "TEM-1 | Para ter as legendas, você segue uma sequência de passos no aplicativo.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 20.7,
+   "texto": "Oiê, hoje eu vou te ensinar a colocar essa legenda aqui que muita gente tá usando nos stories. O",
+   "resumo": "Abre prometendo mostrar como fazer a legenda que está popular nos stories e nomeia o app.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "APLIC",
+   "ini": 20.7,
+   "fim": 100.0,
+   "texto": "aplicativo é o CapCut, vocês vão abrir um novo projeto, acrescenta os vídeos que você já tem salvos na sua galeria, vai em texto, legendas automáticas, adiciona as legendas com o som original, ali em cima ele tá criando as legendas automáticas e pronto. Se você dá o play e tiver alguma coisa escrita errada, é só fazer o ajuste. Salva e tá pronto. Salva e tá pronto.",
+   "resumo": "Percorre o passo a passo no aplicativo, do projeto novo à revisão e ao salvamento.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "oie! hoje eu vou te ensinar a colocar / essa legenda aqui",
+ "gancho_fala": "Oiê, hoje eu vou te ensinar a colocar essa legenda aqui que muita gente tá usando nos stories.",
+ "legenda": {
+  "texto": "Pronto, tá aí a explicação da pergunta que vocês sempre me fazem quando eu uso essas legendas. O app é o CapCut. Espero que ajude 😚\n.\n.\n.\n#dicadeapp #dicadeedicao #stories #psiqueempreende #marketingparapsicologos",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Pronto, tá aí a explicação da pergunta que vocês sempre me fazem quando eu uso essas legendas. O app é o CapCut. Espero que ajude 😚"
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "#dicadeapp #dicadeedicao #stories #psiqueempreende #marketingparapsicologos"
+   }
+  ],
+  "acrescenta": "Nada além de contextualizar que o vídeo responde a uma pergunta frequente do público.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

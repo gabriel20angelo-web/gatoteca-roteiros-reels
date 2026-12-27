@@ -1,0 +1,162 @@
+{
+ "id": "ref-nathsalgadopsi-Dav3sHTPcbq",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "Dav3sHTPcbq",
+ "url": "https://www.instagram.com/reel/Dav3sHTPcbq/",
+ "data": "2026-07-13",
+ "duracao_s": 101.0,
+ "palavras": 309,
+ "visualizacoes": 114336,
+ "curtidas": 13371,
+ "comentarios": 287,
+ "seguidores_perfil": 28000,
+ "razao": 9.5367,
+ "alcance": 4.0834,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "amor-e-paixao",
+  "relacionamento-amoroso",
+  "sentido-da-vida"
+ ],
+ "abordagens": [
+  "psicanalise"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "sigmund-freud",
+   "papel": "citado",
+   "trecho": "se você ama, sofre, se não ama, adoece",
+   "nome": "Sigmund Freud"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "A psicóloga confronta frases de autores sobre fugir do amor ou buscá-lo e conclui que o amor ora destrói, ora cura, mas nunca deixa neutro.",
+ "tese": "O amor nunca é neutro: tanto fugir dele quanto correr em direção a ele tem sentido, e podemos ser os dois em momentos diferentes da vida.",
+ "crenca_contestada": "Que haja uma única postura certa diante do amor: se proteger dele ou se entregar a ele.",
+ "virada": "Depois de opor quem foge e quem corre para o amor, ela diz que todos podem estar certos, pois há amores que destroem e amores que curam.",
+ "exemplo_central": "As frases opostas dos 'velhos' sobre fugir do amor ou correr até ele.",
+ "forma_central": "OPO-2 | Fugir do amor e correr até ele são dois polos, e a mesma pessoa pode ocupar cada um conforme a fase da vida.",
+ "conceitos": [
+  "amor",
+  "medo-de-amar"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 12.6,
+   "texto": "Esse velho safado aqui disse, fugir do amor porque eu sabia que ele me destruiria. Mas aí, esse outro velho safado aqui falou, corri em direção ao amor porque eu precisava que ele destruísse quem eu fui um dia.",
+   "resumo": "Abre com duas frases de autores opostos: uma defende escapar do amor por medo de ruína, outra defende buscá-lo para destruir o que já se foi.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PERG",
+   "ini": 12.6,
+   "fim": 24.6,
+   "texto": "E aí, meu amigo, eu te pergunto, em matéria de amor, quem te representa? E pergunto mais, o que tem que acontecer nas nossas vidas para que a gente tenda a ser como um ou como outro? Eu",
+   "resumo": "Lança ao espectador a pergunta sobre qual dos dois o representa e o que na vida leva a pender para um lado ou outro.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 24.6,
+   "fim": 46.3,
+   "texto": "gosto de pensar que a gente pode ser os dois em diferentes momentos das nossas vidas. Porque dependendo do contexto, das experiências, às vezes você só quer se esquivar de qualquer risco e manter aquela distância segura do amor, sabe? Mas aí, ao mesmo tempo, fica aquela dúvida. Será que quem prega o amor como ruína, às vezes só não teve a experiência plena de amar? E",
+   "resumo": "Argumenta que a pessoa alterna entre os polos conforme contexto e experiência, e questiona se quem condena o amor chegou a vivê-lo por inteiro.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "CIT",
+   "ini": 46.3,
+   "fim": 59.5,
+   "texto": "o Freud, que é o velho mais safado e cretino de todos, uma vez disse, se você ama, sofre, se não ama, adoece. E aí, eu te pergunto, será então que amar é o nosso verdadeiro destino como seres humanos?",
+   "resumo": "Traz Freud com a ideia de que amar faz sofrer e não amar faz adoecer, e pergunta se amar é o destino humano.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CIT",
+   "ini": 59.5,
+   "fim": 68.6,
+   "texto": "Thomas Merton acreditava que sim. Ele disse que o sentido das nossas vidas é um segredo que nos tem de ser revelado no amor pelas pessoas que amamos.",
+   "resumo": "Recorre a Thomas Merton, para quem o sentido da vida se revela no amor pelas pessoas amadas.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 68.6,
+   "fim": 86.1,
+   "texto": "E nesse sururu todo, talvez todos eles estavam certos de alguma maneira. Porque tem amores que nos destroem, sim. Mas também tem amores que nos curam e nos transformam. Uma coisa é certa, o amor nunca é neutro. Eu não sei se atualmente você tem fugido do amor ou corrido em direção a ele. Mas",
+   "resumo": "Sintetiza que todos podem ter razão, pois o amor ora destrói e ora cura, e nunca é neutro, e devolve ao público a pergunta sobre sua posição atual.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "CIT",
+   "ini": 86.1,
+   "fim": 100.0,
+   "texto": "só pra gente aliviar o clima, eu vou finalizar com o Vinícius de Moraes, que cantava. Não existe coisa mais triste que ter paz. E se arrepender. E se conformar. E se proteger de um amor a mais. É babado, né, menina?",
+   "resumo": "Fecha com versos de Vinícius de Moraes que tratam a paz sem amor como tristeza, ligada ao arrependimento e à conformação.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Esse velho safado aqui",
+ "gancho_fala": "Esse velho safado aqui disse, fugir do amor porque eu sabia que ele me destruiria.",
+ "legenda": {
+  "texto": "E não é que os velhos sabiam das coisas? 🤷‍♀️",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "E não é que os velhos sabiam das coisas? 🤷‍♀️"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise"
+ ]
+}

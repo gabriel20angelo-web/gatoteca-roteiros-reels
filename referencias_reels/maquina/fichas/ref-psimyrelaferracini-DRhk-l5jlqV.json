@@ -1,0 +1,117 @@
+{
+ "id": "ref-psimyrelaferracini-DRhk-l5jlqV",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DRhk-l5jlqV",
+ "url": "https://www.instagram.com/reel/DRhk-l5jlqV/",
+ "data": "2025-11-26",
+ "duracao_s": 60.4,
+ "palavras": 161,
+ "visualizacoes": 12023,
+ "curtidas": 539,
+ "comentarios": 8,
+ "seguidores_perfil": 55000,
+ "razao": 0.5154,
+ "alcance": 0.2186,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "raiva-e-agressividade",
+  "relacao-toxica",
+  "limites"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga sugere que a raiva numa relação que fere pode ser também contra si, e que nomeá-la fortalece para sair.",
+ "tese": "A raiva por ser tratada assim de novo pode ser também raiva de si por continuar ali.",
+ "crenca_contestada": "Que a dor e o incômodo partam apenas do que o outro fez.",
+ "virada": "Passa da raiva contra o outro para a raiva de si por esperar mudança.",
+ "exemplo_central": "a raiva por continuar numa relação que fere",
+ "forma_central": "PAR-4 | A raiva sentida do outro também carrega raiva de si por ficar.",
+ "conceitos": [
+  "raiva",
+  "necessidade-não-atendida"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 16.1,
+   "texto": "Às vezes a raiva que você sente desse outro por ter te tratado novamente dessa forma pode ser um pouco de si mesma por continuar ali.",
+   "resumo": "Abre dizendo que parte da raiva pode ser de si por permanecer.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 16.1,
+   "fim": 64.0,
+   "texto": "A gente costuma acreditar que a dor e o incômodo parte apenas daquilo que o outro nos fez. Mas quando estamos dentro de uma relação em que por diversas vezes esse outro tem comportamentos que nos ferem ou nos coloca em posições desconfortáveis dentro dessa relação, esse incômodo pode ser também em relação a nós mesmas por continuar ali esperando que algo seja diferente, sendo que não é, sendo que talvez por muitas vezes nunca nem foi. E",
+   "resumo": "Explica que o incômodo vem também de esperar mudança que talvez nunca existiu.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 64.0,
+   "fim": 100.0,
+   "texto": "por isso conseguir nomear e com isso acolher e elaborar esse sentimento da raiva principalmente que normalmente parte de um lugar em que os nossos limites não estão sendo respeitados ou alguma necessidade não está sendo atendida, é extremamente importante para que assim você consiga se fortalecer para que em algum momento você não esteja mais ali.",
+   "resumo": "Defende nomear e elaborar a raiva, sinal de limite violado, para ganhar força de sair.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "asvezesaraiva",
+ "gancho_fala": "Às vezes a raiva que você sente desse outro por ter te tratado novamente dessa forma pode ser um pouco de si mesma por continuar ali.",
+ "legenda": {
+  "texto": "Muitas vezes aceitamos que a dor e a raiva partem apenas daquilo que o outro nos fez, mas em alguns casos partem também em relação a nos mesmas em continuarmos ali.\n\nE reconhecer de onde parte essa raiva, que normalmente é de um limite que não foi respeitado ou uma necessidade que não foi atendida, é importante para se fortalecer para um dia não estar mais ali ❤️‍🩹",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Muitas vezes aceitamos que a dor e a raiva partem apenas daquilo que o outro nos fez, mas em alguns casos partem também em relação a nos mesmas em continuarmos ali."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "E reconhecer de onde parte essa raiva, que normalmente é de um limite que não foi respeitado ou uma necessidade que não foi atendida, é importante para se fortalecer para um dia não estar mais ali ❤️‍🩹"
+   }
+  ],
+  "acrescenta": "Retoma o argumento do vídeo e liga a raiva a limite desrespeitado ou necessidade não atendida.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

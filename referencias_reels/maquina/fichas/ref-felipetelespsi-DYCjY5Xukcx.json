@@ -1,0 +1,222 @@
+{
+ "id": "ref-felipetelespsi-DYCjY5Xukcx",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DYCjY5Xukcx",
+ "url": "https://www.instagram.com/reel/DYCjY5Xukcx/",
+ "data": "2026-05-07",
+ "duracao_s": 82.5,
+ "palavras": 272,
+ "visualizacoes": 6250,
+ "curtidas": 251,
+ "comentarios": 11,
+ "seguidores_perfil": 24000,
+ "razao": 0.6096,
+ "alcance": 0.2604,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "terapia-para-o-paciente",
+  "psicanalise"
+ ],
+ "abordagens": [
+  "lacan",
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-escritos",
+   "tipo": "livro",
+   "titulo": "Escritos"
+  }
+ ],
+ "em_uma_frase": "O vídeo explica que a análise lacaniana não resolve o problema, mas ensina a pessoa a incluir o real onde antes só via impotência.",
+ "tese": "Um fim de análise passa por transformar a impotência (fantasma) em impossibilidade (real), sem que isso signifique resolver tudo.",
+ "crenca_contestada": "Que a análise serve para resolver o problema e curar de vez.",
+ "virada": "Logo depois de descrever o movimento, esclarece que isso não quer dizer que tudo fica resolvido.",
+ "exemplo_central": "a bicicleta que perde as rodinhas",
+ "forma_central": "TEM-4 | A pessoa passa de ver impotência para reconhecer impossibilidade, e o real entra na cena.",
+ "conceitos": [
+  "impotência",
+  "impossibilidade",
+  "real",
+  "fim-de-análise"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MEC",
+   "ini": 0.0,
+   "fim": 19.9,
+   "texto": "Tem um momento da análise que você não tem um certo controle da criação, de formação do eu. Toda vez que você forma um eu e toda vez que você diz que você é, tem essa relação da cadeia, né? A cadeia é significante, é o que cria, tem esses imperativos de ideais, etc. A",
+   "resumo": "Apresenta o momento da análise em que o eu e seus ideais aparecem como efeito da cadeia de significantes.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 19.9,
+   "fim": 46.0,
+   "texto": "gente tem um momento da análise que é isso de passar da impotência para a impossibilidade. Traz um pouco mais completa, né? Da impotência, fantasma, para a impossibilidade, o real. O analista faz isso durante um processo de análise. E uma das ideias que se tem de um fim de análise é que você continua fazendo isso. Esse movimento que você faz com o seu paciente, ele passa a fazer. Como",
+   "resumo": "Descreve a passagem da impotência ligada ao fantasma para a impossibilidade do real, que o paciente passa a fazer sozinho.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ANAL",
+   "ini": 46.0,
+   "fim": 53.3,
+   "texto": "se o analista estivesse ali te ajudando na bicicleta, depois ele tira a rodinha e você continua fazendo isso.",
+   "resumo": "Compara o término da análise a tirar as rodinhas de apoio de uma bicicleta.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "RESS",
+   "ini": 53.3,
+   "fim": 72.1,
+   "texto": "Isso não quer dizer que você resolva, né? A questão está toda resolvida. Não existe essa solução. Mas existe uma percepção que você consegue fazer. E ao se deparar com esse lugar que você, a princípio, vê como impotência, você passa isso para a impossibilidade. Você inclui o real nessa cena. É",
+   "resumo": "Esclarece que nada fica resolvido de vez, mas surge uma nova percepção que inclui o real.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CIT",
+   "ini": 72.1,
+   "fim": 87.5,
+   "texto": "uma frase que apareceu esses dias no Instagram, que é terminar uma análise, ou fazer uma análise, saber contar até três. Que é, contar até um, né? Imaginar. Contato até dois, simbólico. E contar até três, é quando inclui esse real.",
+   "resumo": "Traz uma frase de rede social que associa o fim da análise a contar até três: imaginário, simbólico, real.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "PONTE",
+   "ini": 87.5,
+   "fim": 100.0,
+   "texto": "Tem a ver com esse lugar que o Lacan vai dizer de, não sou poeta, sou poema. Porque o poeta cria, e o poema é criado. Depois de criado, outras coisas podem ser feitas",
+   "resumo": "Fecha ligando a ideia à fórmula lacaniana do poema criado, que abre espaço para outras coisas.",
+   "funcao": "virar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / GRUPO DEESTUDOS DELOGICA / IMPORTANES",
+ "gancho_fala": "Tem um momento da análise que você não tem um certo controle da criação, de formação do eu.",
+ "legenda": {
+  "texto": "Tu também acha confuso essa ideia de ”cura” e “tratamento” na psicanálise lacaniana? Pois é, poderia explicar isso em lacanês mas não me cabe ou agrada.\n\nVamos só deixar destacado aqui que em francês “Guerison” é cura e “Cure” é tratamento, assim faz-se uma pequena diferença para seu estudo.\n\nTem inclusive um vídeo da Laura Ramalho que fala sobre isso e indico veementemente.\n\nSugiro pensar que a psicanálise não vai RESOLVER seu problema, afinal como disse Lacan no texto “Direção do tratamento(‘cure’)...” essa é uma demanda secundária que o analista precisa diferenciar.\n\nEntão o que ela faz? \nFaço sempre a seguinte analogia, você vai chegar na análise pedindo como pode atravessar uma ponte, vai dizer “quero entender como fazer para atravessar”, o(a) analista lacaniano vai te perguntar o motivo de você querer atravessar. \nNisso você irá se irritar, perguntar novamente, perguntar de outras formas e o analista tentando entender seus motivos.\nAté que uma hora você vai parar e se dizer “calmai, por que eu quero mesmo ir para o outro lado dessa ponte?” e ai POW, implicado e uma análise começa. (obs. É bem menos fácil e bonitinho assim, tá?).\n\nOu seja, a análise lacaniana vai questionar seus motivos de ir e vir, seus porquês, seu “sou” e seu “quero”. \nNão pra te tirar isso, mas sim para que você perceba para onde estava indo de olhos fechados.\nE com os eles abertos tu não mais atravessar pontes, tu constrói elas. (isso aqui ficou entre bonito e coaching, credo, rs)\n\nRef. do vídeo e texto:\n- “Direção do tratamento e princípios do seu poder” – Escritos – Lacan\n- “Ou pior...” – Outros Escritos – Lacan\n\nEdição e montagem do vídeo:\n@fernandaestessi\n\n(Lembrando sempre que um vídeo de instagram não esgota assunto mas tenta instigar o estudo e interesse, por isso sempre referências)",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Tu também acha confuso essa ideia de ”cura” e “tratamento” na psicanálise lacaniana? Pois é, poderia explicar isso em lacanês mas não me cabe ou agrada."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Vamos só deixar destacado aqui que em francês “Guerison” é cura e “Cure” é tratamento, assim faz-se uma pequena diferença para seu estudo."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Tem inclusive um vídeo da Laura Ramalho que fala sobre isso e indico veementemente."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Sugiro pensar que a psicanálise não vai RESOLVER seu problema, afinal como disse Lacan no texto “Direção do tratamento(‘cure’)...” essa é uma demanda secundária que o analista precisa diferenciar."
+   },
+   {
+    "b": "PERG",
+    "texto": "Então o que ela faz?"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Faço sempre a seguinte analogia, você vai chegar na análise pedindo como pode atravessar uma ponte, vai dizer “quero entender como fazer para atravessar”, o(a) analista lacaniano vai te perguntar o motivo de você querer atravessar."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Nisso você irá se irritar, perguntar novamente, perguntar de outras formas e o analista tentando entender seus motivos."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Até que uma hora você vai parar e se dizer “calmai, por que eu quero mesmo ir para o outro lado dessa ponte?” e ai POW, implicado e uma análise começa. (obs. É bem menos fácil e bonitinho assim, tá?)."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Ou seja, a análise lacaniana vai questionar seus motivos de ir e vir, seus porquês, seu “sou” e seu “quero”."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Não pra te tirar isso, mas sim para que você perceba para onde estava indo de olhos fechados."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "E com os eles abertos tu não mais atravessar pontes, tu constrói elas. (isso aqui ficou entre bonito e coaching, credo, rs)"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Ref. do vídeo e texto:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "- “Direção do tratamento e princípios do seu poder” – Escritos – Lacan"
+   },
+   {
+    "b": "FONTE",
+    "texto": "- “Ou pior...” – Outros Escritos – Lacan"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Edição e montagem do vídeo:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "@fernandaestessi"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "(Lembrando sempre que um vídeo de instagram não esgota assunto mas tenta instigar o estudo e interesse, por isso sempre referências)"
+   }
+  ],
+  "acrescenta": "Distingue cura e tratamento no francês e conta a analogia da ponte para mostrar como o analista conduz o pedido do paciente.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise",
+  "autoajuda"
+ ]
+}

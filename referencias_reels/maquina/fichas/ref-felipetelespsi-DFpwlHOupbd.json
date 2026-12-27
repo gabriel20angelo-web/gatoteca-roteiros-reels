@@ -1,0 +1,143 @@
+{
+ "id": "ref-felipetelespsi-DFpwlHOupbd",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DFpwlHOupbd",
+ "url": "https://www.instagram.com/reel/DFpwlHOupbd/",
+ "data": "2025-02-04",
+ "duracao_s": 88.4,
+ "palavras": 298,
+ "visualizacoes": null,
+ "curtidas": 17957,
+ "comentarios": 143,
+ "seguidores_perfil": 24000,
+ "razao": null,
+ "alcance": null,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "tecnica-clinica",
+  "lacan-e-conceitos-lacanianos",
+  "terapia-para-o-paciente",
+  "familia"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 5,
+  "sociedade_ideias": 1
+ },
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica com exemplos que a análise faz o paciente rever as narrativas que o prendem, e o sofrimento muda de lugar em vez de sumir.",
+ "tese": "A análise não busca eliminar o sofrimento, mas tirar uma trava e deslocar o sofrimento, desfazendo a narrativa que sustenta a exigência de amor incondicional.",
+ "crenca_contestada": "Que o objetivo da clínica seja o paciente não sofrer ou obter o objeto desejado.",
+ "virada": "Do exemplo do amor incondicional passa a dizer que o objetivo é tirar uma trava, e o sofrimento se desloca.",
+ "exemplo_central": "o irmão amado incondicionalmente porque tira 10 e o paciente preso à medicina",
+ "forma_central": "TEM-4 | O paciente começa preso a uma narrativa e, ao revê-la, o sofrimento continua, mas em outro lugar.",
+ "conceitos": [
+  "frase-neurótica",
+  "amor-incondicional",
+  "deslocamento"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 9.1,
+   "texto": "A frase neurótica, se ele pudesse dizer dessa forma, seria Eu quero que todo mundo me ame o tempo todo de várias formas diferentes. Não vai rolar. E",
+   "resumo": "Formula a frase neurótica: querer ser amado por todos, sempre, de vários modos.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ENCEN",
+   "ini": 9.1,
+   "fim": 32.2,
+   "texto": "aí o paciente diz, eu queria um amor incondicional. Eu vou perguntar, não com essas palavras. De onde você tirou isso, querido? Não, por exemplo, meu irmão, ele é amado incondicionalmente. Por que ele é amado incondicionalmente? Eu percebo que minha mãe ama ele incondicionalmente. Por que você acha que isso acontece? Ah, porque ele só tira 10. Mas isso não é uma condição? É, nunca pensei nisso.",
+   "resumo": "Mostra um diálogo em que o amor tido como incondicional revela uma condição, as notas altas.",
+   "funcao": "prender",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 32.2,
+   "fim": 44.0,
+   "texto": "Isso, por exemplo, é uma quebra neurótica do uso da lógica, que o paciente vai repensar essa narrativa e criar outra. E quando ele cria outra, ele não vai sofrer? Vai, mas vai sofrer diferente. O",
+   "resumo": "Diz que essa quebra de lógica leva o paciente a outra narrativa e a outro sofrimento.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 44.0,
+   "fim": 60.1,
+   "texto": "objetivo de uma clínica, às vezes a gente acha que alguém não sofrer, desejar, ter o objeto desejado. Não, tem muito mais a ver. É tirar uma trava do que efetivamente dizer, faça isso ou faça aquilo. Ser desejado é existir. É isso que a teoria mostra. Então,",
+   "resumo": "Afirma que o objetivo da clínica é soltar uma trava, e ser desejado equivale a existir.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "EXEM",
+   "ini": 60.1,
+   "fim": 100.0,
+   "texto": "por isso que o paciente fala assim, Eu preciso passar na prova de medicina. Aí passa na prova da medicina. Eu preciso fazer um doutorado de medicina. Aí eu preciso participar do Grey's Anatomy. Eu preciso ser o Eric Shepard. Ele vai dizendo tudo sobre medicina. Por quê? Porque em algum momento a narrativa criada foi Meu pai é médico, minha mãe é médica, meu avô é médico, meu tataravô, meu bisavô inventou a medicina. E aí ele tá focado nesse lugar a tal ponto que o faz sofrer. Quando ele chega na análise, Ah, talvez eu não queira fazer medicina. Isso dilui ou pelo menos espalha ou desloca, melhor dizendo, o sofrimento pra um outro lugar.",
+   "resumo": "Exemplifica com quem segue a medicina por herança familiar até sofrer, e na análise o sofrimento se desloca.",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi",
+ "gancho_fala": "A frase neurótica, se ele pudesse dizer dessa forma, seria Eu quero que todo mundo me ame o tempo todo de várias formas diferentes.",
+ "legenda": {
+  "texto": "PARA ONDE VAI UMA ANÁLISE??\n\nVídeo completo no YouTube \"LACANIANDO A construção do Inconsciente\"\n\nEdição e Corte: @fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "PARA ONDE VAI UMA ANÁLISE??"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Vídeo completo no YouTube \"LACANIANDO A construção do Inconsciente\""
+   },
+   {
+    "b": "CTA",
+    "texto": "Edição e Corte: @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Indica a fonte, o curso completo no YouTube, e o crédito da edição.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Edição e Corte: @fernandaestessi"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

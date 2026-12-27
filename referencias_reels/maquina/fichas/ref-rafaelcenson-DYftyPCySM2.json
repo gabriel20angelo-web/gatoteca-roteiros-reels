@@ -1,0 +1,140 @@
+{
+ "id": "ref-rafaelcenson-DYftyPCySM2",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DYftyPCySM2",
+ "url": "https://www.instagram.com/reel/DYftyPCySM2/",
+ "data": "2026-05-18",
+ "duracao_s": 107.3,
+ "palavras": 373,
+ "visualizacoes": 9675,
+ "curtidas": 451,
+ "comentarios": 13,
+ "seguidores_perfil": 192000,
+ "razao": 0.6237,
+ "alcance": 0.0504,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "inteligencia-artificial",
+  "escrita-e-oficio-do-conteudo",
+  "mudanca-de-vida"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "REA",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 0,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Rafael usa uma vaga de copywriter da Anthropic para mostrar que a IA exige mais do redator, e não o dispensa.",
+ "tese": "Quem mais ganha com a IA são os profissionais que já sabiam fazer tudo sem ela.",
+ "crenca_contestada": "A IA vai escrever toda a copy e dispensar o copywriter.",
+ "virada": "Do espanto com a vaga para a lição: escrever sozinho acabou e exige-se visão geral do projeto.",
+ "exemplo_central": "a vaga de um milhão de reais para copywriter na Anthropic",
+ "forma_central": "OPO-1 | a IA não substitui o redator, ela premia quem já domina o ofício",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MOSTRA",
+   "ini": 0.0,
+   "fim": 5.6,
+   "texto": "Olha que louco, a Anthropic, a empresa do Clodi, está pagando um milhão de reais para você escrever copy para eles.",
+   "resumo": "Mostra a surpresa de uma empresa de IA pagar muito por um redator.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 5.6,
+   "fim": 20.6,
+   "texto": "Será que eles são burros? Será que eles não sabem que aqui no Brasil as pessoas estão vendendo agências que vão escrever copy para toda a sua empresa, que vão construir todos os seus funis com apenas um prompt e você vai poder ficar tranquilo só vendo aquele dinheiro caindo enquanto as IAs trabalham para você?",
+   "resumo": "Ironiza a promessa de agências que fazem toda a copy e os funis com um comando.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 20.6,
+   "fim": 49.9,
+   "texto": "Veja só o que eles estão exigindo desse copyright. Pensar conceitualmente, ser capaz de pegar um briefing e trazer uma ideia e não apenas um rascunho. Olha outra coisa, manter um alto padrão de qualidade direcionando com julgamento criativo e bom gosto, mas não acaba aí. Ele precisa ser flexível para transitar entre o trabalho de construção de marca, que é o branding, e o focado em performance, vamos chamar de resposta direta, sem tratar um como mais importante que o outro. Olha só que coisa curiosa, ter trabalhado em estreita colaboração com diretores de arte e designer, sabendo como ter sua copy e os elementos visuais se complementam. Puxa",
+   "resumo": "Lê as exigências da vaga: pensar conceitualmente, ter bom gosto, transitar entre marca e resposta direta e trabalhar com arte.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "PONTE",
+   "ini": 49.9,
+   "fim": 80.2,
+   "texto": "vida, o que isso quer dizer para nós? O que isso quer dizer para você que quer trabalhar como copywriter? É aquilo que eu já venho falando há mais de dois anos, que a ideia de que copy, a ideia de que escrever, que você vai sentar e só vai escrever, ela já acabou. O que a gente exige cada vez mais do copywriter é que ele consiga ter uma visão geral do projeto, que ele consiga entender que não existe uma briga entre branding e resposta direta, e não existe uma briga entre anúncios e conteúdo do jeito que ele imagina. Assim que você precisa entender como os dois se relacionam. A",
+   "resumo": "Conclui que só escrever já não basta e que o redator precisa de visão geral e de ligar marca e anúncio.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 80.2,
+   "fim": 94.1,
+   "texto": "questão que realmente está acontecendo é que os iniciantes, aquelas pessoas que estão abaixo do nível de copy, que é gerado pelo Claude, elas não estão conseguindo essas vagas mais nessas empresas. O que acontece é que eles têm buscado o quê? Mais de 10 anos de experiência em diversas campanhas.",
+   "resumo": "Diz que iniciantes abaixo do nível da IA perdem vagas, enquanto as empresas buscam anos de experiência.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 94.1,
+   "fim": 100.0,
+   "texto": "Então, no fundo, quem mais tem ganhado com o IA são as pessoas que já sabiam fazer tudo isso sem IA. Obrigado.",
+   "resumo": "Resume que a IA favorece quem já sabia o trabalho antes dela.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "<Backtojobs / Copy Lead, / Enterprise / Apply / SanFrancisco,CA / Annual Salary: / $255,000-$320,000USD / < Back tojobs / Copy & Content Lead, / $255,000 - $320,000 USD / OpenAI / Copywriter,CreativeStudio / Promovidaporquemestacontratando·RespostasgerenciadasforadoLinkedin / Remoto / Tempo integral",
+ "gancho_fala": "Olha que louco, a Anthropic, a empresa do Clodi, está pagando um milhão de reais para você escrever copy para eles.",
+ "legenda": {
+  "texto": "@rafaelcenson",
+  "blocos": [
+   {
+    "b": "TAGS",
+    "texto": "@rafaelcenson"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

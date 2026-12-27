@@ -1,0 +1,12 @@
+{
+ "id": "ger-20261217-4",
+ "barra": "nao",
+ "barras": [],
+ "avisos": [
+  {
+   "tipo": "fonte_externa",
+   "onde": "fontes[0]",
+   "msg": "fonte obr-retrato-de-dorian-gray: acervo não conferível por script; o Gabriel confere antes de publicar (D5)"
+  }
+ ]
+}

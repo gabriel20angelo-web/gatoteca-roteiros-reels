@@ -1,0 +1,177 @@
+{
+ "id": "ref-rafaelcenson-DcUVo0BtJEK",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DcUVo0BtJEK",
+ "url": "https://www.instagram.com/reel/DcUVo0BtJEK/",
+ "data": "2026-08-21",
+ "duracao_s": 169.5,
+ "palavras": 532,
+ "visualizacoes": 18398,
+ "curtidas": 1287,
+ "comentarios": 838,
+ "seguidores_perfil": 192000,
+ "razao": 1.186,
+ "alcance": 0.0958,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "inteligencia-artificial",
+  "tecnologia-e-vida-digital",
+  "criacao-de-conteudo"
+ ],
+ "abordagens": [
+  "filosofia-sociedade"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 0,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Apresenta as leis da mídia de McLuhan usando o fone de ouvido e propõe aplicá-las ao futuro dos infoprodutos com IA.",
+ "tese": "As quatro leis da mídia de McLuhan ajudam a prever o que a IA amplifica, obscurece, recupera e inverte nos infoprodutos.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o fone de ouvido",
+ "forma_central": "COM-1 | toda tecnologia amplifica, obscurece, recupera e se inverte quando em excesso",
+ "conceitos": [
+  "leis-da-mídia",
+  "infoprodutos"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 10.9,
+   "texto": "Qual que é o futuro para quem vende educação, agora que nós temos a inteligência artificial? O futuro para quem trabalha com infoprodutos, para quem vende cursos, e-books, mentorias? Será que agora todos nós vamos ter que voltar para a sala de aula e enfrentar aquelas crianças de 8 anos jogando pedras e canivetes na sua cara?",
+   "resumo": "Pergunta sobre o futuro de quem vende educação digital diante da IA.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PROM",
+   "ini": 10.9,
+   "fim": 14.3,
+   "texto": "Eu acho que 4 coisas podem acontecer com o infoproduto, segundo as leis da mídia do Marshall McLuhan. Marshall",
+   "resumo": "Promete quatro possibilidades segundo as leis de McLuhan.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CIT",
+   "ini": 14.3,
+   "fim": 28.8,
+   "texto": "McLuhan é um pensador canadense que em 1988 publicou as leis da mídia. O Marshall McLuhan, na verdade, é mais conhecido por aquela frase, o meio é a mensagem. E nesse livro, ele vai dizer que uma nova tecnologia pode fazer 4 coisas. Ela altera a realidade da experiência que nós temos com um produto ou com um serviço de 4 formas diferentes. Eu vou usar o exemplo do fone de ouvido para ficar mais claro. Ele",
+   "resumo": "Apresenta McLuhan e o livro das leis, que usa o fone como exemplo.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 28.8,
+   "fim": 39.5,
+   "texto": "diz primeiro que uma nova tecnologia amplifica uma capacidade que não existia ou que pode ser melhorada. Então, no caso do fone de ouvido, ele pode criar uma bolha pessoal. Então, você pode, independentemente do ambiente, escutar aquilo que você quer escutar. É um tipo de hiperpersonalização sonora. Você tem um isolamento em relação à realidade. A",
+   "resumo": "Primeira lei: a tecnologia amplifica, e o fone cria uma bolha sonora pessoal.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ITEM",
+   "ini": 39.5,
+   "fim": 53.6,
+   "texto": "segunda coisa que essa tecnologia faz é que ela obscurece. Quer dizer, ela torna mais difícil, mais inacessível, embora não elimine essa outra alternativa. Uma dessas coisas é o silêncio coletivo, a serendipidade. Ela elimina os ruídos da cidade. Você não precisa interagir com o entorno físico, com as outras pessoas. Você transforma, na verdade, o espaço público em um tipo de experiência individual. Então, isso torna a interação com outras pessoas mais difícil. E",
+   "resumo": "Segunda lei: obscurece, e o fone apaga o ruído coletivo e dificulta o contato.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "ITEM",
+   "ini": 53.6,
+   "fim": 69.5,
+   "texto": "a terceira coisa que uma tecnologia faz é que ela recupera algo do passado. Então, normalmente, a cada nova tecnologia, assim como uma coisa foi obscurecida, outra coisa é recuperada. Uma coisa que o fone de ouvido recupera é a concretude sensorial. Você agora consegue recuperar a figura do bardo, a figura da tradição oral, de contar histórias no seu ouvido. Tanto que o maior sucesso que os fones fazem é naqueles vídeos de ASMR. Você volta a ter alguém sussurrando no seu ouvido.",
+   "resumo": "Terceira lei: recupera algo antigo, como a voz sussurrada de contador de histórias no ASMR.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "ITEM",
+   "ini": 69.5,
+   "fim": 86.5,
+   "texto": "E a quarta coisa e última coisa que uma tecnologia pode fazer é, se ela é usada em excesso, ela se torna o contrário. E aí, no caso do fone de ouvido, se ele é levado ao limite, o fone de ouvido se torna um tipo de prisão sensorial. Uma dissociação da realidade. A tecnologia que prometia uma liberdade sonora de você escolher ouvir aquilo que você queria, gera essa alienação e essa desconexão crônica com o mundo real. Então, essas leis da mídia, elas acontecem todas ao mesmo tempo. Então,",
+   "resumo": "Quarta lei: levada ao extremo, inverte e vira prisão sensorial.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "PONTE",
+   "ini": 86.5,
+   "fim": 94.7,
+   "texto": "em relação aos infoprodutos, nós podemos fazer quatro perguntas. O que a IA amplifica nos infoprodutos? O que ela obscurece nos infoprodutos? O que ela recupera nos infoprodutos? E se nós colocarmos IA demais, o que será que vai acontecer com os infoprodutos?",
+   "resumo": "Transforma as leis em quatro perguntas sobre IA e infoprodutos.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 9,
+   "b": "CTA",
+   "ini": 94.7,
+   "fim": 100.0,
+   "texto": "Eu não consigo explicar todas essas coisas nesse vídeo curto, mas se você quiser receber essa análise completa, é só você comentar futuro que eu mando pra você.",
+   "resumo": "Convida a comentar uma palavra para receber a análise completa.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Qual que é o futuro para quem vende educação, agora que nós temos a inteligência artificial?",
+ "legenda": {
+  "texto": "Eu assisti e li vários relatórios nacionais e internacionais sobre o futuro dos infoprodutos e eu resumi usando as 4 leis da mídia, que explicam melhor o que parece ser só opinião. \nBasta comentar “Futuro” para receber essa aula gratuita.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Eu assisti e li vários relatórios nacionais e internacionais sobre o futuro dos infoprodutos e eu resumi usando as 4 leis da mídia, que explicam melhor o que parece ser só opinião."
+   },
+   {
+    "b": "CTA",
+    "texto": "Basta comentar “Futuro” para receber essa aula gratuita."
+   }
+  ],
+  "acrescenta": "Diz que a análise vem de relatórios sobre o futuro dos infoprodutos e explica como receber o material.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Basta comentar “Futuro” para receber essa aula gratuita."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

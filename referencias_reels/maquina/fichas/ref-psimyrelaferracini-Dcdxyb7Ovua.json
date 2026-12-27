@@ -1,0 +1,124 @@
+{
+ "id": "ref-psimyrelaferracini-Dcdxyb7Ovua",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "Dcdxyb7Ovua",
+ "url": "https://www.instagram.com/reel/Dcdxyb7Ovua/",
+ "data": "2026-08-25",
+ "duracao_s": 49.1,
+ "palavras": 141,
+ "visualizacoes": 280308,
+ "curtidas": 26920,
+ "comentarios": 77,
+ "seguidores_perfil": 55000,
+ "razao": 12.0154,
+ "alcance": 5.0965,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "lealdade-a-si",
+  "apego-e-dependencia-afetiva",
+  "limites",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Alerta que, para não perder alguém, a pessoa acaba aceitando o que dói e se abandonando, e propõe que ela se escolha primeiro.",
+ "tese": "O respeito e a lealdade a si precisam pesar mais que a vontade de ser amada, senão você se perde de si ao tentar não perder o outro.",
+ "crenca_contestada": "Que vale tolerar qualquer coisa para manter a relação, pois ficar sozinha seria pior.",
+ "virada": "Pergunta se permanecer numa relação que exige se deixar de lado é mesmo melhor do que estar sozinha.",
+ "exemplo_central": null,
+ "forma_central": "OPO-2 | Ser escolhida pelo outro e se escolher são polos em disputa, e o vídeo diz que o segundo deve vencer.",
+ "conceitos": [
+  "lealdade-a-si",
+  "abandono-de-si"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 29.1,
+   "texto": "O seu respeito e lealdade a si mesma precisam ser maiores do que a sua vontade de ser amada por alguém. Porque senão, na tentativa de não perder esse outro, você corre o risco de acabar se perdendo de si mesma. Assim,",
+   "resumo": "Afirma que a lealdade a si deve ser maior que o desejo de ser amada, sob risco de se perder.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 29.1,
+   "fim": 67.4,
+   "texto": "você passa a aceitar o que te machuca, ignorar o que te incomoda, diminuir suas necessidades, aceitar, ultrapassar os seus limites e começa a encontrar justificativa para situações que, no fundo, você sabe que não deveria tolerar. E tudo isso porque a possibilidade de não estar mais nessa relação parece ser mais dolorosa. Mas",
+   "resumo": "Descreve como a pessoa passa a tolerar dor, calar incômodos e justificar o injustificável por medo de perder a relação.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "REFL",
+   "ini": 67.4,
+   "fim": 90.8,
+   "texto": "será mesmo que permanecer numa relação que exige por muitas vezes que você deixe o seu respeito e a sua lealdade a si mesma de lado é melhor do que estar sozinha? Você",
+   "resumo": "Questiona se manter uma relação que pede abrir mão de si compensa mais que a solidão.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 90.8,
+   "fim": 100.0,
+   "texto": "não deveria precisar deixar de se escolher para ser escolhida por alguém.",
+   "resumo": "Fecha dizendo que ninguém deveria abdicar de si para ser escolhida.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "ovitizogDjo / Oseurespeito / e lealdade a si",
+ "gancho_fala": "O seu respeito e lealdade a si mesma precisam ser maiores do que a sua vontade de ser amada por alguém.",
+ "legenda": {
+  "texto": "se para estar nessa relação você precisa se abandonar, talvez o preciso seja algo demais!",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "se para estar nessa relação você precisa se abandonar, talvez o preciso seja algo demais!"
+   }
+  ],
+  "acrescenta": "Reforça a tese com a ideia de que, se a relação exige abandono de si, o preço é alto demais.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

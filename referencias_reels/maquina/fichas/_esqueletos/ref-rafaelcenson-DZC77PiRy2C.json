@@ -1,0 +1,128 @@
+{
+ "id": "ref-rafaelcenson-DZC77PiRy2C",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DZC77PiRy2C",
+ "url": "https://www.instagram.com/reel/DZC77PiRy2C/",
+ "data": "2026-06-01",
+ "duracao_s": 103.8,
+ "palavras": 294,
+ "visualizacoes": 9315,
+ "curtidas": 563,
+ "comentarios": 16,
+ "seguidores_perfil": 192000,
+ "razao": 0.6005,
+ "alcance": 0.0485,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "MEN",
+ "temas": [],
+ "abordagens": [],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 2
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ANAL",
+   "ini": 0.0,
+   "fim": 11.9,
+   "texto": "Quantos perfumes tem nessa imagem? Agora me responda, qual é o melhor perfume? Quantos carros tem nessa imagem? Qual que é o melhor carro? Quantos relógios tem nessa imagem? Qual que é o melhor relógio?",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PONTE",
+   "ini": 11.9,
+   "fim": 26.2,
+   "texto": "Você provavelmente pensou, depende. Isso porque você entendeu que é muito mais fácil contar as coisas do que avaliar as coisas. É muito mais fácil você dizer quantos perfumes existem em uma imagem do que dizer qual que é melhor e porquê. Então",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CREN",
+   "ini": 26.2,
+   "fim": 38.4,
+   "texto": "quando a gente vai para a internet, quando a gente começa a produzir conteúdo, seja vídeo, seja texto, a gente tem a impressão de que quanto mais a gente fizer, melhor a gente vai ficar.",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "VIRA",
+   "ini": 38.4,
+   "fim": 46.3,
+   "texto": "Mas essa é uma versão um pouco falsa das coisas. A versão de que a repetição por si só vai levar à perfeição. Você",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 46.3,
+   "fim": 68.7,
+   "texto": "pode sim melhorar inconscientemente, mas a ideia de melhor, a ideia de que você está progredindo naquela habilidade, vem de você ter um critério mais elevado das coisas que você está fazendo. Você tem padrões de qualidades mais altos, os quais você quer atingir. Então simplesmente sair fazendo as coisas e fazer o máximo possível, não necessariamente vai levar você a melhorar em alguma coisa.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 68.7,
+   "fim": 100.0,
+   "texto": "É perfeitamente possível você ter quantidade de coisas sem nenhuma qualidade. Mas é impossível você ter qualidade sem quantidade. Então a repetição faz parte do processo de aperfeiçoamento. Mas a repetição sem uma ideia clara do tipo de critério, do tipo de coisa final que você quer fazer, não vai levar a uma melhoria, porque afinal você não está com o objetivo de melhorar algo, mas simplesmente de fazer o máximo possível daquelas unidades. que você quer fazer o máximo possível daquelas unidades. Então você quer fazer o máximo possível daquelas unidades.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Quantos perfumes tem nessa imagem?",
+ "legenda": {
+  "texto": "A prática leva à perfeição, mas também pode levar à perfuração intestinal. Você não consegue nada sem volume, mas só volume não basta e inclusive pode dar a ilusão de progresso e a realidade do cansaço. @rafaelcenson",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "A prática leva à perfeição, mas também pode levar à perfuração intestinal. Você não consegue nada sem volume, mas só volume não basta e inclusive pode dar a ilusão de progresso e a realidade do cansaço. @rafaelcenson"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

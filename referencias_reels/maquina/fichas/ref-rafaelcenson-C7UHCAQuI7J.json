@@ -1,0 +1,117 @@
+{
+ "id": "ref-rafaelcenson-C7UHCAQuI7J",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C7UHCAQuI7J",
+ "url": "https://www.instagram.com/reel/C7UHCAQuI7J/",
+ "data": "2024-05-23",
+ "duracao_s": 41.8,
+ "palavras": 111,
+ "visualizacoes": 2913,
+ "curtidas": 94,
+ "comentarios": 3,
+ "seguidores_perfil": 192000,
+ "razao": 0.1878,
+ "alcance": 0.0152,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "consumo-e-propaganda",
+  "ansiedade",
+  "sociedade-e-cultura"
+ ],
+ "abordagens": [
+  "filosofia-sociedade"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra que escolher roupas e objetos virou um jeito obrigatório de dizer quem somos, o que deixa muita gente ansiosa.",
+ "tese": "Na sociedade moderna somos livres para nos apresentar, mas forçados a construir identidade por meio do consumo, e isso gera ansiedade e faz do gosto um tema central.",
+ "crenca_contestada": "Que a liberdade de escolha na aparência e no consumo seja só libertadora.",
+ "virada": null,
+ "exemplo_central": "o guarda-roupa para o casamento na praia",
+ "forma_central": "OPO-3 | Somos livres para escolher, mas a escolha vira obrigação de mostrar identidade e causa ansiedade",
+ "conceitos": [
+  "identidade-cultural",
+  "gosto"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 50.5,
+   "texto": "O paradoxo da sociedade moderna é que as pessoas são relativamente livres de escolher a forma como se apresentam, ao mesmo tempo que são quase forçadas a construir uma identidade cultural através de uma série de decisões de consumo. Quer queiramos ou não, transmitimos a nossa identidade através dos bens e práticas que possuímos e exibimos. Com",
+   "resumo": "Cita uma passagem que descreve o paradoxo de poder escolher a autoapresentação enquanto a identidade é construída via consumo e exibida em bens e práticas.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 50.5,
+   "fim": 83.8,
+   "texto": "tantas opções hoje, muitas pessoas ficam ansiosas. Estou usando a coisa certa para o escritório? Como me visto para este casamento na praia ouvindo um cover do Charlie Brown? Meu guarda-roupa reflete quem realmente sou? É",
+   "resumo": "Ilustra com dúvidas cotidianas de vestuário em situações sociais, mostrando como o excesso de opções gera ansiedade sobre autenticidade.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 83.8,
+   "fim": 100.0,
+   "texto": "em grande parte por isso que o gosto se tornou um tema tão importante na vida moderna.",
+   "resumo": "Fecha ligando essa ansiedade à importância que o gosto ganhou hoje.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / Amoralidadedasbermudas / O paradoxo da sociedade moderna é que / as pessoas sao relativamente livres de",
+ "gancho_fala": "O paradoxo da sociedade moderna é que as pessoas são relativamente livres de escolher a forma como se apresentam, ao mesmo tempo que são quase forçadas a construir uma identidade cultural através de uma série de decisões de consumo.",
+ "legenda": {
+  "texto": "Novo texto de exorcismo cultural na newsletter Coisas Ocultas.\n\nLINK NA BIO.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Novo texto de exorcismo cultural na newsletter Coisas Ocultas."
+   },
+   {
+    "b": "CTA",
+    "texto": "LINK NA BIO."
+   }
+  ],
+  "acrescenta": "Só indica que o texto completo está na newsletter Coisas Ocultas.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "LINK NA BIO."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

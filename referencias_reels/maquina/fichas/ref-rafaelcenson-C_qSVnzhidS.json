@@ -1,0 +1,108 @@
+{
+ "id": "ref-rafaelcenson-C_qSVnzhidS",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C_qSVnzhidS",
+ "url": "https://www.instagram.com/reel/C_qSVnzhidS/",
+ "data": "2024-09-08",
+ "duracao_s": 53.1,
+ "palavras": 142,
+ "visualizacoes": 2759,
+ "curtidas": 105,
+ "comentarios": 2,
+ "seguidores_perfil": 192000,
+ "razao": 0.1779,
+ "alcance": 0.0144,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "culpa-e-vergonha",
+  "autocobranca",
+  "sociedade-e-cultura"
+ ],
+ "abordagens": [
+  "filosofia-sociedade"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica que o prazer culposo virou só culpa e ilustra com uma mentorada que não consegue relaxar nem depois de terminar o trabalho.",
+ "tese": "A procrastinação é maldição de uma cultura da performance que trata prazer como pecado e dor como salvação.",
+ "crenca_contestada": null,
+ "virada": "O prazer culposo se tornou só culpa, sem prazer.",
+ "exemplo_central": "a mentorada que se sente culpada por terminar o home office cedo",
+ "forma_central": "TEM-4 | o prazer com culpa virou culpa de qualquer prazer",
+ "conceitos": [
+  "procrastinacao",
+  "prazer-culposo"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 33.1,
+   "texto": "Eu acho que a procrastinação, quer dizer, adiar algo que você não quer fazer até o último minuto, fazendo algo mais agradável, é uma maldição para essa cultura da performance, porque é uma cultura que vê o prazer como um pecado e a dor como uma salvação. Aquilo",
+   "resumo": "Define procrastinação e a liga a uma cultura que valoriza o sofrimento e condena o prazer.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 33.1,
+   "fim": 52.8,
+   "texto": "que começou como guilt pleasure, o prazer culposo, se tornou apenas guilt, apenas culpa de qualquer prazer em geral. As pessoas estão se sentindo culpadas por relaxarem.",
+   "resumo": "Mostra a evolução do prazer culposo para a culpa por qualquer descanso.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 52.8,
+   "fim": 100.0,
+   "texto": "Eu tenho uma mentorada que se sente culpada por terminar seu trabalho no home office mais cedo do que imaginava. Ela poderia parar de trabalhar todos os dias às 3 da tarde, depois estudar, tomar sol, beijar na boca, praticar um instrumento, aprender uma nova língua, mas não. Ela arruma outras tarefas porque se sente jovem demais para relaxar e ser vista como preguiçosa por seus superiores.",
+   "resumo": "Ilustra com uma mentorada que inventa tarefas em vez de usar a tarde livre, por medo de parecer preguiçosa.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  }
+ ],
+ "gancho_tela": "EU ACHO / QUE A / PROCRASTINACAO",
+ "gancho_fala": "Eu acho que a procrastinação, quer dizer, adiar algo que você não quer fazer até o último minuto, fazendo algo mais agradável, é uma maldição para essa cultura da performance, porque é uma cultura que vê o prazer como um pecado e a dor como uma salvação.",
+ "legenda": {
+  "texto": "",
+  "blocos": [],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

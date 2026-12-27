@@ -1,0 +1,124 @@
+{
+ "id": "ref-byrebeccalopez_-DgtH8O5p8Td",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DgtH8O5p8Td",
+ "url": "https://www.instagram.com/reel/DgtH8O5p8Td/",
+ "data": "2026-12-08",
+ "duracao_s": 32.4,
+ "palavras": 119,
+ "visualizacoes": 20195,
+ "curtidas": 3,
+ "comentarios": 25,
+ "seguidores_perfil": 271,
+ "razao": 10.4855,
+ "alcance": 74.5203,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "apego-e-dependencia-afetiva",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "apego"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Descreve o padrão de quem se aproxima só quando você se afasta e o nomeia como apego evitativo.",
+ "tese": "Quem tem apego evitativo só demonstra amor quando percebe que o outro está indo embora.",
+ "crenca_contestada": null,
+ "virada": "Quando a pessoa que se entrega começa a se afastar, o outro muda de comportamento.",
+ "exemplo_central": "a pessoa que só demonstra amor quando você vai embora",
+ "forma_central": "LIG-1 | O afastamento de um faz o outro, medroso da intimidade, se aproximar.",
+ "conceitos": [
+  "apego-evitativo",
+  "medo-da-intimidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 16.8,
+   "texto": "Você já viu aquele tipo de pessoa que só começa a demonstrar amor quando percebe que você tá indo embora?",
+   "resumo": "Abre com uma pergunta sobre conhecer alguém que só mostra afeto diante da possibilidade de perda.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 16.8,
+   "fim": 52.1,
+   "texto": "Quando você tá presente ali, demonstrando, se entregando, parece que aquela pessoa fica distante, parece que ela não tá se entregando da mesma forma que você. Só que quando você começa a se afastar, você percebe que aquela pessoa começa a mudar.",
+   "resumo": "Narra a cena: o outro parece distante enquanto você se entrega, e muda assim que você recua.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 52.1,
+   "fim": 79.8,
+   "texto": "Geralmente isso chama apego evitativo. Quem tem esse tipo de apego tem um pouco de medo da intimidade, sabe? Medo do compromisso, tem medo de se sentir sufocada, tem medo de se decepcionar.",
+   "resumo": "Dá o nome de apego evitativo e lista os medos associados: intimidade, compromisso, sufocamento e decepção.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "REFL",
+   "ini": 79.8,
+   "fim": 100.0,
+   "texto": "E a gente pensa, às vezes eu me relacionei com uma pessoa assim, ou às vezes eu acabo sendo assim. Essa é a questão.",
+   "resumo": "Convida a pensar se já viveu o lado de quem se relacionou com alguém assim ou se age desse jeito.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Você já viu aquele tipo de pessoa que só começa a demonstrar amor quando percebe que você tá indo embora?",
+ "legenda": {
+  "texto": "se identifica ou identificou alguém? #psicologia#autoconhecimento#reflexão#explore",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "se identifica ou identificou alguém? #psicologia#autoconhecimento#reflexão#explore"
+   }
+  ],
+  "acrescenta": "Só pergunta se o espectador se identifica e traz hashtags, sem soma de conteúdo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "apego"
+ ]
+}

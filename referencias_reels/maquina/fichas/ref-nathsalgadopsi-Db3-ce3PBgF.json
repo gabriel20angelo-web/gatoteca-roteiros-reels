@@ -1,0 +1,120 @@
+{
+ "id": "ref-nathsalgadopsi-Db3-ce3PBgF",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "Db3-ce3PBgF",
+ "url": "https://www.instagram.com/reel/Db3-ce3PBgF/",
+ "data": "2026-08-10",
+ "duracao_s": 86.9,
+ "palavras": 262,
+ "visualizacoes": 10664,
+ "curtidas": 330,
+ "comentarios": 34,
+ "seguidores_perfil": 28000,
+ "razao": 0.8895,
+ "alcance": 0.3809,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "amor-e-paixao",
+  "termino-e-separacao",
+  "arte-literatura-e-cinema"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Lê um texto da escritora Socorro Acioli em que um narrador tenta esquecer a mulher amada e não consegue, e brinca que parece psicanálise.",
+ "tese": "Apaixonar-se é avassalador: tentar apagar a pessoa pelo silêncio, pela raiva ou pela explicação química não a tira da cabeça.",
+ "crenca_contestada": "A paixão é só química e esquecer é questão de silêncio e tempo.",
+ "virada": "No meio do texto, o narrador admite que nada foi apagado e que ela segue dentro dele até hoje.",
+ "exemplo_central": "o narrador que tenta matar a lembrança da mulher e não consegue",
+ "forma_central": "FOR-1 | quanto mais ele tenta apagar a paixão, mais ela resiste",
+ "conceitos": [
+  "paixao",
+  "obsessao-amorosa"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 11.5,
+   "texto": "Na psicanálise, o Freud fala que não existe amor sem ódio, aquela coisa toda que a gente já conhece. Mas aí veio a socorra-se, olhe, e escreveu isso daqui. O",
+   "resumo": "Evoca a ideia psicanalítica de que amor e ódio andam juntos e introduz o texto literário.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CIT",
+   "ini": 11.5,
+   "fim": 97.7,
+   "texto": "primeiro pensamento do dia era ela. Hora atrás de hora, e eu matando aquele rosto, apagando a voz, sacudindo a cabeça pra atirar de mim. Matei de tiro, de fogo, de cachaça, de ódio, e todo dia ela aparecia no meu juízo. Eu fiz esforço pra me convencer de que a paixão é hormonal. Mora no fígado, você sabia? A paixão é praticamente uma doença do fígado. O amor, o que a gente pensa que é amor, parece mais um desequilíbrio dos receptores cerebrais. Associamos a pessoa a um disparador de serotonina, dopamina, e vai virando vício. Pelo cheiro, pela pele, pelo toque da criatura, de um jeito que ficamos perdidos. E não fabricar um pílula pra isso ainda por burrice. Porque seria possível, seria perfeitamente possível, tomar um inibidor dessas substâncias e acabar com tudo. Nessa altura não faz mais diferença falar disso ou não. Eu achei que sem falar, eu iria esquecer. Se eu nunca mais dissesse nada, seguisse a vida, levasse as coisas dela pra longe, e não deixasse nada comigo, o tempo respeitaria o meu silêncio. E com alguns anos, já não sobraria mais a voz dessa mulher dentro dos meus ouvidos. O cheiro dela pregado aqui, no meu nariz, inebriante. Mas nada foi apagado. Está tudo aqui, até hoje. Nessa caixa infernal do pensamento. Socorro, se olha. Coração pra desaparecer.",
+   "resumo": "Apresenta o narrador que tenta expulsar a imagem da amada, explica a paixão como desequilíbrio químico e descobre que o silêncio não apagou nada.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 97.7,
+   "fim": 100.0,
+   "texto": "Se apaixonar é um babado fortíssimo.",
+   "resumo": "Conclui com humor que se apaixonar é um assunto fortíssimo.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "o Freud fala que nao existe / amor sem odio",
+ "gancho_fala": "Na psicanálise, o Freud fala que não existe amor sem ódio, aquela coisa toda que a gente já conhece.",
+ "legenda": {
+  "texto": "Poderia ser psicanálise, mas é literatura ✍️ @socorroacioli \n\n#socorroacioli #literatura #psicologia",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Poderia ser psicanálise, mas é literatura ✍️ @socorroacioli"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#socorroacioli #literatura #psicologia"
+   }
+  ],
+  "acrescenta": "Atribui o texto à autora Socorro Acioli, algo que o vídeo não deixa claro.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise",
+  "neurociencia"
+ ]
+}

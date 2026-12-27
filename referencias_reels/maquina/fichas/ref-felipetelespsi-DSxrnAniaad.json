@@ -1,0 +1,159 @@
+{
+ "id": "ref-felipetelespsi-DSxrnAniaad",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DSxrnAniaad",
+ "url": "https://www.instagram.com/reel/DSxrnAniaad/",
+ "data": "2025-12-27",
+ "duracao_s": 113.8,
+ "palavras": 317,
+ "visualizacoes": 11316,
+ "curtidas": 454,
+ "comentarios": 24,
+ "seguidores_perfil": 24000,
+ "razao": 1.1037,
+ "alcance": 0.4715,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "tecnica-clinica",
+  "relacao-terapeutica"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra no nó borromeano onde fica o sentido e diz que o analista que teme o que vai causar no paciente deixa de atender.",
+ "tese": "Preocupar-se com o sentido e com o efeito sobre o paciente é ficar no imaginário e simbólico, fora do real, e é neurose do analista.",
+ "crenca_contestada": "Que o analista deva cuidar para que suas falas façam sentido e não causem mal-estar no paciente.",
+ "virada": "Do esquema do nó passa para a cena clínica em que o analista teme parecer grosso e depois diz que o importante é interessar-se pelo que volta.",
+ "exemplo_central": "o analista com receio de parecer grosseiro ao paciente",
+ "forma_central": "COM-5 | O sentido fica na interseção entre imaginário e simbólico, e o real fica de fora.",
+ "conceitos": [
+  "sentido",
+  "nó-borromeano",
+  "gozo",
+  "objeto-a"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 2.5,
+   "texto": "Então agora eu vou falar em felipez, tá?",
+   "resumo": "Avisa em tom de brincadeira que vai falar de um jeito mais pessoal.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 2.5,
+   "fim": 27.1,
+   "texto": "Quando você pensa que algo faz sentido, o sentido precisa de uma reciprocidade. Então se algo faz sentido, tem que fazer sentido para dois. Porque o sentido cria relação entre as partes. Na psicanálise lacaniana, escuta, a gente tira a premissa de que não pode ter contradição no discurso. A gente não vai se preocupar como eu vou falar, mas não pode ter contradição. que quando estamos preocupados com algo faz sentido, fazer o sentido é criar relação.",
+   "resumo": "Explica que sentido pede reciprocidade, cria relação entre partes e, na escuta lacaniana, dispensa a exigência de não contradição.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 27.1,
+   "fim": 56.8,
+   "texto": "Você começa a ver o desenho do Novo Romiano, a própria palavra sentido vai estar entre o imaginário e o simbólico. Ou seja, o sentido não inclui o real. Por uma relação lógica, também tem intersecção entre imaginário e real, e real e simbólico. Eu tenho sentido, mas de um jeito diferente, que é o gozo, tanto na intersecção imaginário e real, como real e simbólico. Ou seja, envolveu real? Eu não consigo mais falar de puro sentido. Me preocupei com sentido? Estou me preocupando com uma relação. Felipe, não estou atendendo porra nenhuma. Sabe",
+   "resumo": "Posiciona o sentido entre imaginário e simbólico, excluindo o real, e diz que onde entra o real já se está no gozo.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CENA",
+   "ini": 56.8,
+   "fim": 70.7,
+   "texto": "quando isso acontece? Eu fico com receio de eu falar tal coisa para o paciente e ele achar que eu estou sendo grosso. Eu fico preocupado de falar de tal forma com o paciente e ele achar que eu... Blá, blá, blá, blá. É",
+   "resumo": "Dá o exemplo do analista com receio de parecer grosso ao falar com o paciente.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 5,
+   "b": "PONTE",
+   "ini": 70.7,
+   "fim": 86.8,
+   "texto": "a neurose atuando na suposição de um retorno do eu na relação discursiva. Quando a gente percebe o quanto estamos preocupados com o que nós vamos causar no outro, a gente está tentando ser preocupado em ser feito de causa. E a nossa causa vazia. Vazia de quê? De sentido. Por",
+   "resumo": "Interpreta essa preocupação como neurose, que busca ser causa e cai numa causa vazia de sentido.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 86.8,
+   "fim": 100.0,
+   "texto": "isso, semblante de objeto A. Não é uma relação de vou dizer, não sei o que vai causar, e eu tomo cuidado ao dizer para tomar cuidado com o que vai voltar. Não, eu me interesso com o que vai voltar",
+   "resumo": "Conclui que o analista deve se interessar pelo que o ato provoca, em vez de se proteger.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / GRUPODEESTUDOSODISSEIA",
+ "gancho_fala": "Então agora eu vou falar em felipez, tá?",
+ "legenda": {
+  "texto": "Faz sentido???\n\nPois é, ai que tá...\n\nDia 01/01 sai o Lacaniando Férias com descontos, gravações e outros afins.\n\nBom fim de ano pra todes!!!\n\n🎥 @fernandaestessi",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Faz sentido???"
+   },
+   {
+    "b": "ABRE",
+    "texto": "Pois é, ai que tá..."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Dia 01/01 sai o Lacaniando Férias com descontos, gravações e outros afins."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Bom fim de ano pra todes!!!"
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥 @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Anuncia um curso de fim de ano com descontos e dá o crédito do vídeo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

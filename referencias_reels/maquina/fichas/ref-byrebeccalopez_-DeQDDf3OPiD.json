@@ -1,0 +1,135 @@
+{
+ "id": "ref-byrebeccalopez_-DeQDDf3OPiD",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DeQDDf3OPiD",
+ "url": "https://www.instagram.com/reel/DeQDDf3OPiD/",
+ "data": "2026-10-08",
+ "duracao_s": 40.9,
+ "palavras": 164,
+ "visualizacoes": 2288,
+ "curtidas": 3,
+ "comentarios": 2,
+ "seguidores_perfil": 271,
+ "razao": 1.188,
+ "alcance": 8.4428,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "EMO",
+ "temas": [
+  "sofrimento-emocional",
+  "autoestima"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "O vídeo convida a lembrar de dores passadas já vencidas para perceber que existe dentro de nós uma força capaz de enfrentar a dor atual.",
+ "tese": "Temos pavor de sofrer como se não tivéssemos superado isso muitas vezes; a força construída antes sustenta o sofrimento de agora.",
+ "crenca_contestada": "A dor atual é a que finalmente não vai ser suportada.",
+ "virada": null,
+ "exemplo_central": "o dia em que a pessoa achou que não daria conta e deu",
+ "forma_central": "POS-5 | O sofrimento superado antes vira a base que sustenta a pessoa no sofrimento atual.",
+ "conceitos": [
+  "resiliencia"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 13.4,
+   "texto": "A gente tem tanto pavor de sofrer como se a gente não tivesse passado por isso milhões de vezes e conseguido vencer.",
+   "resumo": "Afirma que tememos sofrer como se nunca tivéssemos atravessado e vencido dores antes.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 13.4,
+   "fim": 34.1,
+   "texto": "Sabe quando você tá passando por uma situação que parece assim, que agora realmente acabou, que agora você não vai aguentar? Você vai. Você sabe que vai. Porque já aconteceu muitas coisas com você.",
+   "resumo": "Descreve a sensação de que dessa vez é o fim e responde que a pessoa vai aguentar, pela experiência acumulada.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 34.1,
+   "fim": 56.1,
+   "texto": "Eu quero que você pare agora e volte naquele dia que você tava sofrendo muito e você tava tendo os mesmos pensamentos que hoje. E você não ia dar conta. Só que você tá aqui hoje. Você",
+   "resumo": "Pede que a pessoa revisite um dia de sofrimento passado, com pensamentos iguais aos de agora, e note que sobreviveu.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "VALID",
+   "ini": 56.1,
+   "fim": 75.0,
+   "texto": "tem que se lembrar da força que você tem. Não é como se você nunca tivesse passado por sonhos. Talvez a situação seja diferente, mas a pessoa é a mesma.",
+   "resumo": "Reforça que a força existe e que, mudando o cenário, quem enfrenta continua sendo a mesma pessoa.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 75.0,
+   "fim": 100.0,
+   "texto": "Dentro de você há um suporte que foi construído lá atrás no último sofrimento pra você aguentar esse agora. Porque eu consegui daquela vez e não há nada que me diga o contrário de que eu não vou conseguir de novo.",
+   "resumo": "Fecha dizendo que o último sofrimento construiu um apoio interno e que, tendo vencido uma vez, não há razão para duvidar de vencer outra.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "gente / comoseagente",
+ "gancho_fala": "A gente tem tanto pavor de sofrer como se a gente não tivesse passado por isso milhões de vezes e conseguido vencer.",
+ "legenda": {
+  "texto": "você sabe que vai ⭐️ \n#reflexão#terapia#psicologia#girls",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "você sabe que vai ⭐️"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#reflexão#terapia#psicologia#girls"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,134 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DbdH_1PI3xF",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DbdH_1PI3xF",
+ "url": "https://www.instagram.com/reel/DbdH_1PI3xF/",
+ "data": "2026-07-31",
+ "duracao_s": 87.6,
+ "palavras": 315,
+ "visualizacoes": 13281,
+ "curtidas": 281,
+ "comentarios": 6,
+ "seguidores_perfil": 55000,
+ "razao": 0.5847,
+ "alcance": 0.2415,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "vicio-em-telas",
+  "tecnologia-e-vida-digital",
+  "funcionamento-da-mente"
+ ],
+ "abordagens": [
+  "psicologia-cognitiva"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Ela mostra como fazer várias coisas ao mesmo tempo com o celular esvazia o dia e defende reaprender a existir sem excesso de estímulo.",
+ "tese": "A atenção fragmentada pelo multitarefa nos faz deixar de viver os momentos por inteiro, e a saída não é abandonar a tecnologia, mas reaprender a estar presente.",
+ "crenca_contestada": "Que fazer várias coisas ao mesmo tempo é otimizar e aproveitar mais o tempo.",
+ "virada": null,
+ "exemplo_central": "a influenciadora que não vê o dia passar quando fica no celular",
+ "forma_central": "LIG-2 | Atenção dividida em pedaços leva a menos presença e a um dia em que se fez muito e não se viveu nada.",
+ "conceitos": [
+  "multitarefa",
+  "atenção-fragmentada",
+  "presença"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CASO",
+   "ini": 0.0,
+   "fim": 10.8,
+   "texto": "Esses dias eu vi uma influenciadora que eu acompanho falando que ela não gosta de passar muito tempo no celular porque ela tem a sensação de que ela não vê o dia dela passando. E",
+   "resumo": "Parte do relato de uma influenciadora que evita o celular para sentir o dia passar.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "TESE",
+   "ini": 10.8,
+   "fim": 23.2,
+   "texto": "acho que uma das coisas que mais me preocupam em relação ao uso da tecnologia, como a gente tem feito o uso dela, é a quantidade de momentos da vida que a gente deixou de viver por inteiro. Então",
+   "resumo": "Declara a preocupação central: tantos momentos da vida deixaram de ser vividos por inteiro.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CENA",
+   "ini": 23.2,
+   "fim": 59.4,
+   "texto": "a gente assiste série olhando o celular, a gente almoça respondendo mensagem, a gente conversa, tá ali presente, mas já pensando na notificação que acabou de chegar, no celular que vibrou, a gente caminha escutando um podcast, ouvindo um vídeo, a gente vai dormir assistindo um rio, então a gente está sempre fazendo várias coisas ao mesmo tempo. Dá a sensação e a impressão de que a gente está aproveitando mais, que a gente está otimizando, o famoso multitasking, mas muitas vezes a gente só está dividindo a nossa atenção em pedaços cada vez menores porque a atenção é um recurso limitado, a gente não consegue estar em vários lugares ao mesmo tempo. Quando",
+   "resumo": "Descreve cenas de multitarefa cotidiana e aponta que a atenção é limitada e acaba só repartida.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 59.4,
+   "fim": 79.0,
+   "texto": "essa atenção está sempre fragmentada, a sensação de presença também vai diminuir. Então acho que é por isso que a gente escuta tanta gente dizendo hoje que termina o dia e tem aquela sensação de que parece que fez um monte de coisa, mas ao mesmo tempo não fez nada, fez um monte de coisa, mas não viveu nada de verdade.",
+   "resumo": "Liga a atenção fragmentada à queda da sensação de presença e ao dia cheio que parece vazio.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 79.0,
+   "fim": 100.0,
+   "texto": "Então mais uma vez, como eu sempre trago aqui, não acho que a solução seja a gente abandonar a tecnologia, mas reaprender a existir sem precisar desse excesso de estímulo a cada segundo, preenchendo o nosso dia, a nossa rotina, porque tem algumas experiências que só acontecem, que a gente só vai poder vivenciar quando a gente de fato está presente para vivê-las por inteiro.",
+   "resumo": "Fecha dizendo que o caminho é aprender a existir sem estímulo constante, não largar a tecnologia.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Esses dias eu vi uma influenciadora que eu acompanho falando que ela não gosta de passar muito tempo no celular porque ela tem a sensação de que ela não vê o dia dela passando.",
+ "legenda": {
+  "texto": "As inscrições para o Reset Digital estão abertas! Se você quer construir uma relação mais saudável com a tecnologia, vai nos meus stories e garanta sua vaga. 📱🔇✨",
+  "blocos": [
+   {
+    "b": "PUBLI",
+    "texto": "As inscrições para o Reset Digital estão abertas! Se você quer construir uma relação mais saudável com a tecnologia, vai nos meus stories e garanta sua vaga. 📱🔇✨"
+   }
+  ],
+  "acrescenta": "Divulga as inscrições de um programa chamado Reset Digital.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,108 @@
+{
+ "id": "ref-nataliadadaltopsi-DZgPyttqzc_",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DZgPyttqzc_",
+ "url": "https://www.instagram.com/reel/DZgPyttqzc_/",
+ "data": "2026-06-12",
+ "duracao_s": 36.3,
+ "palavras": 85,
+ "visualizacoes": 37758,
+ "curtidas": 662,
+ "comentarios": 0,
+ "seguidores_perfil": 457000,
+ "razao": 0.8887,
+ "alcance": 0.0826,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "CON",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 29.4,
+   "texto": "Tem uma frase que toda mulher ciumenta precisa entender pra viver em paz, que é Todos seus incômodos são verdadeiros, mas nem todos são verdade.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "DADO",
+   "ini": 29.4,
+   "fim": 51.8,
+   "texto": "Sai uma pesquisa que 94% dos pensamentos, das preocupações que a gente tem, nunca chegam a acontecer de verdade. Pra",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 51.8,
+   "fim": 72.9,
+   "texto": "uma mulher insegura, ciumenta no relacionamento, ela passa o dia inteiro ruminando e pensando nos piores cenários.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 72.9,
+   "fim": 100.0,
+   "texto": "Então aquele incômodo, aquele sentimento, ele tá acontecendo, ele é real, mas isso não quer dizer que isso vai acontecer na sua relação.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "relacionamento! / tem uma frase que toda / mulher ciumenta / Seu ciume SOBOTA seu",
+ "gancho_fala": "Tem uma frase que toda mulher ciumenta precisa entender pra viver em paz, que é Todos seus incômodos são verdadeiros, mas nem todos são verdade.",
+ "legenda": {
+  "texto": "Seu incômodo pode estar apontando para uma ferida, uma necessidade ou um medo legítimo. Mas a história que sua mente contou para explicar esse incômodo quase sempre precisa ser investigada antes de ser tratada como verdade.\n\nA emoção é um dado importante. A interpretação é uma hipótese. E hipótese precisa ser testada, não acreditada cegamente.\n\nMe segue que aqui você para de ser surtada! @nataliadadaltopsi Terapia focada em relacionamentos com meu time de confiança e valores variados na bio ✅",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Me segue que aqui você para de ser surtada! @nataliadadaltopsi Terapia focada em relacionamentos com meu time de confiança e valores variados na bio ✅"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

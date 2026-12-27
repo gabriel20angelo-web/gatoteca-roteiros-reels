@@ -1,0 +1,190 @@
+{
+ "id": "ref-felipetelespsi-DVG4ESMEZ_L",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DVG4ESMEZ_L",
+ "url": "https://www.instagram.com/reel/DVG4ESMEZ_L/",
+ "data": "2026-02-23",
+ "duracao_s": 94.4,
+ "palavras": 262,
+ "visualizacoes": 7648,
+ "curtidas": 205,
+ "comentarios": 4,
+ "seguidores_perfil": 24000,
+ "razao": 0.7459,
+ "alcance": 0.3187,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "psicanalise"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-seminario-6",
+   "tipo": "livro",
+   "titulo": "Seminário 6 (O desejo e sua interpretação)"
+  },
+  {
+   "slug": "lacan-seminario-10",
+   "tipo": "livro",
+   "titulo": "Seminário 10 (A angústia)"
+  },
+  {
+   "slug": "lacan-seminario-14",
+   "tipo": "livro",
+   "titulo": "Seminário 14 (A lógica do fantasma)"
+  }
+ ],
+ "em_uma_frase": "Explica como ler a fórmula do fantasma e por que a não igualdade entre sujeito e objeto importa no discurso.",
+ "tese": "A fórmula do fantasma reúne todas as relações possíveis entre sujeito e objeto a, e todas servem para evitar a relação de igualdade.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "a fala 'você é igual à sua irmã' e a resposta 'eu sou assado'",
+ "forma_central": "OPO-2 | Sujeito e objeto a ficam sempre em relação de diferença, sem nunca se igualar.",
+ "conceitos": [
+  "fantasma",
+  "objeto-a",
+  "sujeito-barrado",
+  "punção"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MEC",
+   "ini": 0.0,
+   "fim": 38.5,
+   "texto": "Como que eu posso ler a fórmula do fantasma? S barrado em sua relação com esse objeto A. É que essa expressão da punção expressa todas as possibilidades de relação entre o sujeito e o objeto A. Ele pode ter uma relação de maior, ele pode ter um sujeito menor que o objeto A. Para ser chatinho, o rigor teórico é um sujeito em sua relação de menor com o objeto A. O sujeito em sua relação com, no caso esse símbolo da lógica é o E, ou de ou, como objeto. Sou eu e ele, ou sou eu ou ele.",
+   "resumo": "Lê a fórmula, o sujeito barrado em relação ao objeto a, e descreve as relações possíveis do losango.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PERG",
+   "ini": 38.5,
+   "fim": 46.9,
+   "texto": "Para que serve apontar todas essas diferenças? Todos esses isolamentos que separam esses dois, ou afastam esses dois, seria uma palavra melhor.",
+   "resumo": "Pergunta para que servem tantos isolamentos que afastam os dois termos.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 46.9,
+   "fim": 82.1,
+   "texto": "Toda a relação entre o fantasma são todas as relações possíveis para que não se represente a relação de igualdade. O que importa é que eu estou sempre evitando a relação de igualdade. Aí aqui a gente pode começar a brincar com manter essa não igualdade. Pode entrar no campo das estruturas como insatisfação e impossibilidade. Aí a gente tem formas específicas de se fazer num discurso, por exemplo. Mas o mais importante é que essas relações vão aparecer invariavelmente, em momentos diferentes e construções diferentes, para que isso aqui seja reafirmado. Ah,",
+   "resumo": "Responde que o fantasma sustenta a não igualdade, o que remete a insatisfação e impossibilidade.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "EXEM",
+   "ini": 82.1,
+   "fim": 95.4,
+   "texto": "mas você é igualzinho a ser irmã. Não, ela é assim, eu sou assado. Nossa, você puxou isso da sua mãe. Não, isso aí veio de mim, eu não sou igual a minha mãe.",
+   "resumo": "Ilustra com falas cotidianas em que alguém nega ser igual à irmã ou à mãe.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 95.4,
+   "fim": 100.0,
+   "texto": "Então essa não igualdade é importante dentro de um discurso. Tudo bem?",
+   "resumo": "Fecha reafirmando a importância da não igualdade no discurso.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / GRUPODE BSTUDOS-SEMINARIO14 / Comoqueeupossolera / formuladofantasma?S / barradoemsuarelacao / comesseobjetoA?E / que",
+ "gancho_fala": "Como que eu posso ler a fórmula do fantasma?",
+ "legenda": {
+  "texto": "Sobre a leitura da formula do fantasma.\n\nLembrando que essa fórmula já aparece desde o seminairo 6 com Lacan relacionando ela no grafo com sintoma, desejo e gozo.\n\nJá no Seminairo 14, já com o conceito do objeto a criado (desde o Seminário 10) ele começa a articular a lógica no e do fantasma (tá aí o motivo do nome do Seminário).\n\nReferências:\nSeminairio 6\nSeminário 10\nSeminário 14 (especificamente a lição 1 fala o que citei no vídeo)\n\nA aula completa estará disponível em breve para membros do youtube.\n\n🎥 @fernandaestessi\n\nBons estudos.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Sobre a leitura da formula do fantasma."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Lembrando que essa fórmula já aparece desde o seminairo 6 com Lacan relacionando ela no grafo com sintoma, desejo e gozo."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Já no Seminairo 14, já com o conceito do objeto a criado (desde o Seminário 10) ele começa a articular a lógica no e do fantasma (tá aí o motivo do nome do Seminário)."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Referências:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Seminairio 6"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Seminário 10"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Seminário 14 (especificamente a lição 1 fala o que citei no vídeo)"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "A aula completa estará disponível em breve para membros do youtube."
+   },
+   {
+    "b": "TAGS",
+    "texto": "🎥 @fernandaestessi"
+   },
+   {
+    "b": "CTA",
+    "texto": "Bons estudos."
+   }
+  ],
+  "acrescenta": "Situa a fórmula no percurso dos seminários 6, 10 e 14 e indica as fontes.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Bons estudos."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

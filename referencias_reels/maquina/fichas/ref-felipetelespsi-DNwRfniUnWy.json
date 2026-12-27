@@ -1,0 +1,157 @@
+{
+ "id": "ref-felipetelespsi-DNwRfniUnWy",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DNwRfniUnWy",
+ "url": "https://www.instagram.com/reel/DNwRfniUnWy/",
+ "data": "2025-08-24",
+ "duracao_s": 100.0,
+ "palavras": 287,
+ "visualizacoes": 13915,
+ "curtidas": 704,
+ "comentarios": 14,
+ "seguidores_perfil": 24000,
+ "razao": 1.3572,
+ "alcance": 0.5798,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "profissao-do-psicologo",
+  "sociedade-e-cultura",
+  "tecnica-clinica"
+ ],
+ "abordagens": [
+  "lacan",
+  "filosofia-sociedade"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Um analista fala do esgotamento de atender dez pacientes no dia e sugere reorganizar a agenda em vez de se culpar.",
+ "tese": "O cansaço do analista ao fim de muitos atendimentos vem do ritmo capitalista, não de ser mau analista, e se resolve organizando a agenda.",
+ "crenca_contestada": "Que o analista exausto, que deseja desligar, é um mau analista.",
+ "virada": "Chama o cansaço de percepção do movimento neoliberal no corpo, não demérito.",
+ "exemplo_central": "o décimo paciente do dia",
+ "forma_central": "OPO-1 | O cansaço não é falha do analista, é efeito do sistema neoliberal, e a solução é prática.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 20.9,
+   "texto": "Às vezes eu tenho um dia e a cabeça tá doendo. Sabe quando você porta aquele estirado e fala, não quero pensar? Imagina quando você tem 10 pacientes, o oitavo, o nono, o décimo, você tá exausto de fazer esse esforço de escutar um diferente. Aí vai chegando 10 pacientes e você vai falar, ai querido, me dá um abraço.",
+   "resumo": "Relata a exaustão de escutar um paciente diferente a cada hora até o décimo.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "PONTE",
+   "ini": 20.9,
+   "fim": 26.8,
+   "texto": "Isso não é demérito, isso é percepção do movimento neoliberal capitalista no nosso corpo, na nossa vida.",
+   "resumo": "Reinterpreta o cansaço como sinal do modo de vida neoliberal capitalista no corpo.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ENCEN",
+   "ini": 26.8,
+   "fim": 44.3,
+   "texto": "O paciente vai chegar 11 horas da noite dizendo, eu não aguento mais meu marido. Você vai pegar o paciente e vai pro cartório junto Termina, você para Ai, eu tenho três pacientes muito difíceis numa quinta-feira Querido, vamos mudar um paciente Paciente tal, eu preciso mudar o horário E",
+   "resumo": "Encena pacientes que ligam tarde ou casos difíceis e a decisão de remarcar horários.",
+   "funcao": "prender",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 44.3,
+   "fim": 100.0,
+   "texto": "pronto, você organiza a sua agenda de um jeito que você não fique Às vezes eu tenho um dia Minha cabeça tá doendo Sabe quando você porta aquele estirado e fala Eu não quero pensar Imagina quando você tem dez pacientes No oitavo, nono, décimo Você tá exausto de fazer esse esforço de escutar um diferente. Aí vai chegando 10 em paciente, você vai falar ai querido, me dá um abraço. Isso não é demérito, isso é percepção do movimento neoliberal copitalista no nosso corpo, na nossa vida. Aplausos. O paciente vai chegar 11 horas da noite dizendo, eu não aguento mais meu marido. Você vai pegar o paciente e vai pro cartório junto. Termina, você para. Ai, eu tenho 3 pacientes muito difíceis numa quinta-feira. Eu tô ficando a cara. Querido, vamos mudar um paciente? Paciente tal, eu preciso mudar o horário, será que... E pronto. Você organiza sua agenda de um jeito que você não fique...",
+   "resumo": "Repete a cena e conclui que organizar a agenda evita chegar ao esgotamento.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi",
+ "gancho_fala": "Às vezes eu tenho um dia e a cabeça tá doendo.",
+ "legenda": {
+  "texto": "Analista ruim ou capitalismo selvagem???\n\nTrecho do grupo Lacaniando Fundamentos Odisseia  de toda sexta, falando sobre as dificuldades da escuta para além da teoria.\n\n🎥 @fernandaestessi \n\nSobre o grupo:\n\n- Semanal\n- Sexta Feira\n- 14h às 15h\n- 100/mês \n- Gravado\n- Via Zoom\n- Estudo contínuo",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Analista ruim ou capitalismo selvagem???"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Trecho do grupo Lacaniando Fundamentos Odisseia  de toda sexta, falando sobre as dificuldades da escuta para além da teoria."
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥 @fernandaestessi"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Sobre o grupo:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "- Semanal"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "- Sexta Feira"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "- 14h às 15h"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "- 100/mês"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "- Gravado"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "- Via Zoom"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "- Estudo contínuo"
+   }
+  ],
+  "acrescenta": "Enquadra o vídeo como \"analista ruim ou capitalismo selvagem\" e lista os dados do grupo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

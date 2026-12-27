@@ -1,0 +1,133 @@
+{
+ "id": "ref-psimyrelaferracini-Dcv9X4vOKOV",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "Dcv9X4vOKOV",
+ "url": "https://www.instagram.com/reel/Dcv9X4vOKOV/",
+ "data": "2026-09-01",
+ "duracao_s": 83.3,
+ "palavras": 218,
+ "visualizacoes": 1164243,
+ "curtidas": 111125,
+ "comentarios": 327,
+ "seguidores_perfil": 55000,
+ "razao": 49.9054,
+ "alcance": 21.1681,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "limites",
+  "relacionamento-amoroso",
+  "lealdade-a-si"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Diz que, depois de comunicar o incômodo e nada mudar, cabe a quem sofre decidir se fica ou se afasta, sem culpar o outro pelo que ele faz.",
+ "tese": "Se o desconforto é seu, quem precisa levantar da mesa é você: somos responsáveis pelo que escolhemos continuar vivendo.",
+ "crenca_contestada": "Que basta comunicar o incômodo e esperar o outro mudar.",
+ "virada": "Diz que comunicar deixa de bastar e é preciso decidir o que fazer com a resposta recebida.",
+ "exemplo_central": "levantar da mesa",
+ "forma_central": "ESC-1 | Se o outro não muda depois de ouvir, então a decisão passa a ser sua.",
+ "conceitos": [
+  "responsabilização",
+  "limite"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 11.9,
+   "texto": "Se o desconforto é seu, quem tem que levantar dessa mesa é você. Dentro de algumas situações, precisamos nos responsabilizar por aquilo que escolhemos continuar vivendo.",
+   "resumo": "Propõe que quem sente o desconforto é quem deve se retirar e assumir a escolha de seguir na situação.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 11.9,
+   "fim": 37.6,
+   "texto": "Muitas vezes você já falou, já comunicou que algo te incomoda, já disse que aquilo te fere, que ultrapassa os seus limites, e mesmo assim, nada mudou. E é aí que muitas vezes a gente fica esperando que essa mudança venha do outro, que ele finalmente compreenda, que ele finalmente mude, que finalmente faça alguma coisa.",
+   "resumo": "Retrata a pessoa que já falou e já expôs seus limites, mas segue esperando que o outro mude.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 37.6,
+   "fim": 51.8,
+   "texto": "Só que enquanto você espera que o outro acabe com uma situação que ele continua escolhendo manter, você coloca todo o poder nas mãos dele de mudar a sua realidade também.",
+   "resumo": "Explica que esperar a mudança alheia entrega ao outro o poder sobre a sua realidade.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 51.8,
+   "fim": 81.7,
+   "texto": "Tem um momento em que comunicar deixa de ser o suficiente, e você precisa decidir o que vai fazer a partir da resposta que recebeu, inclusive quando essa resposta vem através da ausência de mudanças. E talvez levantar da mesa seja se afastar, tentar impor um limite diferente, parar de insistir em uma relação, em uma dinâmica ou em um lugar que continua te machucando. Isso",
+   "resumo": "Aplica a ideia: depois da resposta, ou da falta de mudança, afastar-se ou impor outro limite pode ser o caminho.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "RESS",
+   "ini": 81.7,
+   "fim": 100.0,
+   "texto": "não significa que você é responsável pelo comportamento do outro, você não é. Mas você pode ser responsável pela escolha que faz quando percebe que o outro não vai mudar diante daquilo que ele já sabe que te fere.",
+   "resumo": "Ressalva que não se responde pelo comportamento do outro, mas pela própria escolha diante dele.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "desconforto / tem que",
+ "gancho_fala": "Se o desconforto é seu, quem tem que levantar dessa mesa é você.",
+ "legenda": {
+  "texto": "💭 quando o outro não muda, talvez a mudança precisa começar na sua decisão de não permanecer.",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "💭 quando o outro não muda, talvez a mudança precisa começar na sua decisão de não permanecer."
+   }
+  ],
+  "acrescenta": "Condensa a ideia: quando o outro não muda, a mudança começa na decisão de não permanecer.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,138 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DQURDzBjTKl",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DQURDzBjTKl",
+ "url": "https://www.instagram.com/reel/DQURDzBjTKl/",
+ "data": "2025-10-27",
+ "duracao_s": 95.2,
+ "palavras": 295,
+ "visualizacoes": 26482,
+ "curtidas": 955,
+ "comentarios": 32,
+ "seguidores_perfil": 55000,
+ "razao": 1.1659,
+ "alcance": 0.4815,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "divulgacao-do-psicologo",
+  "etica-do-psicologo",
+  "transtornos-e-diagnosticos"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "identificacao",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 3
+ },
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Critica perfis de psicologia que listam sintomas para engajar e defende divulgar saúde mental com ética e cuidado.",
+ "tese": "Posts de lista de sintomas reduzem a experiência humana a critérios diagnósticos e incentivam o autodiagnóstico, mas dá para falar de transtornos de forma ética e sensível.",
+ "crenca_contestada": "Posts de lista de sintomas são conteúdo educativo inofensivo.",
+ "virada": "Da crítica aos perfis de sintomas para a ressalva de que falar de transtornos é importante, se for feito com ética.",
+ "exemplo_central": "os posts de se você tem tal sintoma, pode ter tal transtorno",
+ "forma_central": "OPO-3 | falar de transtornos é importante, mas a forma como se faz pesa mais",
+ "conceitos": [
+  "autodiagnostico",
+  "diagnostico-como-processo",
+  "dsm"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 12.9,
+   "texto": "Sabe aqueles perfis de psicologia que só postam listas de sintomas que eu carinhosamente apelidei de perfis da SM? Aqueles posts do tipo, ah, se você tem o sintoma XYZ, pode ser que você tenha o transtorno tal? Isso",
+   "resumo": "Apresenta o tipo de perfil que posta listas de sintomas e anuncia uma crítica.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 12.9,
+   "fim": 35.3,
+   "texto": "parece educativo, só que na prática é uma coisa bem problemática, porque esses perfis, esse tipo de conteúdo, acaba reduzindo a complexidade que é a experiência humana a um conjunto de critério diagnóstico. E ainda tem um agravante, é pior, né, porque faz com que as pessoas passem a se identificar e a se autodiagnosticar com transtornos sem nenhum contexto clínico, sem nenhuma avaliação profissional. Então",
+   "resumo": "Argumenta que o formato simplifica o sofrimento e leva ao autodiagnóstico sem avaliação profissional.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 35.3,
+   "fim": 55.6,
+   "texto": "é muito importante, fundamental a gente lembrar que diagnóstico não é checklist, diagnóstico é processo, é escuta. E quando a gente transforma o DSM num conteúdo de entretenimento pra gerar engajamento, a gente acaba banalizando uma coisa que deveria estar sendo usada com responsabilidade, principalmente dentro do consultório e não como uma isca, né, pra vender o seu serviço. Só",
+   "resumo": "Defende que diagnóstico exige escuta e processo, e que usar o DSM como isca banaliza o conceito.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "RESS",
+   "ini": 55.6,
+   "fim": 91.2,
+   "texto": "que assim, não é que a gente não possa falar também sobre transtornos e diagnósticos, né, não tô demonizando quem cria esse tipo de conteúdo, falar sobre isso é sim importante. Educar a população, né, democratizar o acesso a esse tipo de informação, de conhecimento, é sim importante. A questão é como a gente faz isso. Então dá pra educar o público de uma forma acessível, ética e sensível. Dá pra gente falar sobre sofrimento psíquico sem transformar o outro numa categoria, né, Porque psicologia é muito mais sobre compreender e acompanhar, estar junto do que sobre rotular, né, e criar ali um estigma. Então,",
+   "resumo": "Faz a concessão: informar o público é válido, o essencial é fazê-lo com ética, sem rotular nem estigmatizar.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 91.2,
+   "fim": 100.0,
+   "texto": "quando o conteúdo vem desse lugar, é importante a gente pensar se ele realmente tá produzindo cuidado ou ele tá buscando só performance e engajamento.",
+   "resumo": "Encerra pedindo que se avalie se o conteúdo promove cuidado ou apenas busca engajamento.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "sabe aqueles perfis de / psicologia que so postam",
+ "gancho_fala": "Sabe aqueles perfis de psicologia que só postam listas de sintomas que eu carinhosamente apelidei de perfis da SM?",
+ "legenda": {
+  "texto": "Falar de psicologia nas redes vai muito além de listar sintomas. É sobre se comunicar com sensibilidade, ética e propósito. \n\nAs inscrições pro meu curso de Divulgação Ética e Slow Content abrem dia 31. Se você quer construir um perfil profissional com propósito (e sem apelar só pro DSM), vem comigo. Mais informações no link da bio 🤍",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Falar de psicologia nas redes vai muito além de listar sintomas. É sobre se comunicar com sensibilidade, ética e propósito."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "As inscrições pro meu curso de Divulgação Ética e Slow Content abrem dia 31. Se você quer construir um perfil profissional com propósito (e sem apelar só pro DSM), vem comigo. Mais informações no link da bio 🤍"
+   }
+  ],
+  "acrescenta": "Anuncia o curso de Divulgação Ética e Slow Content, com inscrições abertas no dia 31.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

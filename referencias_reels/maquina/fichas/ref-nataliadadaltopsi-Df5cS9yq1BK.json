@@ -1,0 +1,144 @@
+{
+ "id": "ref-nataliadadaltopsi-Df5cS9yq1BK",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "Df5cS9yq1BK",
+ "url": "https://www.instagram.com/reel/Df5cS9yq1BK/",
+ "data": "2026-11-18",
+ "duracao_s": 56.8,
+ "palavras": 171,
+ "visualizacoes": 45288,
+ "curtidas": 508,
+ "comentarios": 11,
+ "seguidores_perfil": 457000,
+ "razao": 1.066,
+ "alcance": 0.0991,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "termino-e-separacao",
+  "apego-e-dependencia-afetiva",
+  "psicologia-comportamental-e-cognitiva"
+ ],
+ "abordagens": [
+  "analise-do-comportamento",
+  "tcc"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Ensina quem não consegue terminar a agir como quem vai terminar, cuidando de si, até a dependência diminuir.",
+ "tese": "Agir como se já fosse terminar o relacionamento reduz a dependência e dá força para terminar de verdade.",
+ "crenca_contestada": "Que é preciso ter força ou vontade antes de agir.",
+ "virada": null,
+ "exemplo_central": "o finja até ser real aplicado a terminar a relação",
+ "forma_central": "LIG-1 | Agir como quem vai terminar enfraquece a dependência e dá força para terminar.",
+ "conceitos": [
+  "ativação-comportamental",
+  "dependência-emocional"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 5.3,
+   "texto": "Você quer terminar o relacionamento, mas não consegue ainda? Fica",
+   "resumo": "Pergunta a quem quer terminar e ainda não consegue.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PROM",
+   "ini": 5.3,
+   "fim": 14.0,
+   "texto": "nesse vídeo que eu vou te dar um truque da psicologia pra você conseguir.",
+   "resumo": "Promete um truque psicológico para isso.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 14.0,
+   "fim": 75.4,
+   "texto": "Você já ouviu aquela frase, finja até ser real? Pois é, coloca na sua cabeça que você vai terminar. Mesmo que você esteja muito longe disso e saiba que você não tem forças pra fazer isso agora. Mas começa a agir como se você fosse terminar. Dando mais atenção pra você mesma, priorizando suas amizades que você deixou de lado durante o relacionamento, retornando aos esportes, hobbies, momentos de prazer que você deixou de lado, vai fundo na sua carreira, nos seus estudos, entra naquela aula de inglês que você sempre quis e sempre deixou pra depois. Enfim, haja como se isso já fosse acontecer.",
+   "resumo": "Ensina a agir como se já fosse terminar: cuidar de si, retomar amigos, hobbies, carreira e estudos.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 75.4,
+   "fim": 88.3,
+   "texto": "Porque quando você menos perceber, a sua dependência já vai estar muito menor e você vai estar muito mais forte pra terminar.",
+   "resumo": "Garante que a dependência diminui e a força para terminar cresce sem se perceber.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 88.3,
+   "fim": 100.0,
+   "texto": "Se você já fez isso, comenta aqui embaixo se funcionou. E pra mais dicas de relacionamento, já me segue aqui.",
+   "resumo": "Pede relatos nos comentários e convida a seguir para mais dicas.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Truque infalivel da psicologia / pra conseguir terminar",
+ "gancho_fala": "Você quer terminar o relacionamento, mas não consegue ainda?",
+ "legenda": {
+  "texto": "O nome dessa técnica é ativação comportamental: é parar de esperar ter vontade ou forças para agir e começar a agir, mesmo sem vontade. \n\nComenta TERAPIA para conhecer meu time especializado em relacionamentos amorosos com Psis de confiança e valores variados ❤️‍🩹 \n\nOu clica no link da bio @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "O nome dessa técnica é ativação comportamental: é parar de esperar ter vontade ou forças para agir e começar a agir, mesmo sem vontade."
+   },
+   {
+    "b": "CTA",
+    "texto": "Comenta TERAPIA para conhecer meu time especializado em relacionamentos amorosos com Psis de confiança e valores variados ❤️‍🩹"
+   },
+   {
+    "b": "CTA",
+    "texto": "Ou clica no link da bio @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": "Dá o nome da técnica, ativação comportamental, e a define como agir mesmo sem vontade.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Comenta TERAPIA para conhecer meu time especializado em relacionamentos amorosos com Psis de confiança e valores variados ❤️‍🩹"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "analise-do-comportamento"
+ ]
+}

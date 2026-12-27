@@ -1,0 +1,143 @@
+{
+ "id": "ref-psimyrelaferracini-DW9FyUajq0V",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DW9FyUajq0V",
+ "url": "https://www.instagram.com/reel/DW9FyUajq0V/",
+ "data": "2026-04-10",
+ "duracao_s": 59.2,
+ "palavras": 173,
+ "visualizacoes": 66861,
+ "curtidas": 3829,
+ "comentarios": 19,
+ "seguidores_perfil": 55000,
+ "razao": 2.866,
+ "alcance": 1.2157,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "conversa-dificil-no-casal",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "LIS",
+ "gancho_tipo": "ordem_alerta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra, com frases prontas, como trocar acusações por relatos do próprio sentimento numa conversa de casal.",
+ "tese": "Em vez de cobrar ou acusar o outro, comunique como você se sente, pois isso abre espaço para conversa.",
+ "crenca_contestada": null,
+ "virada": "Depois dos exemplos, pergunta se a diferença é percebida e explica por que acusar gera defesa e sentir abre diálogo.",
+ "exemplo_central": "trocar 'você nunca me escuta' por 'às vezes não me sinto ouvida'",
+ "forma_central": "OPO-2 | Acusar e cobrar de um lado, comunicar o que sente do outro, com efeitos opostos na conversa.",
+ "conceitos": [
+  "comunicação-do-sentimento",
+  "acusação",
+  "defensividade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "APLIC",
+   "ini": 0.0,
+   "fim": 7.5,
+   "texto": "Ao invés de cobrar o outro, você pode dizer como você se sente.",
+   "resumo": "Apresenta a proposta central: dizer o que sente em lugar de cobrar o outro.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "EXEM",
+   "ini": 7.5,
+   "fim": 27.2,
+   "texto": "Por exemplo, ao invés de falar você nunca me escuta, você pode dizer às vezes quando a gente conversa eu não me sinto ouvida por você e eu gostaria que isso pudesse ser diferente. Ao",
+   "resumo": "Primeiro exemplo: reformula a queixa de não ser escutada como um relato de como se sente e do desejo de mudança.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 27.2,
+   "fim": 41.6,
+   "texto": "invés de falar você nunca me manda mensagem, você pode dizer eu sinto a sua falta e gostaria que a gente pudesse conversar mais.",
+   "resumo": "Segundo exemplo: transforma a queixa sobre mensagens em uma declaração de saudade e vontade de conversar mais.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "EXEM",
+   "ini": 41.6,
+   "fim": 67.1,
+   "texto": "Ao invés de dizer você não liga para mim, só liga para os outros, você pode dizer às vezes eu sinto que eu não sou tão importante para você, não sei se é sobre isso, mas gostaria que você soubesse como eu me sinto. Percebe",
+   "resumo": "Terceiro exemplo: converte a acusação de desinteresse em confissão de sentir-se pouco importante, sem certeza, mas querendo ser compreendida.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 67.1,
+   "fim": 87.9,
+   "texto": "a diferença? Quando você acusa e cobra esse outro, esse outro muitas vezes tende a se defender. Agora quando você comunica como você se sente, você abre espaço para que vocês possam conversar sobre isso. Não",
+   "resumo": "Compara os efeitos: acusar tende a gerar defesa, enquanto expor o sentimento abre espaço para conversar.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "RESS",
+   "ini": 87.9,
+   "fim": 100.0,
+   "texto": "é sobre não falar sobre o que te incomoda, é sobre a forma como você escolhe dizer a esse outro.",
+   "resumo": "Encerra esclarecendo que o ponto não é calar o incômodo, e sim escolher como dizê-lo.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "26labac / Ao inves de / cobrar o outro",
+ "gancho_fala": "Ao invés de cobrar o outro, você pode dizer como você se sente.",
+ "legenda": {
+  "texto": "💭 no fim, não é sobre não falar sobre o que te incomoda, mas sobre a forma como você escolhe dizer isso ao outro!",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "💭 no fim, não é sobre não falar sobre o que te incomoda, mas sobre a forma como você escolhe dizer isso ao outro!"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

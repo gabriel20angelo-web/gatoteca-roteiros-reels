@@ -1,0 +1,122 @@
+{
+ "id": "ref-psimyrelaferracini-DEzvS9bulxr",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DEzvS9bulxr",
+ "url": "https://www.instagram.com/reel/DEzvS9bulxr/",
+ "data": "2025-01-14",
+ "duracao_s": 39.2,
+ "palavras": 106,
+ "visualizacoes": 7337,
+ "curtidas": 183,
+ "comentarios": 9,
+ "seguidores_perfil": 55000,
+ "razao": 0.3145,
+ "alcance": 0.1334,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "agradar-os-outros",
+  "autoestima",
+  "comparacao-e-felicidade"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra que ninguém presta tanta atenção em nós, então o medo do julgamento alheio é desnecessário.",
+ "tese": "Não somos tão importantes para os outros quanto pensamos, e aceitar a nossa desimportância é libertador.",
+ "crenca_contestada": "Que os outros estão atentos ao que fazemos, postamos e vestimos.",
+ "virada": "Do exemplo de que não lembramos dos outros, o Reel vira para perguntar por que deixamos de agir com medo do julgamento.",
+ "exemplo_central": "não lembrar o que a última pessoa vista na rua ou num vídeo estava usando",
+ "forma_central": "SEN-5 | Não lembramos o que os outros usam, logo eles também não notam o que fazemos.",
+ "conceitos": [
+  "medo-do-julgamento"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 25.5,
+   "texto": "Você, por acaso, lembra que a última pessoa que você viu na rua, assistiu no Sisters ou num vídeo, estava fazendo ou usando? Muito provavelmente não, né? Isso",
+   "resumo": "Pede ao espectador que lembre o que a última pessoa vista estava usando, sugerindo que não lembra.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 25.5,
+   "fim": 58.5,
+   "texto": "porque nós não estamos prestando sempre tanta atenção assim no outro. E se não estamos prestando tanta atenção assim no outro, muito provavelmente o outro também não está prestando tanta atenção assim na gente. Então,",
+   "resumo": "Conclui por analogia que os outros também não prestam atenção em nós.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "PERG",
+   "ini": 58.5,
+   "fim": 82.1,
+   "texto": "por que você deixa de fazer aquilo que você quer, deixa de postar, deixa de usar, com medo do que o outro pode pensar? A",
+   "resumo": "Pergunta por que deixamos de fazer o que queremos por medo do julgamento alheio.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 82.1,
+   "fim": 100.0,
+   "texto": "verdade é que a gente não é tão importante assim. E aceitar a nossa desimportância é algo libertador.",
+   "resumo": "Fecha dizendo que não somos tão importantes e que aceitar isso liberta.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "ultima pessoa que viu na rua, / assistiu nos stories ou em um / video estava fazendo ou usando? / voce por acaso lembra o que a",
+ "gancho_fala": "Você, por acaso, lembra que a última pessoa que você viu na rua, assistiu no Sisters ou num vídeo, estava fazendo ou usando?",
+ "legenda": {
+  "texto": "não somos tão importantes assim, e no final, isso é algo bom 🩶",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "não somos tão importantes assim, e no final, isso é algo bom 🩶"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

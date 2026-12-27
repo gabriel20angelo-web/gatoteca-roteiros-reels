@@ -1,0 +1,143 @@
+{
+ "id": "ref-rafaelcenson-CzClMuArBg6",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "CzClMuArBg6",
+ "url": "https://www.instagram.com/reel/CzClMuArBg6/",
+ "data": "2023-10-30",
+ "duracao_s": 101.8,
+ "palavras": 276,
+ "visualizacoes": 1585,
+ "curtidas": 70,
+ "comentarios": 0,
+ "seguidores_perfil": 192000,
+ "razao": 0.1022,
+ "alcance": 0.0083,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "escrita-e-oficio-do-conteudo",
+  "habitos-e-repeticao",
+  "sentido-da-vida"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Diz que a paralisia diante da prática vem da falta de um porquê claro, e promete três respostas sobre o que é escrever.",
+ "tese": "O problema da prática diária é quase sempre um problema de princípio: falta saber por que se faz.",
+ "crenca_contestada": "Que a paralisia na prática se resolve com planejamento, etapas e referências.",
+ "virada": "Contrasta a culinária, onde o porquê é óbvio, com a escrita, onde a resposta é difícil.",
+ "exemplo_central": "o frango ou o pudim na culinária",
+ "forma_central": "LIG-5 | o jeito de praticar depende do para quê se pratica",
+ "conceitos": [
+  "prática-diária",
+  "porquê"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 13.4,
+   "texto": "O problema da prática é quase sempre um problema de princípio. Muitas vezes tentamos dominar uma certa habilidade e, apesar de todos os incentivos morais, espirituais e financeiros, nos vemos paralisados diante da prática diária dessa habilidade.",
+   "resumo": "Afirma que a paralisia diante da prática vem de uma falha de princípio.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 13.4,
+   "fim": 42.4,
+   "texto": "O plano está traçado, as etapas estabelecidas e as referências estudadas. Agora vai, mas não foi. Nessa hora, o desânimo bota sua mão pesada sobre nós e sopra. Por que diabos estou fazendo isso mesmo? E com isso, queremos dizer com frequência não só aquela atividade, mas toda a série de decisões que nos trouxe até ali. A sua vida parece errada. O seu drama é, no fundo, o drama de todos nós que preservamos alguma atenção na última década. Queremos",
+   "resumo": "Descreve o plano pronto que não sai do lugar, o desânimo e a dúvida sobre toda a trajetória.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 42.4,
+   "fim": 51.1,
+   "texto": "não apenas saber como fazer, mas por que estamos fazendo. Pois como você faz alguma coisa depende do porquê você faz essa coisa. Na",
+   "resumo": "Diz que queremos saber não só o como, mas o porquê, pois um depende do outro.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ANAL",
+   "ini": 51.1,
+   "fim": 61.2,
+   "texto": "culinária, a resposta é óbvia. O porquê de preparar o frango ou o pudim dessa ou daquela forma é porque só assim teremos esse ou aquele resultado.",
+   "resumo": "Usa a cozinha como caso em que o motivo da receita é evidente.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "VIRA",
+   "ini": 61.2,
+   "fim": 89.5,
+   "texto": "Mas quando falamos de escrita, a resposta não é tão simples assim. Quem quer viver da própria escrita na internet passa por muitos vales até chegar a uma resposta satisfatória. A dificuldade dessa resposta faz até uma lágrima tímida escorregar dos olhos, reconhecendo que talvez essa pergunta seja infantil. O que a prática trará as respostas? Pode ser. Você é livre para descobrir isso com o próprio sangue. Mas por que se você pode descobrir com o meu? Eu",
+   "resumo": "Vira para a escrita, onde o porquê é turvo, e se oferece a poupar o leitor do aprendizado doloroso.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "PROM",
+   "ini": 89.5,
+   "fim": 100.0,
+   "texto": "creio que há três respostas para a pergunta o que é escrever. Tense para aprender. Você já nasceu. Tense para aprender. Tense Baggage de proteção. Tense para aprender.",
+   "resumo": "Anuncia três respostas sobre o que é escrever, em trecho truncado.",
+   "funcao": "situar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / Porqueescrever? / O problema da pratica é quase sempre / um problema de principio",
+ "gancho_fala": "O problema da prática é quase sempre um problema de princípio.",
+ "legenda": {
+  "texto": "Para descobrir as três respostas, leia a newsletter de hoje. É gratuita. Link na bio.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Para descobrir as três respostas, leia a newsletter de hoje. É gratuita. Link na bio."
+   }
+  ],
+  "acrescenta": "Indica que as três respostas estão na newsletter gratuita.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Para descobrir as três respostas, leia a newsletter de hoje. É gratuita. Link na bio."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

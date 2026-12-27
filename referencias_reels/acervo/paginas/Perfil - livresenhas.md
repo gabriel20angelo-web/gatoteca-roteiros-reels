@@ -1,0 +1,222 @@
+---
+tipo: perfil
+gerada_por: gerar_paginas.py
+perfil: livresenhas
+reels_com_fala: 548
+---
+# livresenhas
+
+## Ficha
+- tipo: literatura
+- publico: leitoras jovens
+- o que vende: nada visível na amostra
+- anuncia para quem: sem dado
+- favorito: sem dado
+- seguidores: sem dado
+- situacao: concluído
+- ressalva: sem dado
+
+## Numeros
+- Reels com fala: 548; views, mediana: 174.938; views_z, mediana: -0,21.
+
+## Estruturas
+- ideia_unica: 134
+- lista: 62
+- narrativa: 47
+- comparacao: 15
+- pergunta_e_resposta: 8
+- circular: 4
+
+## Formato (ficha antiga, cobre poucos Reels)
+Sem registro.
+
+## Quadros fixos (titulos repetidos, propostos por regra)
+Sem registro.
+
+## O que rende nele (maior views_z, com a tese do Reel)
+- `DSBGeGMkcXu` (livresenhas, 4.175.378 views, views_z 5,19): 
+- `DaO6DfHNEhk` (livresenhas, 9.098.004 views, views_z 4,58): 
+- `C12n4uTPY55` (livresenhas, 1.770.261 views, views_z 4,21): 
+- `DZVKr3Cx568` (livresenhas, 6.508.478 views, views_z 3,98): 
+- `CrwptMfAej0` (livresenhas, 1.146.262 views, views_z 3,85): 
+- `DBerDfYPUZG` (livresenhas, 2.203.962 views, views_z 3,70): 
+
+## Discussoes em que aparece
+- [[Discussao D001|D001 Amor: escolha ou acaso]] (5 Reels)
+- [[Discussao D002|D002 Livro para recomendar]] (16 Reels)
+- [[Discussao D003|D003 Rotina que acumula tudo]] (3 Reels)
+- [[Discussao D004|D004 Trajetórias de mulheres estudiosas]] (3 Reels)
+- [[Discussao D005|D005 Personagens femininas bem escritas]] (4 Reels)
+- [[Discussao D006|D006 Quem realmente se importa]] (1 Reels)
+- [[Discussao D007|D007 Dar e receber na relação]] (1 Reels)
+- [[Discussao D008|D008 O que desejamos e escondemos]] (2 Reels)
+- [[Discussao D009|D009 Psicanálise: ciência ou não]] (1 Reels)
+- [[Discussao D010|D010 Amor e solidão]] (1 Reels)
+- [[Discussao D012|D012 Qual livro ler primeiro]] (7 Reels)
+- [[Discussao D013|D013 Qual filme ver primeiro]] (4 Reels)
+- [[Discussao D014|D014 Experiências que você já viveu]] (2 Reels)
+- [[Discussao D015|D015 O sentido da vida]] (3 Reels)
+- [[Discussao D016|D016 Dá para sem perder]] (2 Reels)
+- [[Discussao D017|D017 Vale ler esse romance]] (14 Reels)
+- [[Discussao D019|D019 Ser psicólogo na prática]] (1 Reels)
+- [[Discussao D020|D020 A relação consigo mesmo]] (1 Reels)
+- [[Discussao D023|D023 Sozinha e inteira]] (7 Reels)
+- [[Discussao D024|D024 O que não enxergamos]] (1 Reels)
+- [[Discussao D026|D026 Mudança: decidir ou ficar parado]] (2 Reels)
+- [[Discussao D027|D027 Limites do amor e da entrega]] (3 Reels)
+- [[Discussao D028|D028 O que ela vai fazer agora]] (5 Reels)
+- [[Discussao D029|D029 Calar ou sentir o que dói]] (2 Reels)
+- [[Discussao D030|D030 Como retratar e reconhecer abuso]] (1 Reels)
+- [[Discussao D031|D031 Qual leitura pesa mais]] (7 Reels)
+- [[Discussao D033|D033 Verdade, mentira e confiança]] (1 Reels)
+- [[Discussao D034|D034 Por que as pessoas agem assim]] (1 Reels)
+- [[Discussao D035|D035 Dá para amar sem se perder]] (3 Reels)
+- [[Discussao D036|D036 Por que o outro parece melhor]] (1 Reels)
+- [[Discussao D037|D037 Mães, filhas e o que se cala]] (1 Reels)
+- [[Discussao D039|D039 O que a leitura muda na gente]] (5 Reels)
+- [[Discussao D040|D040 Ler sem culpa nem cobrança]] (6 Reels)
+- [[Discussao D041|D041 Vale insistir num livro]] (9 Reels)
+- [[Discussao D042|D042 Vilania e força das personagens]] (1 Reels)
+- [[Discussao D043|D043 Viver o agora ou o sentido]] (2 Reels)
+- [[Discussao D044|D044 Mulher, feminismo e o que se cobra]] (1 Reels)
+- [[Discussao D045|D045 Como termina uma relação]] (1 Reels)
+- [[Discussao D046|D046 Insistir em quem não quer]] (2 Reels)
+- [[Discussao D047|D047 O que o medo faz com a vida]] (1 Reels)
+- [[Discussao D050|D050 Meninas e heroínas na tela]] (2 Reels)
+- [[Discussao D051|D051 Rotina e formação em psicologia]] (1 Reels)
+- [[Discussao D053|D053 Qual tipo de pessoa você já viveu]] (2 Reels)
+- [[Discussao D056|D056 Mulheres, culpa e lugar social]] (1 Reels)
+- [[Discussao D057|D057 Como começar e dar conta]] (2 Reels)
+- [[Discussao D059|D059 Ler muito em um único dia]] (13 Reels)
+- [[Discussao D060|D060 Do livro à adaptação]] (6 Reels)
+- [[Discussao D062|D062 Esse look funciona ou não]] (4 Reels)
+- [[Discussao D064|D064 Vale a pena ler]] (4 Reels)
+- [[Discussao D065|D065 Comédia romântica sem desconforto]] (3 Reels)
+- [[Discussao D066|D066 Vale a pena sem esperar nada]] (8 Reels)
+- [[Discussao D069|D069 Contar e viver uma história]] (4 Reels)
+- [[Discussao D070|D070 Namoro, date e constrangimento]] (1 Reels)
+- [[Discussao D073|D073 Ranking de coisas do corpo]] (1 Reels)
+- [[Discussao D074|D074 Amizade feminina versus romance]] (5 Reels)
+- [[Discussao D075|D075 Romance de filme versus real]] (1 Reels)
+- [[Discussao D076|D076 Estilo sob clima e cabelo]] (4 Reels)
+- [[Discussao D077|D077 Dia de comida sem dieta]] (1 Reels)
+- [[Discussao D078|D078 Felicidade possível e seus limites]] (1 Reels)
+- [[Discussao D081|D081 Seguir depois da perda]] (1 Reels)
+- [[Discussao D082|D082 Pertencimento e identidade]] (1 Reels)
+- [[Discussao D084|D084 O que cabe na viagem]] (4 Reels)
+- [[Discussao D085|D085 Conhecer o outro de verdade]] (1 Reels)
+- [[Discussao D086|D086 Quem é essa figura]] (1 Reels)
+- [[Discussao D087|D087 Casamento e submissão]] (1 Reels)
+- [[Discussao D088|D088 O que o personagem revela]] (1 Reels)
+- [[Discussao D091|D091 Mulher, corpo e envelhecimento]] (2 Reels)
+- [[Discussao D092|D092 O que muda ao ler]] (2 Reels)
+- [[Discussao D094|D094 Controlar tudo ou sentir]] (2 Reels)
+- [[Discussao D095|D095 Organizar a rotina]] (4 Reels)
+- [[Discussao D096|D096 O presente certo]] (3 Reels)
+- [[Discussao D097|D097 O que aconteceu, afinal]] (1 Reels)
+- [[Discussao D098|D098 Falar ou calar]] (1 Reels)
+- [[Discussao D099|D099 Vale o preço ou não]] (1 Reels)
+- [[Discussao D100|D100 Aproveitar festa sem se perder]] (1 Reels)
+- [[Discussao D102|D102 O que realmente atrai alguém]] (2 Reels)
+- [[Discussao D103|D103 Café: combinações e preferências]] (5 Reels)
+- [[Discussao D104|D104 O amor escapa ao estudo?]] (2 Reels)
+- [[Discussao D105|D105 Rejeição e vínculos que ferem]] (1 Reels)
+- [[Discussao D107|D107 Qual clássico ler primeiro]] (2 Reels)
+- [[Discussao D108|D108 Vale ver ou ler a adaptação?]] (8 Reels)
+- [[Discussao D110|D110 Idade, juventude e identidade]] (1 Reels)
+- [[Discussao D111|D111 Livros, autoras e amigo secreto]] (3 Reels)
+- [[Discussao D116|D116 Grupos e festivais de leitura]] (3 Reels)
+- [[Discussao D117|D117 Personagens e narrativas]] (1 Reels)
+- [[Discussao D118|D118 Treinar com estilo e rotina]] (4 Reels)
+- [[Discussao D119|D119 Repetição de padrões no amor]] (1 Reels)
+- [[Discussao D120|D120 Por onde começar a ler]] (1 Reels)
+- [[Discussao D121|D121 Perfeito ou real]] (2 Reels)
+- [[Discussao D122|D122 Literatura antiga e o presente]] (2 Reels)
+- [[Discussao D124|D124 E se você fosse outro]] (1 Reels)
+- [[Discussao D125|D125 Identidade, espaço e comunidade]] (1 Reels)
+- [[Discussao D126|D126 Livros que merecem o tempo]] (7 Reels)
+- [[Discussao D127|D127 Objetos da casa revelam quem mora]] (3 Reels)
+- [[Discussao D130|D130 Compras e marcas de influenciadoras]] (2 Reels)
+- [[Discussao D131|D131 Manter a rotina saudável fora do eixo]] (1 Reels)
+- [[Discussao D133|D133 Saudade da infância]] (1 Reels)
+- [[Discussao D135|D135 Como a obra muda com o olhar]] (3 Reels)
+- [[Discussao D138|D138 Livros que marcam a vida]] (6 Reels)
+- [[Discussao D140|D140 O que chegou nesta semana]] (5 Reels)
+- [[Discussao D142|D142 O que há dentro da caixa]] (1 Reels)
+- [[Discussao D143|D143 Por onde começar a ler]] (3 Reels)
+- [[Discussao D145|D145 Livros, lugares e novidades]] (6 Reels)
+- [[Discussao D146|D146 Protagonismo feminino nas histórias]] (1 Reels)
+- [[Discussao D147|D147 Rotina de cuidado e noite]] (4 Reels)
+- [[Discussao D148|D148 Ser mulher: vidas e violência]] (1 Reels)
+- [[Discussao D149|D149 Raiva e representação feminina]] (1 Reels)
+- [[Discussao D151|D151 Infância e vida adulta]] (1 Reels)
+- [[Discussao D158|D158 Livro que mudou o olhar]] (1 Reels)
+- [[Discussao D159|D159 O que um livro pode mudar]] (4 Reels)
+- [[Discussao D160|D160 Dá para fazer em casa]] (3 Reels)
+- [[Discussao D162|D162 Mulheres nas séries]] (1 Reels)
+- [[Discussao D163|D163 Qual tipo você é]] (1 Reels)
+- [[Discussao D165|D165 Arte, angústia e criação]] (1 Reels)
+- [[Discussao D168|D168 Olhar sobre pinturas e obras]] (1 Reels)
+- [[Discussao D169|D169 Quem é a criadora]] (2 Reels)
+- [[Discussao D171|D171 Desculpas e esquecimentos do cotidiano]] (1 Reels)
+- [[Discussao D173|D173 Pequenos prazeres e dores]] (2 Reels)
+- [[Discussao D174|D174 Corpo feminino e sinais]] (1 Reels)
+- [[Discussao D175|D175 Quem vence o duelo]] (2 Reels)
+- [[Discussao D181|D181 Tatuagem e escolhas marcadas]] (1 Reels)
+- [[Discussao D182|D182 Look que funciona ou não]] (6 Reels)
+- [[Discussao D184|D184 Skincare entrega o que promete]] (3 Reels)
+- [[Discussao D185|D185 Cuidado diário com o corpo]] (3 Reels)
+- [[Discussao D186|D186 Voltar a ler sem forçar]] (2 Reels)
+- [[Discussao D188|D188 Distopia e o mundo de hoje]] (1 Reels)
+- [[Discussao D190|D190 Porta de entrada na obra]] (2 Reels)
+- [[Discussao D191|D191 Vale a pena comprar]] (2 Reels)
+- [[Discussao D196|D196 Qual série ver]] (2 Reels)
+- [[Discussao D197|D197 Escolhas de jantar e encontro]] (2 Reels)
+- [[Discussao D200|D200 O que vem a seguir]] (1 Reels)
+- [[Discussao D201|D201 Autoria e destino dos livros]] (4 Reels)
+- [[Discussao D203|D203 Casa com a cara de quem mora]] (1 Reels)
+- [[Discussao D204|D204 Escolha das próximas leituras]] (5 Reels)
+- [[Discussao D205|D205 Representação em séries e HQs]] (2 Reels)
+- [[Discussao D206|D206 Vazio e tempo que passa]] (1 Reels)
+- [[Discussao D207|D207 Amor e personagens femininas]] (2 Reels)
+- [[Discussao D210|D210 Terror e manias que irritam]] (1 Reels)
+- [[Discussao D211|D211 Aventura sem saber o destino]] (2 Reels)
+- [[Discussao D212|D212 Vale ler suspense]] (8 Reels)
+- [[Discussao D214|D214 Vale assinar clube ou assinatura]] (1 Reels)
+- [[Discussao D215|D215 Promessas e balanço do ano]] (1 Reels)
+- [[Discussao D217|D217 Obra curta ou longa]] (6 Reels)
+- [[Discussao D218|D218 Utilidade e valor da arte]] (3 Reels)
+- [[Discussao D219|D219 Salada e comida na dieta]] (3 Reels)
+- [[Discussao D220|D220 Conversa difícil e despedida]] (1 Reels)
+- [[Discussao D222|D222 Letra, música e literatura]] (1 Reels)
+- [[Discussao D227|D227 Hábitos simples de cuidado]] (2 Reels)
+- [[Discussao D229|D229 Aprender sem medo de errar]] (1 Reels)
+- [[Discussao D232|D232 Memória e esquecimento]] (2 Reels)
+- [[Discussao D234|D234 Fofoca e literatura]] (1 Reels)
+- [[Discussao D237|D237 O que cabe na bolsa]] (1 Reels)
+- [[Discussao D238|D238 Rotina de cabelo]] (2 Reels)
+- [[Discussao D240|D240 Finais e protagonistas]] (1 Reels)
+- [[Discussao D243|D243 Abuso em hospital psiquiátrico]] (1 Reels)
+- [[Discussao D244|D244 Favoritos do mês]] (1 Reels)
+- [[Discussao D245|D245 Escolher a bolsa e o look]] (1 Reels)
+- [[Discussao D246|D246 Literatura: respostas ou dúvidas]] (3 Reels)
+- [[Discussao D247|D247 Festival e feira]] (1 Reels)
+- [[Discussao D254|D254 Romance leve com profundidade]] (4 Reels)
+- [[Discussao D256|D256 Quem é essa moça e esse rapaz]] (1 Reels)
+- [[Discussao D258|D258 Mulheres e cinema feminista]] (1 Reels)
+- [[Discussao D259|D259 Vale testar esse produto]] (1 Reels)
+- [[Discussao D260|D260 Música, medo de cantar e ouvir]] (1 Reels)
+- [[Discussao D261|D261 Escolher livro pela capa]] (5 Reels)
+- [[Discussao D262|D262 Adaptação melhora a personagem]] (1 Reels)
+- [[Discussao D263|D263 Gírias e conversa tensa]] (1 Reels)
+- [[Discussao D266|D266 O que a capa diz do livro]] (2 Reels)
+- [[Discussao D276|D276 Leitura profunda do cinema]] (1 Reels)
+- [[Discussao D283|D283 Argila e corpo: o ponto certo]] (1 Reels)
+- [[Discussao D285|D285 Vale ler livro que pesa]] (3 Reels)
+- [[Discussao D290|D290 Surpresa guardada no vídeo]] (1 Reels)
+- [[Discussao D292|D292 Ex certa ou culpada]] (1 Reels)
+- [[Discussao D293|D293 Paixão e loucura]] (1 Reels)
+- [[Discussao D295|D295 Livrarias e encontros]] (1 Reels)
+- [[Discussao D298|D298 Leitura diária como vício]] (1 Reels)
+
+Ressalva: views dependem de impulsionamento e de data; leitura de tendencia, nao de causa. Pagina gerada por script, refeita a cada rodada; nao editar a mao.

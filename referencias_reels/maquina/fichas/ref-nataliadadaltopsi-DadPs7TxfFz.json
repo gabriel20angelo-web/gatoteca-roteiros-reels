@@ -1,0 +1,178 @@
+{
+ "id": "ref-nataliadadaltopsi-DadPs7TxfFz",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DadPs7TxfFz",
+ "url": "https://www.instagram.com/reel/DadPs7TxfFz/",
+ "data": "2026-07-06",
+ "duracao_s": 51.7,
+ "palavras": 163,
+ "visualizacoes": 43207,
+ "curtidas": 848,
+ "comentarios": 5,
+ "seguidores_perfil": 457000,
+ "razao": 1.017,
+ "alcance": 0.0945,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "conversa-dificil-no-casal",
+  "ressentimento-e-perdao"
+ ],
+ "abordagens": [
+  "autoajuda"
+ ],
+ "formato": "LIS",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Uma lista ranqueada de cinco hábitos comuns que desgastam um casal sem que as pessoas percebam.",
+ "tese": "Cinco atitudes aparentemente normais sabotam o relacionamento: esperar que o amor não exija esforço, delegar a felicidade ao parceiro, comparar, punir com silêncio e guardar mágoas.",
+ "crenca_contestada": "Que o amor verdadeiro dispensa esforço e que certos comportamentos cotidianos são inofensivos.",
+ "virada": null,
+ "exemplo_central": "o silêncio usado como punição",
+ "forma_central": "COM-1 | Cinco atitudes de um mesmo tipo são listadas em ordem, uma a uma, como ameaças ao casal.",
+ "conceitos": [
+  "comparacao",
+  "silencio-punitivo",
+  "mágoa-acumulada"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 6.7,
+   "texto": "Cinco atitudes que parecem normais, mas estão destruindo o seu relacionamento.",
+   "resumo": "Abre anunciando um ranking de condutas corriqueiras que prejudicam o casal.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ITEM",
+   "ini": 6.7,
+   "fim": 23.9,
+   "texto": "Em quinto lugar, achar que o amor verdadeiro não vai te demandar esforço. Esse é o maior mito. Todo relacionamento saudável é construído a cada dia com escolhas.",
+   "resumo": "Aponta como mito a ideia de que amar de verdade não pede empenho diário.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 23.9,
+   "fim": 36.2,
+   "texto": "Em quarto lugar, achar que só ele tem que te fazer feliz. Quando, na verdade, isso também é responsabilidade sua. Em",
+   "resumo": "Devolve à própria pessoa parte da responsabilidade por seu bem-estar, em vez de cobrar tudo do parceiro.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 36.2,
+   "fim": 52.1,
+   "texto": "terceiro lugar, comparar o seu parceiro com outras pessoas. Ah, é porque o marido da minha amiga faz isso. A comparação não motiva, ela humilha.",
+   "resumo": "Diz que comparar o companheiro com terceiros desmotiva e rebaixa em vez de estimular.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ITEM",
+   "ini": 52.1,
+   "fim": 68.1,
+   "texto": "Em segundo lugar, usar o silêncio como punição. Ficar de cara fechada, esperando o outro adivinhar o que aconteceu, não resolve nada. Só aumenta a distância. E",
+   "resumo": "Mostra que calar de propósito para ser decifrado só amplia o afastamento.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "CTA",
+   "ini": 68.1,
+   "fim": 76.1,
+   "texto": "antes de eu revelar o primeiro lugar, não esquece de me seguir. E",
+   "resumo": "Pede que o espectador siga o perfil antes de saber o item principal.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 7,
+   "b": "ITEM",
+   "ini": 76.1,
+   "fim": 94.5,
+   "texto": "em primeiro lugar, guardar o que te machucou. Você engole e finge que passou, mas na próxima briga isso volta ainda mais forte. Isso não é paciência, é acúmulo. E",
+   "resumo": "Fecha o ranking com o hábito de engolir a dor, que reaparece maior depois e vira acúmulo.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "CTA",
+   "ini": 94.5,
+   "fim": 100.0,
+   "texto": "pra mais vídeos como esse, segue meu perfil.",
+   "resumo": "Encerra convidando a seguir o perfil para mais conteúdo parecido.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "5 ATITUDES OUE ESTAO / DESTRUINDO SUA RELACAO / Nadaétao / nossos sonhos / 3- / Psidg / 5- / nosso,quanto",
+ "gancho_fala": "Cinco atitudes que parecem normais, mas estão destruindo o seu relacionamento.",
+ "legenda": {
+  "texto": "Antes de seguir qualquer conselho sobre relacionamentos, pergunte: quem está ensinando isso?\n\nHoje, qualquer pessoa pode ligar uma câmera e falar como se fosse especialista. Mas opinião não é conhecimento. Experiência pessoal não substitui formação. E um vídeo viral não vira verdade só porque teve milhões de visualizações.\n\nRelacionamentos são complexos. Envolvem emoções, comportamento, história de vida, padrões de apego, comunicação e saúde mental. Quando você segue orientações sem fundamento, pode acabar normalizando o que faz mal e acreditando que comportamentos saudáveis são “errados”.\n\nTerapia focada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Antes de seguir qualquer conselho sobre relacionamentos, pergunte: quem está ensinando isso?"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Hoje, qualquer pessoa pode ligar uma câmera e falar como se fosse especialista. Mas opinião não é conhecimento. Experiência pessoal não substitui formação. E um vídeo viral não vira verdade só porque teve milhões de visualizações."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Relacionamentos são complexos. Envolvem emoções, comportamento, história de vida, padrões de apego, comunicação e saúde mental. Quando você segue orientações sem fundamento, pode acabar normalizando o que faz mal e acreditando que comportamentos saudáveis são “errados”."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Terapia focada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": "Alerta para checar a formação de quem aconselha sobre relações e para o risco de normalizar o que faz mal.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "apego"
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DVJrH4Djv-A",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DVJrH4Djv-A",
+ "url": "https://www.instagram.com/reel/DVJrH4Djv-A/",
+ "data": "2026-02-24",
+ "duracao_s": 324.5,
+ "palavras": 723,
+ "visualizacoes": 58978,
+ "curtidas": 2351,
+ "comentarios": 115,
+ "seguidores_perfil": 55000,
+ "razao": 2.5965,
+ "alcance": 1.0723,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "etica-do-psicologo",
+  "manipulacao-e-poder",
+  "profissao-do-psicologo",
+  "relacao-terapeutica"
+ ],
+ "abordagens": [
+  "gestalt"
+ ],
+ "formato": "REA",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Uma psicóloga comenta a condenação de um ex-psicólogo por abuso de pacientes adolescentes e critica o silêncio das instituições, orientando pacientes e colegas sobre como agir.",
+ "tese": "A psicologia não pode proteger a si mesma mais do que protege as vítimas: diante do abuso de poder na clínica, instituições e profissionais precisam nomear o caso, e o silêncio é uma escolha.",
+ "crenca_contestada": "A de que uma nota genérica da instituição, ou o silêncio individual, é neutro e basta diante de um caso de abuso na clínica.",
+ "virada": "Passa do relato do caso e da condenação para a crítica ao silêncio coletivo das instituições e dos profissionais da abordagem.",
+ "exemplo_central": "o caso do ex-psicólogo condenado a 37 anos em Juiz de Fora",
+ "forma_central": "ESC-1 | Se a instituição e os profissionais não nomeiam o abuso, diluem o caso e protegem mais o agressor do que as vítimas.",
+ "conceitos": [
+  "abuso-de-poder",
+  "assimetria-da-relação",
+  "transferência",
+  "silêncio-institucional"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CASO",
+   "ini": 0.0,
+   "fim": 22.0,
+   "texto": "O ex-psicólogo Rodrigo Bastos, de 55 anos, foi condenado a 37 anos de prisão por duas pacientes adolescentes em Juiz de Fora. Essa sentença foi proferida recentemente, agora em dezembro de 2025, pelo juiz da primeira vara criminal da comarca de Juiz de Fora. Além da pena de reclusão em regime fechado, inicialmente, ele também foi condenado por fraude, porque tentou justificar as condutas como sendo parte do tratamento psicológico, entre muitas aspas. Segundo essa sentença, ele vai ter que pagar 25 dias multa, num valor estimado em cerca de R$ 2.000. De acordo com os depoimentos das vítimas e também de algumas testemunhas, durante as sessões ele iniciava conversas de cunho, tocava partes íntimas das pacientes e propunha relações também. Ele atuava como psicólogo de crianças e adolescentes e também como professor em cursos de psicologia, gestaltoterapia, curso de teatro, de palhaçaria. Ou seja, ele ocupava múltiplos espaços de confiança, de influência e também de poder. Por",
+   "resumo": "Relata a condenação do ex-psicólogo, as penas e as acusações das pacientes, destacando os vários espaços de poder que ele ocupava.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 22.0,
+   "fim": 32.1,
+   "texto": "que eu estou falando sobre isso? Porque isso é um abuso de poder dentro de uma relação que já é por si só, por natureza, assimétrica. A terapia envolve também confiança, vulnerabilidade, transferência. O paciente já chega muitas vezes mais fragilizado, entrega partes muito sensíveis da história dele, né? Ele se abre de uma maneira ali muito significativa. E quando o profissional atravessa esse limite, isso é uma violência, principalmente dessa forma. O",
+   "resumo": "Explica por que o caso é abuso de poder: a terapia é assimétrica, apoiada em confiança e vulnerabilidade, e cruzar esse limite é violência.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 32.1,
+   "fim": 34.3,
+   "texto": "registro profissional dele foi suspenso no início do processo, quando as denúncias vieram à tona.",
+   "resumo": "Informa que o registro profissional do acusado foi suspenso quando as denúncias surgiram.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 34.3,
+   "fim": 80.8,
+   "texto": "Mas o que me chama muita atenção e o que me fez, inclusive, gravar este vídeo é que muita gente não sabia disso. E por não saber, muitas pessoas continuaram, inclusive, indicando o trabalho dele. Simplesmente porque não tinham uma informação clara sobre isso. E aí entra um ponto que me atravessou muito também nessa situação, nessa história, que é a relação das instituições e o silêncio coletivo diante desse fato. Eu sou associada à ABG, Associação Brasileira de Gestalt de Terapia. E diante de tudo isso, houve apenas uma nota muito genérica, sem citar o nome, sem contextualizar o caso, sem um posicionamento claro sobre a gravidade do que aconteceu. Uma nota muito vaga, que inclusive foi publicada bem tardiamente, depois que o caso já estava sendo amplamente noticiado pelas mídias. E isso me incomodou profundamente, porque quando a gente não nomeia, a gente dilui. Quando a gente não fala de forma clara, quando a gente fala de uma maneira genérica, ampla demais, parece que a gente está tentando proteger muito mais o criminoso ou alguma instituição do que as próprias vítimas. Parece que a gente está mais preocupado com isso do que orientar propriamente a comunidade. Muitos profissionais também, não só a instituição, mas muitos profissionais da própria abordagem permaneceram em silêncio. Pouquíssimas pessoas se posicionaram publicamente. Pouquíssimas pessoas usaram esse caso também para trazer uma discussão sobre ética ou sobre abuso de poder, para refletir sobre isso no contexto da clínica. E não só da clínica, né, gente, porque a gente sabe que isso não acontece só nesse contexto. Isso acontece onde existe hierarquia, onde existe vulnerabilidade, onde existe uma relação de confiança. Então isso acontece nas universidades, isso acontece em supervisões, isso acontece em grupos de formação. Isso me preocupa muito. Então como psicóloga eu me sinto no dever de falar, não por sensacionalismo ou para pegar carona num tema polêmico, mas por uma questão ética mesmo. A psicologia não pode ficar tentando se proteger mais do que protege as próprias vítimas. Se",
+   "resumo": "Critica a nota tardia e vaga da associação e o silêncio de muitos colegas, argumentando que não nomear dilui o caso e que o problema ocorre onde há hierarquia.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "APLIC",
+   "ini": 80.8,
+   "fim": 94.5,
+   "texto": "você é paciente, né, se lembre que você pode também questionar o seu terapeuta. Não estou dizendo aqui de maneira nenhuma que foi responsabilidade das vítimas, né, mas eu gostaria de lembrar que sim, você pode interromper um processo que está te deixando desconfortável. Você pode e deve denunciar. Nenhum profissional está acima da lei ou acima do código de ética. E se você é estudante ou profissional de psicologia, saiba que o seu silêncio ou o seu não posicionamento também é uma escolha, e muitas vezes uma escolha que mantém essas estruturas adoecidas, mantém essas estruturas intactas. A",
+   "resumo": "Orienta pacientes a questionar, interromper e denunciar, e cobra de estudantes e profissionais que o silêncio também é uma escolha.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 94.5,
+   "fim": 100.0,
+   "texto": "ética não é só um documento bonito, um código de ética, um PDF, um documento impresso. A ética é essa prática, é nomear, é conseguir olhar para dentro da nossa própria categoria e também tecer críticas quando for necessário.",
+   "resumo": "Fecha dizendo que ética é prática de nomear e criticar a própria categoria, não apenas um documento.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "ex-psicologo Rodrigo / Bastos,decinquentae / cinco anos,foi condenado a / Bastos, de cinquenta e",
+ "gancho_fala": "O ex-psicólogo Rodrigo Bastos, de 55 anos, foi condenado a 37 anos de prisão por duas pacientes adolescentes em Juiz de Fora.",
+ "legenda": {
+  "texto": "Foi assegurado ao réu o direito de recorrer em liberdade, o que significa que ele está solto. E ainda há preocupação de que haja mais vítimas desconhecidas. \n\nLink para reportagem com todas as informações sobre o caso: https://tribunademinas.com.br/noticias/cidade/16-01-2026/ex-psicologo-condenado-37-anos.html?amp=1",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Foi assegurado ao réu o direito de recorrer em liberdade, o que significa que ele está solto. E ainda há preocupação de que haja mais vítimas desconhecidas."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Link para reportagem com todas as informações sobre o caso: https://tribunademinas.com.br/noticias/cidade/16-01-2026/ex-psicologo-condenado-37-anos.html?amp=1"
+   }
+  ],
+  "acrescenta": "Informa que o réu recorre em liberdade, com receio de outras vítimas, e traz o link da reportagem.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "gestalt"
+ ]
+}

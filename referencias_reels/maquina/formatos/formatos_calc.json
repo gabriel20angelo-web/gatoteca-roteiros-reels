@@ -1,0 +1,1457 @@
+{
+ "_global": {
+  "n": 419,
+  "razao_mediana": 1.0,
+  "alcance_mediano": 0.2961,
+  "regra_marca": "bom nas duas = razao >= 1 e alcance >= mediana global; so razao; so alcance; nenhuma (n>=2)",
+  "reels_sem_formato": 95
+ },
+ "EXP": {
+  "codigo": "EXP",
+  "nome": "explicação de conceito ou mecanismo",
+  "gera_maquina": true,
+  "n": 55,
+  "amostra": "ok",
+  "razao_mediana": 0.89,
+  "alcance_mediano": 0.3081,
+  "duracao_s_mediana": 79.0,
+  "blocos_mediana": 6,
+  "perfis": 7,
+  "vira": {
+   "reels_com": 10,
+   "pct_reels": 18,
+   "posicao_pct_mediana": 52.0
+  },
+  "cta": {
+   "reels_com": 13,
+   "pct_reels": 24,
+   "posicao_pct_mediana": 92.0
+  },
+  "primeiro_bloco": [
+   [
+    "PERG",
+    17
+   ],
+   [
+    "TESE",
+    14
+   ],
+   [
+    "CENA",
+    7
+   ]
+  ],
+  "gancho_tipo": [
+   [
+    "pergunta",
+    20
+   ],
+   [
+    "afirmação forte",
+    15
+   ],
+   [
+    "referência",
+    9
+   ]
+  ],
+  "esqueletos": [],
+  "esqueletos_unicos": 55,
+  "esqueletos_funcao": [
+   {
+    "esqueleto": "prender > explicar",
+    "n": 4,
+    "amostra_pequena": true,
+    "razao_mediana": 0.16,
+    "alcance_mediano": 0.0408,
+    "marca": "nenhuma",
+    "faixas_seguidores": {
+     ">100 mil": 3,
+     "10 a 100 mil": 1
+    },
+    "exemplos": [
+     "DVKQ3Qckeh9",
+     "CidhoAjgqTy",
+     "C_s5PUOPDKM"
+    ]
+   },
+   {
+    "esqueleto": "prender > explicar > fechar",
+    "n": 3,
+    "amostra_pequena": true,
+    "razao_mediana": 2.13,
+    "alcance_mediano": 0.4277,
+    "marca": "bom nas duas",
+    "faixas_seguidores": {
+     ">100 mil": 1,
+     "10 a 100 mil": 1,
+     "<10 mil": 1
+    },
+    "exemplos": [
+     "DgtH8O5p8Td",
+     "DcRye92NLPS",
+     "Db5tWCYu3KX"
+    ]
+   },
+   {
+    "esqueleto": "explicar > prender > explicar > fechar",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 0.94,
+    "alcance_mediano": 0.7575,
+    "marca": "so alcance",
+    "faixas_seguidores": {
+     "10 a 100 mil": 1,
+     "<10 mil": 1
+    },
+    "exemplos": [
+     "Dc_Eo6fOrmh",
+     "DTQQCBLDqNb"
+    ]
+   },
+   {
+    "esqueleto": "prender > explicar > aplicar",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 0.82,
+    "alcance_mediano": 0.3398,
+    "marca": "so alcance",
+    "faixas_seguidores": {
+     "10 a 100 mil": 2
+    },
+    "exemplos": [
+     "DHqoMZDR3xt",
+     "Cq8xpjLgM0U"
+    ]
+   },
+   {
+    "esqueleto": "prender > explicar > aplicar > fechar",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 0.64,
+    "alcance_mediano": 0.6869,
+    "marca": "so alcance",
+    "faixas_seguidores": {
+     "<10 mil": 1,
+     "10 a 100 mil": 1
+    },
+    "exemplos": [
+     "DdjosXKN_Fc",
+     "CkrC-oGAJM4"
+    ]
+   }
+  ],
+  "esqueletos_funcao_unicos": 42,
+  "faixas_seguidores": {
+   "<10 mil": 15,
+   "10 a 100 mil": 15,
+   ">100 mil": 25
+  },
+  "exemplos": [
+   "DfVSVGRtaaD",
+   "DdYzWNcRpfS",
+   "DdkW1BBscg_",
+   "DdnAKFmBUWb",
+   "DgtH8O5p8Td"
+  ]
+ },
+ "CON": {
+  "codigo": "CON",
+  "nome": "conselho ou reflexão em fala direta",
+  "gera_maquina": true,
+  "n": 79,
+  "amostra": "ok",
+  "razao_mediana": 0.98,
+  "alcance_mediano": 0.4385,
+  "duracao_s_mediana": 57.0,
+  "blocos_mediana": 4,
+  "perfis": 6,
+  "vira": {
+   "reels_com": 22,
+   "pct_reels": 28,
+   "posicao_pct_mediana": 47.0
+  },
+  "cta": {
+   "reels_com": 4,
+   "pct_reels": 5,
+   "posicao_pct_mediana": 89.0
+  },
+  "primeiro_bloco": [
+   [
+    "TESE",
+    54
+   ],
+   [
+    "PERG",
+    16
+   ],
+   [
+    "CENA",
+    3
+   ]
+  ],
+  "gancho_tipo": [
+   [
+    "afirmação forte",
+    43
+   ],
+   [
+    "pergunta",
+    17
+   ],
+   [
+    "ordem, alerta ou convite",
+    10
+   ]
+  ],
+  "esqueletos": [
+   {
+    "esqueleto": "TESE > MEC > SINT",
+    "n": 4,
+    "amostra_pequena": true,
+    "razao_mediana": 1.11,
+    "alcance_mediano": 0.4722,
+    "marca": "bom nas duas",
+    "faixas_seguidores": {
+     "10 a 100 mil": 4
+    },
+    "exemplos": [
+     "DY2PUONOB36",
+     "Cbs3ON2g8Fc",
+     "CcgqkwbgvgP"
+    ]
+   },
+   {
+    "esqueleto": "TESE > CENA > VIRA > SINT",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 6.58,
+    "alcance_mediano": 6.0722,
+    "marca": "bom nas duas",
+    "faixas_seguidores": {
+     "10 a 100 mil": 1,
+     "<10 mil": 1
+    },
+    "exemplos": [
+     "DZIGMGLuNyk",
+     "DfYLczZOoIN"
+    ]
+   },
+   {
+    "esqueleto": "TESE > MEC > APLIC",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 0.48,
+    "alcance_mediano": 0.2049,
+    "marca": "nenhuma",
+    "faixas_seguidores": {
+     "10 a 100 mil": 2
+    },
+    "exemplos": [
+     "DRhk-l5jlqV",
+     "C6erX-dP1uU"
+    ]
+   }
+  ],
+  "esqueletos_unicos": 71,
+  "esqueletos_funcao": [
+   {
+    "esqueleto": "prender > explicar > fechar",
+    "n": 11,
+    "amostra_pequena": false,
+    "razao_mediana": 1.12,
+    "alcance_mediano": 0.4746,
+    "marca": "bom nas duas",
+    "faixas_seguidores": {
+     "10 a 100 mil": 10,
+     ">100 mil": 1
+    },
+    "exemplos": [
+     "Dcdxyb7Ovua",
+     "DY2PUONOB36",
+     "DH6xQUQvq9P"
+    ]
+   },
+   {
+    "esqueleto": "prender > explicar > aplicar > fechar",
+    "n": 4,
+    "amostra_pequena": true,
+    "razao_mediana": 1.11,
+    "alcance_mediano": 7.8819,
+    "marca": "bom nas duas",
+    "faixas_seguidores": {
+     "<10 mil": 3,
+     "10 a 100 mil": 1
+    },
+    "exemplos": [
+     "DQUECPIDsBt",
+     "DfTM6vKuugU",
+     "DfPeyDxO8EY"
+    ]
+   },
+   {
+    "esqueleto": "prender > explicar > virar > fechar",
+    "n": 4,
+    "amostra_pequena": true,
+    "razao_mediana": 0.61,
+    "alcance_mediano": 0.2593,
+    "marca": "nenhuma",
+    "faixas_seguidores": {
+     "10 a 100 mil": 3,
+     ">100 mil": 1
+    },
+    "exemplos": [
+     "DUnxdJ1Dvjc",
+     "DgxUQqmBTHy",
+     "DKABTMeOzk1"
+    ]
+   },
+   {
+    "esqueleto": "prender > explicar > aplicar",
+    "n": 3,
+    "amostra_pequena": true,
+    "razao_mediana": 0.45,
+    "alcance_mediano": 0.1912,
+    "marca": "nenhuma",
+    "faixas_seguidores": {
+     "10 a 100 mil": 3
+    },
+    "exemplos": [
+     "DRhk-l5jlqV",
+     "C6erX-dP1uU",
+     "DO60TkLjqlp"
+    ]
+   },
+   {
+    "esqueleto": "prender > explicar > provar > fechar",
+    "n": 3,
+    "amostra_pequena": true,
+    "razao_mediana": 1.34,
+    "alcance_mediano": 0.5697,
+    "marca": "bom nas duas",
+    "faixas_seguidores": {
+     "10 a 100 mil": 2,
+     ">100 mil": 1
+    },
+    "exemplos": [
+     "DaxrMRUuK1X",
+     "DWT4cgpDrxv",
+     "DWbuvTOEVCa"
+    ]
+   }
+  ],
+  "esqueletos_funcao_unicos": 43,
+  "faixas_seguidores": {
+   "<10 mil": 11,
+   ">100 mil": 11,
+   "10 a 100 mil": 57
+  },
+  "exemplos": [
+   "Dcv9X4vOKOV",
+   "DQUECPIDsBt",
+   "DT20XrcjkDn",
+   "DIcbHGPJbcQ",
+   "Dadx9lUpk5P"
+  ]
+ },
+ "POL": {
+  "codigo": "POL",
+  "nome": "opinião que contesta crença comum",
+  "gera_maquina": true,
+  "n": 43,
+  "amostra": "ok",
+  "razao_mediana": 0.88,
+  "alcance_mediano": 0.093,
+  "duracao_s_mediana": 90.0,
+  "blocos_mediana": 5,
+  "perfis": 5,
+  "vira": {
+   "reels_com": 14,
+   "pct_reels": 33,
+   "posicao_pct_mediana": 25.0
+  },
+  "cta": {
+   "reels_com": 9,
+   "pct_reels": 21,
+   "posicao_pct_mediana": 91.0
+  },
+  "primeiro_bloco": [
+   [
+    "TESE",
+    23
+   ],
+   [
+    "PERG",
+    10
+   ],
+   [
+    "CREN",
+    5
+   ]
+  ],
+  "gancho_tipo": [
+   [
+    "afirmação forte",
+    27
+   ],
+   [
+    "pergunta",
+    6
+   ],
+   [
+    "referência",
+    4
+   ]
+  ],
+  "esqueletos": [],
+  "esqueletos_unicos": 43,
+  "esqueletos_funcao": [
+   {
+    "esqueleto": "prender > explicar > fechar",
+    "n": 3,
+    "amostra_pequena": true,
+    "razao_mediana": 1.52,
+    "alcance_mediano": 0.1394,
+    "marca": "so razao",
+    "faixas_seguidores": {
+     ">100 mil": 2,
+     "10 a 100 mil": 1
+    },
+    "exemplos": [
+     "DcewxhhTfj0",
+     "DZXsIGqRsYf",
+     "C3yiTCCuwzj"
+    ]
+   },
+   {
+    "esqueleto": "prender > provar > fechar",
+    "n": 3,
+    "amostra_pequena": true,
+    "razao_mediana": 0.68,
+    "alcance_mediano": 0.0634,
+    "marca": "nenhuma",
+    "faixas_seguidores": {
+     ">100 mil": 3
+    },
+    "exemplos": [
+     "C36QRBJtj26",
+     "DanNMJxRt-O",
+     "C7otnpuuw_N"
+    ]
+   },
+   {
+    "esqueleto": "prender > provar > explicar > fechar",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 0.93,
+    "alcance_mediano": 0.2732,
+    "marca": "nenhuma",
+    "faixas_seguidores": {
+     ">100 mil": 1,
+     "10 a 100 mil": 1
+    },
+    "exemplos": [
+     "DQURDzBjTKl",
+     "DeF6aaSKQEb"
+    ]
+   }
+  ],
+  "esqueletos_funcao_unicos": 35,
+  "faixas_seguidores": {
+   ">100 mil": 32,
+   "10 a 100 mil": 11
+  },
+  "exemplos": [
+   "DcwvqILNvxq",
+   "DdJlbFDut1c",
+   "DeIJnXzBwyG",
+   "DdsF3Z3RTx6",
+   "DeM6HxRoQ6f"
+  ]
+ },
+ "LIS": {
+  "codigo": "LIS",
+  "nome": "lista, ranking ou pares",
+  "gera_maquina": true,
+  "n": 23,
+  "amostra": "ok",
+  "razao_mediana": 1.08,
+  "alcance_mediano": 0.2386,
+  "duracao_s_mediana": 54.0,
+  "blocos_mediana": 6,
+  "perfis": 5,
+  "vira": {
+   "reels_com": 0,
+   "pct_reels": 0,
+   "posicao_pct_mediana": null
+  },
+  "cta": {
+   "reels_com": 16,
+   "pct_reels": 70,
+   "posicao_pct_mediana": 89.0
+  },
+  "primeiro_bloco": [
+   [
+    "PROM",
+    15
+   ],
+   [
+    "PERG",
+    3
+   ],
+   [
+    "DIST",
+    2
+   ]
+  ],
+  "gancho_tipo": [
+   [
+    "promessa",
+    14
+   ],
+   [
+    "afirmação forte",
+    4
+   ],
+   [
+    "pergunta",
+    3
+   ]
+  ],
+  "esqueletos": [
+   {
+    "esqueleto": "PROM > ITEM+ > CTA",
+    "n": 7,
+    "amostra_pequena": false,
+    "razao_mediana": 0.78,
+    "alcance_mediano": 0.0723,
+    "marca": "nenhuma",
+    "faixas_seguidores": {
+     ">100 mil": 5,
+     "10 a 100 mil": 2
+    },
+    "exemplos": [
+     "Dcwn43BKGZ9",
+     "DXZcipliNZk",
+     "DbJlOhfBCoJ"
+    ]
+   },
+   {
+    "esqueleto": "PROM > ITEM+ > CTA > ITEM+ > CTA",
+    "n": 3,
+    "amostra_pequena": true,
+    "razao_mediana": 1.02,
+    "alcance_mediano": 0.1151,
+    "marca": "so razao",
+    "faixas_seguidores": {
+     "10 a 100 mil": 1,
+     ">100 mil": 2
+    },
+    "exemplos": [
+     "DbO1Nt_qS9s",
+     "DadPs7TxfFz",
+     "DYkEiF6RKaG"
+    ]
+   },
+   {
+    "esqueleto": "DIST > CTA",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 1.04,
+    "alcance_mediano": 0.0964,
+    "marca": "so razao",
+    "faixas_seguidores": {
+     ">100 mil": 2
+    },
+    "exemplos": [
+     "DZThn0UqEMS",
+     "DZODKUmqwFU"
+    ]
+   },
+   {
+    "esqueleto": "PROM > ITEM+",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 1.05,
+    "alcance_mediano": 0.4461,
+    "marca": "bom nas duas",
+    "faixas_seguidores": {
+     "10 a 100 mil": 2
+    },
+    "exemplos": [
+     "Cpu4vZygwFw",
+     "CWa6sl1ggaX"
+    ]
+   }
+  ],
+  "esqueletos_unicos": 9,
+  "esqueletos_funcao": [
+   {
+    "esqueleto": "situar > explicar",
+    "n": 12,
+    "amostra_pequena": false,
+    "razao_mediana": 0.98,
+    "alcance_mediano": 0.1798,
+    "marca": "nenhuma",
+    "faixas_seguidores": {
+     ">100 mil": 7,
+     "10 a 100 mil": 5
+    },
+    "exemplos": [
+     "Dcwn43BKGZ9",
+     "DXZcipliNZk",
+     "DbO1Nt_qS9s"
+    ]
+   },
+   {
+    "esqueleto": "explicar",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 1.04,
+    "alcance_mediano": 0.0964,
+    "marca": "so razao",
+    "faixas_seguidores": {
+     ">100 mil": 2
+    },
+    "exemplos": [
+     "DZThn0UqEMS",
+     "DZODKUmqwFU"
+    ]
+   },
+   {
+    "esqueleto": "prender > explicar > fechar",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 2.03,
+    "alcance_mediano": 0.1711,
+    "marca": "so razao",
+    "faixas_seguidores": {
+     ">100 mil": 2
+    },
+    "exemplos": [
+     "DdJU3LaxZHj",
+     "DbI9MHTxwsF"
+    ]
+   },
+   {
+    "esqueleto": "situar > explicar > acolher",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 1.17,
+    "alcance_mediano": 0.3204,
+    "marca": "bom nas duas",
+    "faixas_seguidores": {
+     ">100 mil": 1,
+     "10 a 100 mil": 1
+    },
+    "exemplos": [
+     "DW3gPnLiPO0",
+     "DbmV_axq8AE"
+    ]
+   }
+  ],
+  "esqueletos_funcao_unicos": 5,
+  "faixas_seguidores": {
+   ">100 mil": 15,
+   "10 a 100 mil": 8
+  },
+  "exemplos": [
+   "DcuBLg9vVUq",
+   "Dc_SdNkRtpL",
+   "DdJU3LaxZHj",
+   "DW9FyUajq0V",
+   "Dcwn43BKGZ9"
+  ]
+ },
+ "ANA": {
+  "codigo": "ANA",
+  "nome": "analogia, metáfora ou demonstração",
+  "gera_maquina": true,
+  "n": 12,
+  "amostra": "ok",
+  "razao_mediana": 1.0,
+  "alcance_mediano": 0.0965,
+  "duracao_s_mediana": 61.0,
+  "blocos_mediana": 5.0,
+  "perfis": 3,
+  "vira": {
+   "reels_com": 8,
+   "pct_reels": 67,
+   "posicao_pct_mediana": 43.0
+  },
+  "cta": {
+   "reels_com": 8,
+   "pct_reels": 67,
+   "posicao_pct_mediana": 92.0
+  },
+  "primeiro_bloco": [
+   [
+    "ANAL",
+    6
+   ],
+   [
+    "TESE",
+    2
+   ],
+   [
+    "PERG",
+    2
+   ]
+  ],
+  "gancho_tipo": [
+   [
+    "pergunta",
+    4
+   ],
+   [
+    "começa dentro da cena",
+    3
+   ],
+   [
+    "afirmação forte",
+    2
+   ]
+  ],
+  "esqueletos": [
+   {
+    "esqueleto": "ANAL > VIRA > CTA",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 1.14,
+    "alcance_mediano": 0.1062,
+    "marca": "so razao",
+    "faixas_seguidores": {
+     ">100 mil": 2
+    },
+    "exemplos": [
+     "DVexO3Tqpai",
+     "DdZ7vV8qsf_"
+    ]
+   },
+   {
+    "esqueleto": "ANAL > VIRA > PONTE > CTA",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 10.48,
+    "alcance_mediano": 0.9746,
+    "marca": "bom nas duas",
+    "faixas_seguidores": {
+     ">100 mil": 2
+    },
+    "exemplos": [
+     "Dd4ywG-qoob",
+     "DXNbA-2ikO-"
+    ]
+   }
+  ],
+  "esqueletos_unicos": 8,
+  "esqueletos_funcao": [
+   {
+    "esqueleto": "explicar > virar",
+    "n": 4,
+    "amostra_pequena": true,
+    "razao_mediana": 1.22,
+    "alcance_mediano": 0.1139,
+    "marca": "so razao",
+    "faixas_seguidores": {
+     ">100 mil": 4
+    },
+    "exemplos": [
+     "Dd4ywG-qoob",
+     "DVexO3Tqpai",
+     "DXNbA-2ikO-"
+    ]
+   }
+  ],
+  "esqueletos_funcao_unicos": 8,
+  "faixas_seguidores": {
+   ">100 mil": 11,
+   "10 a 100 mil": 1
+  },
+  "exemplos": [
+   "Dd4ywG-qoob",
+   "Dfr4766ghmR",
+   "Dc1IHQYA-se",
+   "DVexO3Tqpai",
+   "DYUqq0PMFIU"
+  ]
+ },
+ "REF": {
+  "codigo": "REF",
+  "nome": "obra ou citação comentada",
+  "gera_maquina": true,
+  "n": 30,
+  "amostra": "ok",
+  "razao_mediana": 1.34,
+  "alcance_mediano": 0.4282,
+  "duracao_s_mediana": 86.0,
+  "blocos_mediana": 4.0,
+  "perfis": 5,
+  "vira": {
+   "reels_com": 5,
+   "pct_reels": 17,
+   "posicao_pct_mediana": 51.0
+  },
+  "cta": {
+   "reels_com": 3,
+   "pct_reels": 10,
+   "posicao_pct_mediana": 88.0
+  },
+  "primeiro_bloco": [
+   [
+    "CIT",
+    17
+   ],
+   [
+    "PERG",
+    7
+   ],
+   [
+    "TESE",
+    4
+   ]
+  ],
+  "gancho_tipo": [
+   [
+    "referência",
+    20
+   ],
+   [
+    "pergunta",
+    6
+   ],
+   [
+    "afirmação forte",
+    3
+   ]
+  ],
+  "esqueletos": [
+   {
+    "esqueleto": "CIT",
+    "n": 5,
+    "amostra_pequena": false,
+    "razao_mediana": 1.84,
+    "alcance_mediano": 0.781,
+    "marca": "bom nas duas",
+    "faixas_seguidores": {
+     "10 a 100 mil": 5
+    },
+    "exemplos": [
+     "DPl0tcsDuC8",
+     "DYkJo1-uNn0",
+     "DZaHj20O9Ho"
+    ]
+   }
+  ],
+  "esqueletos_unicos": 25,
+  "esqueletos_funcao": [
+   {
+    "esqueleto": "provar",
+    "n": 5,
+    "amostra_pequena": false,
+    "razao_mediana": 1.84,
+    "alcance_mediano": 0.781,
+    "marca": "bom nas duas",
+    "faixas_seguidores": {
+     "10 a 100 mil": 5
+    },
+    "exemplos": [
+     "DPl0tcsDuC8",
+     "DYkJo1-uNn0",
+     "DZaHj20O9Ho"
+    ]
+   },
+   {
+    "esqueleto": "provar > virar > aplicar",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 1.77,
+    "alcance_mediano": 0.7481,
+    "marca": "bom nas duas",
+    "faixas_seguidores": {
+     "10 a 100 mil": 2
+    },
+    "exemplos": [
+     "DVehiuSDmmJ",
+     "DdT83N1IRAd"
+    ]
+   }
+  ],
+  "esqueletos_funcao_unicos": 23,
+  "faixas_seguidores": {
+   "10 a 100 mil": 27,
+   ">100 mil": 3
+  },
+  "exemplos": [
+   "DPl0tcsDuC8",
+   "DYkJo1-uNn0",
+   "Dav3sHTPcbq",
+   "Ddboql-OTBX",
+   "DcPRUQeP7N0"
+  ]
+ },
+ "HIS": {
+  "codigo": "HIS",
+  "nome": "história pessoal ou trajetória",
+  "gera_maquina": false,
+  "n": 13,
+  "amostra": "ok",
+  "razao_mediana": 1.0,
+  "alcance_mediano": 0.1113,
+  "duracao_s_mediana": 90.0,
+  "blocos_mediana": 4,
+  "perfis": 5,
+  "vira": {
+   "reels_com": 3,
+   "pct_reels": 23,
+   "posicao_pct_mediana": 46.0
+  },
+  "cta": {
+   "reels_com": 5,
+   "pct_reels": 38,
+   "posicao_pct_mediana": 90.0
+  },
+  "primeiro_bloco": [
+   [
+    "RELATO",
+    9
+   ],
+   [
+    "TESE",
+    2
+   ],
+   [
+    "PROM",
+    1
+   ]
+  ],
+  "gancho_tipo": [
+   [
+    "começa dentro da cena",
+    9
+   ],
+   [
+    "afirmação forte",
+    2
+   ],
+   [
+    "referência",
+    1
+   ]
+  ],
+  "esqueletos": [],
+  "esqueletos_unicos": 13,
+  "esqueletos_funcao": [
+   {
+    "esqueleto": "situar > virar > fechar",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 0.79,
+    "alcance_mediano": 0.1887,
+    "marca": "nenhuma",
+    "faixas_seguidores": {
+     ">100 mil": 1,
+     "10 a 100 mil": 1
+    },
+    "exemplos": [
+     "DbzEorcKQBT",
+     "Cd_DsTiAbLz"
+    ]
+   }
+  ],
+  "esqueletos_funcao_unicos": 11,
+  "faixas_seguidores": {
+   "10 a 100 mil": 7,
+   ">100 mil": 6
+  },
+  "exemplos": [
+   "DfiVtpAyzTb",
+   "Chcd5nmg10c",
+   "C9Vlkv1pq_X",
+   "C4G1sUyJz6T",
+   "DHZAyUER6kd"
+  ]
+ },
+ "ENC": {
+  "codigo": "ENC",
+  "nome": "encenação ou esquete roteirizada",
+  "gera_maquina": true,
+  "n": 16,
+  "amostra": "ok",
+  "razao_mediana": 12.94,
+  "alcance_mediano": 1.203,
+  "duracao_s_mediana": 167.0,
+  "blocos_mediana": 10.0,
+  "perfis": 2,
+  "vira": {
+   "reels_com": 6,
+   "pct_reels": 38,
+   "posicao_pct_mediana": 81.0
+  },
+  "cta": {
+   "reels_com": 6,
+   "pct_reels": 38,
+   "posicao_pct_mediana": 94.0
+  },
+  "primeiro_bloco": [
+   [
+    "PERG",
+    9
+   ],
+   [
+    "ENCEN",
+    3
+   ],
+   [
+    "TESE",
+    3
+   ]
+  ],
+  "gancho_tipo": [
+   [
+    "pergunta",
+    9
+   ],
+   [
+    "começa dentro da cena",
+    4
+   ],
+   [
+    "afirmação forte",
+    3
+   ]
+  ],
+  "esqueletos": [],
+  "esqueletos_unicos": 16,
+  "esqueletos_funcao": [
+   {
+    "esqueleto": "prender",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 7.66,
+    "alcance_mediano": 0.7113,
+    "marca": "bom nas duas",
+    "faixas_seguidores": {
+     ">100 mil": 2
+    },
+    "exemplos": [
+     "DckC_ZYKaxG",
+     "Czlxb0yyD4X"
+    ]
+   }
+  ],
+  "esqueletos_funcao_unicos": 14,
+  "faixas_seguidores": {
+   ">100 mil": 16
+  },
+  "exemplos": [
+   "DdzkBWdzKa5",
+   "Dd44-tcT8AG",
+   "DecwijXhG3S",
+   "DfNn4lSuHNN",
+   "Dejs4elRO6Z"
+  ]
+ },
+ "QUI": {
+  "codigo": "QUI",
+  "nome": "quiz ou jogo de perguntas",
+  "gera_maquina": true,
+  "n": 1,
+  "amostra": "insuficiente",
+  "razao_mediana": 0.8,
+  "alcance_mediano": 0.0747,
+  "duracao_s_mediana": 45.0,
+  "blocos_mediana": 2,
+  "perfis": 1,
+  "vira": {
+   "reels_com": 1,
+   "pct_reels": 100,
+   "posicao_pct_mediana": 98.0
+  },
+  "cta": {
+   "reels_com": 0,
+   "pct_reels": 0,
+   "posicao_pct_mediana": null
+  },
+  "primeiro_bloco": [
+   [
+    "ENCEN",
+    1
+   ]
+  ],
+  "gancho_tipo": [
+   [
+    "pergunta",
+    1
+   ]
+  ],
+  "esqueletos": [],
+  "esqueletos_unicos": 1,
+  "esqueletos_funcao": [],
+  "esqueletos_funcao_unicos": 1,
+  "faixas_seguidores": {
+   ">100 mil": 1
+  },
+  "exemplos": [
+   "Dc7BiY_Kr9k"
+  ]
+ },
+ "REA": {
+  "codigo": "REA",
+  "nome": "reação a post, notícia ou vídeo",
+  "gera_maquina": false,
+  "n": 12,
+  "amostra": "ok",
+  "razao_mediana": 1.45,
+  "alcance_mediano": 0.4172,
+  "duracao_s_mediana": 68.0,
+  "blocos_mediana": 6.0,
+  "perfis": 4,
+  "vira": {
+   "reels_com": 5,
+   "pct_reels": 42,
+   "posicao_pct_mediana": 45.0
+  },
+  "cta": {
+   "reels_com": 5,
+   "pct_reels": 42,
+   "posicao_pct_mediana": 90.0
+  },
+  "primeiro_bloco": [
+   [
+    "MOSTRA",
+    7
+   ],
+   [
+    "CIT",
+    2
+   ],
+   [
+    "CASO",
+    2
+   ]
+  ],
+  "gancho_tipo": [
+   [
+    "referência",
+    7
+   ],
+   [
+    "começa dentro da cena",
+    3
+   ],
+   [
+    "afirmação forte",
+    1
+   ]
+  ],
+  "esqueletos": [],
+  "esqueletos_unicos": 12,
+  "esqueletos_funcao": [],
+  "esqueletos_funcao_unicos": 12,
+  "faixas_seguidores": {
+   "10 a 100 mil": 6,
+   ">100 mil": 6
+  },
+  "exemplos": [
+   "DfDWWfeh1ed",
+   "DbrMG6OKva2",
+   "Dchj9F_KXu1",
+   "DVJrH4Djv-A",
+   "DfNCJ2-KA5E"
+  ]
+ },
+ "RES": {
+  "codigo": "RES",
+  "nome": "resposta a pergunta de seguidor",
+  "gera_maquina": false,
+  "n": 10,
+  "amostra": "ok",
+  "razao_mediana": 1.02,
+  "alcance_mediano": 0.1694,
+  "duracao_s_mediana": 56.0,
+  "blocos_mediana": 4.0,
+  "perfis": 3,
+  "vira": {
+   "reels_com": 0,
+   "pct_reels": 0,
+   "posicao_pct_mediana": null
+  },
+  "cta": {
+   "reels_com": 2,
+   "pct_reels": 20,
+   "posicao_pct_mediana": 93.0
+  },
+  "primeiro_bloco": [
+   [
+    "PERG",
+    4
+   ],
+   [
+    "ARG",
+    3
+   ],
+   [
+    "TESE",
+    2
+   ]
+  ],
+  "gancho_tipo": [
+   [
+    "pergunta",
+    7
+   ],
+   [
+    "referência",
+    1
+   ],
+   [
+    "começa dentro da cena",
+    1
+   ]
+  ],
+  "esqueletos": [
+   {
+    "esqueleto": "ARG",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 0.75,
+    "alcance_mediano": 0.3078,
+    "marca": "so alcance",
+    "faixas_seguidores": {
+     "10 a 100 mil": 2
+    },
+    "exemplos": [
+     "Crl0WufJgeW",
+     "CUdjySulV6E"
+    ]
+   }
+  ],
+  "esqueletos_unicos": 8,
+  "esqueletos_funcao": [
+   {
+    "esqueleto": "prender > explicar > fechar",
+    "n": 3,
+    "amostra_pequena": true,
+    "razao_mediana": 1.14,
+    "alcance_mediano": 0.2795,
+    "marca": "so razao",
+    "faixas_seguidores": {
+     ">100 mil": 1,
+     "10 a 100 mil": 2
+    },
+    "exemplos": [
+     "DVww6e8RByF",
+     "DJJ-Tr-RWjS",
+     "CkRP6z1pQwp"
+    ]
+   },
+   {
+    "esqueleto": "provar",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 0.75,
+    "alcance_mediano": 0.3078,
+    "marca": "so alcance",
+    "faixas_seguidores": {
+     "10 a 100 mil": 2
+    },
+    "exemplos": [
+     "Crl0WufJgeW",
+     "CUdjySulV6E"
+    ]
+   }
+  ],
+  "esqueletos_funcao_unicos": 5,
+  "faixas_seguidores": {
+   ">100 mil": 4,
+   "10 a 100 mil": 6
+  },
+  "exemplos": [
+   "DZpruu7RA5k",
+   "DSHufo6DaiB",
+   "DVww6e8RByF",
+   "DJJ-Tr-RWjS",
+   "DV3tavSx5ye"
+  ]
+ },
+ "AUL": {
+  "codigo": "AUL",
+  "nome": "trecho de aula, podcast ou conversa",
+  "gera_maquina": false,
+  "n": 22,
+  "amostra": "ok",
+  "razao_mediana": 0.9,
+  "alcance_mediano": 0.0819,
+  "duracao_s_mediana": 69.0,
+  "blocos_mediana": 3.0,
+  "perfis": 4,
+  "vira": {
+   "reels_com": 4,
+   "pct_reels": 18,
+   "posicao_pct_mediana": 36.0
+  },
+  "cta": {
+   "reels_com": 3,
+   "pct_reels": 14,
+   "posicao_pct_mediana": 97.0
+  },
+  "primeiro_bloco": [
+   [
+    "PERG",
+    6
+   ],
+   [
+    "TESE",
+    5
+   ],
+   [
+    "MEC",
+    3
+   ]
+  ],
+  "gancho_tipo": [
+   [
+    "começa dentro da cena",
+    13
+   ],
+   [
+    "afirmação forte",
+    5
+   ],
+   [
+    "pergunta",
+    3
+   ]
+  ],
+  "esqueletos": [
+   {
+    "esqueleto": "TESE > MEC > ARG",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 1.21,
+    "alcance_mediano": 0.1128,
+    "marca": "so razao",
+    "faixas_seguidores": {
+     ">100 mil": 2
+    },
+    "exemplos": [
+     "DbJXNdDpNNf",
+     "DbJTEa7JGL7"
+    ]
+   }
+  ],
+  "esqueletos_unicos": 20,
+  "esqueletos_funcao": [
+   {
+    "esqueleto": "prender > explicar > provar",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 1.21,
+    "alcance_mediano": 0.1128,
+    "marca": "so razao",
+    "faixas_seguidores": {
+     ">100 mil": 2
+    },
+    "exemplos": [
+     "DbJXNdDpNNf",
+     "DbJTEa7JGL7"
+    ]
+   }
+  ],
+  "esqueletos_funcao_unicos": 20,
+  "faixas_seguidores": {
+   ">100 mil": 16,
+   "10 a 100 mil": 6
+  },
+  "exemplos": [
+   "C9f3hm6J3q1",
+   "DeSidY6PHgj",
+   "C9xjNL9pB96",
+   "C98MPW9JLgf",
+   "DbJXNdDpNNf"
+  ]
+ },
+ "TUT": {
+  "codigo": "TUT",
+  "nome": "tutorial ou dicas de ferramenta",
+  "gera_maquina": false,
+  "n": 8,
+  "amostra": "ok",
+  "razao_mediana": 0.55,
+  "alcance_mediano": 0.1305,
+  "duracao_s_mediana": 114.0,
+  "blocos_mediana": 6.0,
+  "perfis": 2,
+  "vira": {
+   "reels_com": 0,
+   "pct_reels": 0,
+   "posicao_pct_mediana": null
+  },
+  "cta": {
+   "reels_com": 4,
+   "pct_reels": 50,
+   "posicao_pct_mediana": 95.0
+  },
+  "primeiro_bloco": [
+   [
+    "PERG",
+    3
+   ],
+   [
+    "PROM",
+    3
+   ],
+   [
+    "TESE",
+    1
+   ]
+  ],
+  "gancho_tipo": [
+   [
+    "promessa",
+    5
+   ],
+   [
+    "pergunta",
+    2
+   ],
+   [
+    "começa dentro da cena",
+    1
+   ]
+  ],
+  "esqueletos": [],
+  "esqueletos_unicos": 8,
+  "esqueletos_funcao": [
+   {
+    "esqueleto": "prender > situar > explicar",
+    "n": 2,
+    "amostra_pequena": true,
+    "razao_mediana": 0.51,
+    "alcance_mediano": 0.1193,
+    "marca": "nenhuma",
+    "faixas_seguidores": {
+     ">100 mil": 1,
+     "10 a 100 mil": 1
+    },
+    "exemplos": [
+     "DYe1r9sx5-u",
+     "DTk4cGZjlwj"
+    ]
+   }
+  ],
+  "esqueletos_funcao_unicos": 6,
+  "faixas_seguidores": {
+   ">100 mil": 3,
+   "10 a 100 mil": 5
+  },
+  "exemplos": [
+   "CvxtKGbp-ZO",
+   "C1MwPyOL0dU",
+   "CRRZun3lzT6",
+   "DYko5QhAzUa",
+   "DYe1r9sx5-u"
+  ]
+ }
+}

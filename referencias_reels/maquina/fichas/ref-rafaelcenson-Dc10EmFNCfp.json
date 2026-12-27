@@ -1,0 +1,187 @@
+{
+ "id": "ref-rafaelcenson-Dc10EmFNCfp",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "Dc10EmFNCfp",
+ "url": "https://www.instagram.com/reel/Dc10EmFNCfp/",
+ "data": "2026-09-03",
+ "duracao_s": 160.1,
+ "palavras": 541,
+ "visualizacoes": 60306,
+ "curtidas": 5941,
+ "comentarios": 69,
+ "seguidores_perfil": 192000,
+ "razao": 3.8877,
+ "alcance": 0.3141,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "sociedade-e-cultura",
+  "inteligencia-artificial",
+  "criacao-de-conteudo"
+ ],
+ "abordagens": [
+  "filosofia-sociedade"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 1,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "immanuel-kant",
+   "papel": "base",
+   "trecho": "gosto como juízo subjetivo que busca concordância; senso comum como comunidade de sentimento",
+   "nome": "Immanuel Kant"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "O vídeo desmonta a ideia de que gosto é questão pessoal, usando Kant e Hume para mostrar que gosto é juízo, cria comunidade e se treina.",
+ "tese": "Gosto se discute: ele é um juízo que busca concordância e pertencimento, e o bom gosto exige repertório e crítica, o que importa mais ainda na era da IA.",
+ "crenca_contestada": "Gosto não se discute, pois cada preferência é pessoal e vale o mesmo que qualquer outra.",
+ "virada": "Depois de mostrar que gosto serve para pertencer a um grupo, o vídeo diz que isso não torna todas as preferências equivalentes: o bom gosto exige repertório.",
+ "exemplo_central": "a teoria medieval dos humores, com quatro gostos fixos como um CPF",
+ "forma_central": "OPO-1 | Gosto não é questão de paladar fixo e pessoal, é um juízo crítico que busca concordância e pode ser treinado.",
+ "conceitos": [
+  "senso-comum",
+  "juizo-de-gosto",
+  "pertencimento"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 3.0,
+   "texto": "Você acha que gosto não se discute? Porque você tá errado. Assim, uns mil anos errado. A",
+   "resumo": "Abre com provocação direta ao espectador, afirmando que a máxima popular sobre gosto está errada há muito tempo.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CREN",
+   "ini": 3.0,
+   "fim": 25.5,
+   "texto": "ideia de que gosto não se discute vem da idade média. Só que nesse caso, o gosto vinha da teoria dos humores. Os quatro temperamentos. Você tinha quatro sabores. O gosto fleumático, o gosto colérico, o gosto melancólico e o gosto sanguíneo, que normalmente era o melhor de todos. Você nascia com um e ficava com ele pro resto da vida, como se fosse um CPF. Logo, o seu gosto já estava biologicamente determinado. Ou seja, era inútil discutir as suas preferências, porque eram preferências físicas e determinadas. Seria mais ou menos discutir se você gosta mais de salgado ou mais de doce. Se você acredita que gosto não se discute, você precisa acreditar também que ele é imutável e genético.",
+   "resumo": "Recua à Idade Média para mostrar que a máxima nasceu da teoria dos humores, que tratava o gosto como traço biológico fixo.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CIT",
+   "ini": 25.5,
+   "fim": 46.4,
+   "texto": "Antes de responder, vamos ver o que Kant acha disso. É no século XVIII que o gosto deixa de ser uma faculdade do paladar física e passa a ser uma faculdade crítica, mental. A gente vai da língua pra cabeça. O Kant diz que esse é um julgamento subjetivo. Quer dizer que não dá pra provar com fórmulas, com dados, com métricas. Mas ao mesmo tempo, toda vez que você aponta pra algo e diz Isso aqui é bem bonito, hein? Você não está só falando o que você gosta. Ele diz que você quer que os outros concordem. E a gente fica bastante chateado quando as pessoas não concordam com a gente. Isso",
+   "resumo": "Traz Kant: no século XVIII o gosto passa do paladar ao juízo mental, subjetivo, mas que pretende a adesão dos outros.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 46.4,
+   "fim": 64.0,
+   "texto": "é o que o Kant chamava de sensos comunes. É um senso de comunidade e de gosto. É a tentativa constante de criar uma comunidade de sentimento, gerando uma expectativa entre os membros de que eles podem gostar e falar das mesmas coisas. É por isso que a gente tem tanta dificuldade de discutir o gosto. Porque é pra construir um tipo de pertencimento. Você entende agora por que ficou tão importante criar comunidades de marketing? A gente usa o gosto pra sinalizar quem está dentro do grupo e quem está fora do grupo. Mas",
+   "resumo": "Explica o senso comum kantiano como busca de comunidade de sentimento, e liga gosto a pertencimento e a comunidades de marca.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "VIRA",
+   "ini": 64.0,
+   "fim": 67.3,
+   "texto": "isso não significa que qualquer preferência tenha o mesmo valor. O nosso grupo é sempre o melhor. David",
+   "resumo": "Vira a chave: pertencer ao grupo não iguala todas as preferências.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "CIT",
+   "ini": 67.3,
+   "fim": 83.0,
+   "texto": "Hume já dizia que Dizer que todo gosto é equivalente é mais ou menos como dizer que um monte de areia tem a mesma altura que uma montanha. O bom gosto vai exigir repertório, comparação e crítica. O bom gosto, no fundo, é uma habilidade de reconhecer qualidades e relevância cultural. É o que te permite reconhecer e julgar o que aquilo vale numa cultura. E a relevância cultural é a única forma de você permanecer relevante num mundo onde a escolha é infinita. E",
+   "resumo": "Recorre a Hume, que compara tratar todo gosto como igual a equiparar um monte de areia a uma montanha, e define bom gosto como repertório, comparação e crítica.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "MEC",
+   "ini": 83.0,
+   "fim": 92.2,
+   "texto": "é aqui onde a inteligência artificial piora as coisas. Ela gera qualquer coisa digital em alguns segundos. Mas você sabe o que fazer com isso? Ou até se isso deveria ser feito? Quando qualquer um pode fazer qualquer coisa, o que te diferencia é o que você escolhe fazer.",
+   "resumo": "Mostra que a IA, ao produzir tudo em segundos, desloca o valor para a escolha de o que fazer.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "SINT",
+   "ini": 92.2,
+   "fim": 100.0,
+   "texto": "Discutir gosto, treinar gosto, refinar o gosto. É o que separa um criador de conteúdo de um criador de contexto e de comunidades. Que é um tema pro próximo vídeo. A questão é, se gosto se discute, quem discute melhor, manda mais.",
+   "resumo": "Fecha dizendo que treinar o gosto separa criador de conteúdo de criador de contexto, e que quem discute melhor ganha poder.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Gosto se discute? / DXA",
+ "gancho_fala": "Você acha que gosto não se discute?",
+ "legenda": {
+  "texto": "Por muito tempo eu achei que “gosto” era algo pessoal e indiscutível ou algum tipo de juízo (o tal do “senso crítico”), o que não ajudava muito a entender como então poderia haver “bom gosto” (se é pessoal, é “bom” por que é meu? Só tem bom gosto quem tem o meu gosto?) nem como alguém faz escolhas num mundo onde o que não falta é opção.\n\nA obsessão de vários autores literários com comida e as origens etimológicas compartilhadas entre “saber” e “sabor” também davam algumas pistas, embora quase sempre para becos sem saída.\n\nUma filosoficamente interessante é a que apontar que o saber que vem pelo sabor é um dos mais difíceis de enganar, já que os olhos podem mentir e uma sombra monstruosa no seu quarto pode ser apenas um roupão pendurado. Mas um bife podre é sempre um bife podre.\n\nO processo de digestão e as metáforas gordurosas de “obesidade mental” ou “texto difícil de digerir” também me colocaram em bons caminhos. Mas como um sentido ligado ao corpo passou a significar algo refinado, como em “bom gosto”, era um mistério. Quer dizer, por que em vez de “bom gosto” não dizemos “terceiro olho”? Ou “segundo nariz?” Ou “ouvido mágico”?\n\nEu estava (e estou ainda) muito interessado nessa nossa capacidade de separar o que é bom do que é ruim e como fazemos isso. Me parece ainda mais fundamental agora que a Inteligência Artificial já faz mais textos do que gente.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Por muito tempo eu achei que “gosto” era algo pessoal e indiscutível ou algum tipo de juízo (o tal do “senso crítico”), o que não ajudava muito a entender como então poderia haver “bom gosto” (se é pessoal, é “bom” por que é meu? Só tem bom gosto quem tem o meu gosto?) nem como alguém faz escolhas num mundo onde o que não falta é opção."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "A obsessão de vários autores literários com comida e as origens etimológicas compartilhadas entre “saber” e “sabor” também davam algumas pistas, embora quase sempre para becos sem saída."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Uma filosoficamente interessante é a que apontar que o saber que vem pelo sabor é um dos mais difíceis de enganar, já que os olhos podem mentir e uma sombra monstruosa no seu quarto pode ser apenas um roupão pendurado. Mas um bife podre é sempre um bife podre."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "O processo de digestão e as metáforas gordurosas de “obesidade mental” ou “texto difícil de digerir” também me colocaram em bons caminhos. Mas como um sentido ligado ao corpo passou a significar algo refinado, como em “bom gosto”, era um mistério. Quer dizer, por que em vez de “bom gosto” não dizemos “terceiro olho”? Ou “segundo nariz?” Ou “ouvido mágico”?"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Eu estava (e estou ainda) muito interessado nessa nossa capacidade de separar o que é bom do que é ruim e como fazemos isso. Me parece ainda mais fundamental agora que a Inteligência Artificial já faz mais textos do que gente."
+   }
+  ],
+  "acrescenta": "Traz o percurso pessoal do autor com o tema, as ligações entre saber e sabor e a motivação ligada à IA.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

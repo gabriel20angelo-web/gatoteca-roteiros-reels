@@ -1,0 +1,11 @@
+etapa	ordem	base	feito	portao	comando	observacao
+coletado	1	todos	todos	não		código conhecido em uma das três pastas
+com_transcricao	2	todos	sql:SELECT codigo FROM reel WHERE tem_transcricao=1	não		sem transcrição: dados_sem_fala (mistura sem fala com curto com fala) e dados_excluidos
+registrado	3	todos	todos	não		linha na tabela reel
+medido	4	com_transcricao	camada:views_z	não		metricas.py (item 0.3), sem token
+vetorizado	5	com_transcricao	lista:vetores/feitos.txt	não		onda 1, sem token
+facetas_por_regra	6	com_transcricao	camada:idioma	não		regras.py (item 0.4), sem token
+passada_leve	7	com_transcricao	sql:SELECT DISTINCT codigo FROM valor WHERE faceta IN ('natureza','natureza_v1') AND corrente=1	sim		portão: gasto do Gabriel. Feita pela limpeza (limpeza\natureza.jsonl, faceta natureza_v1); vale também camada natureza nova
+passada_livre	8	com_transcricao	camada:tese_livre_v1	sim		portão: gasto do Gabriel. Feita por passada_livre\fichas_livres.jsonl (facetas *_livre_v1)
+pecas_e_agregados	9	com_transcricao	sql:SELECT DISTINCT codigo FROM peca WHERE versao<>'v1'	não		onda 4; os blocos antigos (v1) e os blocos livres (tipo livre_pct) não contam
+ficha_completa	10	sql:SELECT DISTINCT codigo FROM valor WHERE faceta IN ('ficha_v1','esqueleto_v1')	camada:ficha_v1	sim		só sob demanda: a base é quem já tem esqueleto ou ficha

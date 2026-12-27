@@ -1,0 +1,118 @@
+{
+ "id": "ref-rafaelcenson-C93FXa2ppX-",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C93FXa2ppX-",
+ "url": "https://www.instagram.com/reel/C93FXa2ppX-/",
+ "data": "2024-07-25",
+ "duracao_s": 127.8,
+ "palavras": 283,
+ "visualizacoes": 15512,
+ "curtidas": 408,
+ "comentarios": 46,
+ "seguidores_perfil": 192000,
+ "razao": 1.0,
+ "alcance": 0.0808,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [],
+ "abordagens": [],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 4
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 3.5,
+   "texto": "A internet está chata. Estamos entediados porque ela está chata.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 3.5,
+   "fim": 19.8,
+   "texto": "Passamos muito tempo aqui clicando, rolando, girando em um ciclo perpétuo entre nossos aplicativos e plataformas porque estamos procurando por algo que não conseguimos encontrar. Algo que deveria estar lá, mas não está. Estamos procurando em vão por sinais de vida. Diga-me que estou errado. Você",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 19.8,
+   "fim": 84.5,
+   "texto": "entra aqui para compartilhar, colaborar e conhecer pessoas que pensam como você para mostrar o seu trabalho, ganhar algum dinheiro e até se divertir. Mas não é isso que acontece. O que acontece é que você é ignorado e desestimulado a fazer as coisas do seu jeito e se sente obrigado e envergonhado a fazer as coisas de um suposto jeito certo. Ou pior ainda, você até dá certo. E não apenas se torna viciado na plataforma por medo de perder o pouco que ganhou, mas a qualidade do seu trabalho diminui em todos os sentidos. Você começa escrevendo textos, carrosséis e e-mails e termina escrevendo citações de biscoito da sorte e fazendo react de vídeo do Quai. Em vez de realmente escrever, você apenas reage. Vira um comentarista em vez de um autor. Você começa querendo fazer um bom trabalho, depois se contenta vendendo lixo e termina vendendo a si mesmo. Você não está sozinho. Você pensa que deve haver alguma alternativa para quem não se vê nem passando fome inventando a roda, nem de gola rolê inventando um golpe. Só",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "VIRA",
+   "ini": 84.5,
+   "fim": 95.1,
+   "texto": "que apenas pensar é pouco, é preciso fazer. O sinal de vida que você quer encontrar nos outros está em você. Você é a pessoa pela qual tem esperado. E",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 95.1,
+   "fim": 100.0,
+   "texto": "este é um convite que te desafia a descobrir como essa pessoa fala.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "A internet esta / chata / estamos / entediados / porque ela esta",
+ "gancho_fala": "A internet está chata.",
+ "legenda": {
+  "texto": "Todo mundo tem uma voz, assim como todo mundo tem uma personalidade. Sua “voz” é apenas sua personalidade na página.\n\nSomos atraídos por pessoas com “personalidade” porque elas não têm medo de usar a própria voz. \n\nNão tiveram medo de escrever e, escrevendo e publicando, descobriram que tinham algo a dizer.\n\nÉ sua vez de descobrir o que você tem a dizer. De encontrar sua voz e personalidade. De ser a diferença pela qual tanto procurava.\n\nApresentamos o Desafio “Como Você Escreve”.\n\nSerão 7 exercícios para lhe mostrar o poder da escrita e como ele está disponível a qualquer um. Para fazer com que você escreva e pense melhor.\n\nE por que 7? Porque dá sorte. No final, vamos escolher o melhor texto e o autor ganhará como prêmio uma vaga na nova turma d’A Oficina de Escrita.\n\nRepito: serão 7 exercícios de escrita com temas sobre os quais qualquer um pode escrever. Vamos lhes mostrar exemplos e sugerir estruturas.\n\nMais: vamos até comentar alguns para quem fizer parte do grupo de Whatsapp.\n\nEm breve, voltaremos com mais detalhes.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Mais: vamos até comentar alguns para quem fizer parte do grupo de Whatsapp."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

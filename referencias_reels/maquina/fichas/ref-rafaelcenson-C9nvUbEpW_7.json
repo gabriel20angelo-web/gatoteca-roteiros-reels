@@ -1,0 +1,138 @@
+{
+ "id": "ref-rafaelcenson-C9nvUbEpW_7",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C9nvUbEpW_7",
+ "url": "https://www.instagram.com/reel/C9nvUbEpW_7/",
+ "data": "2024-07-19",
+ "duracao_s": 76.5,
+ "palavras": 243,
+ "visualizacoes": 11965,
+ "curtidas": 155,
+ "comentarios": 5,
+ "seguidores_perfil": 192000,
+ "razao": 0.7713,
+ "alcance": 0.0623,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "criacao-de-conteudo",
+  "escrita-e-oficio-do-conteudo",
+  "habitos-e-repeticao"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 1,
+  "psicologia": 0,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Escritores comparam conteúdo planejado, visto como trabalho chato, com textos que surgem na cabeça no carro ou no banho.",
+ "tese": "Os textos improvisados, que nascem na cabeça fora do computador, são os mais prazerosos de escrever, mais que os planejados.",
+ "crenca_contestada": "Que o conteúdo planejado seja o melhor ou o mais gostoso de produzir.",
+ "virada": null,
+ "exemplo_central": "o texto pensado dirigindo, na academia ou no supermercado",
+ "forma_central": "OPO-2 | Texto planejado é trabalho chato, texto improvisado dá prazer",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 24.7,
+   "texto": "Tem mais ou menos um plano que você vai fazer. Mas, normalmente, a gente não pensa, assim, do tipo, cara, vou fazer um e-mail assim na segunda, um e-mail assim na terça. Como é que é com você? Tipo, você acorda e tal, você fala, estou afim de fazer isso, vou fazer isso. É, eu vou fazer escrita. Cara,",
+   "resumo": "Pergunta como o convidado planeja ou decide o que escrever.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 24.7,
+   "fim": 53.5,
+   "texto": "esses e-mails, os textos, os conteúdos programados, planejados, são os mais chatos de fazer, na minha opinião. Mas é o trabalho, né? Então, eu encaro como trabalho. Mas, eu prefiro, cara, os quase como no improviso. Tipo, aí é um pouco até, né, tem um quê místico, assim, né? Aquela poesia por trás da escrita e tal. Mas, de fato, são os que dão mais tesão de escrever. Eu",
+   "resumo": "Diz que e-mails planejados são os mais chatos, encarados como trabalho, e prefere o improviso com algo de poético.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "RELATO",
+   "ini": 53.5,
+   "fim": 100.0,
+   "texto": "acho que vocês também deram de sentir isso. Sabe, aquele que, tipo, os que eu mais gosto, inclusive, são os que eu começo a escrever sem estar na frente do computador. Tipo, eu começo a pensar no texto. Se eu vou escrever no texto mentalmente, aí eu só sento para, tipo, materializar a parada no... Porra, aí são os melhores. Geralmente, no carro, isso acontece comigo. Estou dirigindo. Ou dirigindo, então. No carro, na academia, no banho, assim, tipo, sei lá. Você está no supermercado fazendo uma parada aleatória, você está pensando... Cara, esses são os mais legais, assim, que eu acho. Mas, de fato, eu acho que você está no supermercado...",
+   "resumo": "Conta que os melhores textos começam mentalmente em momentos como dirigir, academia ou supermercado, e só depois são materializados.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  }
+ ],
+ "gancho_tela": "AKG",
+ "gancho_fala": "Tem mais ou menos um plano que você vai fazer.",
+ "legenda": {
+  "texto": "A história do @willbinder é mais ou menos assim:\n\nDragon Ball Z na infância e escrita para ter alguma chance com as cocotas no saudoso MSN.\n\nEm 2014, quando tudo no marketing digital era terreno baldio, Will ganhava a vida escrevendo sobre mechas californianas SENDO GLORIOSAMENTE CARECA.\n\nUma prova de que para começar a escrever você só precisa…\n\nEscrever. \n\nAmanhã, em “Como Você Escreve” vamos ter o dinossauro do marketing digital, o luminoso paladino dos e-mails e quase vizinho do Raul: o Sr. Will Binder!\n\nWill é um dos sujeitos mais experientes que eu conheço no marketing digital e construiu tudo o que tem com a escrita — indo de mechas californianas ao Felipe Massa estropiado, passagens de avião baratas e rap nos e-mails diários.\n\nNão seja vacilão. Amanhã, não perca ✍️",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "A história do @willbinder é mais ou menos assim:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Dragon Ball Z na infância e escrita para ter alguma chance com as cocotas no saudoso MSN."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Em 2014, quando tudo no marketing digital era terreno baldio, Will ganhava a vida escrevendo sobre mechas californianas SENDO GLORIOSAMENTE CARECA."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Uma prova de que para começar a escrever você só precisa…"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Escrever."
+   },
+   {
+    "b": "CTA",
+    "texto": "Amanhã, em “Como Você Escreve” vamos ter o dinossauro do marketing digital, o luminoso paladino dos e-mails e quase vizinho do Raul: o Sr. Will Binder!"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Will é um dos sujeitos mais experientes que eu conheço no marketing digital e construiu tudo o que tem com a escrita — indo de mechas californianas ao Felipe Massa estropiado, passagens de avião baratas e rap nos e-mails diários."
+   },
+   {
+    "b": "CTA",
+    "texto": "Não seja vacilão. Amanhã, não perca ✍️"
+   }
+  ],
+  "acrescenta": "Apresenta a trajetória de Will Binder e anuncia o episódio do podcast.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Amanhã, em “Como Você Escreve” vamos ter o dinossauro do marketing digital, o luminoso paladino dos e-mails e quase vizinho do Raul: o Sr. Will Binder!"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,113 @@
+{
+ "id": "ref-nataliadadaltopsi-DbJXNdDpNNf",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DbJXNdDpNNf",
+ "url": "https://www.instagram.com/reel/DbJXNdDpNNf/",
+ "data": "2026-07-23",
+ "duracao_s": 33.0,
+ "palavras": 141,
+ "visualizacoes": 67504,
+ "curtidas": 2424,
+ "comentarios": 20,
+ "seguidores_perfil": 457000,
+ "razao": 1.5889,
+ "alcance": 0.1477,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "amor-e-paixao",
+  "relacionamento-amoroso",
+  "termino-e-separacao"
+ ],
+ "abordagens": [
+  "psicanalise"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Em conversa de podcast, explica por que muitas relações acabam quando o parceiro real substitui o imaginado.",
+ "tese": "Na paixão intensa a pessoa ama a ideia de estar com alguém, não o outro real, e por isso a relação desanda quando a ilusão some.",
+ "crenca_contestada": "Que estar muito apaixonado significa amar aquela pessoa específica.",
+ "virada": "Quando a idealização some e surge a pessoa de verdade, com defeitos e rotina.",
+ "exemplo_central": "a pessoa imaginada que não bate com a real",
+ "forma_central": "PAR-4 | O que a pessoa carrega por dentro é projetado no outro, que então decepciona quando aparece como é.",
+ "conceitos": [
+  "idealizacao",
+  "projecao"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 22.7,
+   "texto": "Quando você tá muito apaixonado pela pessoa, você não tá apaixonado por aquela pessoa. Podia ser qualquer pessoa. Você tá apaixonado pela ideia de estar namorando, pela ideia de estar com alguém. E",
+   "resumo": "Afirma que o apaixonado ama a ideia de ter um par, e o parceiro poderia ser qualquer um.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 22.7,
+   "fim": 67.4,
+   "texto": "aí, quando aquilo ali some, você começa a ter que lidar com a pessoa de verdade, aí fudeu, acabou. Exatamente. Aí você começa a ver defeito, quer separar. Aí você começa a ver que, ai, nossa, tem outra pessoa. Que saco. Não é essa pessoa que eu imaginei? Como assim? Mas me apaixonei pelo que inventei de você. Exatamente. É isso mesmo. Por",
+   "resumo": "Descreve o desfecho quando o encanto passa: surgem defeitos, desejo de separar e o choque com alguém diferente do imaginado.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 67.4,
+   "fim": 100.0,
+   "texto": "isso que eu acho que a maioria não dá certo. Porque quando você cai na real que a outra pessoa também tem uma vida, também tem uma rotina, também tem as coisas chatas, as coisas legais. Aí você fala, ai, não sei se era essa.",
+   "resumo": "Conclui que o fracasso frequente vem de encarar a vida comum do outro, com rotina e coisas chatas.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Voce esta apaixonado pela / ideia de um relacionamento",
+ "gancho_fala": "Quando você tá muito apaixonado pela pessoa, você não tá apaixonado por aquela pessoa.",
+ "legenda": {
+  "texto": "Natalia Dadalto analisa relações tóxicas, episódio #049 do #TodoDiacomBetaBoechat com a participação de @nataliadadaltopsi! Tá lá no meu canal Beta Boechat no Youtube!",
+  "blocos": [
+   {
+    "b": "FONTE",
+    "texto": "Natalia Dadalto analisa relações tóxicas, episódio #049 do #TodoDiacomBetaBoechat com a participação de @nataliadadaltopsi! Tá lá no meu canal Beta Boechat no Youtube!"
+   }
+  ],
+  "acrescenta": "Indica que o trecho vem de um episódio de podcast sobre relações tóxicas.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

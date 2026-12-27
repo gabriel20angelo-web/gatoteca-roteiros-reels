@@ -1,0 +1,114 @@
+{
+ "id": "ref-nataliadadaltopsi-DbJTEa7JGL7",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DbJTEa7JGL7",
+ "url": "https://www.instagram.com/reel/DbJTEa7JGL7/",
+ "data": "2026-07-23",
+ "duracao_s": 45.7,
+ "palavras": 176,
+ "visualizacoes": 35576,
+ "curtidas": 945,
+ "comentarios": 8,
+ "seguidores_perfil": 457000,
+ "razao": 0.8374,
+ "alcance": 0.0778,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "trauma-de-infancia",
+  "relacionamento-amoroso",
+  "apego-e-dependencia-afetiva"
+ ],
+ "abordagens": [
+  "apego",
+  "autoajuda"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica que a idealização do parceiro vem de faltas da infância e defende flexibilizar na medida certa.",
+ "tese": "As pessoas buscam no relacionamento o amor que não tiveram na infância e por isso o idealizam.",
+ "crenca_contestada": "O parceiro pode preencher todas as faltas e ser perfeito.",
+ "virada": "Passa da idealização para o que seria um relacionamento saudável: flexibilizar na medida certa.",
+ "exemplo_central": "quem busca no namorado o amor que não teve na família desfuncional",
+ "forma_central": "LIG-1 | Faltas da infância levam a esperar do parceiro que as preencha, e a relação frustra.",
+ "conceitos": [
+  "idealizacao",
+  "flexibilizacao"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 14.2,
+   "texto": "Só acho que a gente tá num momento onde as pessoas, elas idealizam o relacionamento. E até meio infantil, assim, né? De uma coisa meio…",
+   "resumo": "Diz que hoje se idealiza o relacionamento de forma infantil.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 14.2,
+   "fim": 64.8,
+   "texto": "É porque a maioria busca um relacionamento pra ter o amor que nunca teve na infância. Pra ser escolhida, pra ser vista. Porque muitas vezes a dinâmica familiar foi muito desfuncional, foi sofrida. E a pessoa busca um namorado ou uma namorada querendo tudo aquilo, idealizando tudo aquilo que ela não teve lá atrás. Uma pessoa pra preencher todas as faltas que ela teve, sabe? E aí ela vê que não é bem assim. Por mais que a pessoa te ame, ela não vai. Ser perfeito, como você falou. Eu",
+   "resumo": "Explica que muitos buscam no par o amor que faltou na infância e esperam que ele preencha tudo, o que frustra.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 64.8,
+   "fim": 100.0,
+   "texto": "acho que um relacionamento saudável, eu gosto de dizer que é assim. Você conseguir flexibilizar na medida certa. Porque também não dá pra gente aceitar tudo, qualquer coisa. Senão a gente se perde também. Então eu tenho que flexibilizar na medida certa. Porque se eu não flexibilizo nada, se eu não abro mão de nada, ninguém consegue entrar na minha vida.",
+   "resumo": "Defende flexibilizar na medida certa, pois sem isso ninguém entra, e aceitar tudo leva a se perder.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Por mais que a pessoa te / ame, ela nao vai ser perfeita / eu achoque a gente",
+ "gancho_fala": "Só acho que a gente tá num momento onde as pessoas, elas idealizam o relacionamento.",
+ "legenda": {
+  "texto": "Natalia Dadalto analisa relações tóxicas, episódio #049 do #TodoDiacomBetaBoechat com a participação de @nataliadadaltopsi! Tá lá no meu canal Beta Boechat no Youtube!",
+  "blocos": [
+   {
+    "b": "PUBLI",
+    "texto": "Natalia Dadalto analisa relações tóxicas, episódio #049 do #TodoDiacomBetaBoechat com a participação de @nataliadadaltopsi! Tá lá no meu canal Beta Boechat no Youtube!"
+   }
+  ],
+  "acrescenta": "Só situa o trecho como parte de um episódio de podcast em outro canal.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

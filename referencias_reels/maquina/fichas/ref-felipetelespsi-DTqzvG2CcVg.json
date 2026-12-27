@@ -1,0 +1,138 @@
+{
+ "id": "ref-felipetelespsi-DTqzvG2CcVg",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DTqzvG2CcVg",
+ "url": "https://www.instagram.com/reel/DTqzvG2CcVg/",
+ "data": "2026-01-18",
+ "duracao_s": 88.3,
+ "palavras": 250,
+ "visualizacoes": 4609,
+ "curtidas": 81,
+ "comentarios": 2,
+ "seguidores_perfil": 24000,
+ "razao": 0.4495,
+ "alcance": 0.192,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "tecnica-clinica",
+  "lacan-e-conceitos-lacanianos",
+  "habitos-e-repeticao"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "narrativo",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Usa a ideia de autômato finito para mostrar que o analista escuta uma sequência que se repete e que pai, mãe ou namorado ocupam o mesmo lugar.",
+ "tese": "A cadeia de significantes está além do analista e do paciente, e o que importa é o lugar na sequência, não o conteúdo que o ocupa.",
+ "crenca_contestada": "Que o analista conduza o material do paciente com sua sabedoria.",
+ "virada": null,
+ "exemplo_central": "o autômato finito com estados 0, 1, A e B",
+ "forma_central": "SEN-2 | A escuta do analista é como um autômato que testa hipóteses de sequência, em que o lugar vale mais que o conteúdo.",
+ "conceitos": [
+  "cadeia-significante",
+  "repetição",
+  "autômato-finito"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MOSTRA",
+   "ini": 0.0,
+   "fim": 30.4,
+   "texto": "Isso que eu mostrei agora, pensando isso como uma cadeia de significante, isso está para além de você e o paciente. Ou seja, você não controla isso. Você pode ver que isso é um material que chega para você. Não tem como você pegar essa cadeia e você, com a sua sabedoria de analista e lecri dourado, abrir uma ramificação e colocar outra coisa ali. Aquilo ali é a cadeia. Este processo é exatamente a repetição.",
+   "resumo": "Mostra que a cadeia de significantes está fora do controle do analista, e que ela é a própria repetição.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "RELATO",
+   "ini": 30.4,
+   "fim": 79.2,
+   "texto": "Três grupos de discussão de casos toda semana, fora supervisão individual. É assim que a minha cabeça funciona. Estou escutando os casos, estou encaixando uma sequência de significantes hipotética a partir de cada ponto. Se essa sequência se repete minimamente, eu vou enfatizando. Não, o paciente vai contar disso, vai contar disso, vai contar disso. Continue escutando a pessoa que está relatando o caso para ver se a minha hipótese funciona, se isso aqui vai ser a sequência. Aí eu tenho uma hipótese um pouco mais forte. Certeira? Nenhuma. Mais forte. ou seja, é assim que funciona a nossa leitura é isso que a gente está vendo no grafo por exemplo, ele vai de um caminho para o outro segue essa lógica,",
+   "resumo": "Relata como escuta casos formulando hipóteses de sequência e testando se se repetem.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 79.2,
+   "fim": 100.0,
+   "texto": "e para finalizar vocês perceberam que eu coloquei 0 e 1, A e B siglas, o que que importa? Nada então importa se o paciente está falando do pai da mãe, do namorado é a mesma coisa, o conteúdo que ocupa um espaço nunca vai ser mais importante que o próprio espaço",
+   "resumo": "Observa que as siglas do esquema não importam, pois o conteúdo nunca vale mais que o lugar que ocupa.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Seminario sobre a Carta Roubada / AutomatoAutomaton / PO / 5 elementos / \"POTETT\" / Estado Final / Estado Inicial/ / Transicoes / Alfabeto/Dados / \"PA**PO* / \"TE\" / TA / PA* / 'Oconteudoqueocupaumespago / nunca vaiser mais importante que 0 / proprio espaco. / Da série: Epistemologicas do / TO",
+ "gancho_fala": "Isso que eu mostrei agora, pensando isso como uma cadeia de significante, isso está para além de você e o paciente.",
+ "legenda": {
+  "texto": "Trecho do grupo Fundamentos Odisseia de toda sexta.\n\nAula sobre automato finito para pensar analogia com a cadeia significante e a escuta do analista.\n\nGrupo toda sexta\n14h\nGravado\n125 por mês \n\nInteressados(as), link na BIO\n\n🎥@fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Trecho do grupo Fundamentos Odisseia de toda sexta."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Aula sobre automato finito para pensar analogia com a cadeia significante e a escuta do analista."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Grupo toda sexta"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "14h"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Gravado"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "125 por mês"
+   },
+   {
+    "b": "CTA",
+    "texto": "Interessados(as), link na BIO"
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥@fernandaestessi"
+   }
+  ],
+  "acrescenta": "Diz que a aula usou autômato finito como analogia e dá dados do grupo, como dia, preço e gravação.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Interessados(as), link na BIO"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

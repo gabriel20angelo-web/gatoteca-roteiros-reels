@@ -1,0 +1,108 @@
+{
+ "id": "ref-nataliadadaltopsi-DXNbA-2ikO-",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DXNbA-2ikO-",
+ "url": "https://www.instagram.com/reel/DXNbA-2ikO-/",
+ "data": "2026-04-16",
+ "duracao_s": 52.2,
+ "palavras": 166,
+ "visualizacoes": 36992,
+ "curtidas": 934,
+ "comentarios": 10,
+ "seguidores_perfil": 457000,
+ "razao": 0.8707,
+ "alcance": 0.0809,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "ANA",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ANAL",
+   "ini": 0.0,
+   "fim": 38.6,
+   "texto": "Eu queria muito comer o hambúrguer, mas não tinha hamburgueria perto da minha casa, então eu fui numa pizzaria mesmo. Cheguei lá e fui muito clara com o garçom e pedi o hambúrguer. Mas mesmo eu insistindo e esperando, no fim, ele me serviu uma pizza. Eu fiquei bem frustrada porque não era aquilo que eu queria e que eu pedi tanto pra ele. Mas",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 38.6,
+   "fim": 64.5,
+   "texto": "só depois que caiu minha ficha, o problema não era o meu desejo, era o lugar que eu escolhi pra tentar realizar. Eles nunca poderiam me dar o hambúrguer, não porque eles não quiseram, mas porque não era isso que eles faziam. Às",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 64.5,
+   "fim": 91.0,
+   "texto": "vezes você quer atenção, presença, consistência, confiança, só que tá pedindo isso pra alguém que só sabe te oferecer migalha, ausência e confusão. E aí você sofre, questiona seu valor, se acha exigente demais, mas não, você só tá sentada na mesa errada. Se",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CTA",
+   "ini": 91.0,
+   "fim": 100.0,
+   "texto": "você quer parar de insistir em amores que só te frustram, me segue aqui.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "eu gueria muito / comer um hambt / rguer / noseo,quanto / nossos sonhos",
+ "gancho_fala": "Eu queria muito comer o hambúrguer, mas não tinha hamburgueria perto da minha casa, então eu fui numa pizzaria mesmo.",
+ "legenda": {
+  "texto": "Você também já esperou amor de quem só te frustrou? ⬇️ \n\nPra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Pra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

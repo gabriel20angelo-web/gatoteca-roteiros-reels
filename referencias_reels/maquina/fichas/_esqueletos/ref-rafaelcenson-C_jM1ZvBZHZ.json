@@ -1,0 +1,118 @@
+{
+ "id": "ref-rafaelcenson-C_jM1ZvBZHZ",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C_jM1ZvBZHZ",
+ "url": "https://www.instagram.com/reel/C_jM1ZvBZHZ/",
+ "data": "2024-09-05",
+ "duracao_s": 53.6,
+ "palavras": 137,
+ "visualizacoes": 3821,
+ "curtidas": 154,
+ "comentarios": 5,
+ "seguidores_perfil": 192000,
+ "razao": 0.2463,
+ "alcance": 0.0199,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [],
+ "abordagens": [],
+ "formato": "POL",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 1,
+  "sociedade_ideias": 4
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 9.5,
+   "texto": "Você já se perguntou por que as modelos de moda têm aquela aparência? Se",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CREN",
+   "ini": 9.5,
+   "fim": 26.3,
+   "texto": "você perguntar a alguém do ramo por que as modelos são assim, ele dirá que as meninas magras exibem melhor as roupas. Eles",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 26.3,
+   "fim": 44.5,
+   "texto": "dão essa razão lógica para não ficarem mal na fita, porque a verdadeira essência de sua aparência sobrenatural é simplesmente esta. Elas parecem sobrenaturais.",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 44.5,
+   "fim": 83.9,
+   "texto": "Elas passam fome pela beleza da alfaiataria e nesse sacrifício há uma intenção mágica. As suas atitudes são como se estivessem em transe, como se estivessem congeladas naquelas poses bizarras por um feitiço. São feitas para deixar claro que pertencem a outra dimensão, uma superior. E desafie você a explicá-las de outra forma.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 83.9,
+   "fim": 100.0,
+   "texto": "Se elas parecem feias ou esquisitas hoje, é só porque deixamos de acreditar em anjos, mas nunca deixamos de acreditar em demônios.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Você já se perguntou por que as modelos de moda têm aquela aparência?",
+ "legenda": {
+  "texto": "Vídeo novo no canal do YT em que comento as relações entre magia e marketing.\n\nLink na bio.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Link na bio."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

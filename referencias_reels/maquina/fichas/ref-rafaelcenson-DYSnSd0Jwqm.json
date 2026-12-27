@@ -1,0 +1,140 @@
+{
+ "id": "ref-rafaelcenson-DYSnSd0Jwqm",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DYSnSd0Jwqm",
+ "url": "https://www.instagram.com/reel/DYSnSd0Jwqm/",
+ "data": "2026-05-13",
+ "duracao_s": 102.0,
+ "palavras": 298,
+ "visualizacoes": 5176,
+ "curtidas": 261,
+ "comentarios": 14,
+ "seguidores_perfil": 192000,
+ "razao": 0.3337,
+ "alcance": 0.027,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "inteligencia-artificial",
+  "escrita-e-oficio-do-conteudo",
+  "autossabotagem"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Rafael argumenta que automatizar o que você não conhece tira sua autonomia profissional e só beneficia quem vende a ferramenta.",
+ "tese": "Quem automatiza com IA um processo que não domina acaba automatizando a própria ignorância.",
+ "crenca_contestada": "Automatizar processos que não entendo me dá autonomia e ganho profissional.",
+ "virada": "Passa de observar o que as pessoas automatizam para mostrar que a autonomia foi delegada à ferramenta.",
+ "exemplo_central": "pedir ao ChatGPT uma página de vendas melhor sem saber como seria essa página",
+ "forma_central": "LIG-1 | automatizar o que você não domina faz a autonomia passar para a ferramenta e mantém a ignorância",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 5.4,
+   "texto": "Você já notou que no mercado digital as pessoas querem automatizar aquilo que elas não conhecem? É",
+   "resumo": "Abre com uma pergunta sobre o que as pessoas escolhem automatizar no mercado digital.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 5.4,
+   "fim": 42.6,
+   "texto": "curioso porque no mercado digital as pessoas não querem automatizar mais aqueles processos que elas entendem do começo ao fim, que elas entendem de cabo a rabo, que elas poderiam criar um passo a passo e que manualmente elas poderiam ensinar outra pessoa a fazer. Elas estão focadas em automatizar o que elas não conhecem. Os processos misteriosos, mas que dão muito dinheiro e que dão a impressão de que você domina aquele assunto, que você consegue fazer uma identidade visual, que você consegue escrever roteiros, que você consegue criar marcas, que você consegue editar vídeos, simplesmente com algum processo misterioso e mágico que acontece dentro de uma caixa preta.",
+   "resumo": "Descreve que o alvo da automação são os processos opacos e lucrativos, não os que a pessoa já domina.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 42.6,
+   "fim": 73.5,
+   "texto": "Acontece que isso só favorece as pessoas que vendem as ferramentas de automação e não aquelas pessoas que precisam dessa automação porque fazem parte do trabalho. Então, profissionalmente falando, quando você começa a automatizar essas coisas, você está perdendo qualquer incentivo de aprender a fazer aquilo manualmente porque vai ser muito difícil e ainda você perde a oportunidade de melhorar o processo e aí sim dominar a sua própria automação. Do contrário, a autonomia que você acha que ganhou, porque agora você tem uma automação, na verdade foi delegada para a ferramenta. É",
+   "resumo": "Argumenta que isso beneficia os vendedores de ferramentas e tira o incentivo de aprender e melhorar o processo.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ANAL",
+   "ini": 73.5,
+   "fim": 84.6,
+   "texto": "como se vocês pedissem para fazer uma página de vendas no Cloud, no ChatPT, e dissessem assim, não ficou boa, faça uma melhor, mas você não sabe como é essa página melhor. Então,",
+   "resumo": "Compara com pedir um resultado melhor à IA sem saber definir o que seria melhor.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 84.6,
+   "fim": 97.0,
+   "texto": "no fundo, ao você tentar automatizar um processo que é importante para você como profissional e para a sua carreira, você acaba, no fundo, automatizando a sua própria ignorância. Pelo menos essa é a minha opinião. Deixa",
+   "resumo": "Resume a ideia como automatizar a própria ignorância, marcando como opinião.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "PIADA",
+   "ini": 97.0,
+   "fim": 100.0,
+   "texto": "eu perguntar aqui o que o ChatPT acha.",
+   "resumo": "Fecha com uma piada sobre consultar a própria IA.",
+   "funcao": "prender",
+   "registro": "humorístico"
+  }
+ ],
+ "gancho_tela": "A automacao da ignorancia / Vocéja notou que no / mercado digital as pessoas / querem automatizar aquilo / AKG",
+ "gancho_fala": "Você já notou que no mercado digital as pessoas querem automatizar aquilo que elas não conhecem?",
+ "legenda": {
+  "texto": "Você percebeu isso também?",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Você percebeu isso também?"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

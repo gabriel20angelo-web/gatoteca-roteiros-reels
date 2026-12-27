@@ -1,0 +1,112 @@
+{
+ "id": "ref-psimyrelaferracini-DWy0tSWjq1n",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DWy0tSWjq1n",
+ "url": "https://www.instagram.com/reel/DWy0tSWjq1n/",
+ "data": "2026-04-06",
+ "duracao_s": 39.3,
+ "palavras": 98,
+ "visualizacoes": 209154,
+ "curtidas": 15686,
+ "comentarios": 22,
+ "seguidores_perfil": 55000,
+ "razao": 8.9654,
+ "alcance": 3.8028,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "conversa-dificil-no-casal",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra que, em algumas relações, toda divergência vira disputa e desgaste, e propõe sustentar o desconforto de pensar diferente e respeitar isso.",
+ "tese": "Nem toda discordância precisa virar discussão nem pede solução.",
+ "crenca_contestada": "Que toda divergência precisa ser resolvida ou vencida na conversa.",
+ "virada": "Em vez de buscar solução, sugere sustentar o desconforto de o outro pensar diferente e respeitar.",
+ "exemplo_central": "a divergência que vira disputa sobre quem tem razão",
+ "forma_central": "OPO-1 | Discordar não é o mesmo que brigar; nem toda divergência pede resolução.",
+ "conceitos": [
+  "divergência",
+  "tolerância-ao-desconforto"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 11.2,
+   "texto": "Nem tudo aquilo que vocês discordam precisa se transformar numa discussão.",
+   "resumo": "Afirma de saída que discordar não obriga a discutir.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 11.2,
+   "fim": 57.1,
+   "texto": "Por muitas vezes, dentro de algumas relações, qualquer divergência se transforma num confronto. Numa tentativa de provar quem está certo, quem tem o melhor argumento, quem vai ganhar aquela conversa. E aos poucos, a relação vai se desgastando, porque toda discordância se transforma numa discussão.",
+   "resumo": "Descreve relações em que qualquer diferença vira disputa por razão e vitória, desgastando o vínculo aos poucos.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 57.1,
+   "fim": 100.0,
+   "texto": "Mas a verdade é que nem tudo aquilo que vocês discordam precisaria de uma solução, de uma resolução. Às vezes é muito mais sobre sustentar o desconforto de saber que o outro pensa diferente do que você. E no final, respeitar isso.",
+   "resumo": "Propõe que nem tudo pede resolução: às vezes basta aguentar o incômodo de o outro pensar diferente e respeitar.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Nem tudo",
+ "gancho_fala": "Nem tudo aquilo que vocês discordam precisa se transformar numa discussão.",
+ "legenda": {
+  "texto": "💭 se toda discordância se transforma em um confronto, como se mantém uma relação sem se desgastar?",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "💭 se toda discordância se transforma em um confronto, como se mantém uma relação sem se desgastar?"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

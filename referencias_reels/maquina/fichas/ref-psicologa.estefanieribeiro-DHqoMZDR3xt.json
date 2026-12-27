@@ -1,0 +1,147 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DHqoMZDR3xt",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DHqoMZDR3xt",
+ "url": "https://www.instagram.com/reel/DHqoMZDR3xt/",
+ "data": "2025-03-26",
+ "duracao_s": 79.1,
+ "palavras": 231,
+ "visualizacoes": 27270,
+ "curtidas": 804,
+ "comentarios": 11,
+ "seguidores_perfil": 55000,
+ "razao": 1.2006,
+ "alcance": 0.4958,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "vicio-em-telas",
+  "tecnologia-e-vida-digital",
+  "funcionamento-da-mente"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "identificacao",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Alerta que ouvir e assistir tudo acelerado desgasta a atenção e propõe um teste em velocidade normal.",
+ "tese": "Consumir tudo em velocidade 2x pode reduzir sua tolerância ao tédio e à lentidão, treinando o cérebro para estímulos cada vez mais rápidos.",
+ "crenca_contestada": "Acelerar vídeos e áudios é só ganhar tempo, sem custo nenhum.",
+ "virada": "Do aviso sobre o custo oculto para o convite de testar um conteúdo em velocidade normal.",
+ "exemplo_central": "ouvir e assistir tudo em 2x",
+ "forma_central": "LIG-2 | acelerar tudo diminui a tolerância ao tédio, que dificulta o que é lento e aumenta a impaciência",
+ "conceitos": [
+  "tolerancia-ao-tedio",
+  "atencao"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 9.5,
+   "texto": "Se você assiste vídeo, escuta podcast, áudio, videoaula, tudo num vezes dois o tempo todo, eu tenho uma coisa pra te contar.",
+   "resumo": "Abre falando direto a quem usa velocidade dupla em todo conteúdo e promete uma revelação.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "TESE",
+   "ini": 9.5,
+   "fim": 18.6,
+   "texto": "Você pode estar treinando o seu cérebro pra uma coisa que não é tão positiva assim no médio e longo prazo.",
+   "resumo": "Afirma que esse hábito pode estar moldando o cérebro de modo prejudicial no longo prazo.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 18.6,
+   "fim": 65.4,
+   "texto": "Porque consumir tudo dessa forma acelerada pode diminuir a sua tolerância à monotonia e ao tédio. E aí isso vai fazer com que fique cada vez mais difícil você focar em atividades mais lentas, como por exemplo ler um livro, conversar com um amigo assim no presencial, ao vivo. E você pode também estar treinando o seu cérebro a precisar de estímulos cada vez mais rápidos pra ele manter essa atenção. Então isso pode aumentar a sensação também de ansiedade, de impaciência, porque na vida real a gente não consegue acelerar a fala do outro, né? A gente precisa ouvir como ele tá falando ali no ritmo dele. Então",
+   "resumo": "Explica o encadeamento: menos paciência com o tédio, dificuldade com leitura e conversa ao vivo, mais ansiedade.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 65.4,
+   "fim": 100.0,
+   "texto": "eu sugiro que você escolha hoje um vídeo, um áudio, pra você ouvir ou assistir na velocidade normal e depois você me conta qual foi o efeito. Talvez no começo você sinta um certo incômodo, mas acredito que depois de um certo tempo você vai conseguir voltar a perceber que até mesmo a sua atenção, ela tá mudando, né? Ela tá voltando talvez a ser um pouquinho mais próxima do que era antes de você ter adquirido esse hábito.",
+   "resumo": "Propõe um experimento de um dia na velocidade normal e prevê desconforto inicial e atenção se recuperando.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Se você assiste vídeo, escuta podcast, áudio, videoaula, tudo num vezes dois o tempo todo, eu tenho uma coisa pra te contar.",
+ "legenda": {
+  "texto": "Se você ouve ou assiste tudo no 2.0x, eu tenho uma notícia pra te dar… \n.\n.\n.\n.\n.\n#psicoterapia #psicologiaonline #psicologia #psicologiaclinica #psicoterapiaonline #dependenciatecnologica #movimentodevagar #slowmovement",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Se você ouve ou assiste tudo no 2.0x, eu tenho uma notícia pra te dar…"
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicoterapia #psicologiaonline #psicologia #psicologiaclinica #psicoterapiaonline #dependenciatecnologica #movimentodevagar #slowmovement"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

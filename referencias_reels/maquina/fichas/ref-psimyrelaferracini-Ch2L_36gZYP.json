@@ -1,0 +1,123 @@
+{
+ "id": "ref-psimyrelaferracini-Ch2L_36gZYP",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "Ch2L_36gZYP",
+ "url": "https://www.instagram.com/reel/Ch2L_36gZYP/",
+ "data": "2022-08-29",
+ "duracao_s": 47.3,
+ "palavras": 108,
+ "visualizacoes": 7090,
+ "curtidas": 362,
+ "comentarios": 7,
+ "seguidores_perfil": 55000,
+ "razao": 0.3039,
+ "alcance": 0.1289,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "autocobranca",
+  "mudanca-de-vida",
+  "comparacao-e-felicidade"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Defende que pequenos avanços importam e que o que é pouco para um pode ser muito para outro.",
+ "tese": "É de pouco em pouco que se chega lá, e é preciso reconhecer o valor do pouco, que varia de pessoa para pessoa.",
+ "crenca_contestada": "Que só conquistas grandes contam.",
+ "virada": null,
+ "exemplo_central": "se exercitar uma vez por semana para quem nunca se exercita",
+ "forma_central": "MED-3 | Pouco a pouco, os pequenos passos somam até chegar lá.",
+ "conceitos": [
+  "pequenos-passos",
+  "relatividade-do-esforço"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 2.8,
+   "texto": "Terapia do dia. Esses",
+   "resumo": "Abre a série Terapia do dia.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "RELATO",
+   "ini": 2.8,
+   "fim": 38.9,
+   "texto": "dias eu ouvi uma pessoa falando sobre a importância do pouco. Como é importante a gente reconhecer que de pouco em pouco também chegamos lá. Até porque o que é pouco pra mim pode ser muito pra você. Por",
+   "resumo": "Conta que ouviu sobre a importância do pouco e que o pouco é relativo a cada pessoa.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 38.9,
+   "fim": 83.3,
+   "texto": "exemplo, se exercitar uma vez na semana pra quem nunca se exercita é muito. Estudar 15 minutos por dia pra quem tem muita dificuldade pra se concentrar é bastante. Conseguir lidar bem com o seu estresse em uma situação estressante pra quem é muito estressado é bastante.",
+   "resumo": "Dá três exemplos: exercício semanal, estudo curto e manejo do estresse.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 83.3,
+   "fim": 100.0,
+   "texto": "É de extrema importância sabermos reconhecer esse pouco. Porque realmente é de pouco em pouco que chegamos lá.",
+   "resumo": "Fecha reforçando que reconhecer o pouco leva a chegar lá.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "terapia do dia",
+ "gancho_fala": "Terapia do dia.",
+ "legenda": {
+  "texto": "terapia do dia: a importância do pouco ✨",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "terapia do dia: a importância do pouco ✨"
+   }
+  ],
+  "acrescenta": "Nada além do título do vídeo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

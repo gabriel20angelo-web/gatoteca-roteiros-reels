@@ -1,0 +1,116 @@
+{
+ "id": "ref-nataliadadaltopsi-DVexO3Tqpai",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DVexO3Tqpai",
+ "url": "https://www.instagram.com/reel/DVexO3Tqpai/",
+ "data": "2026-03-04",
+ "duracao_s": 60.6,
+ "palavras": 166,
+ "visualizacoes": 67084,
+ "curtidas": 1933,
+ "comentarios": 37,
+ "seguidores_perfil": 457000,
+ "razao": 1.579,
+ "alcance": 0.1468,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "apego-e-dependencia-afetiva",
+  "lealdade-a-si"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "ANA",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Usa um desenho de formas geométricas para mostrar alguém tentando moldar o parceiro, depois se moldando a ele, e como seria um encaixe saudável.",
+ "tese": "Relação saudável é aquela em que os dois se ajustam sem perder a essência, não aquela em que um corta partes de si ou do outro.",
+ "crenca_contestada": "A de que dá para moldar o outro ao seu formato com o tempo.",
+ "virada": "Quando percebe que mudar o outro não funciona, ela passa a se moldar, e o vídeo propõe o ajuste mútuo.",
+ "exemplo_central": "o desenho do círculo e das formas com pontas",
+ "forma_central": "SEN-2 | Duas formas que não se encaixam representam duas pessoas que tentam se moldar uma à outra.",
+ "conceitos": [
+  "dependência-emocional"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ANAL",
+   "ini": 0.0,
+   "fim": 78.3,
+   "texto": "Essa aqui é você e esse aqui é o seu namorado. Ele tinha todas essas pontinhas aqui, tá vendo? E você era toda redondinha. Mas você pensou assim, dá pra gente fazer um círculo aqui dentro? É só eu cortar essas pontas. Então, com o tempo, ele vai ficar do jeitinho que eu quero. Você conseguiu enxergar o potencial dele aqui dentro? Só teve uma coisa que você esqueceu. Ele não queria cortar. Com o passar do tempo, quem foi ficando com pontas foi você. E ao invés de você tentar encontrar alguém que tinha o mesmo formato que você, você insistiu de alguém que nunca ia se encaixar na sua vida. Como você percebeu que mudar ele não ia funcionar, começou a se moldar pra poder encaixar com ele.",
+   "resumo": "Conta com um desenho a história de quem tenta aparar as arestas do parceiro e acaba aparando as próprias.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 78.3,
+   "fim": 94.0,
+   "texto": "Mas um relacionamento saudável de verdade acontece quando os dois fazem isso aqui. Dessa forma, os dois conseguem se ajustar, mas sem perder a sua essência. O",
+   "resumo": "Contrapõe o modelo saudável, em que ambos se ajustam preservando quem são.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CTA",
+   "ini": 94.0,
+   "fim": 100.0,
+   "texto": "que você entende desse desenho? Deixa aqui nos comentários.",
+   "resumo": "Pede a interpretação do desenho nos comentários.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Vocés sao compativeis ou / é so medo de ficar sozinha?",
+ "gancho_fala": "Essa aqui é você e esse aqui é o seu namorado.",
+ "legenda": {
+  "texto": "Te ensino a ter um amor saudável então me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅\n\n#dependenciaemocional #terapiadecasal",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Te ensino a ter um amor saudável então me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#dependenciaemocional #terapiadecasal"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Te ensino a ter um amor saudável então me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

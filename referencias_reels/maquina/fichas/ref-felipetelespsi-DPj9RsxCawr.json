@@ -1,0 +1,174 @@
+{
+ "id": "ref-felipetelespsi-DPj9RsxCawr",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DPj9RsxCawr",
+ "url": "https://www.instagram.com/reel/DPj9RsxCawr/",
+ "data": "2025-10-08",
+ "duracao_s": 116.4,
+ "palavras": 355,
+ "visualizacoes": 24589,
+ "curtidas": 1250,
+ "comentarios": 84,
+ "seguidores_perfil": 24000,
+ "razao": 2.3982,
+ "alcance": 1.0245,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "etica-do-psicologo",
+  "inteligencia-artificial",
+  "profissao-do-psicologo",
+  "tecnica-clinica"
+ ],
+ "abordagens": [
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Um psicanalista denuncia analistas que gravam sessões e usam IA para lembrar do conteúdo, e pede que as pessoas denunciem esses perfis.",
+ "tese": "Gravar e transcrever sessões de análise, ou passá-las à IA, é absurdo e antiético, e analistas devem estudar em vez de buscar dinheiro fácil.",
+ "crenca_contestada": "Que seja aceitável gravar ou transcrever sessões com IA para facilitar o trabalho do analista.",
+ "virada": "Passa da cena hipotética da secretária que transcreve a sessão à prática real com IA.",
+ "exemplo_central": "a secretária transcrevendo a sessão gravada",
+ "forma_central": "SEN-5 | A cena da secretária que transcreve a sessão exemplifica o absurdo de gravar sessões com IA.",
+ "conceitos": [
+  "sigilo",
+  "pseudoanalise"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 4.2,
+   "texto": "Tudo bom? Tava querendo ficar quieto, mas acontece uns bagulho, gente, sem nem dizer assim.",
+   "resumo": "Anuncia que vai falar de algo que o incomodou.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 4.2,
+   "fim": 26.5,
+   "texto": "Imagina a seguinte situação, né? Você vai no seu analista e aí você sai do consultório, obrigado, obrigado, beijo, vai pra casa. Aí o seu analista vira pra secretária dele, entrega um gravador e fala assim, olha, transcreve pra mim essa sessão de um texto. É, a secretária vai lá, digita, teoricamente tem acesso a tudo o que aconteceu numa sessão. Pro analista ir lá depois e ler aquele caso, como se ele estivesse lendo uma supervisão e tal. Bom,",
+   "resumo": "Imagina o analista entregando gravação da sessão à secretária para transcrever.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 26.5,
+   "fim": 32.7,
+   "texto": "se você escutou isso e não achou isso um absurdo, já para de me seguir, esquece, me bloqueia, e vai pra... Tá",
+   "resumo": "Diz que quem não vê absurdo na cena deve deixar de segui-lo.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 32.7,
+   "fim": 52.1,
+   "texto": "rolando uma onda de inteligência artificial. Pode acontecer duas, três coisas. Primeiro, se eu uso o Meet, se eu uso o Zoom pra atender online, existe uma opção de você gravar até transcrever, né? Pra facilitar. E por mais estranho que isso pareça, tem pseudos psicanalistas fazendo uso de transcrições e de textos pra lembrar das coisas que acontecem numa sessão, que já é campo teórico completamente errado.",
+   "resumo": "Aponta que ferramentas de reunião online permitem gravar e transcrever, e que isso é erro teórico.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ARG",
+   "ini": 52.1,
+   "fim": 78.6,
+   "texto": "Mas o ponto principal é o quão absurdo isso é porque você tá gravando uma sessão, você tá colocando num material o conteúdo daquela análise, não importa que tenha login não importa que tenha senha, tipo colocar transcrever a sessão num chat de EPT já que tem muito psicanalista que podia tá de alguma forma defendendo o nosso espaço, tá fazendo o contrário, tá fazendo bosta, tá ajudando a divulgar lugar lixo que faz merda, tinha pouquíssimos seguidores agora tá com dezenas de milhares de seguidores, porque teve uma propaganda indireta de alguns psicanalistas Gente,",
+   "resumo": "Defende que logins e senhas não bastam, critica o uso do ChatGPT e a divulgação indireta de perfis ruins.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "APLIC",
+   "ini": 78.6,
+   "fim": 96.6,
+   "texto": "só quando vocês veem esse tipo de coisa, clica ali no botãozinho do Instagram, denuncia, coloca spam enganoso. Só como uma tentativa de fazer isso parar de, sei lá, não sei nem o que fazer, assim, de tão louco que é, né? Porque agora, além de pseudoanálise, você grava a sessão dos seus pacientes, coloca numa inteligência artificial pra você lembrar do conteúdo.",
+   "resumo": "Pede que se denuncie esses perfis como spam enganoso.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "SINT",
+   "ini": 96.6,
+   "fim": 100.0,
+   "texto": "Gente, vai estudar, só vai estudar. Para de ganhar dinheiro fácil. Beijo.",
+   "resumo": "Encerra pedindo estudo e abandono do dinheiro fácil.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Tudo bom?",
+ "legenda": {
+  "texto": "\"Os cara tão gravando sessão de análise...\"\n\n(Do story p reels, conforme pedidos)\n\n*TU JÁ PENSOU O QUE TU PODE FAZER CONTRA ISSO??*\n\nObs. Só não marquem certos nomes nos comentários se não vou excluir (não tenho dinheiro pra processo e não confio tanto assim na justiça, grato)\n\nAgradeço a @mariannaflamarion.psi\npela gastrite causada ao me apresentar isso...\n\n🎥@fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "\"Os cara tão gravando sessão de análise...\""
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "(Do story p reels, conforme pedidos)"
+   },
+   {
+    "b": "PERG",
+    "texto": "*TU JÁ PENSOU O QUE TU PODE FAZER CONTRA ISSO??*"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Obs. Só não marquem certos nomes nos comentários se não vou excluir (não tenho dinheiro pra processo e não confio tanto assim na justiça, grato)"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Agradeço a @mariannaflamarion.psi"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "pela gastrite causada ao me apresentar isso..."
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥@fernandaestessi"
+   }
+  ],
+  "acrescenta": "Pergunta ao leitor o que fazer, avisa sobre moderação de comentários e dá crédito a quem trouxe o caso.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

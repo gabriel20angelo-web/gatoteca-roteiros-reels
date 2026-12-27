@@ -1,0 +1,157 @@
+{
+ "id": "ref-felipetelespsi-DPuZydDia3x",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DPuZydDia3x",
+ "url": "https://www.instagram.com/reel/DPuZydDia3x/",
+ "data": "2025-10-12",
+ "duracao_s": 82.6,
+ "palavras": 356,
+ "visualizacoes": 12990,
+ "curtidas": 511,
+ "comentarios": 13,
+ "seguidores_perfil": 24000,
+ "razao": 1.2669,
+ "alcance": 0.5413,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "tecnica-clinica",
+  "habitos-e-repeticao",
+  "lacan-e-conceitos-lacanianos",
+  "inconsciente"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [
+  {
+   "slug": "lacan-seminario-14",
+   "tipo": "livro",
+   "titulo": "Seminário 14 (A lógica do fantasma)"
+  },
+  {
+   "slug": "lacan-seminario-6",
+   "tipo": "livro",
+   "titulo": "Seminário 6 (O desejo e sua interpretação)"
+  }
+ ],
+ "em_uma_frase": "Usa a imagem de quem está perdido na floresta, marcando árvores com X, para explicar o efeito do corte na análise.",
+ "tese": "O corte do analista funciona como apagar a marca da árvore: quebra a repetição e obriga o paciente a criar outro lugar, tratando as palavras como significante e não signo.",
+ "crenca_contestada": "Que mãe é igual a mãe e pai é igual a pai, isto é, que as palavras tenham sentido fixo, como signo.",
+ "virada": "Do exemplo da floresta passa ao efeito de significante, onde o corte no paciente produz deslocamento.",
+ "exemplo_central": "os X nas árvores da floresta",
+ "forma_central": "SEN-2 | O corte do analista é como apagar o X de uma árvore para quem anda em círculos.",
+ "conceitos": [
+  "corte",
+  "repeticao",
+  "significante",
+  "deslocamento"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 5.9,
+   "texto": "Eu lembrei de um exemplo que eu usei numa aula uma vez, que é o seguinte, esse efeito do corte, né? Imagina",
+   "resumo": "Apresenta um exemplo de aula sobre o efeito do corte.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ANAL",
+   "ini": 5.9,
+   "fim": 53.1,
+   "texto": "que vocês estão perdidos no meio da floresta. Só que aí vocês se acham, vocês estão repetindo no mesmo lugar, tal como João e Maria da vida, vocês ficam fazendo um X numa árvore. Só que eles têm X e quatro árvores, aí vocês estão dando voltas, assim, ó. Quatro em quatro árvores. Então, na primeira árvore tem um X, aí dessa árvore você olha, tem um outro X na outra árvore. Ah, então é pra lá que eu tenho que ir. Aí você vê uma terceira árvore com X, aí é pra lá que eu tenho que ir. Aí você vai pra... E quando você vê, você não vê, não é verdade? Você tá dando voltas. O que o analista faz? Depois que você passou por uma das árvores Ele vai lá e apaga o X dela Porque quando você voltar lá Você não vai ver esse X e não vai saber para onde ir Mas você vai continuar andando Aí vai para um outro lugar Então",
+   "resumo": "Imagina pessoas perdidas na floresta, marcando árvores em círculo, e o analista apagando um X para romper o ciclo.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 53.1,
+   "fim": 57.6,
+   "texto": "é mais ou menos esse o efeito do corte Por isso o jogo da repetição Só",
+   "resumo": "Liga a imagem à repetição.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 57.6,
+   "fim": 100.0,
+   "texto": "que tudo isso é a partir do efeito de significante Quando eu não apago esse X da árvore É porque eu estou entendendo que mãe é igual mãe Pai é igual pai Ou seja, eu não estou tratando como significante Estou tratando como signo Quando você tira Por isso você sabe só depois que o paciente vai dar uma volta entre significados e quando ele voltar ali ele volta ali e não encontra aquele lugar e aí ele vai marcar um outro lugar criar um outro lugar e aí você tem o famoso deslocamento é uma marcação inconsciente ou seja, não é absolutamente racional tanto é que às vezes você faz uma marca o paciente, às vezes não, na maioria das vezes o paciente não entende porra nenhuma que você falou, que palavra é essa? e aí você volta depois mas tem a ver com essa relação inconsciente E aí",
+   "resumo": "Explica que não apagar a marca é tratar a palavra como signo e que apagar leva a novo lugar, o deslocamento, que é inconsciente.",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "felipetelespsi / eu lembrei de um exemplo que eu usei / numaaula umavez / Sobre o efeito do corte na analise...",
+ "gancho_fala": "Eu lembrei de um exemplo que eu usei numa aula uma vez, que é o seguinte, esse efeito do corte, né?",
+ "legenda": {
+  "texto": "SOBRE O EFEITO DE CORTE NA ANÁLISE \n\nInvenções que aparecem no meio da aula para fazer analógica didática sobre.\n\nEncontro do grupo de estudos do Seminairo 14\n\nReferencias: muita coisa sobre o corte no final do Seminário 6 e no 14.\n(Obs. É preciso pensar o corte pela topologia, aí entre o Seminário 9)\n\n🎥@fernandaestessi \n\nOUTROS CORTES DE AULA NO NOVO PERFIL @lacaniandocortes",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "SOBRE O EFEITO DE CORTE NA ANÁLISE"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Invenções que aparecem no meio da aula para fazer analógica didática sobre."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Encontro do grupo de estudos do Seminairo 14"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Referencias: muita coisa sobre o corte no final do Seminário 6 e no 14."
+   },
+   {
+    "b": "FONTE",
+    "texto": "(Obs. É preciso pensar o corte pela topologia, aí entre o Seminário 9)"
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥@fernandaestessi"
+   },
+   {
+    "b": "CTA",
+    "texto": "OUTROS CORTES DE AULA NO NOVO PERFIL @lacaniandocortes"
+   }
+  ],
+  "acrescenta": "Indica onde o corte aparece nos Seminários 6 e 14, lembra a topologia do Seminário 9 e divulga outro perfil de cortes.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "OUTROS CORTES DE AULA NO NOVO PERFIL @lacaniandocortes"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

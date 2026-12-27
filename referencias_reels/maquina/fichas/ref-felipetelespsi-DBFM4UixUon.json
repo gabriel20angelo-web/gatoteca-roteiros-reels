@@ -1,0 +1,155 @@
+{
+ "id": "ref-felipetelespsi-DBFM4UixUon",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DBFM4UixUon",
+ "url": "https://www.instagram.com/reel/DBFM4UixUon/",
+ "data": "2024-10-13",
+ "duracao_s": 114.2,
+ "palavras": 359,
+ "visualizacoes": null,
+ "curtidas": 1562,
+ "comentarios": 54,
+ "seguidores_perfil": 24000,
+ "razao": null,
+ "alcance": null,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "desejo-e-escolhas",
+  "lacan-e-conceitos-lacanianos",
+  "tecnica-clinica",
+  "arte-literatura-e-cinema"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 4,
+  "sociedade_ideias": 2
+ },
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [
+  {
+   "slug": "filme-soul",
+   "tipo": "filme",
+   "titulo": "Soul"
+  }
+ ],
+ "em_uma_frase": "Usa o filme Soul para mostrar que realizar o que se quer não satisfaz, e que a clínica serve para sustentar a angústia que aparece.",
+ "tese": "O desejo não se resolve em um nome ou objeto, e a análise é o espaço para ficar com a angústia que sobra e ver o que se faz com ela.",
+ "crenca_contestada": "Que conseguir o que se deseja traz a satisfação esperada.",
+ "virada": "Sai da cena do filme e da fábula do peixe para dizer que o que falta não tem nome e leva de volta à angústia.",
+ "exemplo_central": "o pianista de Soul que realiza o sonho e pergunta o que vem agora, e o peixe que procura o oceano",
+ "forma_central": "SEN-2 | O desejo é como o peixe que procura o oceano estando dentro dele: o que busca já está em volta e não tem nome.",
+ "conceitos": [
+  "desejo",
+  "angústia",
+  "insatisfação"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 1.7,
+   "texto": "Vocês já viram o filme Soul? O",
+   "resumo": "Pergunta ao público se conhece o filme Soul.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CASO",
+   "ini": 1.7,
+   "fim": 31.2,
+   "texto": "cara, a vida inteira, ele quis ser, se não me engano, o pianista de uma grande cantora de jazz e tal. Tem um dia que ele consegue. E ele toca com ela e tal, isso aqui é uma noite incrível. Aí eles saem de lá, eles estão parados assim, ele é a cantora, eles dizem mais ou menos uma coisa assim. Então, é... O que vem agora? Ela. A gente volta amanhã à noite e faz tudo de novo. Aí ele... Ué, mas não é isso. É que eu venho pensando nesse dia faz... Bom, a vida inteira. E eu achei que ia ser diferente. Aí",
+   "resumo": "Conta a cena em que o músico realiza o sonho e sente que não era isso.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "ANAL",
+   "ini": 31.2,
+   "fim": 46.2,
+   "texto": "ele diz, qual é essa história do peixe? Tem uma história sobre um peixe. Esse peixe foi até um ancião e disse, tô procurando um negócio, um tal oceano. O oceano, o ancião falou. Você está no oceano. Isso, disse o peixinho. Isso aqui é água. O que eu quero é o oceano.",
+   "resumo": "Traz a fábula do peixe que busca o oceano sem perceber que está nele.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "PONTE",
+   "ini": 46.2,
+   "fim": 55.7,
+   "texto": "Isso é relação com o desejo, é uma relação de nome. Quero tal coisa. Tá bom. Tá aí. Não, mas não é isso. É uma... É um negócio que eu não sei dar nome.",
+   "resumo": "Liga a história ao desejo: o que se quer não cabe em um nome.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 55.7,
+   "fim": 79.4,
+   "texto": "Exato. Você não sabe dar nome. Você não acessa a angústia. Você volta para a angústia. Porque tudo que você faz na vida é para evitar a angústia. O seu trabalho clínico vai tirando respostas e você vai voltar para a angústia. A diferença é que aqui você vai ficar angustiada e eu estou com você e eu quero saber o que você vai fazer com isso. Agora, se não for aqui, você vai ter angústia numa terça-feira à tarde, no meio do parque. Essa",
+   "resumo": "Diz que o que se faz na vida é fugir da angústia e que na clínica se fica com ela acompanhado.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 79.4,
+   "fim": 100.0,
+   "texto": "é a diferença da análise. Porque é igual a vida. A diferença é que ali na clínica, você quer saber o que a pessoa vai fazer com a angústia. O trabalho clínico é o que você faz quando se depara com a angústia. Como que eu vou saber o que o paciente faz se eu estou evitando que ele fique angustiado? Falando? Preciso ir falando em angústia. Te vejo amanhã. Tchau, tchau. Tchau.",
+   "resumo": "Conclui que a clínica difere da vida por observar o que a pessoa faz com a angústia, sem evitá-la.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "felipetelespsi / Voces ja viram o filme \"Soul\"?",
+ "gancho_fala": "Vocês já viram o filme Soul?",
+ "legenda": {
+  "texto": "Trecho do grupo \"Lacaniando Fundamentos\", de sexta feira, falando sobre a relação de insatisfação do desejo usando o filme \"Soul' como exemplo.\n\n🎥 @fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Trecho do grupo \"Lacaniando Fundamentos\", de sexta feira, falando sobre a relação de insatisfação do desejo usando o filme \"Soul' como exemplo."
+   },
+   {
+    "b": "CTA",
+    "texto": "🎥 @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Nomeia o tema como insatisfação do desejo e o filme usado de exemplo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "🎥 @fernandaestessi"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

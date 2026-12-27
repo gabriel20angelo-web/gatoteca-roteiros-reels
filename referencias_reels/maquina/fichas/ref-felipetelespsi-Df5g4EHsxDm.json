@@ -1,0 +1,218 @@
+{
+ "id": "ref-felipetelespsi-Df5g4EHsxDm",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "Df5g4EHsxDm",
+ "url": "https://www.instagram.com/reel/Df5g4EHsxDm/",
+ "data": "2026-11-18",
+ "duracao_s": 178.9,
+ "palavras": 452,
+ "visualizacoes": null,
+ "curtidas": 393,
+ "comentarios": 17,
+ "seguidores_perfil": 24000,
+ "razao": null,
+ "alcance": null,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "psicanalise",
+  "profissao-do-psicologo"
+ ],
+ "abordagens": [
+  "lacan",
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "argumentativo",
+ "notas": null,
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  },
+  {
+   "slug": "elisabeth-roudinesco",
+   "papel": "base",
+   "trecho": "referência indicada na tela e na legenda",
+   "nome": "Elisabeth Roudinesco"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-seminario-11",
+   "tipo": "livro",
+   "titulo": "Seminário 11 (Os quatro conceitos fundamentais)"
+  }
+ ],
+ "em_uma_frase": "Conta, em ordem cronológica, por que o famoso caso da expulsão de Lacan da associação de psicanálise é um mal-entendido.",
+ "tese": "Lacan não foi expulso da IPA: ele já estava fora desde 1953, e a saída o tornou mais conhecido.",
+ "crenca_contestada": "Lacan foi expulso da IPA.",
+ "virada": "A saída que devia ser o fim de Lacan foi o começo do crescimento do lacanismo.",
+ "exemplo_central": "a condição imposta pela IPA de que Lacan saísse da lista dos analistas didatas",
+ "forma_central": "OPO-1 | Dizem que Lacan foi expulso, mas ele já estava fora havia anos e escolheu sair.",
+ "conceitos": [
+  "analista-didata",
+  "excomunhão",
+  "formação-de-analistas"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 3.8,
+   "texto": "É famosa a história de que Lacan foi expulso da IPA, mas será que ele foi expulso? Não.",
+   "resumo": "Abre com a pergunta sobre a suposta expulsão e já nega a versão corrente.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "TESE",
+   "ini": 3.8,
+   "fim": 5.1,
+   "texto": "Vamos entender o que aconteceu. Associação",
+   "resumo": "Anuncia que vai esclarecer o que de fato se passou.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 5.1,
+   "fim": 78.1,
+   "texto": "Psicanalítica Internacional, a IPA, foi fundada por Freud. Lacan já fazia parte de uma escola chamada SPP, Sociedade Psicanalítica de Paris, e ela já era vinculada à IPA. Ele foi apresentar o famoso texto do Estádio da Espeira, no congresso da IPA, e o Ernest Jones barrou ele com 10 minutos de fala. Lacan ficou tão puto que foi embora. Em 1953, Lacan se juntou a uma turma que era um pouco contra a Sociedade Psicanalítica de Paris, principalmente no quesito de como formar analistas. Vamos formar a nossa sociedade, a SFP, Sociedade Francesa de Psicanálise. E chamaram Lacan para fazer parte. Lacan, quando ele sai, ele deixa de ser membro da IPA, e na época ele nem percebeu. Ele passou de 53, praticamente 10 anos, tentando voltar para a IPA. Pô, nunca te pedi nada, me deixa entrar. Nesse momento teve, durante muitos anos, inquérito. Analisantes do Lacan foram chamados, está usando um tempo variável. Até que em Indimburgo, em 61, eles tomam uma decisão sobre isso. E oficializa, em 63, em Estocolmo, que sim, a SFP, Sociedade Francesa de Psicanálise, pode fazer parte da IPA. Com uma condição. Que Jacques Lacan não participe da lista dos analistas de datas. O que é isso? Então, é um analista que forma outros analistas. Nesse momento, a IPA disse, o Lacan pode continuar atendendo pacientes, ele pode ensinar a teoria da psicanálise, mas ele não pode formar analistas. A maioria das pessoas da SFP aceitaram a condição da IPA. E para o Lacan falaram assim, querido, ou você fica com a gente, entra na IPA, não vai poder formar os analistas, ou você sai fora. Ele decide sair, que é aquilo que ele chama de excomunhão. Excomunhão. A palavra excomunhão tem a ver com Espinosa, mas a gente deixa isso para um outro vídeo. Ele funda a própria escola em junho de 64. E aí, nesse momento, ficou uma divisão, né? Quem aceitou a condição e fez parte da IPA. Isso",
+   "resumo": "Percorre a história: o corte com a IPA e a nova sociedade, os anos de tentativa de volta, a exigência de afastá-lo da formação de analistas e a escola própria.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "VIRA",
+   "ini": 78.1,
+   "fim": 86.9,
+   "texto": "que era para ser o fim do Lacan, aconteceu justamente o contrário. Quando Lacan sai da IPA, é aí que começa a crescer o lacanismo. Muitas pessoas começaram a acompanhar Lacan. O Lacan começa a se tornar muito conhecido.",
+   "resumo": "Mostra a reviravolta: a ruptura que parecia derrota fez a influência de Lacan crescer.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 86.9,
+   "fim": 96.5,
+   "texto": "E é por isso que Lacan não foi necessariamente expulso da IPA, porque ele não estava. Ele já estava fora da IPA há muitos anos. Mais informações e a referência ao livro da Rodinesco. Vou deixar ele aí na tela para vocês acompanharem. E,",
+   "resumo": "Fecha dizendo que ele não foi expulso, pois já estava de fora, e indica a bibliografia.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "CTA",
+   "ini": 96.5,
+   "fim": 100.0,
+   "texto": "se você tiver, deixa aqui nos comentários alguma ideia ou sugestão para o próximo vídeo.",
+   "resumo": "Convida o público a sugerir temas para os próximos vídeos.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "LACANIANDO·@felipetelespsi / IPA / Associacao Psicanalitica Internacional / Lacan foi expulso da IPA?",
+ "gancho_fala": "É famosa a história de que Lacan foi expulso da IPA, mas será que ele foi expulso?",
+ "legenda": {
+  "texto": "Lacan foi expulso da IPA? Não! 🚪\n\nA história é mais curiosa do que parece. Em poucos passos:\n\nA IPA, Associação Psicanalítica Internacional, foi criada por Freud. Era ela quem dizia o que era psicanálise reconhecida. Na França, a sociedade filiada era a SPP, Sociedade Psicanalítica de Paris, e Lacan era membro.\nEm 1953, a SPP racha por causa da formação de analistas. Um grupo sai e funda a SFP, Sociedade Francesa de Psicanálise. Lacan vai junto e, ao sair, deixa de ser membro da IPA, sem nem perceber.\nDez anos batendo na porta: a SFP quer voltar para a IPA. Vêm comissões, entrevistas com os alunos e um problema com nome e sobrenome: as sessões de duração variável de Lacan.\nEdimburgo, 1961, e Estocolmo, 1963: a IPA aceita a SFP com uma condição. Lacan sai da lista dos didatas, os analistas que formam outros analistas. Pode atender, pode ensinar, só não pode formar analistas. A maioria aceita.\nLacan escolhe sair. Em janeiro de 1964, abre o novo seminário com uma aula chamada «A excomunhão» (e a relação com Spinoza fica para outro vídeo).\nEm junho de 1964, funda a própria escola, a Escola Freudiana de Paris. O que era para ser o fim virou o começo: nasce o lacanismo.\n\nOu seja: em 1963, Lacan não foi expulso da IPA. Ele já estava fora dela desde 1953.\n\n* É claro que isto é um grande resumo, feito para instigar o estudo, e não para fechar o conteúdo. Sugiro as referências abaixo:\n\n— Elisabeth Roudinesco, História da psicanálise na França: a batalha dos cem anos\n\n— Elisabeth Roudinesco, Jacques Lacan: esboço de uma vida, história de um sistema de pensamento\n\n— Jacques Lacan, O Seminário, livro 11: os quatro conceitos fundamentais da psicanálise (a aula «A excomunhão»)\n\n💬 Deixa aqui nos comentários ideias e sugestões para o próximo vídeo.\n\nMúsica: «Investigations», Kevin MacLeod (incompetech.com). Licença CC BY 4.0.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Lacan foi expulso da IPA? Não! 🚪"
+   },
+   {
+    "b": "ABRE",
+    "texto": "A história é mais curiosa do que parece. Em poucos passos:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "A IPA, Associação Psicanalítica Internacional, foi criada por Freud. Era ela quem dizia o que era psicanálise reconhecida. Na França, a sociedade filiada era a SPP, Sociedade Psicanalítica de Paris, e Lacan era membro."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Em 1953, a SPP racha por causa da formação de analistas. Um grupo sai e funda a SFP, Sociedade Francesa de Psicanálise. Lacan vai junto e, ao sair, deixa de ser membro da IPA, sem nem perceber."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Dez anos batendo na porta: a SFP quer voltar para a IPA. Vêm comissões, entrevistas com os alunos e um problema com nome e sobrenome: as sessões de duração variável de Lacan."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Edimburgo, 1961, e Estocolmo, 1963: a IPA aceita a SFP com uma condição. Lacan sai da lista dos didatas, os analistas que formam outros analistas. Pode atender, pode ensinar, só não pode formar analistas. A maioria aceita."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Lacan escolhe sair. Em janeiro de 1964, abre o novo seminário com uma aula chamada «A excomunhão» (e a relação com Spinoza fica para outro vídeo)."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Em junho de 1964, funda a própria escola, a Escola Freudiana de Paris. O que era para ser o fim virou o começo: nasce o lacanismo."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Ou seja: em 1963, Lacan não foi expulso da IPA. Ele já estava fora dela desde 1953."
+   },
+   {
+    "b": "FONTE",
+    "texto": "* É claro que isto é um grande resumo, feito para instigar o estudo, e não para fechar o conteúdo. Sugiro as referências abaixo:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "— Elisabeth Roudinesco, História da psicanálise na França: a batalha dos cem anos"
+   },
+   {
+    "b": "FONTE",
+    "texto": "— Elisabeth Roudinesco, Jacques Lacan: esboço de uma vida, história de um sistema de pensamento"
+   },
+   {
+    "b": "FONTE",
+    "texto": "— Jacques Lacan, O Seminário, livro 11: os quatro conceitos fundamentais da psicanálise (a aula «A excomunhão»)"
+   },
+   {
+    "b": "CTA",
+    "texto": "💬 Deixa aqui nos comentários ideias e sugestões para o próximo vídeo."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Música: «Investigations», Kevin MacLeod (incompetech.com). Licença CC BY 4.0."
+   }
+  ],
+  "acrescenta": "Traz datas e lugares (Edimburgo 1961, Estocolmo 1963, fundação em junho de 1964), o nome da Escola Freudiana de Paris e as referências completas.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "💬 Deixa aqui nos comentários ideias e sugestões para o próximo vídeo."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise",
+  "lacan"
+ ]
+}

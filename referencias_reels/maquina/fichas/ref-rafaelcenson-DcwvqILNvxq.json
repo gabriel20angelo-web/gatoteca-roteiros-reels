@@ -1,0 +1,179 @@
+{
+ "id": "ref-rafaelcenson-DcwvqILNvxq",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DcwvqILNvxq",
+ "url": "https://www.instagram.com/reel/DcwvqILNvxq/",
+ "data": "2026-09-01",
+ "duracao_s": 148.1,
+ "palavras": 421,
+ "visualizacoes": 229786,
+ "curtidas": 23017,
+ "comentarios": 903,
+ "seguidores_perfil": 192000,
+ "razao": 14.8134,
+ "alcance": 1.1968,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "consumo-e-propaganda",
+  "escrita-e-oficio-do-conteudo"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 0,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra que as marcas abandonaram o humor, mesmo funcionando, por receio de não serem levadas a sério e por causa dos prêmios.",
+ "tese": "Os anúncios ficaram menos engraçados por medo e vaidade do setor, não porque o humor deixou de vender.",
+ "crenca_contestada": "Que as pessoas não compram de palhaços e que marca séria precisa evitar humor.",
+ "virada": "Quando diz que a ideia antiga de que humor não vende é muito errada.",
+ "exemplo_central": "os comerciais engraçados de antigamente, como o da Tigre",
+ "forma_central": "OPO-1 | a crença de que humor atrapalha a venda é corrigida: humor funciona e o setor otimiza para outra coisa",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 2.1,
+   "texto": "Por que antes a gente via anúncios engraçados assim?",
+   "resumo": "Pergunta por que os anúncios de antes eram mais divertidos.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MOSTRA",
+   "ini": 2.1,
+   "fim": 17.3,
+   "texto": "Daqui sai a tubulação. Sei lá, instala qualquer uma aí. Tigre. E aqui sim. O recanto do guerreiro. Sinuca, chopeira e churrasqueira. Quarto da mamãe. Quem usa tigre é autoridade no assunto. E agora acham que isso aqui é engraçado. Tá tudo parado. Vamos perder o começo do jogo. É, parou geral. E aí, qual o plano? O plano é o Vivo Easy Light.",
+   "resumo": "Exibe trechos de comerciais bem-humorados, com a ironia de um deles no fim.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "TESE",
+   "ini": 17.3,
+   "fim": 22.1,
+   "texto": "Não é uma impressão sua. Em todos os canais, no mundo inteiro, os anúncios ficaram menos engraçados nos últimos anos. O",
+   "resumo": "Afirma que a sensação é real: o humor diminuiu em todo lugar.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "DADO",
+   "ini": 22.1,
+   "fim": 32.8,
+   "texto": "uso de humor na propaganda caiu de 53% para 34% desde os anos 2000. E caiu ainda mais nas redes sociais. Justamente onde o ambiente é dominado pelo conteúdo engraçado. O público continua rindo. São as marcas que pararam de rir com o público. Essa",
+   "resumo": "Traz números da queda do humor, até nas redes, e conclui que as marcas deixaram de rir.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CREN",
+   "ini": 32.8,
+   "fim": 37.1,
+   "texto": "ideia de que as pessoas não compram de palhaços é muito antiga e vem desde Claude Hopkins. Mas",
+   "resumo": "Lembra a origem antiga da crença de que palhaço não vende.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "VIRA",
+   "ini": 37.1,
+   "fim": 47.5,
+   "texto": "além de muito antiga, é uma ideia muito errada. As pessoas não só compram de palhaços, como fazem qualquer palhaçada para vender, porque funciona. E nem importa o contexto econômico. Quanto mais duro o contexto, mais as pessoas buscam o alívio do humor.",
+   "resumo": "Desmonta essa crença: humor vende e mais ainda em tempos duros.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "MEC",
+   "ini": 47.5,
+   "fim": 58.9,
+   "texto": "Mas existe em nós uma ansiedade coletiva de não sermos levados a sério. Se a marca é engraçada, ela tem medo de não ser respeitada. O cliente high ticket é alguém sério, de gola rolê e estética de camisinha premium. Porque o seu cliente é alguém assim. Ok.",
+   "resumo": "Atribui a fuga do humor a uma ansiedade coletiva de ser levado a sério.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "ARG",
+   "ini": 58.9,
+   "fim": 74.6,
+   "texto": "Pra mim, parece um pouco esquisito que a gente gaste o orçamento do cliente para fazer algo discreto e inofensivo. Principalmente por medo de ser cancelado. O que não deixa de ser irônico, porque as pessoas mais obcecadas com dados não sabem que as marcas raramente se prejudicam com cancelamentos. Ninguém liga o bastante para marcas, exceto os marqueteiros. Você ainda lembra do caso das Havaianas? Os",
+   "resumo": "Critica o medo de cancelamento, lembrando que raramente prejudica marcas.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 9,
+   "b": "ARG",
+   "ini": 74.6,
+   "fim": 88.4,
+   "texto": "prêmios também pioram a situação. Você já viu Oscar para filme engraçado? Cannes só criou uma categoria própria para anúncios de humor em 2024. 70 anos depois de terem começado a premiar anúncios. Então, quem quer um reconhecimento profissional é incentivado a mirar em propósito ou virtuosismo técnico. E não a fazer algo memorável, como uma piada. Ou",
+   "resumo": "Mostra como os prêmios incentivam propósito e técnica em vez de piada memorável.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 10,
+   "b": "SINT",
+   "ini": 88.4,
+   "fim": 100.0,
+   "texto": "seja, o setor está otimizando para o reconhecimento de pessoas, prêmios e para manter essa sensação de seriedade. E não otimizando para aquilo que evita a pobreza na nossa vida. Tornar os nossos clientes ricos e famosos. E se der para se divertir no processo, eu até prefiro.",
+   "resumo": "Fecha dizendo que o setor busca reconhecimento e seriedade em vez de resultado para o cliente.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Por que antes a gente via anúncios engraçados assim?",
+ "legenda": {
+  "texto": "Se você comentar “HUMOR”, eu envio um artigo gratuito bem completo para você mostrando que as pessoas sim, prestam atenção em anúncios, com referências, e o melhor: como você pode adaptar isso para as mídias digitais.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Se você comentar “HUMOR”, eu envio um artigo gratuito bem completo para você mostrando que as pessoas sim, prestam atenção em anúncios, com referências, e o melhor: como você pode adaptar isso para as mídias digitais."
+   }
+  ],
+  "acrescenta": "Oferece um artigo gratuito com referências sobre atenção a anúncios e adaptação ao digital.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Se você comentar “HUMOR”, eu envio um artigo gratuito bem completo para você mostrando que as pessoas sim, prestam atenção em anúncios, com referências, e o melhor: como você pode adaptar isso para as mídias digitais."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

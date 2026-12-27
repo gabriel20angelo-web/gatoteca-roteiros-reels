@@ -1,0 +1,123 @@
+{
+ "id": "ref-psimyrelaferracini-DO60TkLjqlp",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DO60TkLjqlp",
+ "url": "https://www.instagram.com/reel/DO60TkLjqlp/",
+ "data": "2025-09-22",
+ "duracao_s": 70.1,
+ "palavras": 166,
+ "visualizacoes": 5945,
+ "curtidas": 230,
+ "comentarios": 1,
+ "seguidores_perfil": 55000,
+ "razao": 0.2548,
+ "alcance": 0.1081,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "lealdade-a-si",
+  "limites",
+  "habitos-e-repeticao"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "ordem_alerta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga convida a lembrar a promessa feita a si após viver situações que feriam, para não voltar a elas.",
+ "tese": "Lembre-se constantemente do que você prometeu a si mesma que não aceitaria mais.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "a promessa feita a si mesma de não aceitar mais",
+ "forma_central": "LIG-1 | Esquecer a promessa com o tempo leva a voltar ao que fere.",
+ "conceitos": [
+  "promessa-a-si",
+  "limites"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 9.6,
+   "texto": "É importante você se lembrar constantemente daquilo que você prometeu a si mesma, não aceitar mais.",
+   "resumo": "Abre pedindo para lembrar o que se prometeu não aceitar mais.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 9.6,
+   "fim": 61.4,
+   "texto": "Por muitas vezes na vida nos vemos dentro de situações, de relações, que fazem com que a gente tenha consciência de que aquilo que acontece ali ultrapassa limites, nos colocam em posições desconfortáveis, de sofrimento, não é saudável, não é sustentável. E diante dessa consciência, por muitas vezes, prometemos a nós mesmas que aquilo não vai mais ser aceitável, que aquilo é inaceitável. E a partir disso prometemos então que dali pra frente não iremos mais permitir que situações ou pessoas nos coloquem diante daquela posição.",
+   "resumo": "Narra a consciência de situações que ferem e a promessa de não permiti-las.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 61.4,
+   "fim": 84.9,
+   "texto": "Só que por muitas vezes precisamos nos lembrar dessa promessa, porque o que acontece é que com o passar dos dias, da vida, corremos o risco de nos esquecermos e a partir disso acabarmos voltando praquilo que nos fere.",
+   "resumo": "Alerta que o tempo faz esquecer e leva a retornar ao que machuca.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 84.9,
+   "fim": 100.0,
+   "texto": "Então hoje eu te convido a se lembrar daquilo que você prometeu a si mesma, que não iria aceitar mais. Tchau. Tchau. Tchau. Tchau. Tchau.",
+   "resumo": "Convida a recordar a promessa feita a si.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Eimportante",
+ "gancho_fala": "É importante você se lembrar constantemente daquilo que você prometeu a si mesma, não aceitar mais.",
+ "legenda": {
+  "texto": "Te convido a se lembrar daquilo que você prometeu a si mesma que não iria mais aceitar ❤️‍🩹",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Te convido a se lembrar daquilo que você prometeu a si mesma que não iria mais aceitar ❤️‍🩹"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Te convido a se lembrar daquilo que você prometeu a si mesma que não iria mais aceitar ❤️‍🩹"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

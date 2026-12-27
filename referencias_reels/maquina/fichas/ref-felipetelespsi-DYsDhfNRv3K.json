@@ -1,0 +1,116 @@
+{
+ "id": "ref-felipetelespsi-DYsDhfNRv3K",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DYsDhfNRv3K",
+ "url": "https://www.instagram.com/reel/DYsDhfNRv3K/",
+ "data": "2026-05-23",
+ "duracao_s": 37.4,
+ "palavras": 88,
+ "visualizacoes": 9140,
+ "curtidas": 330,
+ "comentarios": 31,
+ "seguidores_perfil": 24000,
+ "razao": 0.8914,
+ "alcance": 0.3808,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "profissao-do-psicologo",
+  "psicanalise",
+  "sociedade-e-cultura"
+ ],
+ "abordagens": [
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "argumentativo",
+ "notas": null,
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Critica, a partir da notícia de uma celebridade que vira repórter, a facilidade de se tornar psicanalista sem formação séria.",
+ "tese": "Qualquer pessoa pode virar psicanalista com um curso de fim de semana, e isso é lamentável.",
+ "crenca_contestada": "Que se pode exercer a psicanálise sem preparo, como numa profissão aberta a qualquer um.",
+ "virada": "Depois de listar coisas que não exigem preparo, conclui que o mesmo vale para virar psicanalista.",
+ "exemplo_central": "a celebridade que será repórter da Globo na Copa",
+ "forma_central": "SEN-4 | O mesmo por trás de vários casos: faz-se o papel sem a formação.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 36.4,
+   "texto": "Vocês viram essa notícia da Virginia, que ela vai ser repórter da Globo na Copa do Mundo? Ela tá pensando um pouco disso, né? Isso tem a ver com a psicanálise, assim? Porque",
+   "resumo": "Pergunta ao público sobre a notícia da celebridade como repórter e sugere relação com a psicanálise.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 36.4,
+   "fim": 81.8,
+   "texto": "você não precisa ser repórter, você não precisa fazer jornalismo ou alguma coisa assim. Você não precisa saber sambar pra desfilar na escola de samba. Você não precisa saber jogar bola pra você ser convocado. Você pode andar torto.",
+   "resumo": "Lista situações em que se ocupa um lugar sem a competência esperada.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 81.8,
+   "fim": 100.0,
+   "texto": "Você pode fazer um curso de um final de semana e virar psicanalista Que bosta, né?",
+   "resumo": "Fecha dizendo que um curso rápido basta para alguém virar psicanalista e lamenta.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Vocês viram essa notícia da Virginia, que ela vai ser repórter da Globo na Copa do Mundo?",
+ "legenda": {
+  "texto": "QUE BOSTA, NEH??\n\nQuanto engajamento eu gero (e grana) sempre supriu mais que qualidade???\n\nQue loucura....que merda....",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "QUE BOSTA, NEH??"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Quanto engajamento eu gero (e grana) sempre supriu mais que qualidade???"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Que loucura....que merda...."
+   }
+  ],
+  "acrescenta": "Critica o engajamento e o dinheiro acima da qualidade.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise"
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "id": "ref-psimyrelaferracini-DHTUKGfuUoI",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DHTUKGfuUoI",
+ "url": "https://www.instagram.com/reel/DHTUKGfuUoI/",
+ "data": "2025-03-17",
+ "duracao_s": 51.2,
+ "palavras": 171,
+ "visualizacoes": 21648,
+ "curtidas": 798,
+ "comentarios": 14,
+ "seguidores_perfil": 55000,
+ "razao": 0.9279,
+ "alcance": 0.3936,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "termino-e-separacao",
+  "implorar-amor",
+  "sofrimento-emocional"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "ordem_alerta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga diz a quem terminou sem explicação que o fechamento não virá do outro e deve ser buscado em si, com autocuidado.",
+ "tese": "Você não precisa de uma última conversa: buscar fechamento no outro só prolonga a dor, o encerramento vem de como você segue.",
+ "crenca_contestada": "Que é preciso uma última conversa ou mensagem para encerrar um ciclo.",
+ "virada": "Depois de validar a dificuldade de encerrar sem fechamento, afirma que o outro não vai dar esse fechamento.",
+ "exemplo_central": "a última mensagem ou conversa com quem não se importa",
+ "forma_central": "OPO-1 | O fechamento não está na resposta do outro, está no modo como você escolhe seguir.",
+ "conceitos": [
+  "fechamento",
+  "encerramento-de-ciclo",
+  "autocuidado"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 22.2,
+   "texto": "Você não precisa de uma última mensagem, de uma última conversa, porque perder o seu tempo dizendo como você se sente para alguém que não se importa só vai fazer com que você se sinta ainda mais ferida.",
+   "resumo": "Abre dizendo que a última conversa com quem não se importa só fere mais.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "VALID",
+   "ini": 22.2,
+   "fim": 36.3,
+   "texto": "Eu imagino o quão difícil deve ser conseguir encerrar um ciclo sem que tenha existido um encerramento, um fechamento que faça sentido pra você. Mas",
+   "resumo": "Acolhe a dificuldade de encerrar um ciclo sem um fechamento que faça sentido.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 36.3,
+   "fim": 74.3,
+   "texto": "a verdade é que esse outro não vai te dar ou não quer te dar esse fechamento e ficar buscando por isso só vai prolongar ainda mais a sua dor. E esse fechamento que você precisa não está muito provavelmente na resposta do outro, mas sim na forma como você escolhe seguir em frente a partir do que ficou, a partir do que restou. Então",
+   "resumo": "Explica que o outro não oferece esse fechamento e que insistir estende a dor; ele depende de como se segue.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 74.3,
+   "fim": 100.0,
+   "texto": "talvez seja muito mais valioso você parar de procurar essa resposta no outro e passar a procurar ela em si mesma, através de um autocuidado, através de um acolhimento, a partir daquilo que você sentiu e ainda sente em relação a essa situação.",
+   "resumo": "Propõe trocar a busca de resposta no outro por acolhimento do que se sente.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Voce nao precisa",
+ "gancho_fala": "Você não precisa de uma última mensagem, de uma última conversa, porque perder o seu tempo dizendo como você se sente para alguém que não se importa só vai fazer com que você se sinta ainda mais ferida.",
+ "legenda": {
+  "texto": "ir em busca dessa última conversa, dessa última mensagem, ao invés de te auxiliar a encerrar esse ciclo pode, muitas vezes, aumentar e prolongar o seu sofrimento e dificultar ainda mais esse encerramento! ❤️‍🩹",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "ir em busca dessa última conversa, dessa última mensagem, ao invés de te auxiliar a encerrar esse ciclo pode, muitas vezes, aumentar e prolongar o seu sofrimento e dificultar ainda mais esse encerramento! ❤️‍🩹"
+   }
+  ],
+  "acrescenta": "Repete a ideia de que buscar a última conversa prolonga o sofrimento e dificulta o encerramento.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,123 @@
+{
+ "id": "ref-psimyrelaferracini-C5OQc0sOxAM",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "C5OQc0sOxAM",
+ "url": "https://www.instagram.com/reel/C5OQc0sOxAM/",
+ "data": "2024-04-01",
+ "duracao_s": 47.1,
+ "palavras": 134,
+ "visualizacoes": 5638,
+ "curtidas": 229,
+ "comentarios": 5,
+ "seguidores_perfil": 55000,
+ "razao": 0.2417,
+ "alcance": 0.1025,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "conversa-dificil-no-casal",
+  "limites"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica que, num relacionamento, o parceiro só muda quando o comportamento incomoda a ele mesmo, e não apenas a você.",
+ "tese": "Para existir mudança, o incômodo precisa ser da própria pessoa e não de quem está ao lado.",
+ "crenca_contestada": "Que o incômodo que um comportamento causa em você basta para o outro mudar.",
+ "virada": "Admite que o incômodo causado ao outro pode motivá-lo, mas conclui que isso não basta.",
+ "exemplo_central": "o parceiro cujo comportamento incomoda você",
+ "forma_central": "ESC-1 | Se o incômodo é do próprio parceiro, ele muda; se é só seu, não muda.",
+ "conceitos": [
+  "incômodo-interno",
+  "motivação-para-mudar"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 13.4,
+   "texto": "Para existir mudança, precisa existir incômodo, e esse incômodo precisa ser em si mesmo e não no outro.",
+   "resumo": "Afirma que mudar exige um incômodo que venha de dentro de quem muda.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 13.4,
+   "fim": 52.2,
+   "texto": "O que acontece muitas vezes dentro de um relacionamento é que o comportamento de um parceiro ou de uma parceira incomoda, e assim você espera que o outro mude por estar te incomodando. Mas a verdade é que para que exista mudança, o comportamento precisa incomodar a ele e não a você.",
+   "resumo": "Aplica a ideia ao casal: esperar que o outro mude por nos incomodar não funciona, o incômodo precisa ser dele.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "RESS",
+   "ini": 52.2,
+   "fim": 81.3,
+   "texto": "Pode até ser que o fato de te incomodar incomode o outro e com isso ele se motive a buscar uma mudança. Mas o fato de apenas te incomodar, infelizmente, não é motivo suficiente para que o outro mude.",
+   "resumo": "Concede que o incômodo alheio pode até motivar, mas diz que sozinho não sustenta a mudança.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 81.3,
+   "fim": 100.0,
+   "texto": "É aquela famosa e clichê frase, ninguém muda pelo outro, porque o que nos muda é o nosso próprio incômodo a respeito daquilo que fazemos.",
+   "resumo": "Fecha retomando o dito popular de que ninguém muda pelo outro e ligando-o ao incômodo próprio.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "PARA EXISTIR / MUDANCA / PRECISA EXISTIR / INCOMODO",
+ "gancho_fala": "Para existir mudança, precisa existir incômodo, e esse incômodo precisa ser em si mesmo e não no outro.",
+ "legenda": {
+  "texto": "quem nunca ouviu a frase “ninguém muda pelo outro”? e ela é real, para que exista mudança o incômodo precisa ser em si mesmo e não no outro!",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "quem nunca ouviu a frase “ninguém muda pelo outro”? e ela é real, para que exista mudança o incômodo precisa ser em si mesmo e não no outro!"
+   }
+  ],
+  "acrescenta": "Nada além de reforçar a tese com a frase popular.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

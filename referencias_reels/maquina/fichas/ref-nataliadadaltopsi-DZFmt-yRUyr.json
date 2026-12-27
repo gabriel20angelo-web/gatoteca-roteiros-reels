@@ -1,0 +1,136 @@
+{
+ "id": "ref-nataliadadaltopsi-DZFmt-yRUyr",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DZFmt-yRUyr",
+ "url": "https://www.instagram.com/reel/DZFmt-yRUyr/",
+ "data": "2026-06-02",
+ "duracao_s": 51.1,
+ "palavras": 147,
+ "visualizacoes": 16521,
+ "curtidas": 296,
+ "comentarios": 9,
+ "seguidores_perfil": 457000,
+ "razao": 0.3889,
+ "alcance": 0.0362,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "conversa-dificil-no-casal",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "identificacao",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Diz que casal que nunca briga costuma evitar conversar de verdade e que o saudável aguenta o conflito sem romper.",
+ "tese": "Casal saudável não é o que nunca briga, mas o que atravessa os conflitos sem tratá-los como ameaça de fim.",
+ "crenca_contestada": "Que um bom relacionamento é aquele sem brigas.",
+ "virada": "Quando diz que o casal que nunca briga quase sempre evita conversar de verdade.",
+ "exemplo_central": "o casal que se gaba de nunca brigar",
+ "forma_central": "OPO-1 | Relacionamento saudável não é ausência de briga, é conseguir atravessar o conflito e continuar se escolhendo.",
+ "conceitos": [
+  "conflito",
+  "seguranca-emocional"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 10.2,
+   "texto": "Eu aposto que você já viu por aí um casal se gabando porque nunca briga.",
+   "resumo": "Evoca o casal que se orgulha de nunca brigar.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 10.2,
+   "fim": 23.8,
+   "texto": "Mas isso eu te disser, que o casal que nunca briga é quase sempre aquele que evita conversar de verdade.",
+   "resumo": "Vira dizendo que esse casal geralmente evita conversar de verdade.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "DADO",
+   "ini": 23.8,
+   "fim": 66.7,
+   "texto": "As pesquisas mostram que o que mantém um relacionamento duradouro não é a ausência de conflito, mas ter maturidade, conexão e segurança o suficiente para atravessar esses conflitos sem transformar toda a diferença em uma ameaça de término. Diferenças, discussões vão existir, é natural. O problema não é o conflito, mas tornar qualquer conflito em uma frustração enorme, abandono ou uma briga catastrófica. Então",
+   "resumo": "Cita pesquisas: o que sustenta o casal é maturidade, conexão e segurança para passar pelo conflito.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 66.7,
+   "fim": 84.4,
+   "texto": "coloca uma coisa na sua cabeça, relacionamento saudável não é ter paz o tempo inteiro, mas principalmente conseguir continuar se escolhendo mesmo nos dias difíceis. Se",
+   "resumo": "Resume que saudável é seguir se escolhendo nos dias difíceis.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 84.4,
+   "fim": 100.0,
+   "texto": "você quer receber um teste de comunicação na sua direct, me segue e comenta comunicação que eu vou te enviar por mensagem.",
+   "resumo": "Oferece um teste de comunicação a quem comentar a palavra.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "viu por ai um casal se gabando",
+ "gancho_fala": "Eu aposto que você já viu por aí um casal se gabando porque nunca briga.",
+ "legenda": {
+  "texto": "“Briga” no sentido de discutir sobre opiniões diferentes, conversar do que não tem funcionado: não sobre desresespeito, gritaria, ameaças…\n\nComenta comunicação e me segue para receber o teste @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "“Briga” no sentido de discutir sobre opiniões diferentes, conversar do que não tem funcionado: não sobre desresespeito, gritaria, ameaças…"
+   },
+   {
+    "b": "CTA",
+    "texto": "Comenta comunicação e me segue para receber o teste @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": "Esclarece que brigar aqui é discordar e conversar, não desrespeito, gritaria ou ameaça.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Comenta comunicação e me segue para receber o teste @nataliadadaltopsi"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

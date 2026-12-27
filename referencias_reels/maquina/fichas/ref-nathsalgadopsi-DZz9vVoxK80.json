@@ -1,0 +1,149 @@
+{
+ "id": "ref-nathsalgadopsi-DZz9vVoxK80",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DZz9vVoxK80",
+ "url": "https://www.instagram.com/reel/DZz9vVoxK80/",
+ "data": "2026-06-20",
+ "duracao_s": 79.2,
+ "palavras": 231,
+ "visualizacoes": 5867,
+ "curtidas": 126,
+ "comentarios": 9,
+ "seguidores_perfil": 28000,
+ "razao": 0.4894,
+ "alcance": 0.2095,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "relacao-terapeutica",
+  "profissao-do-psicologo",
+  "divulgacao-do-psicologo"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "comercial",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Propõe a escolha entre dois psicólogos, um técnico e outro acolhedor, para mostrar o peso da aliança terapêutica e divulgar um evento gratuito.",
+ "tese": "Um terapeuta com vínculo forte tende a reter e ajudar mais pacientes do que um tecnicamente superior que se conecta pouco.",
+ "crenca_contestada": "Quanto mais formação e técnica o terapeuta tem, melhor a terapia.",
+ "virada": "Após o dilema dos dois psicólogos, revela que pesquisas favorecem o profissional com mais vínculo.",
+ "exemplo_central": "os dois psicólogos: o técnico distante e o iniciante acolhedor",
+ "forma_central": "OPO-3 | a técnica forte importa, mas o vínculo pesa mais para o paciente ficar",
+ "conceitos": [
+  "alianca-terapeutica",
+  "vinculo"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ANAL",
+   "ini": 0.0,
+   "fim": 39.8,
+   "texto": "Imagina que existem dois psicólogos na sua frente para você escolher. Um deles tem uma formação muito forte, domina muito bem as técnicas e a teoria da sua própria abordagem, só que ele tem uma certa dificuldade em criar conexão e vínculo com os pacientes. O segundo ainda está construindo a sua trajetória profissional, ele tem menos experiência e menos repertório técnico na clínica, mas ele faz as pessoas se sentirem mais acolhidas e seguras dentro do consultório, ele já tem mais facilidade em se vincular aos pacientes. Qual deles você escolheria?",
+   "resumo": "Monta um dilema entre um psicólogo muito técnico e frio e outro iniciante, mas acolhedor.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "DADO",
+   "ini": 39.8,
+   "fim": 51.5,
+   "texto": "A fofoca psicológica de hoje é que algumas pesquisas indicam que o segundo profissional teria mais chances de manter o paciente na clínica e ajudar mais gente.",
+   "resumo": "Revela que estudos apontam o segundo como mais capaz de manter o paciente em terapia.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 51.5,
+   "fim": 65.8,
+   "texto": "Uma relação terapêutica forte se constrói a partir de transparência, cuidado, acolhimento, objetivos compartilhados e tudo que de fato constrói uma parceria para que terapeuta e paciente trabalhem juntos ao longo do processo.",
+   "resumo": "Descreve a relação terapêutica como parceria de transparência, cuidado e objetivos compartilhados.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "PUBLI",
+   "ini": 65.8,
+   "fim": 92.2,
+   "texto": "Caso você seja psicólogo e queira entender um pouquinho mais sobre isso, no dia 27 de junho vai acontecer a imersão de um ano do Soma. Um dia inteiro, 100% online e gratuito no YouTube com grandes nomes da psicologia. E claro, lá vai rolar um papo sobre aliança terapêutica, mas vão ter muito mais temas importantes para a nossa clínica.",
+   "resumo": "Anuncia, para psicólogos, a imersão online e gratuita do aniversário do Soma, com tema de aliança.",
+   "funcao": "vender",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 92.2,
+   "fim": 100.0,
+   "texto": "Para você garantir a sua vaga e receber a programação completa gratuita, é só comentar Soma aqui embaixo.",
+   "resumo": "Pede comentário com a palavra combinada para receber a vaga e a programação.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Imagina que existem dois",
+ "gancho_fala": "Imagina que existem dois psicólogos na sua frente para você escolher.",
+ "legenda": {
+  "texto": "No aniversário de 1 ano do @somapsico.app, vamos falar sobre aliança terapêutica e muito mais? 🫱🏽‍🫲🏼\n\nComenta SOMA aqui em baixo para receber o link para um dia interno de imersão 100% gratuita no Youtube ⬇️\n\nDia 27 de junho\nDas 9h às 18h\n\n*publi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "No aniversário de 1 ano do @somapsico.app, vamos falar sobre aliança terapêutica e muito mais? 🫱🏽‍🫲🏼"
+   },
+   {
+    "b": "CTA",
+    "texto": "Comenta SOMA aqui em baixo para receber o link para um dia interno de imersão 100% gratuita no Youtube ⬇️"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Dia 27 de junho"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Das 9h às 18h"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "*publi"
+   }
+  ],
+  "acrescenta": "Informa o horário do evento e marca o conteúdo como publicidade.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Comenta SOMA aqui em baixo para receber o link para um dia interno de imersão 100% gratuita no Youtube ⬇️"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

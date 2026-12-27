@@ -1,0 +1,164 @@
+{
+ "id": "ref-nathsalgadopsi-DUYEsE8DnHn",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DUYEsE8DnHn",
+ "url": "https://www.instagram.com/reel/DUYEsE8DnHn/",
+ "data": "2026-02-05",
+ "duracao_s": 107.1,
+ "palavras": 320,
+ "visualizacoes": 9967,
+ "curtidas": 331,
+ "comentarios": 23,
+ "seguidores_perfil": 28000,
+ "razao": 0.8313,
+ "alcance": 0.356,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TER",
+ "temas": [
+  "terapia-para-o-paciente",
+  "autoestima",
+  "autocobranca"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "clarice-lispector",
+   "papel": "citado",
+   "trecho": "Nunca se sabe qual é o defeito que sustenta nosso edifício inteiro.",
+   "nome": "Clarice Lispector"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Desfaz a expectativa de que a terapia apaga traços ruins da personalidade e mostra que eles têm função e história.",
+ "tese": "Nenhuma terapia elimina seus defeitos; ela ajuda a entendê-los, e crescer não é ficar sem eles.",
+ "crenca_contestada": "A terapia serve para consertar ou exterminar o que não gostamos em nós.",
+ "virada": "Depois de negar a cura dos defeitos, explica o que a terapia pode oferecer: compreensão, ferramentas e escolhas conscientes.",
+ "exemplo_central": "a pessoa muito crítica e a que evita contato social",
+ "forma_central": "OPO-1 | a terapia não apaga os traços, ela ajuda a entender para que servem",
+ "conceitos": [
+  "funcao-dos-traços",
+  "expectativa-de-terapia"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 6.2,
+   "texto": "Deixa eu te contar uma fofoca aqui? Nenhuma terapia no mundo vai te consertar ou te livrar dos seus defeitos.",
+   "resumo": "Anuncia de saída que terapia nenhuma conserta ninguém.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CREN",
+   "ini": 6.2,
+   "fim": 22.8,
+   "texto": "É muito comum que as pessoas cheguem na terapia se queixando das suas características e meio que com o propósito de exterminar tudo aquilo que elas não gostam nelas mesmas. Mas vamos lá, né, Mona? Calma, a terapia não vai ser uma poção mágica que vai simplesmente apagar os traços da sua personalidade.",
+   "resumo": "Descreve a queixa comum de querer eliminar o que desagrada em si e nega a ideia de poção mágica.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 22.8,
+   "fim": 37.8,
+   "texto": "O que ela pode fazer é te dar mais compreensão, ferramentas e te ajudar a fazer algumas escolhas mais conscientes. Muitas características suas que provavelmente você vê como ruins, elas são partes de você e provavelmente estão aí com alguma função, seja de proteção, de sobrevivência, de identidade.",
+   "resumo": "Diz que a terapia oferece compreensão e escolhas, e que os traços cumprem funções de proteção ou identidade.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "EXEM",
+   "ini": 37.8,
+   "fim": 56.6,
+   "texto": "Às vezes a pessoa que é muito crítica aprendeu a evitar erros para chegar em algum lugar. Às vezes uma pessoa que evita contato social desenvolveu segurança evitando riscos sociais em algum momento. As nossas características são um reflexo da nossa história, de alguma maneira. Na terapia você aprende quando esses traços te atrapalham e quando esses traços te ajudam. E",
+   "resumo": "Dá exemplos do crítico que aprendeu a evitar erros e do retraído que se protegeu de riscos sociais.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "RESS",
+   "ini": 56.6,
+   "fim": 87.2,
+   "texto": "é claro que buscar desenvolvimento, crescimento pessoal é importante pra caramba. Mas a gente precisa alinhar as nossas expectativas e ter a consciência de que não importa quanto tempo leva esse processo de terapia, a gente não vai se livrar de nós mesmos. A gente vai continuar tendo características que a gente talvez não goste tanto. Nós somos seres humanos e nós somos imperfeitos. A nossa personalidade está justamente nessas nuances contrastantes que nos tornam únicos de alguma maneira. Como tudo e qualquer coisa na vida vai ter o seu lado bom e o seu lado ruim. Crescimento",
+   "resumo": "Pede expectativas realistas: somos imperfeitos e as nuances contrastantes formam a personalidade.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 87.2,
+   "fim": 90.0,
+   "texto": "pessoal não é sobre a ausência de defeitos.",
+   "resumo": "Resume que crescimento não é ausência de defeitos.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "CIT",
+   "ini": 90.0,
+   "fim": 100.0,
+   "texto": "Porque até Clarice Lispector disse uma vez que até cortar os próprios defeitos pode ser perigoso. Nunca se sabe qual é o defeito que sustenta o nosso edifício inteiro. Então, olha lá.",
+   "resumo": "Fecha com Clarice Lispector sobre o perigo de cortar um defeito que sustenta tudo.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Deixa eu te contar uma / fofoca aqui / Nenhuma terapia no mundo",
+ "gancho_fala": "Deixa eu te contar uma fofoca aqui?",
+ "legenda": {
+  "texto": "Quando Clarice disse: “Até cortar os próprios defeitos pode ser perigoso. Nunca se sabe qual é o defeito que sustenta nosso edifício inteiro.” ✍️✍️✍️\n\n#terapia #psicologia #psicoterapia",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Quando Clarice disse: “Até cortar os próprios defeitos pode ser perigoso. Nunca se sabe qual é o defeito que sustenta nosso edifício inteiro.” ✍️✍️✍️"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#terapia #psicologia #psicoterapia"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

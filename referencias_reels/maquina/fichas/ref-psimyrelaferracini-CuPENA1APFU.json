@@ -1,0 +1,120 @@
+{
+ "id": "ref-psimyrelaferracini-CuPENA1APFU",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "CuPENA1APFU",
+ "url": "https://www.instagram.com/reel/CuPENA1APFU/",
+ "data": "2023-07-03",
+ "duracao_s": 33.0,
+ "palavras": 89,
+ "visualizacoes": 3180,
+ "curtidas": 262,
+ "comentarios": 3,
+ "seguidores_perfil": 55000,
+ "razao": 0.1363,
+ "alcance": 0.0578,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "amor-e-paixao",
+  "termino-e-separacao",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga comenta uma frase que ouviu e diz que o amor termina quando já não se espera mudança do outro.",
+ "tese": "O amor acaba quando perdemos a esperança de que o outro mude e ele se torna previsível de forma negativa.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": "LIG-1 | A falta de esperança na mudança do outro causa o fim do amor.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 3.4,
+   "texto": "Terapia do dia. Esses",
+   "resumo": "Abre chamando o conteúdo de terapia do dia.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CIT",
+   "ini": 3.4,
+   "fim": 29.2,
+   "texto": "dias eu ouvi uma frase em que ela dizia assim, o amor acaba quando a gente não espera mais nada do outro.",
+   "resumo": "Traz uma frase ouvida sobre o amor acabar quando nada mais se espera do outro.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 29.2,
+   "fim": 87.6,
+   "texto": "E realmente, o que termina com o amor é a falta de esperança na mudança do outro. É quando você já sabe o que esperar e o que não esperar. Quando o outro se torna tão previsível de uma maneira não positiva e saudável. E é isso que acaba com o amor.",
+   "resumo": "Concorda e explica que o fim vem da descrença na mudança e da previsibilidade negativa do outro.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CTA",
+   "ini": 87.6,
+   "fim": 100.0,
+   "texto": "E aí, você concorda que é assim que o amor acaba?",
+   "resumo": "Pergunta ao público se concorda com essa ideia.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Terapia do dia.",
+ "legenda": {
+  "texto": "você concorda que é assim que o amor acaba? 💔",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "você concorda que é assim que o amor acaba? 💔"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

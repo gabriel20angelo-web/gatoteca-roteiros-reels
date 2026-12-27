@@ -1,0 +1,116 @@
+{
+ "id": "ref-felipetelespsi-DfDcoebMkOr",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DfDcoebMkOr",
+ "url": "https://www.instagram.com/reel/DfDcoebMkOr/",
+ "data": "2026-10-28",
+ "duracao_s": 233.9,
+ "palavras": 554,
+ "visualizacoes": 12056,
+ "curtidas": 918,
+ "comentarios": 59,
+ "seguidores_perfil": 24000,
+ "razao": 1.1759,
+ "alcance": 0.5023,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [],
+ "abordagens": [],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CASO",
+   "ini": 0.0,
+   "fim": 30.1,
+   "texto": "Sofisma dos Três Prisioneiros, que é o problema lógico que o Lacan apresenta em 1945, pra falar do tempo lógico, né? Três prisioneiros são colocados num pátio pelo diretor da prisão. E aí o diretor da prisão chega com uma proposta pra eles. Um deles vai ser libertado. Eles têm cinco discos. Três brancos, dois pretos. Vai prender um disco nas costas de cada um. Cada um vê o disco dos outros, não o próprio disco. É proibido eles conversarem. E quem sair primeiro, explicar a sua cor, dizer qual cor tem, fica livre. Então, o diretor fica atrás deles, ninguém vê nada. E ele coloca os discos nas costas de cada um. E ele guarda dois pretos. Então, ele colocou um branco nas costas de cada um. Bom, agora, vistos do ponto de vista de cima, todos eles estão de frente um pro outro. E o importante é lembrar que cada um deles só vê os outros dois. Então, ele não pode ver o próprio disco.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 30.1,
+   "fim": 74.0,
+   "texto": "Agora, vamos ver as coisas do ponto de vista do olhar do A. Ele vê os dois discos brancos. E o dele, ele não sabe. É só o que ele tem. Então, vamos lá. Se ele viste dois pretos, ele saberia na hora. O meu é branco. Mas ele vê dois brancos. Só olhando, não dá pra saber. Então, o A vai pensar. E se o meu fosse preto? Bom, aí o B estaria vendo o meu preto e um outro branco, que é o que eu tô vendo. Imagina B nessa hipótese. Ele pensaria, se eu também fosse preto, C veria dois pretos e sairia na hora. Mas o C não sai. Então, o B iria concluir, bom, sou branco. E aí, ele sai logo. Ou seja, se o meu fosse preto, B e C sairiam logo de uma vez. Mas eles não se mexem. Eles não saíram. Então, o meu não pode ser preto. Sou branco. E aí, chega o momento de concluir. Concluir antes de ter uma prova. Antes de ter uma certeza. Não tem como saber. Se ele esperar demais, os outros vão sair antes. E nesse caso, os três partem juntos. Só que eles param no meio do caminho. Se eu fosse preto, eles não teriam porquê hesitar. Então, eles retomam todos juntos de novo. E param de novo. Mas nesse momento, a dúvida já não tem onde se apoiar. Não tem porquê. Então, eles saem todos juntos.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 74.0,
+   "fim": 82.9,
+   "texto": "Esses são os três tempos lógicos que o Lacan vai separar com o instante de ver. O tempo de compreender. E o momento de concluir. E é importante citar que a certeza é antecipada. É o próprio título do texto. O tempo lógico. E a acerção da certeza antecipada. Por",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "PONTE",
+   "ini": 82.9,
+   "fim": 91.0,
+   "texto": "quê? Porque isso é um exemplo. O sofismo é um exemplo de como eu não tenho como ter outra certeza. A não ser uma antecipada. Eu sempre antecipo uma certeza. Se eu for esperar para ter certeza. Eu não acesso ela. Eu a perco. Então,",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 91.0,
+   "fim": 100.0,
+   "texto": "o único ponto que eu posso ter certeza é antecipada. É o próprio ato de concluir que vai produzir uma certeza. Ok? Isso está no texto, como eu citei, o tempo lógico, a acerção da certeza antecipada, de 45, do Lacan. E está lá nos escritos. Até a próxima.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "SAiDA / DOS TRES PRISIONEIROS / Lacan,1945 / O SOFISMA",
+ "gancho_fala": "Sofisma dos Três Prisioneiros, que é o problema lógico que o Lacan apresenta em 1945, pra falar do tempo lógico, né?",
+ "legenda": {
+  "texto": "SOFISMA DOS TRÊS PRISIONEIROS\n\nAnimação feita para o grupo do S11 às quintas - 17h\n\nSofisma que Lacan usa primeiro em 1945 e depois publica outra versão em 1966 (que temos acesso) no \"Escritos\" para apresentar sua teoria do Tempo Lógico e os 3 tempos: Instante de ver, tempo para compreender e momento de concluir.\n\nLacan cita esse texto na 3º lição do Seminário 11 para explicar a não ontologia do inconsciente e sim sua ética.\n\nSegue descrição:\n\nO sofisma dos três prisioneiros. Um problema de lógica que Lacan apresenta em 1945.\n\nTrês prisioneiros, num pátio.\n\nO diretor da prisão chega com uma proposta: um deles vai ser libertado.\n\nEle tem cinco discos: três brancos e dois pretos. Vai prender um disco nas costas de cada um. Cada um vê o disco dos outros, nunca o próprio. É proibido conversar. Quem sair primeiro e explicar sua cor, fica livre.\n\nO diretor fica atrás deles: ninguém vê nada. Coloca um disco branco em cada um. E guarda os dois pretos.\n\nVistos de cima: A, B e C.\n\nCada um vê os outros dois. O próprio disco, não.\n\nAgora, pelos olhos de A.\n\nA vê dois discos brancos. E o dele? Não sabe.\n\nSe visse dois pretos, saberia na hora: o meu é branco. Mas vê dois brancos. Só olhando, não dá para saber.\n\nEntão A raciocina: e se o meu fosse preto? Aí B estaria vendo um preto e um branco.\n\nImagine B, nessa hipótese. Ele pensaria: se eu também fosse preto, C veria dois pretos… …e sairia na hora.\n\nMas C não sai. Então B concluiria: sou branco. E sairia logo.\n\nOu seja: se o meu fosse preto, B e C sairiam logo. Mas eles não se mexem.\n\nEles não saíram. Então o meu não é preto. Sou branco!\n\nMomento de concluir. A conclui antes de ter a prova: se esperar, os outros saem antes. Os três partem juntos… e param. Se eu fosse preto, eles não teriam por que hesitar. Retomam… e param de novo. Agora a dúvida já não tem onde se apoiar. E saem juntos.\n\nSão os três tempos do tempo lógico. O instante de ver. O tempo para compreender. E o momento de concluir. A certeza é antecipada: é o próprio ato de concluir que a produz.\n\nO tempo lógico e a asserção de certeza antecipada. Jacques Lacan, nos Escritos. Essa explicação f",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Segue descrição:"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

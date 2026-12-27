@@ -1,0 +1,141 @@
+{
+ "id": "ref-felipetelespsi-C9NRJnjRZlB",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "C9NRJnjRZlB",
+ "url": "https://www.instagram.com/reel/C9NRJnjRZlB/",
+ "data": "2024-07-09",
+ "duracao_s": 60.4,
+ "palavras": 181,
+ "visualizacoes": null,
+ "curtidas": 4368,
+ "comentarios": 54,
+ "seguidores_perfil": 24000,
+ "razao": null,
+ "alcance": null,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "tecnica-clinica",
+  "lacan-e-conceitos-lacanianos",
+  "relacao-terapeutica"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 4,
+  "sociedade_ideias": 1
+ },
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra que o analista, ao aceitar o óbvio sem questionar, repete as regras do paciente ou impõe outras novas.",
+ "tese": "Ao não perguntar o que parece óbvio, o analista obedece à mesma lei do paciente e corre o risco de criar novos imperativos.",
+ "crenca_contestada": "Que certas coisas são óbvias demais para serem perguntadas na clínica.",
+ "virada": "Passa de não perguntar o óbvio para o perigo de o analista criar um imperativo novo, como dizer que o paciente não precisa ficar na relação.",
+ "exemplo_central": "o paciente casado que quer ficar com a vizinha e a promessa à mãe de terminar o doutorado",
+ "forma_central": "OPO-1 | O que parece óbvio e dispensa pergunta é justamente o que precisa ser questionado, senão o analista vira mais um que manda.",
+ "conceitos": [
+  "imperativo",
+  "posição-do-analista"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 30.9,
+   "texto": "Porque quando o paciente vira para vocês e diz assim, putz, eu sou casado, mas eu queria ficar com a vizinha. E o analista não diz, não entendi, qual é a relação? Por que a gente não pergunta isso? Porque é meio óbvio, né? Que alguém casado não poderia... Não sei, óbvio, eu vou para aqui.",
+   "resumo": "Apresenta cenas em que o paciente diz algo que soa evidente e o analista deixa de questionar.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 30.9,
+   "fim": 42.5,
+   "texto": "E esse movimento da gente não fazer uma pergunta supostamente óbvia nos coloca sujeitos à mesma lei, à lei do paciente.",
+   "resumo": "Explica que esse silêncio sobre o óbvio submete o analista à lógica do paciente.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CENA",
+   "ini": 42.5,
+   "fim": 60.8,
+   "texto": "E o paciente diz, preciso muito terminar esse doutorado porque eu prometi para minha mãe terminar esse doutorado. E a gente não pergunta por que você prometeu para sua mãe terminar o doutorado. Às",
+   "resumo": "Dá um segundo caso, a promessa feita à mãe, em que também falta a pergunta.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 60.8,
+   "fim": 76.8,
+   "texto": "vezes os imperativos passam tão despercebidos na nossa clínica, a gente só escuta eles. Na posição de analistas, estamos muito propensos ao perigoso lugar de criar novos imperativos. A",
+   "resumo": "Aponta que imperativos passam despercebidos e que o analista tende a fabricar novos.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "EXEM",
+   "ini": 76.8,
+   "fim": 100.0,
+   "texto": "você virar para alguém e dizer assim, mas você não precisa ficar nessa relação. E isso se torna um novo imperativo, onde agora não é que eu quero ficar nessa relação, eu quero sair dessa relação. Isso se torna um imperativo.",
+   "resumo": "Ilustra o novo imperativo: dizer que a pessoa não precisa ficar na relação vira outra ordem, a de sair.",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Porque quando o paciente vira pra voces e diz assim",
+ "gancho_fala": "Porque quando o paciente vira para vocês e diz assim, putz, eu sou casado, mas eu queria ficar com a vizinha.",
+ "legenda": {
+  "texto": "\"Um lugar perigoso\"\nTrecho do grupo de estudos LACANIANDO...\n\n🎥 @fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "\"Um lugar perigoso\""
+   },
+   {
+    "b": "FONTE",
+    "texto": "Trecho do grupo de estudos LACANIANDO..."
+   },
+   {
+    "b": "CTA",
+    "texto": "🎥 @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Só situa o trecho no grupo de estudos e credita o corte.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "🎥 @fernandaestessi"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

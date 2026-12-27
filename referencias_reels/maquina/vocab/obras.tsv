@@ -1,0 +1,86 @@
+slug	titulo	autor_slug	tipo	sinonimos
+oc1	Estudos psiquiátricos (OC 1)	jung	livro	Estudos Psiquiátricos|OC 1|CW1
+oc2	Estudos experimentais (OC 2)	jung	livro	Estudos Experimentais|Experimentos de associação|OC 2|CW2
+oc3	Psicogênese das doenças mentais (OC 3)	jung	livro	Psicogênese das Doenças Mentais|OC 3|CW3
+oc4	Freud e a psicanálise (OC 4)	jung	livro	Freud e a Psicanálise|OC 4|CW4
+simbolos_transformacao	Símbolos da transformação (OC 5)	jung	livro	Símbolos da Transformação|OC 5|CW5
+tipos	Tipos psicológicos (OC 6)	jung	livro	Tipos Psicológicos|OC 6|CW6
+oc7_1	Psicologia do inconsciente (OC 7/1)	jung	livro	Psicologia do Inconsciente|OC 7/1|CW7/1
+oc7_2	O eu e o inconsciente (OC 7/2)	jung	livro	O Eu e o Inconsciente|OC 7/2|CW7/2
+energia_psiquica	A energia psíquica (OC 8/1)	jung	livro	A Energia Psíquica|OC 8/1|CW8/1
+natureza_psique	A natureza da psique (OC 8/2)	jung	livro	A Natureza da Psique|OC 8/2|CW8/2
+oc8_3	Sincronicidade (OC 8/3)	jung	livro	Sincronicidade|Sincronicidade como princípio de conexões acausais|OC 8/3|CW8/3
+oc9_1	Os arquétipos e o inconsciente coletivo (OC 9/1)	jung	livro	Os Arquétipos e o Inconsciente Coletivo|Arquétipos e Inconsciente Coletivo|OC 9/1|CW9/1
+oc9_2	Aion (OC 9/2)	jung	livro	Aion|OC 9/2|CW9/2
+presente_futuro	Presente e futuro (OC 10/1)	jung	livro	Presente e Futuro|OC 10/1|CW10/1
+oc10_2	OC 10/2 (título a confirmar)	jung	livro	OC 10/2|CW10/2
+oc10_3	Civilização em transição (OC 10/3)	jung	livro	Civilização em Transição|OC 10/3|CW10/3
+oc10_4	Um mito moderno e outros escritos (OC 10/4)	jung	livro	Um Mito Moderno|OC 10/4|CW10/4
+psico_religiao	Psicologia e religião (OC 11/1)	jung	livro	Psicologia e Religião|OC 11/1|CW11/1
+oc11_2	OC 11/2 (título a confirmar)	jung	livro	OC 11/2|CW11/2
+oc11_3	OC 11/3 (título a confirmar)	jung	livro	OC 11/3|CW11/3
+oc11_4	OC 11/4 (título a confirmar)	jung	livro	OC 11/4|CW11/4
+oc11_5	OC 11/5 (título a confirmar)	jung	livro	OC 11/5|CW11/5
+oc11_6	OC 11/6 (título a confirmar)	jung	livro	OC 11/6|CW11/6
+oc12	Psicologia e alquimia (OC 12)	jung	livro	Psicologia e Alquimia|OC 12|CW12
+oc13	Estudos alquímicos (OC 13)	jung	livro	Estudos Alquímicos|OC 13|CW13
+oc14_1	Mysterium coniunctionis, vol. 1 (OC 14/1)	jung	livro	Mysterium Coniunctionis|OC 14/1|CW14/1
+oc14_2	Mysterium coniunctionis, vol. 2 (OC 14/2)	jung	livro	OC 14/2|CW14/2
+oc14_3	Mysterium coniunctionis, vol. 3 (OC 14/3)	jung	livro	OC 14/3|CW14/3
+oc15	O espírito na arte e na ciência (OC 15)	jung	livro	O Espírito na Arte e na Ciência|OC 15|CW15
+pratica_psicoterapia	A prática da psicoterapia (OC 16/1)	jung	livro	A Prática da Psicoterapia|OC 16/1|CW16/1
+oc16_2	Ab-reação, análise dos sonhos, transferência (OC 16/2)	jung	livro	Ab-reação, Análise dos Sonhos, Transferência|OC 16/2|CW16/2
+desenvolvimento_personalidade	O desenvolvimento da personalidade (OC 17)	jung	livro	O Desenvolvimento da Personalidade|OC 17|CW17
+oc18_1	A vida simbólica, vol. 1 (OC 18/1)	jung	livro	A Vida Simbólica|OC 18/1|CW18/1
+oc18_2	A vida simbólica, vol. 2 (OC 18/2)	jung	livro	OC 18/2|CW18/2
+liber_novus	Liber Novus (O Livro Vermelho)	jung	livro	Liber Novus|Livro Vermelho|O Livro Vermelho
+livros_negros	Livros Negros	jung	livro	Livros Negros|Black Books
+sem_zaratustra1	Seminário sobre Zaratustra, vol. I	jung	estudo	Seminário Zaratustra|Seminário sobre Zaratustra|Seminário do Zaratustra
+sem_sonhos	Seminário Análise dos Sonhos	jung	estudo	Seminário Análise dos Sonhos|Seminário sobre Sonhos
+cartas_freud_jung	Correspondência Freud-Jung	jung	livro	Cartas Freud-Jung|Correspondência Freud Jung
+interpretacao-dos-sonhos	A interpretação dos sonhos	sigmund-freud	livro	Interpretação dos Sonhos|Interpretação de Sonhos|A Interpretação dos Sonhos
+freud-alem-do-principio-do-prazer	Além do princípio do prazer	sigmund-freud	livro	Além do Princípio do Prazer
+freud-totem-e-tabu	Totem e tabu	sigmund-freud	livro	Totem e Tabu
+freud-mal-estar-na-civilizacao	O mal-estar na civilização	sigmund-freud	livro	Mal-Estar na Civilização|O Mal-Estar na Civilização|Mal Estar na Civilização
+freud-luto-e-melancolia	Luto e melancolia	sigmund-freud	estudo	Luto e Melancolia
+freud-o-estranho	O estranho (Das Unheimliche)	sigmund-freud	estudo	O Inquietante|Das Unheimliche|O Estranho
+lacan-escritos	Escritos	jacques-lacan	livro	Escritos de Lacan|Os Escritos
+lacan-seminario-1	Seminário 1 (Os escritos técnicos de Freud)	jacques-lacan	livro	Seminário 1|Seminario 1|Seminário I
+lacan-seminario-2	Seminário 2 (O eu na teoria de Freud)	jacques-lacan	livro	Seminário 2|Seminario 2|Seminário II
+lacan-seminario-3	Seminário 3 (As psicoses)	jacques-lacan	livro	Seminário 3|Seminario 3|Seminário III|As Psicoses
+lacan-seminario-4	Seminário 4 (A relação de objeto)	jacques-lacan	livro	Seminário 4|Seminario 4|A Relação de Objeto
+lacan-seminario-5	Seminário 5 (As formações do inconsciente)	jacques-lacan	livro	Seminário 5|Seminario 5|As Formações do Inconsciente
+lacan-seminario-6	Seminário 6 (O desejo e sua interpretação)	jacques-lacan	livro	Seminário 6|Seminario 6|Seminairo 6|Seminairio 6|O Desejo e sua Interpretação
+lacan-seminario-7	Seminário 7 (A ética da psicanálise)	jacques-lacan	livro	Seminário 7|Seminario 7|A Ética da Psicanálise
+lacan-seminario-8	Seminário 8 (A transferência)	jacques-lacan	livro	Seminário 8|Seminario 8
+lacan-seminario-10	Seminário 10 (A angústia)	jacques-lacan	livro	Seminário 10|Seminario 10|Seminairo 10|Seminário X
+lacan-seminario-11	Seminário 11 (Os quatro conceitos fundamentais)	jacques-lacan	livro	Seminário 11|Seminario 11|Os Quatro Conceitos Fundamentais
+lacan-seminario-14	Seminário 14 (A lógica do fantasma)	jacques-lacan	livro	Seminário 14|Seminario 14|Seminairo 14|A Lógica do Fantasma
+lacan-seminario-17	Seminário 17 (O avesso da psicanálise)	jacques-lacan	livro	Seminário 17|Seminario 17|O Avesso da Psicanálise
+lacan-seminario-20	Seminário 20 (Mais, ainda)	jacques-lacan	livro	Seminário 20|Seminario 20|Mais, Ainda
+lacan-seminario-23	Seminário 23 (O sinthoma)	jacques-lacan	livro	Seminário 23|Seminario 23|O Sinthoma
+lacan-carta-roubada	Seminário sobre A carta roubada	jacques-lacan	estudo	Seminário sobre a Carta Roubada
+poe-a-carta-roubada	A carta roubada	edgar-allan-poe	conto	A Carta Roubada|Carta Roubada
+sofocles-edipo-rei	Édipo Rei	sofocles	poema	Édipo Rei|Edipo Rei
+sofocles-antigona	Antígona	sofocles	poema	Antígona|Antigona
+homero-odisseia	Odisseia	homero	poema	Odisseia|Odisséia|Odessaia
+homero-iliada	Ilíada	homero	poema	Ilíada|Iliada
+shakespeare-romeu-e-julieta	Romeu e Julieta	william-shakespeare	livro	Romeu e Julieta
+shakespeare-hamlet	Hamlet	william-shakespeare	livro	Hamlet
+han-sociedade-do-cansaco	Sociedade do cansaço	byung-chul-han	livro	Sociedade do Cansaço
+camus-mito-de-sisifo	O mito de Sísifo	albert-camus	livro	O Mito de Sísifo|Mito de Sísifo
+camus-a-peste	A peste	albert-camus	livro	A Peste
+camus-o-estrangeiro	O estrangeiro	albert-camus	livro	O Estrangeiro
+nietzsche-assim-falou-zaratustra	Assim falou Zaratustra	friedrich-nietzsche	livro	Assim Falou Zaratustra|Zaratustra
+freire-pedagogia-do-oprimido	Pedagogia do oprimido	paulo-freire	livro	Pedagogia do Oprimido
+kahneman-rapido-e-devagar	Rápido e devagar	daniel-kahneman	livro	Rápido e Devagar|Pensando Rápido e Devagar
+bauman-amor-liquido	Amor líquido	zygmunt-bauman	livro	Amor Líquido
+bauman-modernidade-liquida	Modernidade líquida	zygmunt-bauman	livro	Modernidade Líquida
+fromm-arte-de-amar	A arte de amar	erich-fromm	livro	A Arte de Amar
+frankl-homem-em-busca-de-sentido	Em busca de sentido	viktor-frankl	livro	Em Busca de Sentido|O Homem em Busca de Sentido
+filme-batman	Batman		filme	Batman
+filme-soul	Soul		filme	Soul (filme)|o filme Soul
+filme-questao-de-tempo	Questão de tempo		filme	Questão de Tempo
+filme-me-chame-pelo-seu-nome	Me chame pelo seu nome		filme	Me Chame Pelo Seu Nome
+filme-barbie	Barbie		filme	o filme Barbie|filme da Barbie
+serie-harry-potter	Harry Potter		livro	Harry Potter

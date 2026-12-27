@@ -1,0 +1,229 @@
+{
+ "id": "ref-rafaelcenson-DdsF3Z3RTx6",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DdsF3Z3RTx6",
+ "url": "https://www.instagram.com/reel/DdsF3Z3RTx6/",
+ "data": "2026-09-24",
+ "duracao_s": 157.9,
+ "palavras": 553,
+ "visualizacoes": 84569,
+ "curtidas": 4540,
+ "comentarios": 81,
+ "seguidores_perfil": 192000,
+ "razao": 5.4518,
+ "alcance": 0.4405,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "consumo-e-propaganda",
+  "sociedade-e-cultura",
+  "desejo-no-casal"
+ ],
+ "abordagens": [
+  "psicologia-cognitiva",
+  "filosofia-sociedade"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Desmonta o clichê publicitário de que sexo vende, com casos de marcas e um estudo mostrando que o público lembra do anúncio e esquece do produto.",
+ "tese": "Sexo não vende o produto, vende sexo: chama atenção, mas não gera lembrança da marca nem confiança, salvo quando o erotismo é o próprio produto.",
+ "crenca_contestada": "Que colocar erotismo em um anúncio resolve o problema de vender qualquer produto.",
+ "virada": "Admite que o sexo realmente prende o olhar e as pessoas lembram do anúncio, mas mostra que isso não leva à lembrança da marca nem à compra.",
+ "exemplo_central": "o anúncio da Sydney Sweeney",
+ "forma_central": "OPO-3 | O erotismo chama a atenção, mas atenção sem lembrança da marca não vende.",
+ "conceitos": [
+  "efeito-vampiro"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CREN",
+   "ini": 0.0,
+   "fim": 10.5,
+   "texto": "A Sidney Sweeney fez a gente discutir mais uma vez o maior clichê de propaganda de todos os tempos, o de que sexo vende. Desde 1871, quando a Portabaco colocou um torso nu na embalagem do seu produto, todas as empresas acham que podem resolver qualquer problema de marketing se colocar uma pessoa com pouca roupa na capa. Mas",
+   "resumo": "Apresenta o clichê de que sexo vende, citando a polêmica com a atriz e a velha prática de pôr corpos nas embalagens.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PERG",
+   "ini": 10.5,
+   "fim": 11.9,
+   "texto": "sexo realmente ajuda um produto a vender?",
+   "resumo": "Lança a pergunta central sobre se o erotismo ajuda mesmo um produto a vender.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "TESE",
+   "ini": 11.9,
+   "fim": 13.6,
+   "texto": "A resposta é não muito, e há poucas exceções. A",
+   "resumo": "Responde de imediato que ajuda pouco e que as exceções são raras.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 13.6,
+   "fim": 26.4,
+   "texto": "ideia de que sexo ajuda a vender qualquer produto é muito fácil de explicar. Como é difícil ignorar uma pessoa pelada, usar algum elemento erótico parece ser a coisa mais óbvia a ser feita para você capturar a atenção das pessoas. Assim, resolveremos o maior problema da publicidade, fazer você olhar o anúncio. Só que, assim como é no sexo, olhar é a parte fácil. Fazer é a parte difícil.",
+   "resumo": "Explica por que a ideia seduz, já que o corpo captura o olhar, mas ver o anúncio é só o começo e o difícil é a compra.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CASO",
+   "ini": 26.4,
+   "fim": 39.6,
+   "texto": "Pergunta para Ebercrombie & Fitch, dos anos 90. A marca construiu a identidade inteira em cima da hipersexualização. Modelo sem camisa parado na porta da loja, catálogo no estilo Playboy, e funcionou. E foi exatamente isso que destruiu a marca. A estratégia alienou o público que não se sentia muito confortável de ser associado a uma marca tão lasciva. E acumulou processo em cima de processo por causa de denúncias de assédio e discriminação.",
+   "resumo": "Narra o caso de uma marca de roupas dos anos 90 cuja imagem hipersexualizada afastou clientes e rendeu processos.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 6,
+   "b": "CASO",
+   "ini": 39.6,
+   "fim": 48.6,
+   "texto": "A GoDaddy passou anos apostando na hipersexualização dos seus comerciais no Super Bowl. Só que ninguém lembrava de contratar a hospedagem do site, depois de ver esse tipo de comercial em que uma supermodelo beija você por ter feito um site para ela. Não vai rolar, bro. Isso não acontece.",
+   "resumo": "Conta o caso de uma empresa de hospedagem de sites cujos comerciais no Super Bowl não traziam clientes.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 7,
+   "b": "MEC",
+   "ini": 48.6,
+   "fim": 54.6,
+   "texto": "Então por que muitas marcas continuam fazendo isso? Porque as pessoas realmente se lembram mais dos anúncios. Elas só não se lembram da marca e do produto anunciado. É o chamado efeito vampiro.",
+   "resumo": "Explica a persistência da prática: o público guarda o anúncio, mas esquece a marca, fenômeno chamado de efeito vampiro.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "DADO",
+   "ini": 54.6,
+   "fim": 62.0,
+   "texto": "Um estudo revelou que embora as pessoas se lembrem mais dos anúncios que têm um conteúdo erótico, elas não se lembram da marca e nem do produto. Me diz aí qual o nome da marca que a Sidney Swine está promovendo.",
+   "resumo": "Cita um estudo que confirma a lembrança do anúncio sem lembrança da marca e desafia o espectador a dizer quem a atriz promove.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 9,
+   "b": "ARG",
+   "ini": 62.0,
+   "fim": 69.3,
+   "texto": "Porque existe uma diferença entre obter atenção e obter confiança. Para conseguir atenção apenas não é preciso muita estratégia. Exige só um pouco de pele. O consumidor olha para ela e se esquece completamente de quem estava vendendo o produto. E",
+   "resumo": "Distingue chamar atenção de gerar confiança, pois a primeira só pede um pouco de pele.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 10,
+   "b": "RESS",
+   "ini": 69.3,
+   "fim": 98.2,
+   "texto": "ainda tem um agravante. O apelo sexual funciona quando é uma conexão direta e lógica com o produto que está sendo vendido. Como em lingerie, higiene pessoal e preservativos. E também é claro naqueles sites que vendem acompanhamento e começam com um X no nome. Nesses casos, você vai lembrar do produto porque o erotismo é o produto. E às vezes fica até mais criativo quando você não fala deles diretamente. O contrário do que a gente está fazendo aqui. Os estudos indicam que os homens reagem muito bem a esse tipo de apelo sexual. O que dá a impressão de que eles funcionam muito. Mas eles não compram. Nós adoramos a Sidney Sweeney, mas nós não compramos lingerie. Talvez seja por isso que a marca deles está sofrendo para vender para o público-alvo. As mulheres. Elas são bem mais exigentes em relação às imagens e os produtos que estão sendo vendidos usando o erotismo como um tema. Por",
+   "resumo": "Delimita as exceções em que o erotismo é o próprio produto, aponta que os homens reagem mas não compram e que as mulheres são mais exigentes.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 11,
+   "b": "SINT",
+   "ini": 98.2,
+   "fim": 100.0,
+   "texto": "isso, sexo não vende o produto. Sexo vende sexo.",
+   "resumo": "Fecha com a máxima de que o sexo vende apenas sexo.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "A Sidney Sweeney fez a gente discutir mais uma vez o maior clichê de propaganda de todos os tempos, o de que sexo vende.",
+ "legenda": {
+  "texto": "Conseguir só a atenção da pessoa sem que ela saiba quem é que está pagando por isso e o que essa marca vende é sua marca pagando por um fan service caro.\n\nNós sabemos que o uso de celebridades, com ou sem roupa, também não ajuda tanto assim a marca no longo prazo.\n\nE tem uma ironia por trás de tudo isso que deixa tudo melhor.\n\nEnquanto a publicidade insiste nesse imaginário erotizado, a vida real está numa recessão sexual.\n\nA geração Z e os millennials fazem menos sexo do que todas as gerações anteriores.\nÍndices recordes de solteirice e abstinência. Tudo isso ligado ao excesso de tela, isolamento e coisas do tipo.\n\nSim, a gente vê mais vídeos eróticos, mas ver não é fazer.\nDeve ser por isso que ficamos tão focados assim em discutir se as imagens sexualizadas vendem.\n\nEsse é um outro clichê, mas é um verdadeiro.\n\nQuando a gente começa a falar muito de uma coisa, é porque paramos de fazê-lo.",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Conseguir só a atenção da pessoa sem que ela saiba quem é que está pagando por isso e o que essa marca vende é sua marca pagando por um fan service caro."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Nós sabemos que o uso de celebridades, com ou sem roupa, também não ajuda tanto assim a marca no longo prazo."
+   },
+   {
+    "b": "ABRE",
+    "texto": "E tem uma ironia por trás de tudo isso que deixa tudo melhor."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Enquanto a publicidade insiste nesse imaginário erotizado, a vida real está numa recessão sexual."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "A geração Z e os millennials fazem menos sexo do que todas as gerações anteriores."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Índices recordes de solteirice e abstinência. Tudo isso ligado ao excesso de tela, isolamento e coisas do tipo."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Sim, a gente vê mais vídeos eróticos, mas ver não é fazer."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Deve ser por isso que ficamos tão focados assim em discutir se as imagens sexualizadas vendem."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Esse é um outro clichê, mas é um verdadeiro."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Quando a gente começa a falar muito de uma coisa, é porque paramos de fazê-lo."
+   }
+  ],
+  "acrescenta": "Soma a ironia de que a publicidade erotiza enquanto Gen Z e millennials fazem menos sexo, e que falar muito de algo indica que se deixou de fazê-lo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

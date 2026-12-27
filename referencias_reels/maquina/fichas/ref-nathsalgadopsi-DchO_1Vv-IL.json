@@ -1,0 +1,143 @@
+{
+ "id": "ref-nathsalgadopsi-DchO_1Vv-IL",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DchO_1Vv-IL",
+ "url": "https://www.instagram.com/reel/DchO_1Vv-IL/",
+ "data": "2026-08-26",
+ "duracao_s": 143.8,
+ "palavras": 408,
+ "visualizacoes": 11989,
+ "curtidas": 482,
+ "comentarios": 29,
+ "seguidores_perfil": 28000,
+ "razao": 1.0,
+ "alcance": 0.4282,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "desejo-no-casal",
+  "relacionamento-amoroso",
+  "desejo-e-escolhas"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 4,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga explica que quem se dissolve no relacionamento perde o desejo e que investir na própria vida mantém a pessoa interessante.",
+ "tese": "Para manter o desejo na relação, é preciso continuar desejando a própria vida e outras coisas além do parceiro.",
+ "crenca_contestada": "Que manter o desejo na relação exige girar a vida toda em torno do parceiro.",
+ "virada": "Passa da ideia de que o desejo nasce da falta para a cena do casal em que a pessoa abandona a própria vida.",
+ "exemplo_central": "a pessoa que abandona amigos e projetos e passa a girar em torno do parceiro",
+ "forma_central": "LIG-1 | desejar a própria vida mantém você desejável e o desejo vivo na relação",
+ "conceitos": [
+  "desejo-e-falta",
+  "distância-entre-dois"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 4.7,
+   "texto": "Talvez uma das coisas mais importantes para você manter o desejo dentro da sua relação seja desejando outras coisas. Esse",
+   "resumo": "Propõe que desejar outras coisas ajuda a manter o desejo no casal.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CIT",
+   "ini": 4.7,
+   "fim": 18.9,
+   "texto": "velho safado aqui dizia mais ou menos que o desejo nasce de uma falta. O desejo se alimenta da ausência. E se o objeto desejado é plenamente alcançado, esse desejo cessa ou dá uma esvaziada. Eu já vou avisando que eu nem sou psicanalista, tá? Mas vamos pegar mais ou menos aqui essa ideia e desenrolar ela? Você",
+   "resumo": "Resgata a ideia de que o desejo vive da falta e some com a satisfação plena, ressalvando que não é psicanalista.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CENA",
+   "ini": 18.9,
+   "fim": 35.8,
+   "texto": "começa um relacionamento. Daí você vai deixando de encontrar seus amigos, você abandona alguns projetos, você vai deixando de fazer algumas coisas que você gosta, você deixa de conhecer pessoas. E aí a sua rotina vai girando muito em torno daquela relação. E aos poucos aquela pessoa deixa de fazer parte da sua vida e passa a ser a sua vida inteira. Tu já viu esse filme, né? Mas",
+   "resumo": "Descreve o cenário comum em que a rotina vai se fechando em volta do parceiro até ele ser a vida inteira.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 35.8,
+   "fim": 69.6,
+   "texto": "você concorda comigo que talvez para a gente continuar sendo pessoas desejáveis, a gente precisa ser desejante da nossa própria vida? Quando eu falo de desejo aqui, eu nem estou falando só sobre o desejo sexual, mas é mais sobre você continuar investindo energia na sua própria vida, nos seus projetos, nos seus interesses, nos seus hobbies, etc. O desejo é o que nos move. E eu acredito que quando a gente deixa de desejar a própria vida e todo o nosso desejo fica limitado ao outro, a gente perde o senso de direção e fica até difícil diferenciar o que é a minha experiência individual e o que é a experiência do outro. Tipo, eu gosto disso? Essa é uma vida que eu quero viver? Isso continuaria fazendo sentido para mim, mesmo na ausência dessa pessoa?",
+   "resumo": "Argumenta que ser desejável pede continuar desejando a própria vida, sob pena de perder direção e noção do que é seu.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "RESS",
+   "ini": 69.6,
+   "fim": 95.3,
+   "texto": "E isso não significa que um relacionamento não possa mudar a gente ou acrescentar coisas novas na nossa vida. É maravilhoso que isso aconteça. Mas isso também não significa que a gente precise abandonar as nossas coisinhas para obitar em volta do outro, né? O que gera interesse e paixão é justamente essa distância entre eu e o outro. É o não saber. E aí para que o desejo continue existindo, acontecendo, em movimento, é importante que a gente continue investindo na nossa própria vida. Que a gente se interesse pela nossa própria existência, pela nossa própria experiência. É importante que você se ache interessante.",
+   "resumo": "Ressalva que o casal pode mudar a pessoa, mas que a distância e o não saber alimentam o interesse.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 95.3,
+   "fim": 100.0,
+   "texto": "No fim, talvez uma pessoa que seja interessante e desejável seja uma pessoa que se interessa e que deseja.",
+   "resumo": "Resume que quem é interessante e desejável é quem se interessa e deseja.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Talvez uma das coisas mais importantes para você manter o desejo dentro da sua relação seja desejando outras coisas.",
+ "legenda": {
+  "texto": "Talvez uma das coisas mais importantes para manter o desejo dentro da sua relação seja continuar desejando outras coisas. Puts. Será?",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Talvez uma das coisas mais importantes para manter o desejo dentro da sua relação seja continuar desejando outras coisas. Puts. Será?"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

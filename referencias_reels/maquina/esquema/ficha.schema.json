@@ -1,0 +1,123 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "ficha.schema.json",
+ "title": "Ficha de roteiro (PLANO_MAQUINA_ROTEIROS §2.2)",
+ "type": "object",
+ "required": ["id", "origem", "linha", "blocos", "legenda"],
+ "properties": {
+  "id": {"type": "string", "pattern": "^(ref-.+|rap-.+|all-.+|ger-[0-9]{8}-[0-9]+)$"},
+  "origem": {"enum": ["referencia", "proprio", "gerado"]},
+  "linha": {"type": "string", "pattern": "^(—|[a-z0-9][a-z0-9-]*)$", "description": "—  nas referências; nas demais, o nome de uma lente (pasta de acervo\\lentes\\); raposa e allos valem sempre"},
+  "perfil": {"type": ["string", "null"]},
+  "codigo": {"type": ["string", "null"], "description": "código do Reel (referência) ou da publicação; chave para achar a transcrição em dados\\"},
+  "url": {"type": ["string", "null"]},
+  "data": {"type": ["string", "null"]},
+  "duracao_s": {"type": ["number", "null"]},
+  "palavras": {"type": ["integer", "null"]},
+  "visualizacoes": {"type": ["integer", "null"]},
+  "curtidas": {"type": ["integer", "null"]},
+  "comentarios": {"type": ["integer", "null"]},
+  "seguidores_perfil": {"type": ["integer", "null"]},
+  "razao": {"type": ["number", "null"], "description": "views ÷ mediana do próprio perfil (como moldes\\agregar.py)"},
+  "alcance": {"type": ["number", "null"], "description": "views ÷ seguidores do perfil"},
+  "status": {"enum": ["rascunho", "aprovado", "produzido", "publicado", "descartado", null]},
+  "veredito": {"type": ["object", "null"], "properties": {"palavras": {"type": "string"}, "data": {"type": "string"}}},
+
+  "tema_macro": {"enum": ["REL","AUT","EMO","FAM","MEN","PSI","VID","LIM","CLI","TER","TRA","TEC","SOC","OUT", null]},
+  "temas": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$"}, "maxItems": 4},
+  "abordagens": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$"}, "uniqueItems": true, "description": "linhas da psicologia de que o roteiro fala (slugs de vocab\\abordagens.tsv); vazio so no esqueleto"},
+  "abordagens_proposta": {"type": "array", "items": {"type": "string"}, "description": "sugestao do script (aplicar_vocab.abordagens_em_texto); a ficha confirma em abordagens"},
+  "formato": {"enum": ["EXP","CON","POL","LIS","ANA","REF","HIS","ENC","QUI","REA","RES","AUL","TUT", null]},
+  "gancho_tipo": {"enum": ["afirmacao_forte","pergunta","referencia","dentro_da_cena","promessa","ordem_alerta","identificacao", null]},
+  "registro_dominante": {"enum": ["didático","argumentativo","narrativo","emocional","comercial","humorístico", null]},
+  "notas": {"type": ["object", "null"], "properties": {
+    "qualidade_roteiro": {"type": ["integer","null"], "minimum": 0, "maximum": 5},
+    "psicologia": {"type": ["integer","null"], "minimum": 0, "maximum": 5},
+    "sociedade_ideias": {"type": ["integer","null"], "minimum": 0, "maximum": 5},
+    "raposa": {"type": ["integer","null"], "minimum": 0, "maximum": 5}}},
+  "publico": {"enum": ["leigo", "psicólogo", null]},
+
+  "autores": {"type": "array", "items": {"type": "object", "required": ["slug", "papel"], "properties": {
+    "slug": {"type": "string"}, "nome": {"type": "string"},
+    "papel": {"enum": ["citado", "base", "contraponto"]},
+    "obra": {"type": ["string", "null"]}, "trecho": {"type": ["string", "null"]}}}},
+  "obras": {"type": "array", "items": {"type": "object", "required": ["slug", "tipo"], "properties": {
+    "slug": {"type": "string"}, "titulo": {"type": "string"}, "autor": {"type": ["string", "null"]},
+    "tipo": {"enum": ["livro", "filme", "série", "poema", "estudo", "notícia", "post"]}}}},
+
+  "em_uma_frase": {"type": ["string", "null"]},
+  "tese": {"type": ["string", "null"]},
+  "crenca_contestada": {"type": ["string", "null"]},
+  "virada": {"type": ["string", "null"]},
+  "exemplo_central": {"type": ["string", "null"]},
+  "forma_central": {"type": ["string", "null"], "description": "ID do guia de 55 formas (ou UNI) + a relação numa frase de leigo"},
+  "conceitos": {"type": "array", "items": {"type": "string"}},
+
+  "blocos": {"type": "array", "items": {"type": "object",
+    "required": ["ordem", "b", "ini", "fim", "texto", "resumo", "funcao", "registro"],
+    "properties": {
+      "ordem": {"type": "integer", "minimum": 1},
+      "b": {"type": "string", "description": "código de moldes\\vocabulario.json (conferido pelo validador)"},
+      "ini": {"type": "number", "minimum": 0, "maximum": 100},
+      "fim": {"type": "number", "minimum": 0, "maximum": 100},
+      "texto": {"type": "string"},
+      "resumo": {"type": "string"},
+      "funcao": {"type": "string"},
+      "registro": {"type": "string"}}}},
+  "gancho_tela": {"type": ["string", "null"]},
+  "gancho_fala": {"type": ["string", "null"]},
+  "transcricao": {"type": ["string", "null"], "description": "só no próprio; na referência a transcrição fica em dados\\"},
+
+  "legenda": {"type": "object", "properties": {
+    "texto": {"type": ["string", "null"]},
+    "blocos": {"type": "array", "items": {"type": "object", "required": ["b", "texto"], "properties": {
+      "b": {"enum": ["ABRE", "EXPANDE", "FONTE", "PERG", "CTA", "PUBLI", "TAGS"]},
+      "texto": {"type": "string"}}}},
+    "acrescenta": {"type": ["string", "null"]},
+    "palavra_chave_125": {"type": ["string", "null"]},
+    "pergunta_de_busca": {"type": ["string", "null"]},
+    "cta": {"type": ["string", "null"]}}},
+
+  "parecidas": {"type": "array", "items": {"type": "string"}},
+  "mesma_forma": {"type": "array", "items": {"type": "string"}},
+  "mesmo_autor": {"type": "array", "items": {"type": "string"}},
+  "mesma_obra": {"type": "array", "items": {"type": "string"}},
+  "conversa_com": {"type": "array", "items": {"type": "string"}},
+  "gerou": {"type": "array", "items": {"type": "string"}},
+  "veio_de": {"type": "array", "items": {"type": "string"}},
+
+  "sorteio_id": {"type": "string"},
+  "sementes": {"type": "array", "items": {"type": "string"}},
+  "ponte": {"type": "string"},
+  "formato_motivo": {"type": "string"},
+  "fontes": {"type": "array", "items": {"type": "object", "required": ["id", "verbatim"], "properties": {
+    "id": {"type": "string"}, "verbatim": {"type": "string"}, "minuto": {"type": ["string", "null"]}}}},
+  "checagens": {"type": "object", "properties": {
+    "copia": {}, "citacoes": {}, "duracao_s_estimada": {"type": ["number", "null"]},
+    "publico": {}, "vicios": {}, "avisos": {}}},
+  "modelo": {"type": "string"},
+  "tokens_entrada": {"type": "integer", "minimum": 0},
+  "tokens_saida": {"type": "integer", "minimum": 0},
+
+  "fichado_por": {"type": ["object", "null"], "properties": {"modelo": {"type": "string"}, "data": {"type": "string"}}},
+  "vocab_versao": {"type": ["string", "null"]},
+  "validado": {"type": ["object", "null"]}
+ },
+ "allOf": [
+  {"if": {"properties": {"origem": {"const": "referencia"}}}, "then": {
+     "properties": {"id": {"pattern": "^ref-"}, "linha": {"const": "—"}},
+     "required": ["perfil", "codigo", "url", "visualizacoes"]}},
+  {"if": {"properties": {"origem": {"const": "proprio"}}}, "then": {
+     "properties": {"id": {"pattern": "^(rap|all)-"}, "linha": {"enum": ["raposa", "allos"]}},
+     "required": ["transcricao", "status"]}},
+  {"if": {"properties": {"origem": {"const": "gerado"}}}, "then": {
+     "properties": {"id": {"pattern": "^ger-"}, "linha": {"pattern": "^[a-z0-9][a-z0-9-]*$"},
+                    "status": {"enum": ["rascunho", "aprovado", "produzido", "publicado", "descartado"]}},
+     "required": ["status", "sorteio_id", "sementes", "ponte", "formato_motivo", "fontes", "checagens", "modelo", "tokens_entrada", "tokens_saida"],
+     "properties": {"sementes": {"minItems": 1}}}},
+  {"if": {"required": ["fichado_por"], "properties": {"fichado_por": {"type": "object"}}}, "then": {
+     "required": ["tema_macro", "formato", "temas", "abordagens", "tese", "em_uma_frase", "forma_central", "autores", "obras"],
+     "properties": {"tese": {"type": "string", "minLength": 3}, "em_uma_frase": {"type": "string", "minLength": 3},
+                    "temas": {"minItems": 1}, "abordagens": {"minItems": 1}, "blocos": {"minItems": 1}}}}
+ ]
+}

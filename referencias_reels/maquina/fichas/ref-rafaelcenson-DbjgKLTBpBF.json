@@ -1,0 +1,186 @@
+{
+ "id": "ref-rafaelcenson-DbjgKLTBpBF",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DbjgKLTBpBF",
+ "url": "https://www.instagram.com/reel/DbjgKLTBpBF/",
+ "data": "2026-08-02",
+ "duracao_s": 166.4,
+ "palavras": 565,
+ "visualizacoes": 9779,
+ "curtidas": 643,
+ "comentarios": 31,
+ "seguidores_perfil": 192000,
+ "razao": 0.6304,
+ "alcance": 0.0509,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "desejo-e-escolhas",
+  "consumo-e-propaganda",
+  "sociedade-e-cultura",
+  "maternidade-e-paternidade"
+ ],
+ "abordagens": [
+  "psicologia-social",
+  "filosofia-sociedade"
+ ],
+ "formato": "ENC",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Conta a história de Bruna, que passa a querer filhos, para mostrar em três níveis quem cria e quem direciona o desejo.",
+ "tese": "O desejo não nasce do marketing: a cultura o cria, os influenciadores o amplificam e o copywriter apenas o canaliza para um produto.",
+ "crenca_contestada": "Que o desejo seja só canalizado e nunca criado, como defendia Eugene Schwartz.",
+ "virada": "Quando diz que Schwartz estava errado, ao menos em parte, e propõe a hierarquia de três andares.",
+ "exemplo_central": "a Bruna, que não queria filhos e passou a cogitar",
+ "forma_central": "LIG-2 | a cultura cria o desejo, os influenciadores o amplificam e o produto o recolhe",
+ "conceitos": [
+  "desejo",
+  "status",
+  "identidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 1.9,
+   "texto": "Você acha que o desejo é criado ou ele é direcionado?",
+   "resumo": "Pergunta se o desejo é criado ou só direcionado.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PERS",
+   "ini": 1.9,
+   "fim": 35.2,
+   "texto": "Essa aqui é a Bruna. A Bruna nunca quis ser mãe. 40% das mulheres brasileiras não querem ter filhos porque a vida é dura, mas a Bruna é diferente. Ela diz que nunca sentiu vontade de segurar um bebê nos seus braços. Ela prefere segurar uma Birkin e placas de faturamento. Até que um dia ela reencontra uma amiga da escola, a Gabi. A Gabi é casada, não trabalha, tem dois filhos, mora num sítio, faz homeschooling e pão caseiro todos os dias. A Bruna pensa que a Gabi é louca por achar que seu marido não vai morrer ou se divorciar. Mas os filhos, eles são tão lindos. Mais tarde a Bruna entra no Instagram de Gabi e vê uma foto da família com a legenda Ninguém nunca te preparou para tamanha amor. Em seguida ela vê mais cinco vídeos de coisas engraçadas que crianças fazem com o cabelo. Quatro vídeos de cachorros protegendo os bebês. Oito vídeos de pais contando como filhos mudou a vida deles. E algo mudou na Bruna também. Ela começa a imaginar se ela seria mais ou menos feliz se tivesse filhos.",
+   "resumo": "Narra Bruna, que não quer filhos, mas muda ao ver o feed de uma amiga mãe.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PERG",
+   "ini": 35.2,
+   "fim": 38.2,
+   "texto": "Pergunta, o desejo da Bruna mudou? Ou o desejo de sucesso dela só foi redirecionado para filhos?",
+   "resumo": "Questiona se o desejo dela mudou ou apenas foi redirecionado.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CIT",
+   "ini": 38.2,
+   "fim": 44.4,
+   "texto": "O Eugene Schwartz escreveu num dos livros mais importantes de marketing que o desejo é impossível de ser criado. Ele só pode ser canalizado. E é claro que ele estava errado. Ao menos em partes.",
+   "resumo": "Traz a tese de Schwartz de que o desejo só se canaliza e a contesta em parte.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 44.4,
+   "fim": 45.5,
+   "texto": "Pense numa hierarquia de três andares. No",
+   "resumo": "Introduz uma hierarquia de três andares.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "ITEM",
+   "ini": 45.5,
+   "fim": 59.8,
+   "texto": "topo, quem cria o desejo de verdade? As pessoas que podem escolher como viver e são modelos distantes para outras pessoas. Por exemplo, é a cultura reforçando que a maternidade hoje virou um tipo de status. Porque agora as pessoas podem escolher ter filhos ou não. E isso diz algo sobre quem elas são. Toda vez que algo se torna escasso e opcional, como ler livros, ele pode se tornar um tipo de status. Mas isso fica para outro vídeo.",
+   "resumo": "Topo: a cultura transforma a maternidade em status quando passa a ser opção.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "ITEM",
+   "ini": 59.8,
+   "fim": 74.2,
+   "texto": "No meio, os amplificadores, os influenciadores. Eles só pegaram o desejo que a cultura já estava plantando e tornaram ele visível, repetível e viral. Eles são modelos mais próximos da audiência e traduzem esses desejos complexos em atitudes, produtos e objetos que as pessoas podem comprar para começar a participar dessa nova mudança de identidade. Você ainda não decidiu se quer ser mãe, mas você já decidiu que quer ter aquela KitchenAid. Não é um filho, mas é como se fosse. Só",
+   "resumo": "Meio: influenciadores tornam o desejo visível e o traduzem em objetos comprados.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "ITEM",
+   "ini": 74.2,
+   "fim": 78.2,
+   "texto": "lá embaixo entra o produto. A fralda. O curso de parto humanizado. O material de homeschooling. E entra o copywriter. O marketeiro.",
+   "resumo": "Base: produtos e copywriters entram quando o desejo já circula.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 9,
+   "b": "ARG",
+   "ini": 78.2,
+   "fim": 94.2,
+   "texto": "O canalizador não cria desejo nenhum. Ele pega um desejo que já estava passando na timeline e coloca num carrinho de compra. O Eugene White estava certo a dizer que um copywriter de resposta direta não pode criar um desejo do nada. Ele não pode e nem é pago por isso. Mas alguém, todo dia, em algum lugar, está criando o desejo que essa audiência ainda nem sabe que sente. E esse cara tem que estar pronto para colocar o produto dele na frente dessa audiência o mais rápido possível. A",
+   "resumo": "Argumenta que o copywriter só canaliza, enquanto alguém mais acima gera o desejo novo.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 10,
+   "b": "SINT",
+   "ini": 94.2,
+   "fim": 100.0,
+   "texto": "Bruna pode nunca escrever num post porquê e o que mudou a ideia dela. Ela só vai um dia, sem perceber, parar de rir quando alguém disser que não quer ter filho.",
+   "resumo": "Fecha com Bruna mudando sem perceber, deixando de rir de quem não quer filhos.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Voce acha que o desejo é",
+ "gancho_fala": "Você acha que o desejo é criado ou ele é direcionado?",
+ "legenda": {
+  "texto": "O desejo pode ser gerado?",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "O desejo pode ser gerado?"
+   }
+  ],
+  "acrescenta": "Só repete a pergunta do vídeo em forma de título.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

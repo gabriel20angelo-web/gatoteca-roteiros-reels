@@ -1,0 +1,138 @@
+{
+ "id": "ref-psimyrelaferracini-DP35eLTjthf",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DP35eLTjthf",
+ "url": "https://www.instagram.com/reel/DP35eLTjthf/",
+ "data": "2025-10-16",
+ "duracao_s": 71.6,
+ "palavras": 168,
+ "visualizacoes": 4225,
+ "curtidas": 3,
+ "comentarios": 2,
+ "seguidores_perfil": 55000,
+ "razao": 0.1811,
+ "alcance": 0.0768,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "relacionamento-amoroso",
+  "amizade",
+  "familia",
+  "tempo-e-envelhecimento"
+ ],
+ "abordagens": [
+  "psicologia-positiva"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Apresenta um estudo de Harvard de mais de 80 anos para mostrar que cuidar das relações protege a saúde e traz uma vida mais feliz e longa.",
+ "tese": "O que mais pesa na felicidade e no envelhecimento saudável são relações boas, de confiança e afeto.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o estudo de Harvard que acompanhou centenas de pessoas por mais de 80 anos",
+ "forma_central": "LIG-1 | Relações saudáveis causam mais saúde, bem-estar e longevidade; vínculos pobres causam dor, insônia e estresse.",
+ "conceitos": [
+  "vinculos-sociais",
+  "relacoes-saudaveis"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 4.2,
+   "texto": "Qual é a fórmula para ser feliz? Um",
+   "resumo": "Abre com a pergunta sobre a receita da felicidade para prender o espectador.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "DADO",
+   "ini": 4.2,
+   "fim": 37.5,
+   "texto": "estudo realizado em Harvard por mais de 80 anos acompanhou a vida de centenas de pessoas e tinha como objetivo concluir o que trazia felicidade e um envelhecimento mais saudável. E ao longo da pesquisa, eles puderam então concluir que o que faz muita diferença na qualidade de vida dessas pessoas foram as suas relações.",
+   "resumo": "Relata uma pesquisa longa de Harvard com centenas de pessoas, cuja conclusão foi que a qualidade dos laços pesou mais que tudo.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 37.5,
+   "fim": 66.1,
+   "texto": "Pessoas que cultivam relações saudáveis com a sua família, com seus amigos, com seus parceiros vivem mais, têm menos doenças e são emocionalmente mais estáveis. Eles concluíram que relações fortes de confiança e de afeto funcionam como um escudo protetor contra o desgaste emocional e o envelhecimento precoce. Nesse",
+   "resumo": "Explica o efeito protetor de vínculos de confiança e afeto sobre saúde, longevidade e estabilidade emocional.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "DADO",
+   "ini": 66.1,
+   "fim": 83.3,
+   "texto": "estudo, eles também puderam concluir que pessoas com poucos vínculos sociais ou vínculos sociais não saudáveis tendem a ter mais dores físicas, insônia e níveis elevados de estresse.",
+   "resumo": "Mostra o lado inverso: quem tem poucos vínculos ou vínculos ruins sofre mais com dor, sono ruim e estresse.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 83.3,
+   "fim": 100.0,
+   "texto": "Então, cuidar das nossas relações e investir em relações saudáveis é cuidar da nossa saúde física e mental e assim viver uma vida mais feliz e mais longa.",
+   "resumo": "Fecha dizendo que investir em boas relações é cuidar do corpo e da mente e viver melhor e por mais tempo.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "formula",
+ "gancho_fala": "Qual é a fórmula para ser feliz?",
+ "legenda": {
+  "texto": "se você parar para pensar, você é feliz? \n\n— “What makes a good life” - Harvard",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "se você parar para pensar, você é feliz?"
+   },
+   {
+    "b": "FONTE",
+    "texto": "— “What makes a good life” - Harvard"
+   }
+  ],
+  "acrescenta": "Cita o título do estudo de Harvard como fonte e devolve a pergunta da felicidade ao leitor.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

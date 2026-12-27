@@ -1,0 +1,109 @@
+{
+ "id": "ref-psimyrelaferracini-Cd_DsTiAbLz",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "Cd_DsTiAbLz",
+ "url": "https://www.instagram.com/reel/Cd_DsTiAbLz/",
+ "data": "2022-05-25",
+ "duracao_s": 39.4,
+ "palavras": 122,
+ "visualizacoes": 16291,
+ "curtidas": 1164,
+ "comentarios": 34,
+ "seguidores_perfil": 55000,
+ "razao": 0.6983,
+ "alcance": 0.2962,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "conversa-dificil-no-casal",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "HIS",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Conta uma frase do namorado que mudou o jeito como a autora discute.",
+ "tese": "Numa discussão, o casal está junto contra o problema, não um contra o outro.",
+ "crenca_contestada": "Que discutir seja provar que está certo ou fazer o outro sentir o mesmo.",
+ "virada": "A frase do namorado faz a autora rever o modo como discutia.",
+ "exemplo_central": "a frase eu não sou seu inimigo",
+ "forma_central": "OPO-2 | Ou o casal contra o problema, ou um contra o outro.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "RELATO",
+   "ini": 0.0,
+   "fim": 39.3,
+   "texto": "Uma vez, durante uma discussão, o Bruno, meu namorado, pra quem não sabe, virou pra mim e falou uma coisa que mudou o rumo de todas as outras discussões que a gente teve depois daquela. Ele virou pra mim e falou assim, Mirella, eu não sou seu inimigo.",
+   "resumo": "Relata a discussão em que o namorado disse que não era seu inimigo.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PONTE",
+   "ini": 39.3,
+   "fim": 73.0,
+   "texto": "E a partir disso, eu comecei a refletir quantas vezes eu não tinha entrado em discussões tentando provar que eu estava certa, ou tentando fazer com que ele se sentisse da mesma maneira ou até pior como eu estava me sentindo. E",
+   "resumo": "Liga a frase à reflexão sobre discussões feitas para vencer ou ferir.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 73.0,
+   "fim": 100.0,
+   "texto": "quando ele disse isso, eu busquei entender, eu passei a entender que dentro de uma discussão, somos eu e ele contra o problema, e não eu e ele um contra o outro.",
+   "resumo": "Conclui que o casal deve se unir contra o problema.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "uma vez durante uma discussao / o bruno meu namorado pra quem / nao sabe",
+ "gancho_fala": "Uma vez, durante uma discussão, o Bruno, meu namorado, pra quem não sabe, virou pra mim e falou uma coisa que mudou o rumo de todas as outras discussões que a gente teve depois daquela.",
+ "legenda": {
+  "texto": "✨ como você vem discutindo dentro do seu relacionamento?",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "✨ como você vem discutindo dentro do seu relacionamento?"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

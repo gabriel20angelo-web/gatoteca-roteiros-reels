@@ -1,0 +1,124 @@
+{
+ "id": "ref-rafaelcenson-C0J-n_LONkM",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C0J-n_LONkM",
+ "url": "https://www.instagram.com/reel/C0J-n_LONkM/",
+ "data": "2023-11-27",
+ "duracao_s": 80.7,
+ "palavras": 204,
+ "visualizacoes": 2495,
+ "curtidas": 111,
+ "comentarios": 1,
+ "seguidores_perfil": 192000,
+ "razao": 0.1608,
+ "alcance": 0.013,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "criacao-de-conteudo",
+  "tecnologia-e-vida-digital",
+  "vicio-em-telas"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 0,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Critica criadores que consomem lixo da internet e defende consumir coisas melhores para criar melhor.",
+ "tese": "Para criar algo bom é preciso consumir algo bom; quem cria precisa de boas referências.",
+ "crenca_contestada": "Que dá para ter boas ideias vendo sempre as mesmas coisas, sem mudar o que se consome.",
+ "virada": null,
+ "exemplo_central": "o aterro a céu aberto em que a internet virou",
+ "forma_central": "LIG-1 | Consumir coisas boas e diferentes leva a criar coisas boas e diferentes.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 23.0,
+   "texto": "É muito constrangedor ter que explicar para profissionais de ideias que eles precisam de boas ideias para ter boas ideias. Que não dá para ter boas ideias vendo as mesmas ideias. Que sem isso ele não vai conseguir fazer um bom trabalho ao longo do tempo. Que",
+   "resumo": "Declara a obviedade de que ideias boas exigem referências diferentes.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 23.0,
+   "fim": 58.3,
+   "texto": "para criar arte, você precisa consumir arte. Para criar algo bom, você precisa consumir algo bom. Para fazer algo diferente, você precisa consumir coisas diferentes. Não é tão difícil assim de entender, né? É difícil de fazer. Mas é uma escolha que nós temos hoje nas mãos. Poderíamos fazer coisas tão melhores se só fizéssemos essa coisa em vez de falarmos sobre fazer essa coisa nos grupos ou nas caixinhas de pergunta.",
+   "resumo": "Desenvolve a relação entre o que se consome e o que se cria, lembrando que o difícil é agir.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VALID",
+   "ini": 58.3,
+   "fim": 76.0,
+   "texto": "Você pode criar e consumir melhor agora, se seguir menos pessoas, ver menos coisas e trocar essa horinha perdida no WhatsApp ou com memes em algo importante para a sua vida. Vale a pena, eu garanto. Você",
+   "resumo": "Indica seguir menos gente e ver menos coisas para trocar tempo perdido por algo importante.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 76.0,
+   "fim": 100.0,
+   "texto": "não é um obeso mental, não seja arrogante, você não é tão bom assim. Você só está constipado, espiritualmente entediado com o lixo da internet. Nada nos impede de criar algo melhor do que esse aterro a céu aberto que virou a internet. Deixem que os enfesados inteiros... ...",
+   "resumo": "Encerra com provocação: o criador não é tão bom, só está entediado pelo lixo digital.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / DaConstipacaoMental / E muito constrangedor ter que / explicar para profissionais de ideias / que eles precisam de boas ideias para / terboasideias.",
+ "gancho_fala": "É muito constrangedor ter que explicar para profissionais de ideias que eles precisam de boas ideias para ter boas ideias.",
+ "legenda": {
+  "texto": "O objetivo não é consumir menos e criar mais, é consumir melhor e criar constantemente.\n\nNova edição da newsletter gratuita. Link na bio.",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "O objetivo não é consumir menos e criar mais, é consumir melhor e criar constantemente."
+   },
+   {
+    "b": "CTA",
+    "texto": "Nova edição da newsletter gratuita. Link na bio."
+   }
+  ],
+  "acrescenta": "Refina a tese: o ponto é consumir melhor e criar sempre, não só consumir menos.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Nova edição da newsletter gratuita. Link na bio."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

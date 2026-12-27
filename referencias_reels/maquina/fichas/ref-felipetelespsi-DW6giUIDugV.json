@@ -1,0 +1,254 @@
+{
+ "id": "ref-felipetelespsi-DW6giUIDugV",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DW6giUIDugV",
+ "url": "https://www.instagram.com/reel/DW6giUIDugV/",
+ "data": "2026-04-09",
+ "duracao_s": 179.4,
+ "palavras": 544,
+ "visualizacoes": 7944,
+ "curtidas": 318,
+ "comentarios": 28,
+ "seguidores_perfil": 24000,
+ "razao": 0.7748,
+ "alcance": 0.331,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "desejo-e-escolhas",
+  "relacao-terapeutica"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [
+  {
+   "slug": "poe-a-carta-roubada",
+   "tipo": "livro",
+   "titulo": "A carta roubada"
+  }
+ ],
+ "em_uma_frase": "Usando uma música da Liniker, o vídeo explica que desejar é querer saber seu lugar para o outro, e não obter a coisa em si.",
+ "tese": "Na psicanálise, o que se quer não é o objeto, e sim o saber sobre o lugar que se ocupa para o outro; é isso que move a análise.",
+ "crenca_contestada": "Que quem deseja algo (uma ligação, alguém correndo atrás) quer de fato aquele objeto ou ato.",
+ "virada": "Quando mostra que, se o outro atendesse, a pessoa não saberia o que dizer: o que ela procura é o saber sobre seu lugar, não o ato.",
+ "exemplo_central": "a música da Liniker sobre alguém correr atrás no aeroporto",
+ "forma_central": "OPO-4 | querer o objeto parece o mesmo que querer saber o lugar diante do outro, mas são coisas distintas",
+ "conceitos": [
+  "saber",
+  "desejo-do-outro",
+  "gozo",
+  "sujeito-suposto-saber"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 0.9,
+   "texto": "É teoria, não gostou? Passa.",
+   "resumo": "Abre avisando que se trata de teoria e que quem não curtir pode seguir adiante.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "EXEM",
+   "ini": 0.9,
+   "fim": 7.7,
+   "texto": "Sabe essa parte aqui do músico? Eu quero saber se você vai correr atrás de mim Num aeroporto Ela não quer alguém correndo atrás dela no aeroporto Eu quero saber se você vai correr atrás de mim",
+   "resumo": "Apresenta o trecho da música em que a cantora diz não querer ninguém correndo atrás dela no aeroporto.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 7.7,
+   "fim": 21.0,
+   "texto": "Isso diz muito sobre um treco que eu costumo defender Que é a romantização dos conceitos Tipo amor Por que as pessoas estudam mais amor do que pulsão? Porque amor é amor, mas amor é um conceito. Quem falou isso foi o Henrique Cruz, não eu. O saber também é um conceito. Tal qual, por exemplo, a verdade. Como diz Badiou, saber, verdade, real. Tá no livro lá, não há relação sexual. Mas",
+   "resumo": "Critica a romantização de conceitos como o amor e coloca o saber ao lado de verdade e real, citando Badiou.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 21.0,
+   "fim": 26.3,
+   "texto": "quando a gente tá falando do saber enquanto um conceito, a gente quer saber alguma coisa e a gente não quer aquilo que efetivamente eu tô querendo saber. O",
+   "resumo": "Explica que, ao querer saber algo, não se quer exatamente aquilo que se diz querer.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "EXEM",
+   "ini": 26.3,
+   "fim": 44.9,
+   "texto": "paciente chega na sessão e diz assim, liguei pra fulano, ele não me atende. Eu queria muito que ele me atendesse. Mas se você pensar só do ato de atender, provavelmente quando o outro atende você não saberia o que dizer. Porque na verdade você precisa incluir o saber nessa conta que o saber sempre diz o seu lugar em relação ao outro. Lá em cima a última linha do grave desejo que foi. O que queres? O que tu quer? Qual é o meu lugar desejo do outro? Isso tem um pouco a ver com a relação do gozo. Vamos",
+   "resumo": "Dá o caso do paciente que quer que alguém atenda o telefone, mas não saberia o que falar, e liga isso ao lugar de desejo do outro.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "MEC",
+   "ini": 44.9,
+   "fim": 64.7,
+   "texto": "pensar no gozo do jurídico. O jurídico é o que fala? Então você tem o gozo enquanto um direito. Você goza desse privilégio, dessa informação dessa relação. E tá lá. Enquanto você não fizer o uso fruto esse direito vai permanecer. Essa é a ideia do saber. Saber o meu lugar pro outro, me coloque em relação ao outro. Eu não quero um lugar, eu quero saber. E aí a partir do momento que eu sei, eu faço o que eu quiser com isso. Seminário 9 ou 14. Ninguém demanda nada de uma análise. O sujeito procura a análise pra saber o que ele demanda do outro.",
+   "resumo": "Associa o saber ao gozo como direito de uso e conclui que ninguém demanda algo da análise, e sim vai saber o que demanda do outro.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "EXEM",
+   "ini": 64.7,
+   "fim": 75.6,
+   "texto": "Vamos voltar pra maravilhosa. Você já decorou quantas tatuagens tenho? A pergunta não é quantas tatuagens eu tenho pra me dar um objeto fechado de saber. Se eu ligo pra cartum ou rabisco os meus desenhos Eu quero saber se você sabe essas brisas Você sabe enquanto um objeto do saber Ou você sabe enquanto relação com este objeto Então",
+   "resumo": "Volta à música para mostrar que a pergunta não é um dado fechado, mas a relação que a pessoa tem com esse saber.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "MEC",
+   "ini": 75.6,
+   "fim": 100.0,
+   "texto": "o querer é por um saber Isso é análise Isso é a transferência A relação transferencial é feita pelo sujeito suposto saber Que o analisando não nos coloca Nós fazemos isso E o essencial disso é que ele é suposto Porque se você fecha algum saber, você está colocando objeto Se a análise e o movimento de uma análise é uma constante procura, se o analista dá a ideia de entregar algum saber, você encerra a procura, a pesquisa, o movimento em relação ao desejo. Não há saber que sustente essa procura. O neurótico vai querer saber alguma coisa. Do mundo, do simbólico, da linguagem, da civilização, da cultura. E a partir do momento em que você sabe ou acha que sabe, pode vir um mal estar. O peso do meu coração",
+   "resumo": "Fecha ligando o querer-saber à transferência e ao sujeito suposto saber, e alerta que entregar um saber encerra a busca do desejo.",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "É teoria, não gostou?",
+ "legenda": {
+  "texto": "Story -> Reels\n\nLiniker não quer ninguém correndo atrás dela no aeroporto...e o SABER na psicanálise!!!\n\nImagina comigo, X conta uma fofoca para Y. Qual o \"saber\" aqui? (Sim, tô chamando fofoca de saber, me deixa).\n\nParece um saber compartilhado, neh? Mas não. \nAgora Y sabe o que X contou\nX sabe que Y sabe\nY sabe que X sabe que ele sabe\n\nAgora coloca W na história \nW não ouviu a fofoca \nEntão W não sabe\nE X sabe que W não sabe\nY também sabe que W não sabe\nE Y sabe que X sabe que W não sabe...\nAlém dos saberes ali de cima.\n\nEnfim, a ideia é... o saber é mais que um conteúdo, ele é duplicado e republicado nas relações...\n\nFelipe, isso não é a história do ministro, rei e rainha da Carta Roubada?? Isso ai!!!\nE no Seminário 24 Didie fala disso também em um grafo...\n\nDepois falo mais disso.\n\nSabe a diferença de fato discursivo e fato relatado?\nSabe quando a Demanda é inconsciente?\nSabe quando a enunciação procura o enunciatário?\nSabe aquela diferença de \"não-todo\" e \"não É todo\"?#",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Story -> Reels"
+   },
+   {
+    "b": "ABRE",
+    "texto": "Liniker não quer ninguém correndo atrás dela no aeroporto...e o SABER na psicanálise!!!"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Imagina comigo, X conta uma fofoca para Y. Qual o \"saber\" aqui? (Sim, tô chamando fofoca de saber, me deixa)."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Parece um saber compartilhado, neh? Mas não."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Agora Y sabe o que X contou"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "X sabe que Y sabe"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Y sabe que X sabe que ele sabe"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Agora coloca W na história"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "W não ouviu a fofoca"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Então W não sabe"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "E X sabe que W não sabe"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Y também sabe que W não sabe"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "E Y sabe que X sabe que W não sabe..."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Além dos saberes ali de cima."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Enfim, a ideia é... o saber é mais que um conteúdo, ele é duplicado e republicado nas relações..."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Felipe, isso não é a história do ministro, rei e rainha da Carta Roubada?? Isso ai!!!"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "E no Seminário 24 Didie fala disso também em um grafo..."
+   },
+   {
+    "b": "CTA",
+    "texto": "Depois falo mais disso."
+   },
+   {
+    "b": "PERG",
+    "texto": "Sabe a diferença de fato discursivo e fato relatado?"
+   },
+   {
+    "b": "PERG",
+    "texto": "Sabe quando a Demanda é inconsciente?"
+   },
+   {
+    "b": "PERG",
+    "texto": "Sabe quando a enunciação procura o enunciatário?"
+   },
+   {
+    "b": "PERG",
+    "texto": "Sabe aquela diferença de \"não-todo\" e \"não É todo\"?#"
+   }
+  ],
+  "acrescenta": "Com o exemplo da fofoca entre X, Y e W, mostra que o saber é duplicado nas relações e o liga ao conto da Carta Roubada.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Depois falo mais disso."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise",
+  "lacan"
+ ]
+}

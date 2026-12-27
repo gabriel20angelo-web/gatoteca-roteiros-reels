@@ -1,0 +1,181 @@
+{
+ "id": "ref-felipetelespsi-DNMOQhQJ9mR",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DNMOQhQJ9mR",
+ "url": "https://www.instagram.com/reel/DNMOQhQJ9mR/",
+ "data": "2025-08-10",
+ "duracao_s": 87.5,
+ "palavras": 276,
+ "visualizacoes": 15918,
+ "curtidas": 744,
+ "comentarios": 14,
+ "seguidores_perfil": 24000,
+ "razao": 1.5525,
+ "alcance": 0.6633,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "tecnica-clinica",
+  "desejo-e-escolhas"
+ ],
+ "abordagens": [
+  "lacan",
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "trecho": "análise serve para que o sujeito saiba o que ele demanda",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-seminario-5",
+   "tipo": "livro",
+   "titulo": "Seminário 5 (As formações do inconsciente)"
+  },
+  {
+   "slug": "lacan-seminario-14",
+   "tipo": "livro",
+   "titulo": "Seminário 14 (A lógica do fantasma)"
+  }
+ ],
+ "em_uma_frase": "Um professor explica que o motivo que o paciente traz não é o objetivo da análise e que a demanda, inconsciente, se repete a cada retorno ao analista.",
+ "tese": "A análise serve para o sujeito descobrir o que demanda, e demanda não é pedido nem queixa.",
+ "crenca_contestada": "Que a queixa trazida na primeira sessão seja a demanda de análise.",
+ "virada": "Quando separa a queixa, que é o suposto motivo, do objetivo da análise.",
+ "exemplo_central": "o paciente que procura análise por problemas no casamento",
+ "forma_central": "OPO-4 | Demanda parece igual a pedido, mas é uma operação inconsciente em etapas que se repete a cada retorno.",
+ "conceitos": [
+  "demanda",
+  "queixa",
+  "pedido",
+  "desejo"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 3.6,
+   "texto": "Vou ter duas coisas que é meio batido, mas importante.",
+   "resumo": "Anuncia duas ideias conhecidas, mas importantes.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "TESE",
+   "ini": 3.6,
+   "fim": 16.3,
+   "texto": "A demanda é inconsciente e não existe demanda de análise, pelo mesmo motivo. Se efetivamente a demanda é inconsciente e você não acessa o inconsciente, como que eu vou dizer que existe demanda de análise?",
+   "resumo": "Defende que, sendo a demanda inconsciente e inacessível, não existe demanda de análise.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "OBJ",
+   "ini": 16.3,
+   "fim": 29.3,
+   "texto": "É, mas alguém chega na análise e diz, vim aqui porque estou com problema no meu casamento. Isso é a queixa, isso é a suposta motivo de análise, mas isso não é o objetivo da análise.",
+   "resumo": "Separa a queixa sobre o casamento do objetivo real da análise.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 29.3,
+   "fim": 50.0,
+   "texto": "O objetivo da análise, segundo Lacan, análise serve para que o sujeito saiba o que ele demanda. Se você chega numa análise assim, é que o paciente está me demandando tal coisa. Se vocês dois já sabem o que está demandando, acaba a análise. A análise tem por objetivo isso. Às vezes demora 15, 20, 25 anos.",
+   "resumo": "Diz que o fim da análise é o sujeito saber o que demanda, o que pode levar muitos anos.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "DIST",
+   "ini": 50.0,
+   "fim": 58.0,
+   "texto": "Por isso que eu preciso entender o que se trata demanda. Senão eu vou transformar demanda em pedido. Demanda não é pedido. Demanda",
+   "resumo": "Alerta contra confundir demanda com pedido.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "MEC",
+   "ini": 58.0,
+   "fim": 75.7,
+   "texto": "é construída em quatro etapas, em quatro etapas da demanda que está no seminário 19, definida por uma frase de verbos específicos. Peço que me recuses, que te ofereço, porque não é isso. Isso é uma operação de demanda feita cada vez que o paciente volta pra você.",
+   "resumo": "Descreve a demanda em quatro etapas, formuladas com verbos específicos e repetidas toda vez que o paciente volta.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "EXEM",
+   "ini": 75.7,
+   "fim": 100.0,
+   "texto": "É como se ele escrevesse uma carta assim, ó. Gostaria muito que você me ajudasse a fazer uma faculdade, porque faculdade pra mim é vida. Faculdade é amor. Faculdade é a coisa que eu mais quero nesse mundo. Não existe nada que eu queira mais que uma faculdade. Peço. Peço que E recuses tudo o que eu te ofereço. Porque não é assim que analisa o esconder.",
+   "resumo": "Ilustra com uma carta fictícia de alguém que ama a faculdade, mas recusa tudo que lhe é oferecido.",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / vou dizer duas coisas que é meio batido / @felipetelespsil",
+ "gancho_fala": "Vou ter duas coisas que é meio batido, mas importante.",
+ "legenda": {
+  "texto": "Trecho do curso \"Desejo, demanda e pulsão\" de Julho.\n\nReferências: Seminário 5 e Seminairo 14\n\n🎥@fernandaestessi",
+  "blocos": [
+   {
+    "b": "PUBLI",
+    "texto": "Trecho do curso \"Desejo, demanda e pulsão\" de Julho."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Referências: Seminário 5 e Seminairo 14"
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥@fernandaestessi"
+   }
+  ],
+  "acrescenta": "Situa o trecho num curso de julho e indica os seminários de referência.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

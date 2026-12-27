@@ -1,0 +1,177 @@
+{
+ "id": "ref-felipetelespsi-DJw-WhKpICv",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DJw-WhKpICv",
+ "url": "https://www.instagram.com/reel/DJw-WhKpICv/",
+ "data": "2025-05-17",
+ "duracao_s": 59.8,
+ "palavras": 228,
+ "visualizacoes": 48950,
+ "curtidas": 3283,
+ "comentarios": 40,
+ "seguidores_perfil": 24000,
+ "razao": 4.7742,
+ "alcance": 2.0396,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "desejo-e-escolhas",
+  "autossabotagem",
+  "defesas-psiquicas"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "trecho": "o Lacan vai dizer, isso não é impotência, é impossibilidade",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-escritos",
+   "tipo": "livro",
+   "titulo": "Escritos"
+  }
+ ],
+ "em_uma_frase": "Mostra que adiar e se distrair, como lavar louça antes de um trabalho, é um jeito de manter o desejo vivo e fugir da angústia.",
+ "tese": "O paciente que não fala não está simplesmente resistindo: está protegendo o desejo, adiando-o para evitar a angústia do intervalo entre um desejo e outro.",
+ "crenca_contestada": "Que o paciente calado ou que procrastina está resistindo ou se sabotando.",
+ "virada": "De ler o silêncio e o adiamento como resistência ou sabotagem para lê-los como defesa do desejo.",
+ "exemplo_central": "lavar a louça e regar a planta antes de entregar o trabalho",
+ "forma_central": "FOR-1 | O desejo é protegido adiando-o, e o adiamento é a força que o neurótico usa contra a angústia de chegar ao objeto.",
+ "conceitos": [
+  "desejo",
+  "angústia",
+  "impossibilidade",
+  "neurose"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 9.2,
+   "texto": "Ah, porque o paciente não fala. Ah, porque o paciente só fica mudo. Ah, porque o paciente não quer fazer análise.",
+   "resumo": "Lista as queixas comuns sobre o paciente que se cala ou recusa a análise.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "TESE",
+   "ini": 9.2,
+   "fim": 15.8,
+   "texto": "Sim, ele está tentando resguardar o desejo. Não é que ele está resistindo a falar. Falar",
+   "resumo": "Propõe outra leitura: o silêncio protege o desejo em vez de ser mera recusa.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 15.8,
+   "fim": 28.1,
+   "texto": "pode trazer à tona a ideia de que não é isso que ele quer. Qual outra forma de você garantir o desejo? Adiando ele ao máximo possível. Quem",
+   "resumo": "Argumenta que o paciente adia o desejo o quanto pode para preservá-lo, já que enunciá-lo poderia mostrar que o objeto não era aquele.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "EXEM",
+   "ini": 28.1,
+   "fim": 55.7,
+   "texto": "nunca tinha uma baita de um trabalho para entregar e fez tudo? Menos trabalho. Aí eu vou lavar a louça aqui. Dei desse lado. Nossa, mas esse armário está sujo, né? Ah, vou regar minha planta. Você inclui tudo na frente. Só para sustentar esse lugar a lures, distante. Ah, estou me sabotando. Não é sabotando, você está continuando o desejo. poligamia.",
+   "resumo": "Ilustra com a rotina de quem enche o dia de tarefas menores diante de um trabalho grande, o que seria manutenção do desejo e não sabotagem.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 55.7,
+   "fim": 79.4,
+   "texto": "Se você deslocar o desejo, ele não fixar, você é um ser desejante. Se eu atingir esse objetivo, ele não quer isso. Ele não quer esse ato, que é angústia, entre um desejo e outro. Ele quer evitar. Esse intervalo entre o desejo A e o desejo B, ele entende como angústia, como impotência. E",
+   "resumo": "Descreve o desejo deslocado como modo de ser desejante e o intervalo entre dois desejos como angústia a evitar.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "CIT",
+   "ini": 79.4,
+   "fim": 100.0,
+   "texto": "o Lacan vai dizer, isso não é impotência, é impossibilidade. Só que você precisa passar pela impossibilidade para encontrar a possibilidade. Só que o neurótico quer simplesmente evitar esse lugar. E o melhor jeito de evitar é impedindo que o desejo chegue. Pessoal chegar nesse desejo...",
+   "resumo": "Cita Lacan para trocar impotência por impossibilidade, passagem necessária que o neurótico tenta contornar impedindo o desejo de chegar.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / ah porque o paciente nao fala",
+ "gancho_fala": "Ah, porque o paciente não fala.",
+ "legenda": {
+  "texto": "Trecho do grupo ESCRITOS 2 onde estudamos \"A direção do Tratamento e os Princípios do seu poder.\"\n\nFalando desse LUGAR do desejo tão importante quando a ideia do desejo em si.\n\nEsse lugar defendido, protegido pela neurose, como quem usa as impossibilidades e insatisfações pra conseguir respirar em meio a esse mar da linguagem chamada grande Outro.\n\nNão há toa, a neurose é uma defesa.\n\nObs. Esse grupo não tem vagas, os outros, sim.\n\n🎥 @fernandaestessi",
+  "blocos": [
+   {
+    "b": "FONTE",
+    "texto": "Trecho do grupo ESCRITOS 2 onde estudamos \"A direção do Tratamento e os Princípios do seu poder.\""
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Falando desse LUGAR do desejo tão importante quando a ideia do desejo em si."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Esse lugar defendido, protegido pela neurose, como quem usa as impossibilidades e insatisfações pra conseguir respirar em meio a esse mar da linguagem chamada grande Outro."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Não há toa, a neurose é uma defesa."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Obs. Esse grupo não tem vagas, os outros, sim."
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥 @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Nomeia o lugar do desejo como defendido pela neurose diante do grande Outro e informa que o grupo está sem vagas.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

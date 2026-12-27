@@ -1,0 +1,160 @@
+{
+ "id": "ref-rafaelcenson-DflAo2DpEG3",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DflAo2DpEG3",
+ "url": "https://www.instagram.com/reel/DflAo2DpEG3/",
+ "data": "2026-11-10",
+ "duracao_s": 167.5,
+ "palavras": 720,
+ "visualizacoes": 86665,
+ "curtidas": 7540,
+ "comentarios": 133,
+ "seguidores_perfil": 192000,
+ "razao": 5.587,
+ "alcance": 0.4514,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [],
+ "abordagens": [],
+ "formato": "ENC",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 1,
+  "sociedade_ideias": 4
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 1.4,
+   "texto": "Por que todo homem de comercial não sabe fritar ovo? O",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PERS",
+   "ini": 1.4,
+   "fim": 21.4,
+   "texto": "Pedro cozinha bem. Ele faz risoto mexendo no sentido horário. Faz toda a diferença, bebê. Ele até tem uma faca japonesa de R$900,00 e um termômetro de carne com Bluetooth. E passou três semanas vendo um vídeo de como fazer um omelete perfeito. Merci beaucoup, Jacques Pepin. Aí ele liga a TV. A Huggs resolveu provar que sua fralda aguentava qualquer coisa. E escolheu o desafio supremo. Um pai sozinho com o bebê. A filha Délfia mostrou que o cream cheese deles é tão bom que os pais até se esquecem do bebê. E o iFood reforça que se o homem não achar a comida pronta na geladeira ele vai ter que comer na casa da mãe. Not a bad idea. O Lucas olha pra faca de R$900,00 e pensa Será que eu sou um homem de comercial? Talvez. Nos",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 21.4,
+   "fim": 46.2,
+   "texto": "anos 70, o Erwin Goffman catalogou centenas de propagandas pra entender como homens e mulheres eram representados nos anúncios. E ele percebeu um padrão curioso em relação aos homens. Quando homem e mulher fazem alguma coisa juntos quem manda é o homem. Ele explica, ela escuta. Ele dirige, ela segura o mapa. Mas e quando o homem entra num território que é considerado feminino? A cozinha, o quarto do bebê, a faxina, produtos de limpeza? Ele achou duas respostas. A primeira, o homem não faz nada. Ele fica sentado, assistindo, enquanto ela trabalha. A segunda é mais comum até hoje. O homem aparece ridículo, infantil, de um jeito que ninguém leva a sério. Mas é uma piada, né? É uma piada, né? A piada tem uma função. Ela preserva a imagem de um homem competente. Como o Mr. Clean. Muitos anúncios de produtos de limpeza pra mulheres são representados por homens. Como o Mr. Músculo. Ou seja, o homem não sabe limpar, mas ele sabe ensinar a limpar. Por isso, o desinfetante tem um careca musculoso no rótulo.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "OBJ",
+   "ini": 46.2,
+   "fim": 47.8,
+   "texto": "Mas isso foi em 1976. Hoje é muito diferente, né? Não. Em",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CASO",
+   "ini": 47.8,
+   "fim": 58.9,
+   "texto": "2019, o Reino Unido criou uma regra pra proibir estereótipos na propaganda. Não porque eles são falsos, mas porque eles reforçam comportamentos que a gente acha que não fazem parte de uma boa sociedade. O guia oficial dá exemplos. Um deles é um homem que não sabe trocar fraldas. O primeiro comercial proibido, aliás, foi o do Cream Cheese. Que termina com, não vamos contar pra mamãe. Foram só 128 reclamações, mas foram o suficiente pra banir o comercial. Você",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 6,
+   "b": "VIRA",
+   "ini": 58.9,
+   "fim": 68.3,
+   "texto": "só precisa prestar atenção no seguinte. Por que o mesmo homem que não sabe preparar jantar se torna um mestre quando ele vai acender uma churrasqueira? Na cozinha, ele é um palhaço. Na churrasqueira, ele é o chefe. Num anúncio, o comprador é tratado como um incompetente que precisa de ajuda. No outro, alguém que desenvolve uma habilidade tão única que é comparado aos melhores daquela profissão.",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "PONTE",
+   "ini": 68.3,
+   "fim": 76.2,
+   "texto": "É isso que um bom estrategista percebe. As pessoas compram o que um produto faz e como o produto as faz parecer. Quer dizer, o que ele diz sobre quem compra esse tipo de produto. Porque quando você não entende isso, você pode usar todos os argumentos certos pra vender o produto certo para a pessoa errada.",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "ENCEN",
+   "ini": 76.2,
+   "fim": 81.1,
+   "texto": "Por isso, naquela noite, quando a esposa do Lucas perguntou Amor, você faz a janta? Ele olhou pra faca de 900 reais, olhou pra TV e disse Amor, mas eu sou um homem de comercial.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 9,
+   "b": "CTA",
+   "ini": 81.1,
+   "fim": 100.0,
+   "texto": "Se você quiser saber as diferenças entre marketing pra ele e marketing pra ela, se inscreva na aula gratuita. O link está na bio. Amor, mas eu sou um homem de comercial. Amor, mas eu sou um homem de comercial. Amor, mas eu sou um homem de comercial. Amor, mas eu sou um homem de comercial. Amor, mas eu sou um homem de comercial. Amor, mas eu sou um homem de comercial. Amor, mas eu sou um homem de comercial. Amor, mas eu sou um homem de comercial. Amor, mas eu sou um homem de comercial. Amor, mas eu sou um homem de comercial. Amor, mas eu sou um homem de comercial. Amor, mas eu sou um homem de comercial. Amor, mas eu sou um homem de comercial. Amor, mas eu sou um homem de comercial.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Por que todo homem de comercial não sabe fritar ovo?",
+ "legenda": {
+  "texto": "🚨 \n\nComente “aula” se você quiser participar da aula aberta da minha mentoria.\n\nVamos estudar campanhas reais, psicologia do consumo e, principalmente, **como transformar essas ideias em decisões melhores de marketing.**\n\nA ideia é que vocês saiam da aula enxergando oportunidades de venda que antes passavam despercebidas.\n\nSe você gosta dos meus conteúdos aqui, vai adorar a aula.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Comente “aula” se você quiser participar da aula aberta da minha mentoria."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": [
+  "psicologia-social"
+ ]
+}

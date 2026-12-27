@@ -1,0 +1,98 @@
+{
+ "id": "ref-nataliadadaltopsi-DZpruu7RA5k",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DZpruu7RA5k",
+ "url": "https://www.instagram.com/reel/DZpruu7RA5k/",
+ "data": "2026-06-16",
+ "duracao_s": 37.8,
+ "palavras": 107,
+ "visualizacoes": 54191,
+ "curtidas": 561,
+ "comentarios": 20,
+ "seguidores_perfil": 457000,
+ "razao": 1.2755,
+ "alcance": 0.1186,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "RES",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 1
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 8.4,
+   "texto": "Meu namorado não posta foto comigo. O que fazer?",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "DIST",
+   "ini": 8.4,
+   "fim": 85.0,
+   "texto": "Bom, vamos lá. Tem uma pergunta que é a mais importante. Ele não posta nada da vida dele ou ele não posta você? Porque tem algumas pessoas que simplesmente não gostam de expor o relacionamento. Não postam nada de amigos, família, da rotina, né? Mantenham a vida privada ali. Isso é uma coisa. Agora, se ele posta tudo no Instagram. Academia, cachorro, almoço, amigos, viagem, periquito, papagaio. Mas faz questão de não postar você. Vai parecer realmente que ele está te escondendo.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 85.0,
+   "fim": 100.0,
+   "texto": "E vale uma conversa mais profunda, né? Para entender o motivo e se atentar aos sinais.",
+   "resumo": "",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Manda / meu namorado nao postafoto comigo / Se faca EssA pergunta: / o quefazer?",
+ "gancho_fala": "Meu namorado não posta foto comigo.",
+ "legenda": {
+  "texto": "Pode ser que ele esteja te escondendo? Pode! Mas também pode ser que ele simplesmente não goste de fotos ou redes sociais.\n\nA resposta não está na sua ansiedade, está no contexto. Converse com ele e observe: ele te apresenta para os amigos? Te inclui nos planos? Fala de você com orgulho? Demonstra publicamente que está com você de outras formas?\n\nUma foto não responde tudo. Mas a ausência de reconhecimento em todas as áreas do relacionamento responde bastante coisa! \n\nMe segue que aqui você para de ser surtada! @nataliadadaltopsi Terapia focada em relacionamentos com meu time de confiança e valores variados na bio ✅",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Me segue que aqui você para de ser surtada! @nataliadadaltopsi Terapia focada em relacionamentos com meu time de confiança e valores variados na bio ✅"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

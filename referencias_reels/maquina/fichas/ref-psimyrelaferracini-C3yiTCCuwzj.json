@@ -1,0 +1,122 @@
+{
+ "id": "ref-psimyrelaferracini-C3yiTCCuwzj",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "C3yiTCCuwzj",
+ "url": "https://www.instagram.com/reel/C3yiTCCuwzj/",
+ "data": "2024-02-25",
+ "duracao_s": 52.9,
+ "palavras": 168,
+ "visualizacoes": 6707,
+ "curtidas": 373,
+ "comentarios": 6,
+ "seguidores_perfil": 55000,
+ "razao": 0.2875,
+ "alcance": 0.1219,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "amor-e-paixao",
+  "relacao-toxica"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Ela desfaz a ideia do grande amor predestinado e diz que atração intensa não torna ferir uma prova de amor.",
+ "tese": "Quem feriu e partiu seu coração não pode ser o amor da sua vida, porque amor se constrói na convivência.",
+ "crenca_contestada": "Que existe um amor da vida que simplesmente acontece, mesmo que a pessoa machuque.",
+ "virada": null,
+ "exemplo_central": "a pessoa que feriu e causa dúvida, tomada como amor da vida",
+ "forma_central": "OPO-1 | Amor não é algo que simplesmente acontece, e sim construção, então quem fere não é o amor da vida.",
+ "conceitos": [
+  "amor-como-construção",
+  "identificação"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 11.9,
+   "texto": "Não, não tem como a pessoa que te feriu e partiu o seu coração ser o amor da sua vida.",
+   "resumo": "Afirma de saída que quem machuca não pode ser o amor da vida.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 11.9,
+   "fim": 41.7,
+   "texto": "Amor e relacionamento é sobre construção. Nós vamos construindo esse sentimento por alguém a partir da convivência com essa pessoa. Não existe essa de simplesmente aconteceu, simplesmente ele ou ela é o amor da sua vida. Isso foi algo que te ensinaram e você passou a acreditar que era possível. O",
+   "resumo": "Explica que o amor se constrói pela convivência e que a ideia de destino foi aprendida.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "RESS",
+   "ini": 41.7,
+   "fim": 88.7,
+   "texto": "que pode acontecer muitas vezes é você ter tido uma identificação muito grande com essa pessoa ou uma atração física e emocional muito grande num primeiro momento. Mas isso não significa que essa pessoa seja o grande amor da sua vida. E não tem como uma pessoa que te fere, uma pessoa que te causa dúvida, uma pessoa que faz você se sentir mal em relação a si mesma, ocupar essa posição do grande amor da sua vida. Então",
+   "resumo": "Diferencia intensa identificação ou atração do amor, e nega esse posto a quem causa dúvida e mal-estar.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 88.7,
+   "fim": 100.0,
+   "texto": "por isso, se lembre, não tem como a pessoa que te fere ser o amor da sua vida.",
+   "resumo": "Repete a ideia como lembrete final.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "NAO TEM COMO / A PESSOA QUE / TE FERIU SER / OAMORDA / SUA VIDA / SUAVIDA",
+ "gancho_fala": "Não, não tem como a pessoa que te feriu e partiu o seu coração ser o amor da sua vida.",
+ "legenda": {
+  "texto": "o amor da sua vida não deveria ser alguém que te feriu ou te fere!",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "o amor da sua vida não deveria ser alguém que te feriu ou te fere!"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

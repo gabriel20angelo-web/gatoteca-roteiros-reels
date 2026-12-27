@@ -1,0 +1,123 @@
+{
+ "id": "ref-nataliadadaltopsi-DY0UNylK0C6",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DY0UNylK0C6",
+ "url": "https://www.instagram.com/reel/DY0UNylK0C6/",
+ "data": "2026-05-26",
+ "duracao_s": 55.6,
+ "palavras": 185,
+ "visualizacoes": 42287,
+ "curtidas": 483,
+ "comentarios": 114,
+ "seguidores_perfil": 457000,
+ "razao": 0.9953,
+ "alcance": 0.0925,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "traicao-e-infidelidade",
+  "apego-e-dependencia-afetiva",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "HIS",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga conta que se sentiu aliviada ao ser traída, porque já esperava por isso, e que repetiu essa busca por provas em outros relacionamentos.",
+ "tese": "Esperar a traição e buscar provas dela o tempo todo pode trazer alívio quando ela vem, e isso se repete mesmo com parceiros confiáveis.",
+ "crenca_contestada": null,
+ "virada": "Quando conta que, mesmo em relacionamentos bons com pessoas confiáveis, continuava esperando a traição e procurando provas.",
+ "exemplo_central": "o alívio ao descobrir a primeira traição",
+ "forma_central": "VOL-1 | Esperar a traição e procurar provas faz o padrão se repetir, até em relacionamentos confiáveis.",
+ "conceitos": [
+  "profecia-autorrealizável",
+  "desconfianca"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 15.7,
+   "texto": "Eu sei que vai parecer meio estranho o que eu vou falar agora, mas quando eu fui traída no meu primeiro relacionamento, uma parte de mim se sentiu aliviada. É",
+   "resumo": "Anuncia que vai contar algo estranho: sentiu alívio ao ser traída.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "RELATO",
+   "ini": 15.7,
+   "fim": 65.9,
+   "texto": "claro que eu sofri quando a gente terminou e quando eu descobri a traição, mas desde o início do relacionamento eu já tinha escolhido acreditar que ele ia me trair, que eu ia ser trocada, que eu ia ser abandonada. O relacionamento inteiro eu passei procurando sinais, provas de que ele era infiel, de que eu não era suficiente e de que isso ia acontecer. Quando eu descobri que realmente aquilo aconteceu, uma parte de mim ficou mais leve, de caramba, eu sabia que isso ia acontecer, tá vendo? Eu tava certa.",
+   "resumo": "Relata que já esperava ser traída, procurava sinais o tempo todo e se sentiu confirmada ao descobrir.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 65.9,
+   "fim": 84.9,
+   "texto": "Mas o pior é que em outros relacionamentos que eu tive, que eram bons, que eram com pessoas confiáveis, mesmo assim, eu também acreditava que eu seria traída e ficava buscando provas o tempo inteiro. E",
+   "resumo": "Vira ao revelar que repetiu a busca por provas mesmo com parceiros confiáveis.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "CTA",
+   "ini": 84.9,
+   "fim": 100.0,
+   "texto": "se você tá nessa situação, já passou por isso, tem dificuldade de confiar, comenta confiança aqui que eu vou te mandar um exercício que me ajudou muito.",
+   "resumo": "Oferece um exercício sobre confiança a quem comentar a palavra.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Quando fui traida fiquei / ALIVIADA / eu sei que vai parecer meio / estranho",
+ "gancho_fala": "Eu sei que vai parecer meio estranho o que eu vou falar agora, mas quando eu fui traída no meu primeiro relacionamento, uma parte de mim se sentiu aliviada.",
+ "legenda": {
+  "texto": "Me segue e comenta CONFIANÇA pra receber o material que preparei com carinho por mensagem ❤️‍🩹 @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Me segue e comenta CONFIANÇA pra receber o material que preparei com carinho por mensagem ❤️‍🩹 @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": "Repete o convite do vídeo, com a palavra-chave e o aviso de que o material chega por mensagem.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Me segue e comenta CONFIANÇA pra receber o material que preparei com carinho por mensagem ❤️‍🩹 @nataliadadaltopsi"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

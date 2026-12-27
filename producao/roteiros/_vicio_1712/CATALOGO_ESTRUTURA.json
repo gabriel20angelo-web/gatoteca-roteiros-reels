@@ -1,0 +1,819 @@
+{
+ "_fonte": "acervo.sqlite (valor, peca, ficha_livre), vocabulario_v2.json, DECISAO_MOLDES_IA.md",
+ "dimensoes": {
+  "molde": {
+   "DITO": {
+    "nome": "Frase famosa lida do jeito certo",
+    "veredito_ia": "entra",
+    "como_funciona": "Frase famosa lida do jeito certo. Linha: Raposa, frases de Jung (e da psicologia) citadas errado",
+    "por_que": "Rende 24,9 e é o seu absurdo que se revela aplicado a uma frase; a amostra é pequena e puxada por um perfil, mas a forma casa com a voz."
+   },
+   "REAGE": {
+    "nome": "Reação a fala alheia",
+    "veredito_ia": "entra",
+    "como_funciona": "Reação a fala alheia. Linha: Raposa e Allos, reação a fala de influenciador, coach ou senso comum sobre a mente",
+    "por_que": "Rende 20,5 em 15 Reels de 6 perfis, todos acima de 2; basta citar a fala curta ou parafrasear."
+   },
+   "REDEF": {
+    "nome": "Palavra redefinida",
+    "veredito_ia": "entra",
+    "como_funciona": "Palavra redefinida. Linha: Raposa, um conceito de Jung (individuação, persona, sombra) contra o sentido corrente",
+    "por_que": "Os dados ficam na média (9,5, amostra pequena) e a redefinição é um passo do seu molde preferido."
+   },
+   "ENIGMA": {
+    "nome": "Pergunta de por quê com causas contadas",
+    "veredito_ia": "entra",
+    "como_funciona": "Pergunta de por quê com causas contadas. Linha: Raposa e gestão de clínica, por que a mente (ou o paciente) faz algo curioso, com causas contadas",
+    "por_que": "É o tipo que mais rende (48,0 em 13 Reels), mesmo com um perfil puxando a conta, e o \"seu cérebro faz isso por três motivos\" é a fala indireta que você prefere."
+   },
+   "COMPARA": {
+    "nome": "Comparação de dois lados",
+    "veredito_ia": "entra",
+    "como_funciona": "Comparação de dois lados. Linha: Raposa e Allos, dois lados (Jung e Freud, introvertido e extrovertido, duas épocas)",
+    "por_que": "Rende 18,5 em 8 Reels de 6 perfis e dá para fazer só com o que você já sabe."
+   },
+   "EXPER": {
+    "nome": "Experimento com quem assiste",
+    "veredito_ia": "entra",
+    "como_funciona": "Experimento com quem assiste. Linha: Raposa, teste com quem assiste (associação de palavras, imagem ambígua, escolha rápida)",
+    "por_que": "Rende 21,9 em 9 Reels de 7 perfis e a prova vem do mecanismo da própria pessoa, sem acusar."
+   },
+   "FORMULA": {
+    "nome": "Fórmula repetida com quebra",
+    "veredito_ia": "entra",
+    "como_funciona": "Fórmula repetida com quebra. Linha: Raposa e Allos, uma ideia de Jung martelada em refrão que vira no fim",
+    "por_que": "Rende 15,2 em 11 Reels, todos acima de 2, e termina no aforismo de antítese do seu molde."
+   },
+   "SINAIS": {
+    "nome": "Alerta com sinais para reconhecer",
+    "veredito_ia": "entra",
+    "como_funciona": "Alerta com sinais para reconhecer. Linha: gestão de clínica (sinais de que a agenda ou o consultório adoece) e Raposa (sinais da persona, da sombra)",
+    "por_que": "Rende 23,1 em 9 Reels de 7 perfis e é o formato prático mais forte da biblioteca."
+   },
+   "CENA": {
+    "nome": "Cena encenada e diagnóstico",
+    "veredito_ia": "entra",
+    "como_funciona": "Cena encenada e diagnóstico. Linha: Raposa, cena do dia a dia encenada pelos personagens e lida por um conceito",
+    "por_que": "Rende 18,8 em 7 Reels, todos acima de 2, e a animação faz a cena sem precisar de ator."
+   },
+   "OBRA": {
+    "nome": "Obra usada como espelho",
+    "veredito_ia": "entra",
+    "como_funciona": "Obra usada como espelho. Linha: Raposa, filme, mito, livro ou canção como espelho (Fausto, contos, séries)",
+    "por_que": "Rende 12,7 em 16 Reels de 12 perfis e cabe no \"tudo é tema da Raposa\"; a obra é contada, não exibida, então não há problema de direito de uso."
+   },
+   "HIST": {
+    "nome": "História curiosa ou retrato",
+    "veredito_ia": "entra",
+    "como_funciona": "História curiosa ou retrato. Linha: Raposa, episódios da vida de Jung e da história da psicologia",
+    "por_que": "Rende na média (10,6, amostra pequena), mas o seu Reel que viralizou abre assim (Jung em Londres)."
+   },
+   "CASOREGRA": {
+    "nome": "Caso com virada que vira regra",
+    "veredito_ia": "entra",
+    "como_funciona": "Caso com virada que vira regra. Linha: Raposa e Allos, caso clínico ou histórico com virada que vira regra",
+    "por_que": "Rende 8,9, um pouco abaixo, mas 13 de 13 passam de 2, tem 4 Reels seus e é o esqueleto do seu molde preferido (caso que se revela)."
+   },
+   "TESEOBJ": {
+    "nome": "Tese estranha, objeção e mecanismo",
+    "veredito_ia": "entra",
+    "como_funciona": "Tese estranha, objeção e mecanismo. Linha: Raposa, tese de Jung que parece errada, objeção de quem ouve e o mecanismo",
+    "por_que": "Rende 24,5 em 8 Reels, tem 1 seu e é quase o seu molde do absurdo com caso que se revela."
+   },
+   "PROVAS": {
+    "nome": "Tese e provas em escalada",
+    "veredito_ia": "entra",
+    "como_funciona": "Tese e provas em escalada. Linha: Raposa, tese forte sustentada por casos e fases em escalada",
+    "por_que": "Rende 18,3 (amostra pequena, 6 de 7 acima de 2) e segura a polêmica sem recuar, como você gosta."
+   },
+   "TESE": {
+    "nome": "Tese direta, explicação e conselho",
+    "veredito_ia": "entra",
+    "como_funciona": "Tese direta, explicação e conselho. Linha: Raposa, Allos e gestão de clínica, afirmação dura explicada e fechada em máxima",
+    "por_que": "Rende 14,8 em 24 Reels de 16 perfis, a amostra mais sólida entre os que passam da média, e é o tipo mais simples de fazer."
+   },
+   "REFUTA": {
+    "nome": "Refutação de um discurso em alta",
+    "veredito_ia": "entra",
+    "como_funciona": "Refutação de um discurso em alta. Linha: Raposa e gestão de clínica, discurso em alta desmontado (\"basta entender\", \"terapia de 8 sessões\")",
+    "por_que": "Rende 13,1 em 7 Reels, todos acima de 2, e é polêmica com alvo claro."
+   },
+   "COBRANCA": {
+    "nome": "Cobrança à própria categoria",
+    "veredito_ia": "entra",
+    "como_funciona": "Cobrança à própria categoria. Linha: Allos e gestão de clínica, falando com psicólogos e terapeutas",
+    "por_que": "Os dados são fracos (7,9, amostra pequena, um perfil puxando), mas os seus 3 Reels grandes falam com quem atende."
+   },
+   "LEIT": {
+    "nome": "Leitura de texto alheio",
+    "veredito_ia": "talvez",
+    "como_funciona": "Leitura de texto alheio. Linha: Raposa, leitura curta de carta ou trecho de Jung",
+    "por_que": "Rende muito (25,2), mas a amostra é pequena e a obra do Jung ainda tem direito autoral, então só vale com trecho curto ou texto livre."
+   },
+   "PADRAO": {
+    "nome": "Padrão provado em série de exemplos",
+    "veredito_ia": "talvez",
+    "como_funciona": "Padrão provado em série de exemplos. Linha: Raposa, um arquétipo ou padrão cultural provado em fila de exemplos",
+    "por_que": "Rende 31,6, mas os 6 Reels são de um perfil só, então os dados não separam a forma do estilo dele."
+   },
+   "ANUNCIO": {
+    "nome": "Convocação ou anúncio",
+    "veredito_ia": "talvez",
+    "como_funciona": "Convocação ou anúncio. Linha: Allos e gestão de clínica, só quando houver curso, turma ou vaga para anunciar",
+    "por_que": "Só 3 Reels de fora (11,3), então os dados não decidem; na Raposa fica de fora por ser propaganda pura."
+   },
+   "CREDLISTA": {
+    "nome": "Credencial e lista de técnicas",
+    "veredito_ia": "talvez",
+    "como_funciona": "Credencial e lista de técnicas. Linha: Allos e gestão de clínica, técnicas com a sua experiência na frente",
+    "por_que": "Rende 14,0, mas os 5 Reels são de um perfil só; na Raposa não cabe, porque quem fala é a raposa e não o seu currículo."
+   },
+   "SENT": {
+    "nome": "Sentimento renomeado e devolvido",
+    "veredito_ia": "talvez",
+    "como_funciona": "Sentimento renomeado e devolvido. Linha: Raposa e Allos, uma dor comum trocada de causa",
+    "por_que": "Rende bem na média (10,7 em 28 Reels), então os dados não decidem, e o \"você sente\" direto fica no limite da sua preferência pelo indireto."
+   },
+   "REPLICA": {
+    "nome": "Resposta a crítica ou objeção recebida",
+    "veredito_ia": "não entra",
+    "como_funciona": "Resposta a crítica ou objeção recebida. Linha: Raposa, objeções a Jung",
+    "por_que": "Rende abaixo da média (7,5) e o tom de defesa não é o seu; a objeção já cabe dentro de \"Tese estranha, objeção e mecanismo\", que rende 24,5."
+   },
+   "CIT": {
+    "nome": "Citação que abre e é desdobrada",
+    "veredito_ia": "não entra",
+    "como_funciona": "Citação que abre e é desdobrada. Linha: nenhuma linha",
+    "por_que": "Rende 5,0 em 15 Reels, amostra boa e baixa; a citação pode abrir outro tipo, mas não sustenta um Reel sozinha."
+   },
+   "PERG": {
+    "nome": "Pergunta ou dilema respondido pela troca do critério",
+    "veredito_ia": "não entra",
+    "como_funciona": "Pergunta ou dilema respondido pela troca do critério. Linha: Raposa, dilemas",
+    "por_que": "Rende abaixo da média (7,7) em 14 Reels; a troca do critério já aparece em \"Palavra redefinida\" e em \"Tese estranha\"."
+   },
+   "VOZES": {
+    "nome": "Mais de uma voz: entrevista ou rodada",
+    "veredito_ia": "não entra",
+    "como_funciona": "Mais de uma voz: entrevista ou rodada. Linha: nenhuma linha",
+    "por_que": "Rende 7,7 em amostra pequena e depende de outra pessoa na gravação, que você não tem na Raposa."
+   },
+   "INDICA": {
+    "nome": "Indicação de obra",
+    "veredito_ia": "não entra",
+    "como_funciona": "Indicação de obra. Linha: nenhuma linha",
+    "por_que": "Rende 5,0 e quase tudo vem de um perfil de resenhas; a obra rende mais como meio, em \"Obra usada como espelho\"."
+   },
+   "TUT": {
+    "nome": "Passo a passo de uma prática",
+    "veredito_ia": "não entra",
+    "como_funciona": "Passo a passo de uma prática. Linha: gestão de clínica, passo a passo",
+    "por_que": "Rende abaixo da média (7,9); a parte prática da gestão sai melhor por \"Alerta com sinais\"."
+   },
+   "LISTA": {
+    "nome": "Lista anunciada e percorrida",
+    "veredito_ia": "não entra",
+    "como_funciona": "Lista anunciada e percorrida. Linha: nenhuma linha",
+    "por_que": "Rende 6,9 em 19 Reels, amostra grande e baixa; a lista rende quando vem com enigma na frente (\"Pergunta de por quê\")."
+   },
+   "CONC": {
+    "nome": "Experiência explicada por conceito",
+    "veredito_ia": "não entra",
+    "como_funciona": "Experiência explicada por conceito. Linha: Raposa, conceito explicado sozinho",
+    "por_que": "Rende 6,2 em 23 Reels, amostra grande e baixa; o conceito rende mais dentro de \"Pergunta de por quê\" ou \"Experimento\"."
+   },
+   "CASOVOLTA": {
+    "nome": "Abertura que volta relida",
+    "veredito_ia": "não entra",
+    "como_funciona": "Abertura que volta relida. Linha: Raposa, abertura que volta relida",
+    "por_que": "Rende 5,4 em 13 Reels; a volta ao caso pode ser só o fecho de um \"Caso com virada\", não o tipo inteiro."
+   },
+   "METAFORA": {
+    "nome": "Metáfora ou fábula que carrega o argumento",
+    "veredito_ia": "não entra",
+    "como_funciona": "Metáfora ou fábula que carrega o argumento. Linha: nenhuma linha",
+    "por_que": "Rende 5,2 em 9 Reels; a imagem fica como recurso dentro de outros tipos."
+   },
+   "PESSOAL": {
+    "nome": "Relato pessoal que vira reflexão",
+    "veredito_ia": "não entra",
+    "como_funciona": "Relato pessoal que vira reflexão. Linha: nenhuma linha",
+    "por_que": "Rende 4,9 e só 3 de 6 passam de 2; na Raposa quem fala não é você."
+   },
+   "DIST": {
+    "nome": "Distinção entre parecidos",
+    "veredito_ia": "não entra",
+    "como_funciona": "Distinção entre parecidos. Linha: Raposa, distinção entre parecidos",
+    "por_que": "Rende 7,2 em amostra pequena; o mesmo serviço sai melhor por \"Comparação de dois lados\" (18,5)."
+   },
+   "DIAG": {
+    "nome": "Diagnóstico de um comportamento coletivo",
+    "veredito_ia": "não entra",
+    "como_funciona": "Diagnóstico de um comportamento coletivo. Linha: nenhuma linha",
+    "por_que": "Rende 7,0 em 10 Reels; o comportamento coletivo rende mais quando vira \"Refutação de um discurso\"."
+   },
+   "CRENCA": {
+    "nome": "Crença comum desmontada",
+    "veredito_ia": "não entra",
+    "como_funciona": "Crença comum desmontada. Linha: Raposa, crença comum",
+    "por_que": "Rende 6,3 em 25 Reels, amostra grande e baixa; a desmontagem rende mais com alvo nomeado (\"Refutação\") ou com fala exibida (\"Reação\")."
+   },
+   "AUTORES": {
+    "nome": "Ideia de um autor posta à prova por outro",
+    "veredito_ia": "não entra",
+    "como_funciona": "Ideia de um autor posta à prova por outro. Linha: Raposa, Jung contra outro autor",
+    "por_que": "Rende 4,4 (3 de fora e 3 seus); Jung e Freud entram melhor como \"Comparação de dois lados\"."
+   },
+   "PARADOXO": {
+    "nome": "A defesa que produz o que teme",
+    "veredito_ia": "não entra",
+    "como_funciona": "A defesa que produz o que teme. Linha: nenhuma linha",
+    "por_que": "Rende 3,0 em 9 Reels, um dos mais fracos da biblioteca."
+   },
+   "SOLTA": {
+    "nome": "Fala solta ou recorte de aula",
+    "veredito_ia": "não entra",
+    "como_funciona": "Fala solta ou recorte de aula. Linha: Allos, recorte de aula sem armação",
+    "por_que": "É o que menos rende (2,8); o corte da Allos rende mais se o trecho for escolhido para caber em outro tipo."
+   }
+  },
+  "gancho": {
+   "afirmacao_forte": {
+    "como_funciona": "Abre com uma afirmação forte ou absurda que o vídeo leva a sério.",
+    "reels": 106,
+    "exemplo": {
+     "codigo": "DdzkBWdzKa5",
+     "visualizacoes": 4028989,
+     "trecho": "Pergunta por que quase todo hobby masculino parece ser um meio de transporte e ilustra com um personagem real."
+    }
+   },
+   "pergunta": {
+    "como_funciona": "Abre com uma pergunta que quem assiste quer ver respondida.",
+    "reels": 79,
+    "exemplo": {
+     "codigo": "Dd44-tcT8AG",
+     "visualizacoes": 3519760,
+     "trecho": "Abre questionando por que atividades femininas costumam exigir um cantinho próprio e introduz a história de Amanda no apartamento novo."
+    }
+   },
+   "referencia": {
+    "como_funciona": "Abre por uma obra, autor, frase famosa ou fato de fora (filme, livro, notícia).",
+    "reels": 49,
+    "exemplo": {
+     "codigo": "DYkJo1-uNn0",
+     "visualizacoes": 1289302,
+     "trecho": "Usa o formato 'Clarice Lispector poderia ter dito' na tela e na fala para preparar uma citação mais contundente sobre amor não correspondido."
+    }
+   },
+   "dentro_da_cena": {
+    "como_funciona": "Abre no meio de uma cena em andamento, sem apresentação.",
+    "reels": 41,
+    "exemplo": {
+     "codigo": "DckC_ZYKaxG",
+     "visualizacoes": 644430,
+     "trecho": "Abre com uma pergunta direta sobre o fim do relacionamento enquanto a tela divide os rótulos de mulher insegura e segura."
+    }
+   },
+   "promessa": {
+    "como_funciona": "Abre prometendo o que a pessoa vai ganhar ou entender até o fim.",
+    "reels": 23,
+    "exemplo": {
+     "codigo": "DbO1Nt_qS9s",
+     "visualizacoes": 52580,
+     "trecho": "Abre anunciando diretamente um ranking de livros sobre relacionamento e já atribui a quarta posição."
+    }
+   },
+   "ordem_alerta": {
+    "como_funciona": "Abre com uma ordem ou um alerta (pare, cuidado, se você faz isso...).",
+    "reels": 14,
+    "exemplo": {
+     "codigo": "DQUECPIDsBt",
+     "visualizacoes": 968627,
+     "trecho": "Comeca com um aviso direto na fala e na tela sobre desconfiar de quem tenta deslegitimar a sua reacao."
+    }
+   },
+   "identificacao": {
+    "como_funciona": "Abre descrevendo uma situação em que quem assiste se reconhece.",
+    "reels": 12,
+    "exemplo": {
+     "codigo": "DXZcipliNZk",
+     "visualizacoes": 54636,
+     "trecho": "Admite sem julgamento que o espectador vai continuar no celular e promete opcoes melhores de uso."
+    }
+   },
+   "lista_prometida": {
+    "como_funciona": "Abre anunciando uma lista contada (3 sinais, 5 coisas).",
+    "reels": 383,
+    "exemplo": {
+     "codigo": "DPG6aw4juq6",
+     "visualizacoes": 8616459,
+     "trecho": ""
+    }
+   },
+   "confissao": {
+    "como_funciona": "Abre com uma confissão de quem fala (eu já fiz, eu errei).",
+    "reels": 305,
+    "exemplo": {
+     "codigo": "DN0zL97wKEz",
+     "visualizacoes": 10662203,
+     "trecho": ""
+    }
+   },
+   "citacao": {
+    "como_funciona": "Abre com uma citação dita em voz alta.",
+    "reels": 76,
+    "exemplo": {
+     "codigo": "DXJ9KTDuaNh",
+     "visualizacoes": 1522214,
+     "trecho": ""
+    }
+   }
+  },
+  "progressao": {
+   "ideia_unica": {
+    "como_funciona": "Uma ideia só, explicada e aprofundada do começo ao fim.",
+    "reels": 1498,
+    "exemplo": {
+     "codigo": "DO1FgfegHgd",
+     "visualizacoes": 121005608,
+     "trecho": ""
+    }
+   },
+   "lista": {
+    "como_funciona": "Itens contados um depois do outro.",
+    "reels": 928,
+    "exemplo": {
+     "codigo": "DFdInvnOK8y",
+     "visualizacoes": 9318602,
+     "trecho": ""
+    }
+   },
+   "comparacao": {
+    "como_funciona": "Dois lados postos frente a frente (debate, antes e depois, X contra Y).",
+    "reels": 624,
+    "exemplo": {
+     "codigo": "DdzkBWdzKa5",
+     "visualizacoes": 4028989,
+     "trecho": "Pergunta por que quase todo hobby masculino parece ser um meio de transporte e ilustra com um personagem real."
+    }
+   },
+   "narrativa": {
+    "como_funciona": "Uma história contada em ordem, e a ideia sai dela.",
+    "reels": 513,
+    "exemplo": {
+     "codigo": "C3lhmGOO8Wj",
+     "visualizacoes": 8753108,
+     "trecho": ""
+    }
+   },
+   "pergunta_e_resposta": {
+    "como_funciona": "Uma cadeia de perguntas, cada resposta abrindo a próxima.",
+    "reels": 202,
+    "exemplo": {
+     "codigo": "C9qFJCKPh9H",
+     "visualizacoes": 1788294,
+     "trecho": ""
+    }
+   },
+   "circular": {
+    "como_funciona": "Termina onde começou: a abertura volta relida no fim.",
+    "reels": 120,
+    "exemplo": {
+     "codigo": "Ddtx8o8scvu",
+     "visualizacoes": 6583647,
+     "trecho": ""
+    }
+   }
+  },
+  "exemplo_onde": {
+   "sem_exemplo": {
+    "como_funciona": "Sem exemplo: a ideia anda por argumento, dado ou citação.",
+    "reels": 217,
+    "exemplo": {
+     "codigo": "DdzkBWdzKa5",
+     "visualizacoes": 4028989,
+     "trecho": "Pergunta por que quase todo hobby masculino parece ser um meio de transporte e ilustra com um personagem real."
+    }
+   },
+   "abertura": {
+    "como_funciona": "O exemplo abre o vídeo ou vem logo depois do gancho.",
+    "reels": 114,
+    "exemplo": {
+     "codigo": "Dcv9X4vOKOV",
+     "visualizacoes": 1164243,
+     "trecho": "Usa uma frase de efeito direta sobre levantar da mesa quando o incômodo é seu, acompanhada de palavras-chave na tela."
+    }
+   },
+   "meio": {
+    "como_funciona": "O exemplo entra no meio, depois da tese ou do problema.",
+    "reels": 48,
+    "exemplo": {
+     "codigo": "Dd44-tcT8AG",
+     "visualizacoes": 3519760,
+     "trecho": "Abre questionando por que atividades femininas costumam exigir um cantinho próprio e introduz a história de Amanda no apartamento novo."
+    }
+   },
+   "fim": {
+    "como_funciona": "O exemplo vem no fim, como prova ou virada.",
+    "reels": 20,
+    "exemplo": {
+     "codigo": "DbJOgTRRn8s",
+     "visualizacoes": 57639,
+     "trecho": "Ja na abertura, a psicologa manda parar de ir a encontros querendo agradar e chama a situacao de experiencia social."
+    }
+   },
+   "espalhado": {
+    "como_funciona": "Vários exemplos curtos ao longo do vídeo.",
+    "reels": 20,
+    "exemplo": {
+     "codigo": "DfVSVGRtaaD",
+     "visualizacoes": 2268187,
+     "trecho": "Faz uma pergunta cotidiana e curiosa sobre por que peças quase iguais causam reações opostas na rua e na praia."
+    }
+   }
+  },
+  "blocos": {
+   "4_a_5": {
+    "como_funciona": "4 ou 5 blocos.",
+    "reels": 194,
+    "exemplo": {
+     "codigo": "Dcv9X4vOKOV",
+     "visualizacoes": 1164243,
+     "trecho": "Usa uma frase de efeito direta sobre levantar da mesa quando o incômodo é seu, acompanhada de palavras-chave na tela."
+    }
+   },
+   "6_a_7": {
+    "como_funciona": "6 ou 7 blocos.",
+    "reels": 81,
+    "exemplo": {
+     "codigo": "DQUECPIDsBt",
+     "visualizacoes": 968627,
+     "trecho": "Comeca com um aviso direto na fala e na tela sobre desconfiar de quem tenta deslegitimar a sua reacao."
+    }
+   },
+   "3_ou_menos": {
+    "como_funciona": "3 blocos ou menos.",
+    "reels": 75,
+    "exemplo": {
+     "codigo": "DYkJo1-uNn0",
+     "visualizacoes": 1289302,
+     "trecho": "Usa o formato 'Clarice Lispector poderia ter dito' na tela e na fala para preparar uma citação mais contundente sobre amor não correspondido."
+    }
+   },
+   "8_ou_mais": {
+    "como_funciona": "8 blocos ou mais.",
+    "reels": 69,
+    "exemplo": {
+     "codigo": "DdzkBWdzKa5",
+     "visualizacoes": 4028989,
+     "trecho": "Pergunta por que quase todo hobby masculino parece ser um meio de transporte e ilustra com um personagem real."
+    }
+   }
+  },
+  "virada": {
+   "sem_virada": {
+    "como_funciona": "Sem virada: a ideia cresce em linha reta.",
+    "reels": 332,
+    "exemplo": {
+     "codigo": "DecwijXhG3S",
+     "visualizacoes": 2823153,
+     "trecho": "Junta um título direto na tela com uma pergunta intrigante e o início da história cômica de um comprador obcecado."
+    }
+   },
+   "virada_no_meio": {
+    "como_funciona": "A virada vem no meio e muda a leitura do que veio antes.",
+    "reels": 62,
+    "exemplo": {
+     "codigo": "DfNn4lSuHNN",
+     "visualizacoes": 1347749,
+     "trecho": "A fala abre com uma pergunta direta e curiosa contrastando o uso de números em anúncios masculinos e de pessoas em anúncios femininos."
+    }
+   },
+   "virada_no_fim": {
+    "como_funciona": "A virada vem no fim e muda tudo de uma vez.",
+    "reels": 19,
+    "exemplo": {
+     "codigo": "DdzkBWdzKa5",
+     "visualizacoes": 4028989,
+     "trecho": "Pergunta por que quase todo hobby masculino parece ser um meio de transporte e ilustra com um personagem real."
+    }
+   },
+   "virada_na_abertura": {
+    "como_funciona": "A virada vem cedo (revelação no começo).",
+    "reels": 6,
+    "exemplo": {
+     "codigo": "Dchj9F_KXu1",
+     "visualizacoes": 193364,
+     "trecho": "Mostra um post viral irônico na tela e anuncia que vai contestar a crença comum sobre ser tapa-buraco após um término."
+    }
+   }
+  },
+  "voz": {
+   "segunda_pessoa": {
+    "como_funciona": "Fala com quem assiste (você).",
+    "reels": 272,
+    "exemplo": {
+     "codigo": "DecwijXhG3S",
+     "visualizacoes": 2823153,
+     "trecho": "Junta um título direto na tela com uma pergunta intrigante e o início da história cômica de um comprador obcecado."
+    }
+   },
+   "voz_do_autor": {
+    "como_funciona": "A citação do autor conduz o vídeo.",
+    "reels": 50,
+    "exemplo": {
+     "codigo": "DdzkBWdzKa5",
+     "visualizacoes": 4028989,
+     "trecho": "Pergunta por que quase todo hobby masculino parece ser um meio de transporte e ilustra com um personagem real."
+    }
+   },
+   "terceira_pessoa_caso": {
+    "como_funciona": "Conta o caso de outra pessoa, em terceira pessoa.",
+    "reels": 46,
+    "exemplo": {
+     "codigo": "DfVSVGRtaaD",
+     "visualizacoes": 2268187,
+     "trecho": "Faz uma pergunta cotidiana e curiosa sobre por que peças quase iguais causam reações opostas na rua e na praia."
+    }
+   },
+   "primeira_pessoa": {
+    "como_funciona": "Quem fala conta de si (relato).",
+    "reels": 37,
+    "exemplo": {
+     "codigo": "Dadx9lUpk5P",
+     "visualizacoes": 354457,
+     "trecho": "Começa direto com uma provocação suave sobre precisar aprender a tolerar o desconforto causado no outro."
+    }
+   },
+   "encenacao_dialogo": {
+    "como_funciona": "Cena encenada, com falas de personagens.",
+    "reels": 14,
+    "exemplo": {
+     "codigo": "DcuBLg9vVUq",
+     "visualizacoes": 744456,
+     "trecho": "Mostra um contraste visual direto entre propagandas antigas e novas para fisgar a curiosidade sobre por que tudo piorou."
+    }
+   }
+  },
+  "fecho": {
+   "sintese_explicada": {
+    "como_funciona": "Termina resumindo a ideia numa frase explicada.",
+    "reels": 194,
+    "exemplo": {
+     "codigo": "DdzkBWdzKa5",
+     "visualizacoes": 4028989,
+     "trecho": "eu tenho certeza que você quer saber onde equipamento de som entra nisso. E qual que é a diferença de um hobby masculino para um hobby feminino. Coloca nos come"
+    }
+   },
+   "chamada": {
+    "como_funciona": "Termina pedindo uma ação (comenta, salva, manda).",
+    "reels": 84,
+    "exemplo": {
+     "codigo": "DPl0tcsDuC8",
+     "visualizacoes": 1138027,
+     "trecho": "A Clarice Lispector poderia só ter dito, se essa pessoa não te quer, mete o pé, vai embora. A fila anda. Mas ela disse assim, quando fazemos tudo para que nos a"
+    }
+   },
+   "laco_frase_aberta": {
+    "como_funciona": "Última frase aberta, que emenda na primeira (laço).",
+    "reels": 53,
+    "exemplo": {
+     "codigo": "DfVSVGRtaaD",
+     "visualizacoes": 2268187,
+     "trecho": "isso mudar o frame é mais importante do que mudar o produto. Isso explica muita coisa estranha no processo de marketing e copywriting. Ninguém teve sorte conven"
+    }
+   },
+   "aforismo": {
+    "como_funciona": "Termina com uma frase curta de efeito.",
+    "reels": 38,
+    "exemplo": {
+     "codigo": "Dd44-tcT8AG",
+     "visualizacoes": 3519760,
+     "trecho": "Agora me diz um hobby feminino que não precisa de cantinhos. Eu duvido."
+    }
+   },
+   "pergunta_ao_espectador": {
+    "como_funciona": "Termina com uma pergunta a quem assiste.",
+    "reels": 32,
+    "exemplo": {
+     "codigo": "DecwijXhG3S",
+     "visualizacoes": 2823153,
+     "trecho": "Agora me diz, isso é culpa da cultura ou da natureza? E faz diferença para o marketing?"
+    }
+   },
+   "promessa_de_continuacao": {
+    "como_funciona": "Termina prometendo a continuação.",
+    "reels": 10,
+    "exemplo": {
+     "codigo": "DH6xQUQvq9P",
+     "visualizacoes": 65797,
+     "trecho": "Então será que se você precisa pedir tanto, implorar muitas vezes para que esse outro faça, faz sentido continuar esperando que isso venha de uma maneira genuín"
+    }
+   },
+   "reflexao_aberta": {
+    "como_funciona": "Termina numa reflexão que deixa a questão aberta.",
+    "reels": 7,
+    "exemplo": {
+     "codigo": "DQUECPIDsBt",
+     "visualizacoes": 968627,
+     "trecho": "que eu realmente exagerei? Ou me fizeram acreditar nisso para que não precisassem reconhecer o próprio erro? Obrigado. Obrigado. Obrigado. Obrigado. Obrigado."
+    }
+   },
+   "instrucao_pratica": {
+    "como_funciona": "Termina com um gesto prático (da próxima vez, repara...).",
+    "reels": 1,
+    "exemplo": {
+     "codigo": "DdovtOiMM2s",
+     "visualizacoes": 9823,
+     "trecho": "faz sentido, a conta não fecha, não vou nem falar o que eu estou pensando."
+    }
+   }
+  },
+  "tom": {
+   "didatico": {
+    "como_funciona": "Explica com calma e ordem, como aula.",
+    "reels": 5336,
+    "exemplo": {
+     "codigo": "DandCSNODh-",
+     "visualizacoes": 7388225,
+     "trecho": ""
+    }
+   },
+   "provocador": {
+    "como_funciona": "Cutuca, desafia, quer tirar do lugar.",
+    "reels": 2860,
+    "exemplo": {
+     "codigo": "DALwVdIRhiJ",
+     "visualizacoes": 24259831,
+     "trecho": ""
+    }
+   },
+   "acolhedor": {
+    "como_funciona": "Fala baixa e cuidadosa, que valida quem assiste.",
+    "reels": 2325,
+    "exemplo": {
+     "codigo": "DPG6aw4juq6",
+     "visualizacoes": 8616459,
+     "trecho": ""
+    }
+   },
+   "confessional": {
+    "como_funciona": "Fala de si, da própria vida, em primeira pessoa.",
+    "reels": 1948,
+    "exemplo": {
+     "codigo": "DO1FgfegHgd",
+     "visualizacoes": 121005608,
+     "trecho": ""
+    }
+   },
+   "lirico": {
+    "como_funciona": "Linguagem poética, imagens, ritmo.",
+    "reels": 1146,
+    "exemplo": {
+     "codigo": "DaiVv8eB4oz",
+     "visualizacoes": 40216259,
+     "trecho": ""
+    }
+   },
+   "ironico": {
+    "como_funciona": "Diz o contrário do que quer dizer, para criticar.",
+    "reels": 892,
+    "exemplo": {
+     "codigo": "DFF4UQbguY8",
+     "visualizacoes": 14851747,
+     "trecho": ""
+    }
+   },
+   "indignado": {
+    "como_funciona": "Revolta declarada.",
+    "reels": 707,
+    "exemplo": {
+     "codigo": "DaOgzY2TbOZ",
+     "visualizacoes": 8999377,
+     "trecho": "Exibe uma proibição seca na tela enquanto convida a audiência a se imaginar privada de liberdades básicas."
+    }
+   },
+   "bronca": {
+    "como_funciona": "Repreende quem assiste, de cima para baixo.",
+    "reels": 190,
+    "exemplo": {
+     "codigo": "DPpIb81kRAq",
+     "visualizacoes": 8803341,
+     "trecho": "Propõe um acordo direto com o público para diferenciar relato de fatos e fofoca."
+    }
+   }
+  },
+  "mecanismo": {
+   "identificacao": {
+    "como_funciona": "Descreve algo que quem assiste reconhece em si.",
+    "reels": 834,
+    "exemplo": {
+     "codigo": "DcCVJowMwdk",
+     "visualizacoes": 45405751,
+     "trecho": ""
+    }
+   },
+   "curiosidade": {
+    "como_funciona": "Abre uma lacuna de informação que só o resto do vídeo fecha.",
+    "reels": 753,
+    "exemplo": {
+     "codigo": "DO1FgfegHgd",
+     "visualizacoes": 121005608,
+     "trecho": ""
+    }
+   },
+   "humor": {
+    "como_funciona": "Prende pelo riso.",
+    "reels": 736,
+    "exemplo": {
+     "codigo": "DALwVdIRhiJ",
+     "visualizacoes": 24259831,
+     "trecho": ""
+    }
+   },
+   "promessa": {
+    "como_funciona": "Promete um ganho a quem ficar: aprender, resolver, saber.",
+    "reels": 537,
+    "exemplo": {
+     "codigo": "DO1FgfegHgd",
+     "visualizacoes": 121005608,
+     "trecho": ""
+    }
+   },
+   "beleza_da_frase": {
+    "como_funciona": "Prende pela frase bem feita, poética ou memorável.",
+    "reels": 201,
+    "exemplo": {
+     "codigo": "Ddtx8o8scvu",
+     "visualizacoes": 6583647,
+     "trecho": ""
+    }
+   },
+   "polemica": {
+    "como_funciona": "Toma posição contra opinião comum ou contra alguém, para dividir quem assiste.",
+    "reels": 182,
+    "exemplo": {
+     "codigo": "DevGj37tzFF",
+     "visualizacoes": 3099910,
+     "trecho": ""
+    }
+   },
+   "indignacao": {
+    "como_funciona": "Prende pela revolta diante de injustiça ou absurdo.",
+    "reels": 91,
+    "exemplo": {
+     "codigo": "DV3ut-Djktu",
+     "visualizacoes": 2834920,
+     "trecho": ""
+    }
+   },
+   "carona_em_assunto_do_momento": {
+    "como_funciona": "Prende porque o assunto está em alta agora.",
+    "reels": 71,
+    "exemplo": {
+     "codigo": "DevGj37tzFF",
+     "visualizacoes": 3099910,
+     "trecho": ""
+    }
+   },
+   "medo_ou_alerta": {
+    "como_funciona": "Avisa de um risco ou erro que quem assiste pode estar cometendo.",
+    "reels": 55,
+    "exemplo": {
+     "codigo": "DY-FqdjObe0",
+     "visualizacoes": 533592,
+     "trecho": ""
+    }
+   }
+  },
+  "ritmo": {
+   "medio": {
+    "como_funciona": "De 2,3 a 3 palavras por segundo.",
+    "reels": 4882,
+    "exemplo": {
+     "codigo": "DN0zL97wKEz",
+     "visualizacoes": 10662203,
+     "trecho": ""
+    }
+   },
+   "lento": {
+    "como_funciona": "Menos de 2,3 palavras por segundo: pausas e frases que respiram.",
+    "reels": 2686,
+    "exemplo": {
+     "codigo": "DaiVv8eB4oz",
+     "visualizacoes": 40216259,
+     "trecho": ""
+    }
+   },
+   "rapido": {
+    "como_funciona": "Mais de 3 palavras por segundo: frases curtas em sequência.",
+    "reels": 5832,
+    "exemplo": {
+     "codigo": "DO1FgfegHgd",
+     "visualizacoes": 121005608,
+     "trecho": ""
+    }
+   }
+  }
+ }
+}

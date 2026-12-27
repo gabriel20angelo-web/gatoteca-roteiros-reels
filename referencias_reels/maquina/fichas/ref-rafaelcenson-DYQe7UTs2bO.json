@@ -1,0 +1,134 @@
+{
+ "id": "ref-rafaelcenson-DYQe7UTs2bO",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DYQe7UTs2bO",
+ "url": "https://www.instagram.com/reel/DYQe7UTs2bO/",
+ "data": "2026-05-12",
+ "duracao_s": 101.1,
+ "palavras": 304,
+ "visualizacoes": 5805,
+ "curtidas": 350,
+ "comentarios": 77,
+ "seguidores_perfil": 192000,
+ "razao": 0.3742,
+ "alcance": 0.0302,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "culpa-e-vergonha",
+  "criacao-de-conteudo",
+  "autocobranca"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Defende que tolerar a vergonha e a mediocridade no começo, na internet, mostra interesse real e prediz competência.",
+ "tese": "Aceitar parecer estúpido é sinal de que você será competente.",
+ "crenca_contestada": "Que é preciso proteger a reputação de inteligente ao começar a produzir conteúdo.",
+ "virada": "Passa de defender a reputação para ver a vergonha como sinal de competência.",
+ "exemplo_central": "as crianças, que aprendem rápido por não terem reputação a defender",
+ "forma_central": "OPO-1 | passar vergonha no começo não indica incompetência, indica quem vai ficar bom",
+ "conceitos": [
+  "reputação",
+  "vergonha",
+  "mediocridade-inicial"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 4.6,
+   "texto": "Aceitar parecer estúpido é o melhor sinal de que você será uma pessoa competente.",
+   "resumo": "Lança a tese de que aceitar parecer estúpido sinaliza competência.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 4.6,
+   "fim": 35.2,
+   "texto": "Eu acho que as pessoas que vêm para a internet, assim como eu, e têm uma reputação de que elas gostariam de ser inteligentes, que elas se dedicaram a carreiras inteligentes como medicina, odontologia, artes, literatura, elas são as pessoas com mais dificuldade de desenvolverem as capacidades necessárias para serem percebidas como inteligentes na internet. Elas podem ser muito inteligentes fora da internet, mas para virem para a internet elas precisam desenvolver outras habilidades e principalmente a habilidade de passar um pouco de vergonha em público enquanto elas não encontram a própria voz. Esse",
+   "resumo": "Diz que profissionais respeitados fora da internet sofrem mais para ganhar voz online, pois precisam aguentar vergonha pública.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "RELATO",
+   "ini": 35.2,
+   "fim": 53.6,
+   "texto": "inclusive é o desafio meu pessoal de fazer esse tipo de vídeo curto. Eu acho que eu ainda não encontrei exatamente a maneira como me comunicar com vocês por meio desses vídeos curtos. Eu já sei fazer isso por textos ou por vídeos extremamente longos, mas os vídeos curtos ainda são um mistério para mim.",
+   "resumo": "Conta a própria dificuldade de achar o tom nos vídeos curtos, onde já domina textos e vídeos longos.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 53.6,
+   "fim": 78.9,
+   "texto": "Eu acho que as crianças, por exemplo, elas aprendem muito mais rapidamente porque elas não têm uma reputação para defender. Mas nós, quando nós começamos a produzir conteúdo na internet, nós queremos defender a nossa reputação. Nós não queremos que as pessoas nos entendam de uma maneira errada. Nós queremos que elas nos percebam por quem nós realmente somos. Mas no fundo elas só têm isso aqui para interpretar e o resto fica para a imaginação delas.",
+   "resumo": "Compara com as crianças, que aprendem rápido sem reputação, enquanto adultos temem ser mal interpretados.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 78.9,
+   "fim": 100.0,
+   "texto": "Então a sua capacidade de tolerar longos períodos de mediocridade, de estupidez e passar um pouco de vergonha talvez seja o melhor sinal de que você vai ser uma pessoa muito competente e que você se interessa de fato pelos produtos e conteúdos que você faz. Bom, é o que eu acho. Não espero ter falado nenhuma estupidez. Bom, é o que eu acho.",
+   "resumo": "Conclui que tolerar longos períodos de vergonha é bom sinal e encerra com ironia.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "AKG",
+ "gancho_fala": "Aceitar parecer estúpido é o melhor sinal de que você será uma pessoa competente.",
+ "legenda": {
+  "texto": "Eu escrevi um texto mais longo sobre esse assunto. Se você quiser ler, comente “sim” para receber. É gratuito.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Eu escrevi um texto mais longo sobre esse assunto. Se você quiser ler, comente “sim” para receber. É gratuito."
+   }
+  ],
+  "acrescenta": "Indica um texto mais longo sobre o tema, oferecido a quem comentar.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Eu escrevi um texto mais longo sobre esse assunto. Se você quiser ler, comente “sim” para receber. É gratuito."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

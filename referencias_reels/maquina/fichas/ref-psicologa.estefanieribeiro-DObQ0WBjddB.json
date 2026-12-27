@@ -1,0 +1,143 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DObQ0WBjddB",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DObQ0WBjddB",
+ "url": "https://www.instagram.com/reel/DObQ0WBjddB/",
+ "data": "2025-09-10",
+ "duracao_s": 128.2,
+ "palavras": 365,
+ "visualizacoes": 20969,
+ "curtidas": 461,
+ "comentarios": 7,
+ "seguidores_perfil": 55000,
+ "razao": 0.9232,
+ "alcance": 0.3813,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "tecnologia-e-vida-digital",
+  "vicio-em-telas",
+  "consumo-e-propaganda",
+  "sociedade-e-cultura"
+ ],
+ "abordagens": [
+  "filosofia-sociedade",
+  "psicologia-social"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica como o Instagram usa a curiosidade sobre o que os amigos veem para prender o usuário por mais tempo.",
+ "tese": "A aba Amigos dos Reels explora a nossa curiosidade sobre a vida alheia para nos manter mais tempo na plataforma.",
+ "crenca_contestada": "Que a aba Amigos seja apenas mais um recurso inocente.",
+ "virada": "Mostra que o recurso parece inocente, mas é um gatilho poderoso de curiosidade.",
+ "exemplo_central": "a aba Amigos nos Reels do Instagram",
+ "forma_central": "LIG-5 | A aba Amigos existe para alimentar a curiosidade e assim prender a pessoa por mais tempo.",
+ "conceitos": [
+  "sociedade-da-exposicao",
+  "gatilho-de-curiosidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 2.5,
+   "texto": "Ser humano é um bicho curioso e fofoqueiro, né? E",
+   "resumo": "Abre afirmando que o humano é curioso e gosta de saber da vida alheia.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CASO",
+   "ini": 2.5,
+   "fim": 6.0,
+   "texto": "o Instagram, sabendo disso, criou essa nova aba Amigos dentro dos Reels.",
+   "resumo": "Apresenta a novidade do Instagram: uma aba de amigos dentro dos Reels.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 6.0,
+   "fim": 14.8,
+   "texto": "Eles não são inocentes. Parece, né, quando a gente olha assim, que é só mais um recurso, só mais uma ferramenta. Mas na prática, isso é um gatilho muito poderoso de curiosidade. Porque",
+   "resumo": "Desfaz a ideia de recurso ingênuo, apontando-o como um gatilho de curiosidade.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 14.8,
+   "fim": 90.4,
+   "texto": "o Instagram, ele já sabe que a gente não tem vontade só de consumir conteúdo, mas também de saber o que as pessoas próximas a nós estão vendo. O que elas estão consumindo de conteúdo? E é exatamente isso que essa aba faz. Ela mostra os Reels que os seus amigos assistiram, ou que eles interagiram, curtiram ali no caso, comentaram. Mostra, inclusive, até os comentários que essa pessoa deixou. Ficam agora cada vez mais destacados ali. E a gente sabe que a gente vive numa sociedade da exposição. Que a gente quer saber cada vez mais da vida do outro, quase como se fosse um reality show. A gente percebe que os influencers que fazem muito sucesso são aqueles que mais expõem a própria vida. E ver o que as pessoas curtem também passa por isso, né? É uma forma de observar, ainda que de uma forma mais indireta, né, a vida alheia. Só que qual que é o resultado disso? A gente passa cada vez mais tempo rolando feed, porque agora, além de buscar entretenimento, a gente também tá alimentando essa curiosidade ali sobre o outro. E é importante lembrar o quê? Que toda rede social, hoje, é feita pra que a gente passe o máximo de tempo possível dentro dela. Por quê? Porque é isso que gera lucro, né, pras grandes plataformas. Então, quanto mais tempo a gente fica, mais anúncios a gente vê, mais a gente vai sendo bombardeado de propaganda, e mais dinheiro a plataforma ganha. É o famoso, se é gratuito, é porque você é o produto. Se o produto é de graça, é porque você é o produto.",
+   "resumo": "Detalha o que a aba exibe, liga isso à cultura da exposição e ao modelo de lucro por tempo e anúncios.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 90.4,
+   "fim": 100.0,
+   "texto": "Então, no fim, não é só sobre assistir rios. É sobre espiar a vida alheia, e sobre como o Instagram usa isso, né, essa nossa curiosidade, pra aprender a gente cada vez mais aqui dentro.",
+   "resumo": "Fecha dizendo que o foco é espiar o outro e que a plataforma usa isso para reter.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "o ser humano é um bicho / curioso e fofoqueiro ne",
+ "gancho_fala": "Ser humano é um bicho curioso e fofoqueiro, né?",
+ "legenda": {
+  "texto": "Se você sente que está cada vez mais difícil controlar o seu tempo nas redes, talvez seja hora de repensar a forma como se relaciona com a tecnologia.\n\n📢 As inscrições para o grupo Reset Digital estão abertas!\nSerão 15 dias de atividades, reflexões e práticas para te ajudar a usar a internet de forma mais consciente e saudável. Mais informações nos destaques e no link da bio.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Se você sente que está cada vez mais difícil controlar o seu tempo nas redes, talvez seja hora de repensar a forma como se relaciona com a tecnologia."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "📢 As inscrições para o grupo Reset Digital estão abertas!"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Serão 15 dias de atividades, reflexões e práticas para te ajudar a usar a internet de forma mais consciente e saudável. Mais informações nos destaques e no link da bio."
+   }
+  ],
+  "acrescenta": "Convida para um grupo de 15 dias de uso consciente da internet, ligando o tema à oferta da autora.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

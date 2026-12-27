@@ -1,0 +1,164 @@
+{
+ "id": "ref-felipetelespsi-DV1Fh1RDoaq",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DV1Fh1RDoaq",
+ "url": "https://www.instagram.com/reel/DV1Fh1RDoaq/",
+ "data": "2026-03-13",
+ "duracao_s": 149.4,
+ "palavras": 417,
+ "visualizacoes": 6319,
+ "curtidas": 112,
+ "comentarios": 4,
+ "seguidores_perfil": 24000,
+ "razao": 0.6163,
+ "alcance": 0.2633,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "profissao-do-psicologo",
+  "psicanalise",
+  "lacan-e-conceitos-lacanianos",
+  "vieses-cognitivos"
+ ],
+ "abordagens": [
+  "lacan",
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "citado",
+   "nome": "Jacques Lacan"
+  },
+  {
+   "slug": "sigmund-freud",
+   "papel": "citado",
+   "nome": "Sigmund Freud"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Conta a história do Boi Mate, uma notícia falsa publicada como verdadeira, para lembrar os psicanalistas de verificar o que Lacan e Freud realmente disseram.",
+ "tese": "Assim como o Boi Mate foi uma notícia de 1º de abril repassada sem checagem, frases atribuídas a Lacan e Freud precisam ser conferidas na fonte.",
+ "crenca_contestada": "Que o que se repete como dito por Lacan ou Freud de fato foi dito por eles.",
+ "virada": "A reportagem se revela um texto de 1º de abril, e então o autor passa a falar de citações atribuídas a Lacan e Freud.",
+ "exemplo_central": "o Boi Mate, o híbrido de boi e tomate noticiado pela Veja",
+ "forma_central": "SEN-2 | O Boi Mate é como a citação repassada sem fonte: ambos circulam sem que ninguém confira.",
+ "conceitos": [
+  "checagem-de-fontes"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 8.4,
+   "texto": "Você conhece a história do Boi Mate? Eu vim aqui contar a história do Boi Mate, porque eu acho essa história maravilhosa, e ela diz muito sobre o que acontece um pouco na psicanálise lacaniana. Em",
+   "resumo": "Abre perguntando se o público conhece o Boi Mate e promete ligá-lo à psicanálise lacaniana.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CASO",
+   "ini": 8.4,
+   "fim": 33.6,
+   "texto": "1983, por aí, 84, a revista Veja publicou uma matéria sobre o Boi Mate, que foi uma experiência que unia células. Essa história está no YouTube, está no Google, só você dá um Google, história do Boi Mate. A reportagem da revista Veja unia células, passava a ideia de uma experiência onde unia células do boi e do tomate, criando um fruto, 50% proteína, 50% fruta. Bom, isso aí repercutiu muito na época, eu vou aprender a mexer em coisa de vídeo e vou botar aqui a reportagem, tem até um diagrama que foi feito. E qual que é a grande questão da história? Mais",
+   "resumo": "Narra a reportagem dos anos 1980 sobre a fusão de células de boi e tomate, que se espalhou.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 33.6,
+   "fim": 69.5,
+   "texto": "ou menos um ano depois, a revista VEU já publicou uma nota explicando o que aconteceu. Não tinha petrocial e tal. O que aconteceu? Um jornalista específico viu essa reportagem numa revista da Grã-Bretanha. Se não me engano, New Science, uma coisa assim. E a partir do momento que ele viu essa notícia, ele não pesquisou, ele não apurou, ele não foi na fonte. ele só achou a ideia maravilhosa ele entendeu que era possível isso, pegou a informação e só publicou na revista, não sei como a revista passou pelo editor passou por todo mundo que confere e foi publicado dessa forma. Qual que é a grande questão? Essa reportagem da revista Grametan existiu, eu vou aprender e colocar aqui pra vocês, eu ainda não sei, mas daqui a pouco eu vou aprender esse de fato foi uma reportagem, mas foi uma reportagem de 1º de abril",
+   "resumo": "Revela que a nota posterior explicou o erro: o jornalista não checou a fonte, que era uma matéria de 1º de abril.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "PONTE",
+   "ini": 69.5,
+   "fim": 80.1,
+   "texto": "qual que é a moral da história? verifica as fontes a gente não vai atrás das fontes olha as loucuras que acontecem, a história do Boimat é excelente fiquei sabendo que ela é muito importante no jornalismo mas ela é muito importante pra gente quantas",
+   "resumo": "Extrai a moral da história: verificar as fontes, e ela vale também para a psicanálise.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ARG",
+   "ini": 80.1,
+   "fim": 100.0,
+   "texto": "vezes a gente escuta coisas como ah, porque o Lacan disse sejam lacaniano se quiserem eu sou freidiano, não disse isso tá publicado, isso tá no livro isso tá ali, se eu pegar tá escrito não foi, você vai escutar o áudio, não foi qual a responsabilidade, qual a sua responsabilidade na desordem que você se queixa nunca falou o Freud não disse isso, enfim a ideia é essa a história do Boimat acho que tem muita coisa pra explicar pra gente",
+   "resumo": "Aplica a lição às frases atribuídas a Lacan e Freud que ninguém confere na publicação.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "ANSTIA / FREUD",
+ "gancho_fala": "Você conhece a história do Boi Mate?",
+ "legenda": {
+  "texto": "SEXTA QUE LÁ VEM HISTÓRIA EM:\n\n- O que o BoiMate pode ensinar à psicanálise? -\n\nVocê conhece a história do BoiMate? É uma história famosa que escutei esses dias e acho perfeita para pensar como lidamos com tantas publicações teóricas e só concordamos e repassamos.\n\nMiller mesmo é mestre em falar que Lacan disse e não disse, assim como Lacan fazia com Freud (que talvez possa ter feito com alguém também.\n\nVerificar a fonte e conferir e debater é essencial quando falamos do nosso trabalho, principalmente quando estou em posição de transmitir algo (com toda ressalva a palavra \"transmitir\" quando se trata de psicanálise,  sabemos o motivo).\n\nE aí? Conhecia essa história? Fez sentido por aí??",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "SEXTA QUE LÁ VEM HISTÓRIA EM:"
+   },
+   {
+    "b": "ABRE",
+    "texto": "- O que o BoiMate pode ensinar à psicanálise? -"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Você conhece a história do BoiMate? É uma história famosa que escutei esses dias e acho perfeita para pensar como lidamos com tantas publicações teóricas e só concordamos e repassamos."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Miller mesmo é mestre em falar que Lacan disse e não disse, assim como Lacan fazia com Freud (que talvez possa ter feito com alguém também."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Verificar a fonte e conferir e debater é essencial quando falamos do nosso trabalho, principalmente quando estou em posição de transmitir algo (com toda ressalva a palavra \"transmitir\" quando se trata de psicanálise,  sabemos o motivo)."
+   },
+   {
+    "b": "PERG",
+    "texto": "E aí? Conhecia essa história? Fez sentido por aí??"
+   }
+  ],
+  "acrescenta": "Cita Miller e o hábito de Lacan de dizer o que Freud disse e não disse, e a ressalva sobre 'transmitir' na psicanálise.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

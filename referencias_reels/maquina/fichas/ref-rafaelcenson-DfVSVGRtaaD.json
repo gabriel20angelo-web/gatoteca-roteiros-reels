@@ -1,0 +1,203 @@
+{
+ "id": "ref-rafaelcenson-DfVSVGRtaaD",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DfVSVGRtaaD",
+ "url": "https://www.instagram.com/reel/DfVSVGRtaaD/",
+ "data": "2026-11-04",
+ "duracao_s": 156.1,
+ "palavras": 635,
+ "visualizacoes": 2268187,
+ "curtidas": 192725,
+ "comentarios": 2450,
+ "seguidores_perfil": 192000,
+ "razao": 146.2214,
+ "alcance": 11.8135,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "consumo-e-propaganda",
+  "escrita-e-oficio-do-conteudo",
+  "sociedade-e-cultura"
+ ],
+ "abordagens": [
+  "psicologia-social",
+  "filosofia-sociedade"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "erving-goffman",
+   "papel": "base",
+   "trecho": "O sociólogo Erving Goffman estudou esse fenômeno em Frame Analysis (1974).",
+   "nome": "Erving Goffman"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Usa a história do biquíni e a comparação com o sutiã para explicar framing e posicionamento no marketing.",
+ "tese": "O significado de um produto vem da moldura em que aparece, e mudar de posicionamento é trocar essa moldura, não o produto.",
+ "crenca_contestada": "Para mudar a percepção de algo, é preciso convencer as pessoas a gostar dele.",
+ "virada": null,
+ "exemplo_central": "o biquíni",
+ "forma_central": "SEN-5 | A história do biquíni mostra que a moldura, e não o objeto, muda o sentido.",
+ "conceitos": [
+  "framing",
+  "posicionamento"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 6.1,
+   "texto": "Por que usar sutiã na rua é estranho, mas biquíni na praia não? Será que é só um truque pra gente espiar a mulher dos outros sem o risco de tomar um tiro? Talvez. Mas talvez seja o framing.",
+   "resumo": "Abre com a pergunta de por que o sutiã na rua estranha e o biquíni na praia não, e lança o framing como pista.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CONC",
+   "ini": 6.1,
+   "fim": 11.3,
+   "texto": "O framing é a ideia de que a gente nunca vê uma coisa sozinha. A gente vê a coisa dentro de uma moldura. E é a moldura que diz o que ela significa.",
+   "resumo": "Define framing como ver tudo dentro de uma moldura que dá o significado.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 11.3,
+   "fim": 18.9,
+   "texto": "Tirar a roupa na rua? Maluco. Tirar a roupa no ginecologista? Normal. Tirar a roupa numa reunião de trabalho? Ele tá sem tomar os remedinhos dele. O corpo é o mesmo. A quantidade de pele exposta pode ser a mesma. Mas o significado muda porque o framing mudou. Foi",
+   "resumo": "Dá exemplos de corpo despido em contextos diferentes com significados opostos.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CASO",
+   "ini": 18.9,
+   "fim": 52.3,
+   "texto": "o caso do biquíni? Louis Rea lançou o biquíni em uma piscina em Paris em 1946. Nenhuma modelo topou desfilar. Ele teve que contratar uma dançarina de nudismo de um cabaré. Depois a França proibiu o biquíni em parte do litoral. Francês com pudor? Essa é nova. Em seguida o Papa condenou a Miss Mundo que foi coroada de biquíni. Em 1957 uma revista americana escreveu que era inconcebível que uma moça decente usasse biquíni. Então como que ele chegou na praia? Aparecendo em frames onde a exceção é permitida. Pessoal do posicionamento? É melhor anotar. No festival de Cannes a Brigitte Bartô usou biquíni. Deixava aí de ser escândalo e começava a virar glamour. Em 1960 uma música boba sobre uma moça que tinha vergonha de usar biquíni ficou em primeiro lugar nos Estados Unidos. Deixou de ser glamour e já começou a virar uma piada. E quem tem medo de piada né? Em 1962 a Ursula Andress saiu do mar de biquíni no filme do James Bond. Agora virou desejo. Em 1964 temos a primeira capa da Sports Illustrated com uma moça em biquíni. Virou esporte. Saudável. Ar livre. E a partir dos anos 60 a Times já anunciava que o biquíni tinha virado algo normal entre os jovens. O",
+   "resumo": "Conta a trajetória do biquíni: escândalo, glamour, piada, desejo e esporte ao aparecer em novos contextos.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "PONTE",
+   "ini": 52.3,
+   "fim": 55.4,
+   "texto": "biquíni não mudou um centímetro. Ele só mudou de moldura. Porque o produto é o lugar onde ele aparece.",
+   "resumo": "Conclui que o biquíni não mudou, só o enquadramento mudou.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "MEC",
+   "ini": 55.4,
+   "fim": 66.5,
+   "texto": "O sutiã e o biquíni funcionam exatamente assim. O tecido e o design às vezes podem ser parecidos. A quantidade de pele exposta também. Mas o sutiã aparece no frame do íntimo. Parto, banheiro, dentro de casa. O biquíni aparece no frame do público. Praia, piscina, fora de casa. Quando o sutiã aparece em público ele está num frame incomum. A gente estranha o que aquela roupa está fazendo ali. Por",
+   "resumo": "Aplica o raciocínio ao sutiã, que aparece em contexto íntimo, e ao biquíni, em contexto público.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "SINT",
+   "ini": 66.5,
+   "fim": 76.9,
+   "texto": "isso mudar o frame é mais importante do que mudar o produto. Isso explica muita coisa estranha no processo de marketing e copywriting. Ninguém teve sorte convencendo as pessoas de que o biquíni era algo decente. Ele só apareceu tantas vezes em frames diferentes. Onde costumamos aceitar o diferente. Que acabamos aceitando que a praia é também um lugar diferente. É um lugar de exceção. A",
+   "resumo": "Generaliza para marketing: mudar o frame vale mais que mudar o produto.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "EXEM",
+   "ini": 76.9,
+   "fim": 82.5,
+   "texto": "água de coco pode custar 5 reais no mercado e 25 reais na praia. Sim, é a mesma água. E é mais barato no supermercado. Mas no mercado também não tem praia e nem biquíni.",
+   "resumo": "Ilustra com a água de coco, que custa mais na praia.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 9,
+   "b": "PONTE",
+   "ini": 82.5,
+   "fim": 100.0,
+   "texto": "Então quando a gente fala de mudança de posicionamento. A gente só quer dizer isso. Qual contexto pode tornar mais vantajoso o tipo de associação que eu quero fazer com o meu produto? Tá onde? What do caro do caro do caro? Que o caro do caro do caro? A seating sóineria o que cabe de supermercado. Assim... A gente só pegar mais vantajoso. A gente se erugewarane da para casa. Termina a deかった. Temina aрезa. Pode solicitarいます. Design rowing. A gente se processiona o tipo de associação. Aqui he stations com ox questions. A gente pode Jesus que buscabe para destruir. Aquiано o trabalho neutério é vantajoso do caro.",
+   "resumo": "Fecha ligando mudança de posicionamento ao contexto de associação, mas a transcrição está corrompida e ilegível.",
+   "funcao": "virar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Por que usar sutiã na rua é estranho, mas biquíni na praia não?",
+ "legenda": {
+  "texto": "Framing, ou enquadramento, é a maneira como construímos uma moldura de interpretação para alguma coisa.  Qualquer coisa.  A moldura seleciona determinados aspectos da realidade, destaca alguns significados e deixa outros em segundo plano.\n\nUma mesma peça pode ser enquadrada como vulgaridade ou liberdade. Como ameaça à moral ou expressão de autonomia. O objeto continua praticamente o mesmo. O significado muda.\n\nO sociólogo Erving Goffman estudou esse fenômeno em Frame Analysis (1974). O linguista George Lakoff, em Don’t Think of an Elephant! (2004), explorou como as estruturas mentais e as palavras que utilizamos influenciam a maneira como as pessoas interpretam o mundo.\n\nE isso nos leva a uma distinção importante:\n\nPosicionamento é só um termo de marketing para criar uma moldura pela qual as pessoas vão enxergar essa coisa. É inaceitável que seja tão difícil assim ENTENDER o que é posicionamento depois de tantas décadas. Mas é perfeitamente aceitável aceitar que é difícil CRIAR um posicionamento. Fazer é mais difícil do que explicar.\n\nNo fundo, grandes mudanças de posicionamento acontecem quando você deixa de tentar convencer as pessoas a gostar de alguma coisa e consegue fazer com que elas passem a enxergá-la de outra maneira.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Framing, ou enquadramento, é a maneira como construímos uma moldura de interpretação para alguma coisa.  Qualquer coisa.  A moldura seleciona determinados aspectos da realidade, destaca alguns significados e deixa outros em segundo plano."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Uma mesma peça pode ser enquadrada como vulgaridade ou liberdade. Como ameaça à moral ou expressão de autonomia. O objeto continua praticamente o mesmo. O significado muda."
+   },
+   {
+    "b": "FONTE",
+    "texto": "O sociólogo Erving Goffman estudou esse fenômeno em Frame Analysis (1974). O linguista George Lakoff, em Don’t Think of an Elephant! (2004), explorou como as estruturas mentais e as palavras que utilizamos influenciam a maneira como as pessoas interpretam o mundo."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "E isso nos leva a uma distinção importante:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Posicionamento é só um termo de marketing para criar uma moldura pela qual as pessoas vão enxergar essa coisa. É inaceitável que seja tão difícil assim ENTENDER o que é posicionamento depois de tantas décadas. Mas é perfeitamente aceitável aceitar que é difícil CRIAR um posicionamento. Fazer é mais difícil do que explicar."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "No fundo, grandes mudanças de posicionamento acontecem quando você deixa de tentar convencer as pessoas a gostar de alguma coisa e consegue fazer com que elas passem a enxergá-la de outra maneira."
+   }
+  ],
+  "acrescenta": "Dá definição formal de framing, cita Goffman e Lakoff e distingue explicar posicionamento de criá-lo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicologia-social"
+ ]
+}

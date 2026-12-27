@@ -1,0 +1,123 @@
+{
+ "id": "ref-rafaelcenson-DYNizmGuD7C",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DYNizmGuD7C",
+ "url": "https://www.instagram.com/reel/DYNizmGuD7C/",
+ "data": "2026-05-11",
+ "duracao_s": 87.0,
+ "palavras": 296,
+ "visualizacoes": 7240,
+ "curtidas": 481,
+ "comentarios": 39,
+ "seguidores_perfil": 192000,
+ "razao": 0.4667,
+ "alcance": 0.0377,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "MEN",
+ "temas": [
+  "lealdade-a-si",
+  "desejo-e-escolhas",
+  "autossabotagem"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica que o trabalho para terceiros é mais fácil porque o pagamento é certo, e que o problema não é motivação.",
+ "tese": "É mais fácil fazer para os outros porque falta convicção nos resultados de fazer para si.",
+ "crenca_contestada": "Que fazer para si exige mais motivação.",
+ "virada": "Diz que o problema não é motivação e sim falta de convicção nos resultados do trabalho próprio.",
+ "exemplo_central": "o trabalho para um cliente que paga no fim do mês",
+ "forma_central": "OPO-1 | o problema não é falta de motivação, é falta de convicção no resultado do que se faz sozinho",
+ "conceitos": [
+  "convicção",
+  "motivação"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 18.9,
+   "texto": "Por que é mais fácil fazer para os outros do que para nós mesmos? Os profissionais criativos do marketing sempre me perguntam isso e eu não gosto de responder, primeiro porque eu tenho medo de estranho, segundo porque eu acho que vocês não vão gostar muito da resposta. Porque, afinal, que p*** você tem na cabeça?",
+   "resumo": "Levanta a pergunta frequente dos criativos e brinca com a dureza da resposta.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 18.9,
+   "fim": 54.7,
+   "texto": "É claro que é muito mais fácil fazer o trabalho para os outros. É como se você dissesse assim, Puxa vida, como é mais fácil trabalhar sabendo que eu vou receber por isso? Porque essa é a real diferença entre você fazer algo para os outros e para você mesmo. Quando você vai fazer um trabalho para o outro, ele já sabe o que vai vender, ele já sabe para quem vai vender, ele já sabe quando ele vai vender, ele vai ter uma equipe, mesmo que ele não tenha nada disso que eu falei, no final mesmo das contas, ele ainda vai pagar para você.",
+   "resumo": "Explica que o trabalho para outro já tem venda, público, prazo e pagamento garantidos.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 54.7,
+   "fim": 82.4,
+   "texto": "Então o problema aqui não é um problema de motivação, de que você precisa se motivar para fazer algo para você. O problema aqui é que você não tem convicção nos resultados de fazer algo sozinho. Quer dizer, você acredita mais no fato de que ele vai te pagar no final do mês, o que é verdade, do que que você vai conseguir muito mais dinheiro, ou muito mais reconhecimento, ou sei lá, aquilo que você quer, fazendo algo para você mesmo.",
+   "resumo": "Desmente a motivação como causa e aponta a falta de convicção no próprio resultado.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 82.4,
+   "fim": 100.0,
+   "texto": "Então não existe nada de misterioso em achar mais difícil fazer as coisas para você mesmo, porque é muito mais fácil dizer para as pessoas o que elas devem fazer com a vida delas, do que decidir o que você deve fazer com a sua, assim como estou fazendo aqui nesse vídeo.",
+   "resumo": "Fecha dizendo que é mais fácil orientar a vida alheia do que decidir a própria, e aponta o próprio vídeo como exemplo.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Por que é mais fácil fazer para os outros do que para nós mesmos?",
+ "legenda": {
+  "texto": "Por que você faz para os outros e não para você? Uai. Porque é mais fácil.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Por que você faz para os outros e não para você? Uai. Porque é mais fácil."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,137 @@
+{
+ "id": "ref-felipetelespsi-DTY36-2CbC6",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DTY36-2CbC6",
+ "url": "https://www.instagram.com/reel/DTY36-2CbC6/",
+ "data": "2026-01-11",
+ "duracao_s": 111.0,
+ "palavras": 346,
+ "visualizacoes": 9404,
+ "curtidas": 487,
+ "comentarios": 22,
+ "seguidores_perfil": 24000,
+ "razao": 0.9172,
+ "alcance": 0.3918,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "tecnica-clinica",
+  "lacan-e-conceitos-lacanianos",
+  "inconsciente"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra com uma piada de Romeu e Julieta e com o choro na sessão que o que aparece no corpo vem de algo que ainda não foi dito.",
+ "tese": "Riso, choro e passagem ao ato são efeitos de algo não dito, e a palavra dá borda a isso.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "a piada do Romeu e Julieta na varanda",
+ "forma_central": "LIG-1 | Algo não dito produz o riso, o choro ou o ato, e a palavra pode dar borda a isso.",
+ "conceitos": [
+  "chiste",
+  "passagem-ao-ato",
+  "significante",
+  "sincronia"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "EXEM",
+   "ini": 0.0,
+   "fim": 35.0,
+   "texto": "Estava falando, por exemplo, sobre a relação do xiste, né? Do riso. Vocês já viram um exemplo que tem uma figurinha assim, aquela figurinha famosa da foto do Romeu e do Julieta na varanda, né? Um clássico da literatura. E aí ele vira pra ela e fala assim... Eu te amo, Julieta. Ela diz... É Julieta. Ele diz... É Romeu. É horrível, eu sei. Mas por que ela é engraçada? Porque ela... Um pouco, né? Porque ela remete a alguma coisa que vocês já sabem pra ela fazer sentido. Vocês precisam saber que o nome do tiozinho junto com a Julieta é Romeu. Por isso que E Romeu brinca com o próprio nome Romeu que antecede alguma coisa que eu disse. E",
+   "resumo": "Usa uma piada com Romeu e Julieta para mostrar que o riso depende de algo já sabido e não dito.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 35.0,
+   "fim": 72.3,
+   "texto": "o que nos interessa? Isso que não apareceu na pauta. Só que isso que aparece, esse riso da piada, ou outra forma de dizer, esse efeito de riso veio de alguma coisa não dita. O choro é um efeito de alguma coisa não dita. E a partir disso, o que é o choro na sessão? O que vocês costumam fazer com o choro? Me dá uma diacronia nessa sincronia do choro, porque a sincronia não diz, a sincronia chora. A sincronia não diz, mas a sincronia ri. A sincronia se atrasa, a sincronia fica em silêncio. É qualquer expressão possível de não materialidade ou de significante. Ou seja, eu preciso perceber a sincronia aparecendo. O que ela pode fazer com isso? Produção. Jogar pra palavra, jogar pra termo. Pensa",
+   "resumo": "Estende a ideia ao choro e ao silêncio na sessão, vistos como expressões do que não vira palavra, e sugere levar isso à fala.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 72.3,
+   "fim": 92.2,
+   "texto": "na passagem ao ato. Você vai pensar em passagem de um ato como se você estivesse pulando uma etapa. Quando você tem um paciente falando de reação e suicida, vocês percebem que tem falas muito resumidas, muito rasas no seu sentido de conteúdo. O paciente normalmente diz assim, eu não quero mais isso, eu não quero mais viver, eu não aguento mais. Eu não aguento mais o quê? Olha",
+   "resumo": "Relaciona a passagem ao ato a um salto de etapa, com falas curtas de paciente que diz não aguentar mais.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 92.2,
+   "fim": 100.0,
+   "texto": "como você tem uma pulo metapa. Metapa o quê? De dar borda para alguma coisa. O que que dá borda para alguma coisa? Palavra, linguagem, significante.",
+   "resumo": "Conclui que a palavra e o significante dão borda ao que está sem contorno.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / GRUPODE ESTUDOS-SIGNIFICANTES",
+ "gancho_fala": "Estava falando, por exemplo, sobre a relação do xiste, né?",
+ "legenda": {
+  "texto": "QUEM ri na chiste???\n\nTrecho do grupo de 4 meses sobre estudo do significante que aconteceu no ano passado.\n\nAs gravações desse grupo serão vendidas até dia 22/01, para quem interessar, mais informações, só chamar.\n\nBons estudos.\n\n🎥@fernandaestessi",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "QUEM ri na chiste???"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Trecho do grupo de 4 meses sobre estudo do significante que aconteceu no ano passado."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "As gravações desse grupo serão vendidas até dia 22/01, para quem interessar, mais informações, só chamar."
+   },
+   {
+    "b": "CTA",
+    "texto": "Bons estudos."
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥@fernandaestessi"
+   }
+  ],
+  "acrescenta": "Informa que o trecho vem de um grupo de estudo sobre o significante e que as gravações estão à venda.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Bons estudos."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

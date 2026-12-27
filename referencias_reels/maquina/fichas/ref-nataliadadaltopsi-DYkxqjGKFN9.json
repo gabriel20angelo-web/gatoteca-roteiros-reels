@@ -1,0 +1,121 @@
+{
+ "id": "ref-nataliadadaltopsi-DYkxqjGKFN9",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DYkxqjGKFN9",
+ "url": "https://www.instagram.com/reel/DYkxqjGKFN9/",
+ "data": "2026-05-20",
+ "duracao_s": 33.9,
+ "palavras": 130,
+ "visualizacoes": 455091,
+ "curtidas": 31561,
+ "comentarios": 128,
+ "seguidores_perfil": 457000,
+ "razao": 10.7118,
+ "alcance": 0.9958,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "apego-e-dependencia-afetiva",
+  "agradar-os-outros"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "ENC",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Uma sequência de pequenas renúncias mostra como alguém se anula no relacionamento até o parceiro dizer que perdeu o brilho.",
+ "tese": "Ao ceder aos poucos em tudo para evitar incômodo, a pessoa se anula e perde o brilho que o parceiro admirava.",
+ "crenca_contestada": null,
+ "virada": "Depois das renúncias, o parceiro diz que ela perdeu o brilho e não sente mais admiração.",
+ "exemplo_central": "as pequenas renúncias da roupa, música e amiga",
+ "forma_central": "MED-3 | Pequenas renúncias somam até a pessoa se anular e perder o brilho.",
+ "conceitos": [
+  "dependência-emocional",
+  "autoanulação"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ENCEN",
+   "ini": 0.0,
+   "fim": 74.6,
+   "texto": "Ah, ele não gostou dessa roupa, vou parar de usar. Esse tipo de música também não agrada ele, vou parar de escutar. Ah, ele não é muito fã dessa minha amiga, vou me afastar dela. Isso que eu falei, percebi que incomodou. Nunca mais vou falar. Queria tanto viajar pra esse lugar, mas ele não quer muito, então, quer saber? Deixa pra lá. Ah, isso aqui me incomodou, mas eu não quero causar briga. Ah, vou parar de fazer algumas coisas pra ter mais tempo com ele. Meu jeito de falar estressa ele, então melhor eu mudar.",
+   "resumo": "Encena várias renúncias: roupa, música, amiga, falas, viagem, brigas evitadas e jeito de falar.",
+   "funcao": "prender",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 74.6,
+   "fim": 89.2,
+   "texto": "E aí ele vem, fala que você perdeu o seu brilho e que não sente mais admiração por você.",
+   "resumo": "Vira com o parceiro dizendo que ela perdeu o brilho e a admiração.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CTA",
+   "ini": 89.2,
+   "fim": 100.0,
+   "texto": "Se você não quer deixar isso acontecer no seu relacionamento, já me segue aqui.",
+   "resumo": "Convida a seguir para evitar isso no relacionamento.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "seu relacionamento: / Fazendo isso voce DESTROl",
+ "gancho_fala": "Ah, ele não gostou dessa roupa, vou parar de usar.",
+ "legenda": {
+  "texto": "A gente se anula aos poucos, sem perceber e acaba se tornando cada vez mais dependente. \n\nTerapia focada em relacionamentos com meu time de confiança e valores variados na bio! ✅ \n\nPra ter um amor saudável de verdade já me segue @nataliadadaltops",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "A gente se anula aos poucos, sem perceber e acaba se tornando cada vez mais dependente."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Terapia focada em relacionamentos com meu time de confiança e valores variados na bio! ✅"
+   },
+   {
+    "b": "CTA",
+    "texto": "Pra ter um amor saudável de verdade já me segue @nataliadadaltops"
+   }
+  ],
+  "acrescenta": "Nomeia o processo como anulação gradual, sem perceber, que aumenta a dependência.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Pra ter um amor saudável de verdade já me segue @nataliadadaltops"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

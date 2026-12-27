@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisar moldes</title>
+<style>
+  :root { --fundo:#f4f2ee; --cartao:#ffffff; --texto:#22252b; --fraco:#6b7280; --linha:#e6e2da; --acento:#b4541f;
+          --sim:#1f7a4d; --nao:#b3261e; --talvez:#a36a00; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fundo); color:var(--texto); font:16px/1.5 "Segoe UI", system-ui, sans-serif; }
+  header.topo { position:sticky; top:0; z-index:5; background:rgba(244,242,238,.96); border-bottom:1px solid var(--linha); backdrop-filter:blur(6px); }
+  .topo-dentro { max-width:980px; margin:0 auto; padding:10px 20px; display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+  .topo h1 { font-size:18px; margin:0; flex:1 1 auto; }
+  .placar { font-size:14px; color:var(--fraco); }
+  .placar b { color:var(--texto); }
+  main { max-width:980px; margin:0 auto; padding:20px; }
+  .intro { background:var(--cartao); border-radius:14px; padding:20px 24px; box-shadow:0 2px 10px rgba(40,30,20,.07); margin-bottom:22px; }
+  .intro h2 { margin:0 0 8px; font-size:20px; }
+  .intro p { margin:8px 0; }
+  .intro ul { margin:8px 0; padding-left:20px; }
+  .filtros { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 18px; }
+  .filtros button { border:1px solid var(--linha); background:var(--cartao); border-radius:999px; padding:6px 14px; font:inherit; font-size:14px; cursor:pointer; color:var(--texto); }
+  .filtros button.ativo { background:var(--texto); color:#fff; border-color:var(--texto); }
+  .cartao { background:var(--cartao); border-radius:14px; padding:22px 24px; margin-bottom:20px; box-shadow:0 2px 10px rgba(40,30,20,.07), 0 1px 2px rgba(40,30,20,.05); border-left:6px solid transparent; }
+  .cartao.presta { border-left-color:var(--sim); }
+  .cartao.nao_presta { border-left-color:var(--nao); }
+  .cartao.talvez { border-left-color:var(--talvez); }
+  .cab { display:flex; gap:12px; align-items:baseline; flex-wrap:wrap; }
+  .ordem { color:var(--fraco); font-size:14px; min-width:28px; }
+  .cab h3 { margin:0; font-size:21px; flex:1 1 300px; }
+  .selo { font-size:12px; border-radius:999px; padding:2px 10px; background:#efe9df; color:#5b4a36; white-space:nowrap; }
+  .selo.dele { background:#fde8d8; color:var(--acento); font-weight:600; }
+  .selo.um { background:#ece8f6; color:#4b3c86; }
+  .selo.novo { background:#e2f1e8; color:#1f6a45; }
+  .linha { margin:8px 0 14px; font-size:17px; }
+  .numeros { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px; }
+  .num { background:#f7f5f1; border-radius:10px; padding:8px 14px; min-width:110px; }
+  .num b { display:block; font-size:20px; }
+  .num span { font-size:12.5px; color:var(--fraco); }
+  h4 { margin:16px 0 6px; font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--fraco); }
+  ol.passos { list-style:none; margin:0; padding:0; }
+  ol.passos li { display:flex; gap:12px; padding:5px 0; border-bottom:1px dashed var(--linha); }
+  ol.passos li:last-child { border-bottom:0; }
+  .pos { flex:0 0 52px; text-align:right; color:var(--acento); font-variant-numeric:tabular-nums; font-weight:600; }
+  .regua { height:6px; background:#efe9df; border-radius:3px; position:relative; margin:10px 0 2px; }
+  .regua i { position:absolute; top:-3px; width:3px; height:12px; background:var(--acento); border-radius:2px; }
+  .peq { font-size:14.5px; color:#3b4048; }
+  .ex { padding:8px 0; border-bottom:1px dashed var(--linha); font-size:15px; }
+  .ex:last-child { border-bottom:0; }
+  .ex a, .membros a { color:var(--acento); text-decoration:none; font-weight:600; }
+  .ex a:hover, .membros a:hover { text-decoration:underline; }
+  .ex .r { color:var(--fraco); font-size:13.5px; margin-left:6px; }
+  .dele-caixa { background:#fff6ee; border:1px solid #f6d9c2; border-radius:10px; padding:10px 14px; margin-top:12px; font-size:15px; }
+  details { margin-top:12px; }
+  summary { cursor:pointer; color:var(--fraco); font-size:14px; }
+  .membros { font-size:14px; margin-top:8px; }
+  .membros div { padding:3px 0; }
+  .escolha { display:flex; gap:8px; flex-wrap:wrap; margin-top:18px; align-items:center; }
+  .escolha button { border:2px solid var(--linha); background:#fff; border-radius:10px; padding:9px 18px; font:inherit; font-weight:600; cursor:pointer; color:var(--texto); }
+  .escolha button[data-v="presta"].on { background:var(--sim); border-color:var(--sim); color:#fff; }
+  .escolha button[data-v="nao_presta"].on { background:var(--nao); border-color:var(--nao); color:#fff; }
+  .escolha button[data-v="talvez"].on { background:var(--talvez); border-color:var(--talvez); color:#fff; }
+  textarea { width:100%; margin-top:10px; min-height:54px; border:1px solid var(--linha); border-radius:10px; padding:9px 12px; font:inherit; font-size:15px; resize:vertical; background:#fcfbf9; }
+  .baixar { border:0; background:var(--acento); color:#fff; border-radius:10px; padding:9px 18px; font:inherit; font-weight:600; cursor:pointer; }
+  .limpar { border:1px solid var(--linha); background:transparent; border-radius:10px; padding:8px 12px; font:inherit; font-size:13px; cursor:pointer; color:var(--fraco); }
+  .aviso { font-size:13px; color:var(--fraco); }
+  @media (max-width:600px){ .cartao{padding:16px;} .pos{flex-basis:44px;} }
+</style>
+</head>
+<body>
+<header class="topo"><div class="topo-dentro">
+  <h1>Revisar moldes</h1>
+  <span class="placar" id="placar"></span>
+  <button class="baixar" id="baixar">baixar escolhas</button>
+  <button class="limpar" id="limpar">limpar tudo</button>
+</div></header>
+<main>
+  <section class="intro" id="intro"></section>
+  <div class="filtros" id="filtros"></div>
+  <div id="lista"></div>
+  <section class="cartao" id="avulsos"></section>
+  <p class="aviso">As escolhas ficam guardadas neste navegador (localStorage) assim que você clica ou digita. O botão "baixar escolhas" salva o arquivo escolhas_moldes.json na sua pasta de downloads.</p>
+</main>
+<script>
+const DADOS = /*DADOS*/;
+const CHAVE = "revisar_moldes_m4_v1";
+let escolhas = {};
+try { escolhas = JSON.parse(localStorage.getItem(CHAVE) || "{}"); } catch (e) { escolhas = {}; }
+let filtro = "todos";
+
+function salvar() {
+  try { localStorage.setItem(CHAVE, JSON.stringify(escolhas)); } catch (e) {}
+  placar();
+}
+function esc(t) { return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function fmt(v, casas) { return v == null ? "sem dado" : Number(v).toLocaleString("pt-BR", { minimumFractionDigits: casas, maximumFractionDigits: casas }); }
+function nomePerfil(p) { return p === "proprio" ? "seu" : "@" + p; }
+
+function placar() {
+  const t = DADOS.tipos.length;
+  let s = 0, n = 0, q = 0;
+  DADOS.tipos.forEach(function (x) { const e = (escolhas[x.cod] || {}).escolha; if (e === "presta") s++; else if (e === "nao_presta") n++; else if (e === "talvez") q++; });
+  document.getElementById("placar").innerHTML = "<b>" + (s + n + q) + "</b> de " + t + " julgados: " + s + " presta, " + q + " talvez, " + n + " não presta";
+}
+
+function intro() {
+  const g = DADOS.geral;
+  document.getElementById("intro").innerHTML =
+    "<h2>O que é esta página</h2>" +
+    "<p>Os " + g.n_moldes + " moldes extraídos (" + (g.n_moldes - g.n_proprios) + " Reels do topo de " + g.n_perfis + " perfis e " + g.n_proprios + " seus) foram agrupados em <b>" + g.n_tipos + " tipos</b>, pela forma e não pelo assunto. Cada cartão abaixo é um tipo. A ordem é a do desempenho: o primeiro cartão é o tipo cujos Reels mais passaram da média do próprio perfil.</p>" +
+    "<p><b>Como ler os números</b></p><ul>" +
+    "<li><b>Razão</b> é quantas vezes o Reel passou da mediana de views do perfil que o publicou. Razão 3 quer dizer: três vezes o Reel típico daquele perfil. Exemplo: um perfil que costuma fazer 10 mil views e fez 30 mil tem razão 3.</li>" +
+    "<li><b>Mediana da razão</b> do tipo é o Reel do meio da fila. Como a lista só tem os melhores de cada perfil, todo mundo aqui já está acima de 1; a mediana de todos os " + (g.n_moldes - g.n_proprios) + " é " + fmt(g.mediana_geral, 2) + ". Tipo acima disso foi melhor que o topo típico.</li>" +
+    "<li><b>Acima de 2</b> conta quantos Reels do tipo pelo menos dobraram o normal do perfil.</li>" +
+    "<li>Tipo com poucos Reels ou de um perfil só mede mais o perfil do que a forma. O cartão avisa quando é o caso.</li>" +
+    "<li>Os seus " + g.n_proprios + " Reels entraram no agrupamento, mas ficam fora da mediana: a razão deles é contra os seus próprios 20, outra régua.</li></ul>" +
+    "<p><b>O que fazer</b>: em cada cartão, leia os passos, abra um ou dois exemplos e marque \"presta\", \"não presta\" ou \"talvez\". O campo de nota é livre. No fim, clique em \"baixar escolhas\" no alto da página.</p>" +
+    "<p class=\"peq\">Contra o catálogo antigo (a lista de blocos e aberturas de MOLDES.md), " + g.novos + " tipos são novos: o catálogo antigo media blocos e pares de blocos, e não registrava ligações como \"volta ao começo\".</p>";
+}
+
+function filtros() {
+  const ops = [["todos", "todos"], ["pendentes", "ainda não julgados"], ["dele", "com Reel seu"], ["novos", "novos contra o catálogo"], ["presta", "presta"], ["talvez", "talvez"], ["nao_presta", "não presta"]];
+  const d = document.getElementById("filtros");
+  d.innerHTML = "";
+  ops.forEach(function (o) {
+    const b = document.createElement("button");
+    b.textContent = o[1];
+    if (filtro === o[0]) b.className = "ativo";
+    b.onclick = function () { filtro = o[0]; filtros(); lista(); };
+    d.appendChild(b);
+  });
+}
+
+function passa(t) {
+  const e = (escolhas[t.cod] || {}).escolha || "";
+  if (filtro === "todos") return true;
+  if (filtro === "pendentes") return !e;
+  if (filtro === "dele") return t.np > 0;
+  if (filtro === "novos") return t.novo;
+  return e === filtro;
+}
+
+function cartao(t, i) {
+  const e = escolhas[t.cod] || {};
+  const s = document.createElement("section");
+  s.className = "cartao " + (e.escolha || "");
+  let h = "<div class=\"cab\"><span class=\"ordem\">" + (i + 1) + ".</span><h3>" + esc(t.nome) + "</h3>";
+  if (t.np > 0) h += "<span class=\"selo dele\">" + t.np + (t.np === 1 ? " Reel seu" : " Reels seus") + "</span>";
+  if (t.um_perfil) h += "<span class=\"selo um\">estilo de um perfil</span>";
+  if (t.novo) h += "<span class=\"selo novo\">novo contra o catálogo</span>";
+  h += "</div><p class=\"linha\">" + esc(t.linha) + "</p>";
+  h += "<div class=\"numeros\">" +
+    "<div class=\"num\"><b>" + fmt(t.med, 2) + "</b><span>mediana da razão</span></div>" +
+    "<div class=\"num\"><b>" + t.ac2 + " de " + t.nr + "</b><span>acima de 2</span></div>" +
+    "<div class=\"num\"><b>" + t.n + "</b><span>Reels no tipo</span></div>" +
+    "<div class=\"num\"><b>" + t.perfis + "</b><span>" + (t.perfis === 1 ? "perfil" : "perfis") + "</span></div>" +
+    (t.nalc >= 3 ? "<div class=\"num\"><b>" + fmt(t.alc, 2) + "</b><span>mediana do alcance (" + t.nalc + " com dado)</span></div>" : "") +
+    "</div>";
+  if (!t.um_perfil && t.maior_n / t.n >= 0.4 && t.n >= 5) h += "<p class=\"peq\">Atenção: " + t.maior_n + " dos " + t.n + " são de " + esc(nomePerfil(t.maior)) + ".</p>";
+  if (t.sm > 0) h += "<p class=\"peq\">" + t.sm + " de " + t.n + " foram marcados pelo extrator como \"sem molde\" (fala sem armação).</p>";
+  h += "<h4>Os passos típicos (em que ponto do texto começam)</h4><div class=\"regua\">";
+  t.passos.forEach(function (p) { h += "<i style=\"left:" + p.posicao + "%\"></i>"; });
+  h += "</div><ol class=\"passos\">";
+  t.passos.forEach(function (p) { h += "<li><span class=\"pos\">" + p.posicao + "%</span><span>" + esc(p.faz) + "</span></li>"; });
+  h += "</ol><h4>O que o separa dos vizinhos</h4><p class=\"peq\">" + esc(t.distingue) + "</p>";
+  h += "<p class=\"peq\"><b>No catálogo antigo:</b> " + esc(t.catalogo) + "</p>";
+  h += "<h4>Três exemplos</h4>";
+  t.ex.forEach(function (x) {
+    h += "<div class=\"ex\"><a href=\"" + esc(x.u) + "\" target=\"_blank\" rel=\"noopener\">@" + esc(x.p) + "</a><span class=\"r\">razão " + fmt(x.r, 1) + "</span><br>" + esc(x.l) + "</div>";
+  });
+  const dele = t.membros.filter(function (m) { return m.pr; });
+  if (dele.length) {
+    h += "<div class=\"dele-caixa\"><b>Seus Reels neste tipo</b>";
+    dele.forEach(function (m) {
+      h += "<div><a href=\"" + esc(m.u) + "\" target=\"_blank\" rel=\"noopener\">" + esc(m.n) + "</a> <span class=\"r\">" + fmt(m.v, 0) + " views, " + fmt(m.r, 2) + " vezes a mediana dos seus 20</span><br><span class=\"peq\">" + esc(m.l) + "</span></div>";
+    });
+    h += "</div>";
+  }
+  h += "<details><summary>ver os " + t.n + " Reels do tipo</summary><div class=\"membros\">";
+  t.membros.forEach(function (m) {
+    h += "<div><a href=\"" + esc(m.u) + "\" target=\"_blank\" rel=\"noopener\">" + esc(nomePerfil(m.p)) + "</a> " + (m.pr ? "" : "(razão " + fmt(m.r, 1) + ") ") + esc(m.n) + "</div>";
+  });
+  h += "</div></details>";
+  h += "<div class=\"escolha\"><button data-v=\"presta\">presta</button><button data-v=\"nao_presta\">não presta</button><button data-v=\"talvez\">talvez</button></div>";
+  h += "<textarea placeholder=\"nota (opcional)\"></textarea>";
+  s.innerHTML = h;
+  s.querySelectorAll(".escolha button").forEach(function (b) {
+    if (e.escolha === b.dataset.v) b.classList.add("on");
+    b.onclick = function () {
+      const atual = escolhas[t.cod] || {};
+      atual.escolha = atual.escolha === b.dataset.v ? "" : b.dataset.v;
+      escolhas[t.cod] = atual;
+      salvar();
+      s.className = "cartao " + (atual.escolha || "");
+      s.querySelectorAll(".escolha button").forEach(function (o) { o.classList.toggle("on", o.dataset.v === atual.escolha); });
+    };
+  });
+  const ta = s.querySelector("textarea");
+  ta.value = e.nota || "";
+  ta.oninput = function () { const atual = escolhas[t.cod] || {}; atual.nota = ta.value; escolhas[t.cod] = atual; salvar(); };
+  return s;
+}
+
+function lista() {
+  const d = document.getElementById("lista");
+  d.innerHTML = "";
+  let n = 0;
+  DADOS.tipos.forEach(function (t, i) { if (passa(t)) { d.appendChild(cartao(t, i)); n++; } });
+  if (!n) d.innerHTML = "<p class=\"aviso\">Nenhum tipo neste filtro.</p>";
+}
+
+function avulsos() {
+  const a = document.getElementById("avulsos");
+  let h = "<div class=\"cab\"><h3>Avulsos</h3><span class=\"selo\">" + DADOS.avulsos.length + " Reels</span></div><p class=\"linha\">Moldes que não couberam em nenhum tipo. Ficam aqui só para registro.</p>";
+  DADOS.avulsos.forEach(function (x) {
+    h += "<div class=\"ex\"><a href=\"" + esc(x.u) + "\" target=\"_blank\" rel=\"noopener\">" + esc(nomePerfil(x.p)) + "</a><span class=\"r\">razão " + fmt(x.r, 1) + "</span> <b>" + esc(x.n) + "</b><br>" + esc(x.l) + "</div>";
+  });
+  h += "<textarea id=\"nota_avulsos\" placeholder=\"nota sobre os avulsos (opcional)\"></textarea>";
+  a.innerHTML = h;
+  const ta = document.getElementById("nota_avulsos");
+  ta.value = (escolhas._avulsos || {}).nota || "";
+  ta.oninput = function () { escolhas._avulsos = { nota: ta.value }; salvar(); };
+}
+
+document.getElementById("baixar").onclick = function () {
+  const saida = { arquivo: "escolhas_moldes.json", salvo_em: new Date().toISOString(), n_tipos: DADOS.tipos.length, tipos: [], nota_avulsos: (escolhas._avulsos || {}).nota || "" };
+  DADOS.tipos.forEach(function (t, i) {
+    const e = escolhas[t.cod] || {};
+    saida.tipos.push({ cod: t.cod, nome: t.nome, ordem_na_pagina: i + 1, mediana_razao: t.med, escolha: e.escolha || "", nota: e.nota || "" });
+  });
+  const blob = new Blob([JSON.stringify(saida, null, 1)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "escolhas_moldes.json";
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+};
+document.getElementById("limpar").onclick = function () {
+  if (confirm("Apagar todas as escolhas e notas desta página?")) { escolhas = {}; salvar(); lista(); avulsos(); }
+};
+
+intro(); filtros(); lista(); avulsos(); placar();
+</script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+{
+ "id": "ref-nataliadadaltopsi-DanNMJxRt-O",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DanNMJxRt-O",
+ "url": "https://www.instagram.com/reel/DanNMJxRt-O/",
+ "data": "2026-07-10",
+ "duracao_s": 53.2,
+ "palavras": 151,
+ "visualizacoes": 28960,
+ "curtidas": 577,
+ "comentarios": 0,
+ "seguidores_perfil": 457000,
+ "razao": 0.6817,
+ "alcance": 0.0634,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "amor-e-paixao"
+ ],
+ "abordagens": [
+  "autoajuda"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Defende que a rotina é a base saudável da relação, e que a paixão precisa dar lugar a um amor estável.",
+ "tese": "O relacionamento vai cair na rotina e precisa cair, pois o dia a dia é o que o constitui.",
+ "crenca_contestada": "Cair na rotina é sinal de que o relacionamento é ruim.",
+ "virada": "Se o dia a dia não nutre, talvez a relação não sirva, pois momentos especiais não compensam.",
+ "exemplo_central": "os dias em que nada acontece, com beijo, conversa e série juntos",
+ "forma_central": "OPO-1 | Rotina não é defeito da relação; é o que a faz ser relação, desde que haja conexão.",
+ "conceitos": [
+  "paixao",
+  "amor-estavel"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 16.6,
+   "texto": "Sem querer ser aquela chata, estraga prazeres, mas o seu relacionamento, ele não só vai cair na rotina, como ele tem que cair na rotina. Porque",
+   "resumo": "Afirma que a relação não só cai na rotina como deve cair.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 16.6,
+   "fim": 52.3,
+   "texto": "o que de fato faz um relacionamento, um casamento, é o dia a dia. São aqueles dias que nada acontece, que vocês se beijam, se olham no olho, conversam, vem uma série juntos. E eu sei que pra muita gente isso parece chato, parece monótono, mas na verdade isso é uma relação saudável.",
+   "resumo": "Argumenta que o dia a dia, mesmo monótono, é o que sustenta a relação saudável.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 52.3,
+   "fim": 76.2,
+   "texto": "A paixão, ela tem que morrer pra dar lugar a esse amor firme, estável. E se o dia a dia não é bom, se a convivência não te nutre, talvez esse relacionamento não seja pra você. Se",
+   "resumo": "Diz que a paixão deve morrer para dar espaço a um amor firme e que, se a convivência não nutre, a relação pode não servir.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "REFL",
+   "ini": 76.2,
+   "fim": 100.0,
+   "texto": "só aqueles dias muito especiais e únicos que valem a pena, e o dia a dia, a troca, o normal, não é bom, concorda que no fim do dia talvez isso não valha a pena?",
+   "resumo": "Termina perguntando se vale a pena uma relação em que só os dias especiais são bons.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "Deixe seu relacionamento / cair na rotina!",
+ "gancho_fala": "Sem querer ser aquela chata, estraga prazeres, mas o seu relacionamento, ele não só vai cair na rotina, como ele tem que cair na rotina.",
+ "legenda": {
+  "texto": "A maioria das pessoas confunde “cair na rotina” com um relacionamento ruim. Mas rotina não é o problema. O problema é uma rotina sem conexão.\n\nÉ natural que a paixão intensa diminua e dê lugar a um amor mais calmo, seguro e estável. Nem todo dia será emocionante, e isso não significa que o relacionamento esfriou.\n\nNo fim, o que sustenta uma relação não são os momentos extraordinários, mas a qualidade dos dias comuns. Se o cotidiano é constantemente ruim, um date especial de vez em quando não compensa uma vida inteira juntos.\n\nTerapia focada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi já segue pra ter um amor saudável ❤️‍🩹",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "A maioria das pessoas confunde “cair na rotina” com um relacionamento ruim. Mas rotina não é o problema. O problema é uma rotina sem conexão."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "É natural que a paixão intensa diminua e dê lugar a um amor mais calmo, seguro e estável. Nem todo dia será emocionante, e isso não significa que o relacionamento esfriou."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "No fim, o que sustenta uma relação não são os momentos extraordinários, mas a qualidade dos dias comuns. Se o cotidiano é constantemente ruim, um date especial de vez em quando não compensa uma vida inteira juntos."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Terapia focada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi já segue pra ter um amor saudável ❤️‍🩹"
+   }
+  ],
+  "acrescenta": "Distingue rotina de rotina sem conexão e diz que a qualidade dos dias comuns sustenta a relação.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

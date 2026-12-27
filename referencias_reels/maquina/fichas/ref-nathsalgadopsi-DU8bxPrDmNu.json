@@ -1,0 +1,171 @@
+{
+ "id": "ref-nathsalgadopsi-DU8bxPrDmNu",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DU8bxPrDmNu",
+ "url": "https://www.instagram.com/reel/DU8bxPrDmNu/",
+ "data": "2026-02-19",
+ "duracao_s": 150.2,
+ "palavras": 476,
+ "visualizacoes": 20726,
+ "curtidas": 749,
+ "comentarios": 32,
+ "seguidores_perfil": 28000,
+ "razao": 1.7288,
+ "alcance": 0.7402,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "amor-e-paixao",
+  "desejo-e-escolhas",
+  "arte-literatura-e-cinema"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Parte do filme Eternidade, em que uma mulher escolhe entre dois amores, para falar de idealização do que não aconteceu e do custo de toda escolha.",
+ "tese": "Amores não vividos parecem mais arrebatadores porque a idealização os poupa do desgaste da realidade.",
+ "crenca_contestada": "O amor mais intenso é o que não foi vivido.",
+ "virada": "Depois de apresentar o filme como comédia leve, passa a refletir sobre o que ele despertou e vira para a clínica.",
+ "exemplo_central": "a protagonista de Eternidade que escolhe entre o primeiro amor e o marido",
+ "forma_central": "OPO-2 | a possibilidade perfeita na imaginação contra a relação real com defeitos",
+ "conceitos": [
+  "idealização",
+  "renúncia"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 6.1,
+   "texto": "Se você tivesse que escolher entre o seu primeiro amor e o seu marido, que você ficou casada por 65 anos, para passar a eternidade, o que você faria? Essa",
+   "resumo": "Lança um dilema: primeiro amor ou marido de décadas para a eternidade.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CASO",
+   "ini": 6.1,
+   "fim": 22.7,
+   "texto": "é a história do filme Eternidade. Em uma vida após a morte, as pessoas vão para um lugar onde elas têm mais ou menos uma semana para escolherem onde elas vão passar a eternidade. E a nossa protagonista é confrontada para ter que escolher entre o seu primeiro amor, que morreu jovem e ficou esperando ela por 67 anos nesse lugar, e o marido com quem ela passou a vida inteira juntos, construiu uma família, enfim, uma loucura. No",
+   "resumo": "Conta o enredo do filme Eternidade e a escolha da protagonista.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PROM",
+   "ini": 22.7,
+   "fim": 30.7,
+   "texto": "primeiro momento pode parecer um filme qualquer de comédia romântica, bem levinho e até é, mas eu achei que esse filme me trouxe algumas reflexões que reverberaram várias coisas aqui dentro que eu queria dividir com vocês. Primeiro",
+   "resumo": "Avisa que o filme parece leve, mas gerou reflexões que quer compartilhar.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 30.7,
+   "fim": 45.2,
+   "texto": "de tudo, será que os amores não vividos só são tão bonitos por serem parte fruto das nossas idealizações de alguma maneira? Atendendo alguns anos como psicóloga clínica, às vezes eu percebo que o amor mais arrebatador que existe é o amor não vivido. Às vezes a gente acaba sofrendo mais por um amor não concretizado do que uma relação que de fato existiu fora do nosso imaginário. Isso",
+   "resumo": "Questiona se amores não vividos são belos por idealização e relaciona isso ao que vê na clínica.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 45.2,
+   "fim": 73.3,
+   "texto": "porque a história que poderia ter acontecido, aquele rolo que não foi para frente, aquela coisa que foi impedida por alguma circunstância, nunca chegou a atravessar a barreira da imaginação. Talvez idealizar algo que nunca aconteceu machuque mais do que de fato uma história que foi completamente vivida. Afinal, até porque é nessa história que aconteceu no mundo real que a gente se depara com as imperfeições, com os defeitos daquela pessoa, com os defeitos daquela relação, com a quebra de expectativa de alguma maneira. Em contrapartida, a gente fica idealizando o e-se, principalmente porque ele fica meio que suspenso no tempo, sem desgaste, sem conflito. É comum a gente atribuir mais valor a uma possibilidade do que de fato a realidade. Porque a possibilidade vai ser sempre perfeita na nossa mente.",
+   "resumo": "Explica que o que nunca aconteceu fica livre de conflito e desgaste, e por isso a possibilidade vence a realidade.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "CASO",
+   "ini": 73.3,
+   "fim": 80.5,
+   "texto": "No filme, a protagonista tem a oportunidade de experimentar cada caminho. Ela vive um pouquinho da eternidade ali com cada marido, mas no final ela tem que escolher. Ela tem que escolher um caminho. Eu",
+   "resumo": "Retoma a cena em que a personagem experimenta cada caminho antes de decidir.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 7,
+   "b": "PONTE",
+   "ini": 80.5,
+   "fim": 87.4,
+   "texto": "achei que isso é uma metáfora interessante para a nossa vida, porque cada escolha é uma renúncia. Não dá para viver todos os caminhos ao mesmo tempo. Você tem que escolher um. E",
+   "resumo": "Lê a cena como metáfora de que escolher é renunciar, pois não se vive tudo ao mesmo tempo.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "APLIC",
+   "ini": 87.4,
+   "fim": 100.0,
+   "texto": "se você curte essa pegada do e-se, de filmes que fazem a gente refletir sobre a nossa existência, sobre as limitações do tempo e da nossa vida, eu recomendo esses filmes daqui. Especialmente o Questão de Tempo, que é o meu filme favorito da vida. E talvez, já ouviu, que você curte essa por causa da nossa existência.",
+   "resumo": "Indica outros filmes sobre o e-se e o tempo, com destaque para o seu favorito.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "se voce tivesse que escolher",
+ "gancho_fala": "Se você tivesse que escolher entre o seu primeiro amor e o seu marido, que você ficou casada por 65 anos, para passar a eternidade, o que você faria?",
+ "legenda": {
+  "texto": "Será que os amores não vividos só são tão arrebatadores pois - em parte - são frutos das nossas idealizações?\n\nJá assistiu Eternidade? Me conta se curtiu esse tipo de conteúdo :)\n\n#psicologia #filmesepsicologia #cinema #eternidade",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Será que os amores não vividos só são tão arrebatadores pois - em parte - são frutos das nossas idealizações?"
+   },
+   {
+    "b": "PERG",
+    "texto": "Já assistiu Eternidade? Me conta se curtiu esse tipo de conteúdo :)"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicologia #filmesepsicologia #cinema #eternidade"
+   }
+  ],
+  "acrescenta": "Convida a audiência a dizer se gosta desse tipo de conteúdo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

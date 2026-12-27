@@ -1,0 +1,119 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-CkRP6z1pQwp",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "CkRP6z1pQwp",
+ "url": "https://www.instagram.com/reel/CkRP6z1pQwp/",
+ "data": "2022-10-28",
+ "duracao_s": 31.4,
+ "palavras": 103,
+ "visualizacoes": 15373,
+ "curtidas": 336,
+ "comentarios": 3,
+ "seguidores_perfil": 55000,
+ "razao": 0.6768,
+ "alcance": 0.2795,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "divulgacao-do-psicologo",
+  "criacao-de-conteudo"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "RES",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 0,
+  "sociedade_ideias": 1
+ },
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga responde que a melhor rede social depende de onde estão as pessoas que se quer atrair.",
+ "tese": "A plataforma de divulgação deve ser escolhida conforme onde está o seu público-alvo.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "Instagram, Facebook ou TikTok conforme o público",
+ "forma_central": "ESC-1 | Se o público está no Instagram, use o Instagram; se está em outra plataforma, foque nela.",
+ "conceitos": [
+  "publico-alvo"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 5.8,
+   "texto": "depende de qual o seu público.",
+   "resumo": "Responde direto que a escolha depende do público.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 5.8,
+   "fim": 73.8,
+   "texto": "Então, se o seu público é um público que está no Instagram, se o seu público-alvo, na clínica, no consultório, as pessoas que você quer atrair, elas estão no Instagram, o Instagram vai ser a melhor plataforma. Se elas não estão aqui, se elas estão em outra plataforma, um Facebook, um TikTok ou qualquer outra, talvez valha a pena você focar em outra plataforma e não aqui no Instagram. Então,",
+   "resumo": "Explica que se o público está no Instagram ele é melhor, senão vale focar em outra rede.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 73.8,
+   "fim": 100.0,
+   "texto": "por isso que antes de você escolher em qual plataforma você vai fazer a sua divulgação, é importante você entender qual é o seu público-alvo.",
+   "resumo": "Fecha pedindo definir o público-alvo antes de escolher a plataforma.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Mande sua pergunta / O Instagram ainda é / pra captar paciente? / raissapiau / psicologa.estefanieribeiro / depende de qual o seu publico / amelhorplataforma",
+ "gancho_fala": "depende de qual o seu público.",
+ "legenda": {
+  "texto": "Existe no marketing um termo chamado marketing de onipresença. Isso significa estar no maior número de canais possíveis (claro, de forma estratégica). Entretanto, sempre me questiono a real necessidade e viabilidade disso, principalmente para os profissionais autônomos que gerenciam tudo sozinhos.\n\nPenso muito que precisamos conhecer o público com quem desejamos falar. Onde ele está? Mais no Tik Tok, mais no Instagram, mais no Facebook? Que tipos de conteúdo ele consome? Onde passa mais tempo? Isso nos ajuda a economizar energia e alcançar as pessoas certas.\n\nIsso faz parte ainda de uma produção de conteúdo baseada no slow content (tem post sobre isso no guia). Por isso, sempre digo que precisamos passar essas recomendações do universo do marketing por um filtro. 😌",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Existe no marketing um termo chamado marketing de onipresença. Isso significa estar no maior número de canais possíveis (claro, de forma estratégica). Entretanto, sempre me questiono a real necessidade e viabilidade disso, principalmente para os profissionais autônomos que gerenciam tudo sozinhos."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Penso muito que precisamos conhecer o público com quem desejamos falar. Onde ele está? Mais no Tik Tok, mais no Instagram, mais no Facebook? Que tipos de conteúdo ele consome? Onde passa mais tempo? Isso nos ajuda a economizar energia e alcançar as pessoas certas."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Isso faz parte ainda de uma produção de conteúdo baseada no slow content (tem post sobre isso no guia). Por isso, sempre digo que precisamos passar essas recomendações do universo do marketing por um filtro. 😌"
+   }
+  ],
+  "acrescenta": "Traz o marketing de onipresença, o slow content e a ideia de filtrar recomendações de marketing.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

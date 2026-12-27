@@ -1,0 +1,120 @@
+{
+ "id": "ref-rafaelcenson-C6o72rXLggz",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C6o72rXLggz",
+ "url": "https://www.instagram.com/reel/C6o72rXLggz/",
+ "data": "2024-05-06",
+ "duracao_s": 46.0,
+ "palavras": 101,
+ "visualizacoes": 2605,
+ "curtidas": 88,
+ "comentarios": 2,
+ "seguidores_perfil": 192000,
+ "razao": 0.1679,
+ "alcance": 0.0136,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "tecnologia-e-vida-digital",
+  "consumo-e-propaganda"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 0,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "O vídeo desmonta a frase popular de que 'se é grátis, você é o produto' e explica que o valor está nos cliques, que beneficiam usuário e plataforma.",
+ "tese": "Num serviço gratuito com anúncios, o usuário não é o produto: o que se monetiza são as ações dele, e todos saem ganhando na troca.",
+ "crenca_contestada": "Se o serviço é gratuito, você é o produto.",
+ "virada": "Depois de chamar a citação de errada, ele a corrige: o produto são os cliques nos anúncios, não a pessoa.",
+ "exemplo_central": "o clique no anúncio em serviço gratuito",
+ "forma_central": "OPO-1 | Nega a frase popular de que a pessoa é o produto e a corrige: o que se vende são as ações dela, os cliques.",
+ "conceitos": [
+  "monetizacao",
+  "demanda-genuina"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CREN",
+   "ini": 0.0,
+   "fim": 21.8,
+   "texto": "Há uma citação popular que me incomoda há anos. Você já viu antes. Se o serviço é gratuito, você é o produto. Errado.",
+   "resumo": "Abre apontando uma frase popular sobre serviços grátis que o incomoda há tempos e a classifica como equivocada.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 21.8,
+   "fim": 38.6,
+   "texto": "Se o serviço for gratuito, os cliques nos anúncios são o produto. Isso é bem diferente.",
+   "resumo": "Reformula a ideia: o item vendido são as interações com a publicidade, e isso muda o sentido da frase.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 38.6,
+   "fim": 100.0,
+   "texto": "Um serviço gratuito com anúncios monetiza as ações dos usuários, não os próprios usuários. Os cliques nos anúncios são bons porque revelam uma demanda genuína pelos produtos que o fornecedor está vendendo. Os usuários veem coisas que desejam comprar. As plataformas de anúncios ganham dinheiro. Todos ganham nessa transação. Em troca, obtemos uma abundância de produtos baratos ou gratuitos nesta mesma plataforma.",
+   "resumo": "Explica que a plataforma lucra com o comportamento dos usuários, que veem o que querem comprar; a troca beneficia todos e gera oferta barata ou gratuita.",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / Histor.iadoFuturo37# / Ha uma citacao popular que me / incomoda ha anos.",
+ "gancho_fala": "Há uma citação popular que me incomoda há anos.",
+ "legenda": {
+  "texto": "Continua na newsletter gratuita de hoje. \n\nLink da newsletter Coisas Ocultas na bio é gratuito também.\n\nClicar é gratuito. Ou não?",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Continua na newsletter gratuita de hoje."
+   },
+   {
+    "b": "CTA",
+    "texto": "Link da newsletter Coisas Ocultas na bio é gratuito também."
+   },
+   {
+    "b": "PERG",
+    "texto": "Clicar é gratuito. Ou não?"
+   }
+  ],
+  "acrescenta": "Indica a newsletter Coisas Ocultas como continuação do tema e fecha com uma provocação sobre o custo real do clique gratuito.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Continua na newsletter gratuita de hoje."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

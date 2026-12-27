@@ -1,0 +1,138 @@
+{
+ "id": "ref-byrebeccalopez_-DfTM6vKuugU",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DfTM6vKuugU",
+ "url": "https://www.instagram.com/reel/DfTM6vKuugU/",
+ "data": "2026-11-03",
+ "duracao_s": 34.1,
+ "palavras": 119,
+ "visualizacoes": 2507,
+ "curtidas": 3,
+ "comentarios": 0,
+ "seguidores_perfil": 271,
+ "razao": 1.3017,
+ "alcance": 9.2509,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacao-toxica",
+  "apego-e-dependencia-afetiva"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "ordem_alerta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Pede a quem ama alguém que o machuca que olhe o comportamento de fora e pergunte se ele é saudável.",
+ "tese": "Pare de romantizar e justificar atitudes que machucam: o medo de perder contamina o olhar.",
+ "crenca_contestada": "Que atitudes que machucam podem ser justificadas ou vistas como romance por causa do amor.",
+ "virada": null,
+ "exemplo_central": "a pessoa amada cujas atitudes machucam e que os outros veem como problema",
+ "forma_central": "LIG-1 | O medo de perder cega e faz romantizar o que machuca.",
+ "conceitos": [
+  "romantização",
+  "medo-de-perder"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 12.6,
+   "texto": "Por favor, pare de romantizar atitudes que te machucam, pare de justificar atitudes não justificáveis.",
+   "resumo": "Pede para deixar de romantizar e justificar atitudes que machucam.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 12.6,
+   "fim": 63.9,
+   "texto": "Eu sei que talvez você ama muito essa pessoa, tudo que você quer estar do lado dela, mas cuidado pra esse amor não te cegar de perceber o que é certo e o que é errado. As pessoas tentam te avisar e parece que as pessoas estão malucas, porque nos teus olhos aquilo não tá acontecendo, aquilo não é um problema. Muitas",
+   "resumo": "Alerta que o amor pode cegar, enquanto quem está de fora percebe o problema que a pessoa não vê.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 63.9,
+   "fim": 72.3,
+   "texto": "vezes nossos olhos estão contaminados pelo medo de perder. Tenta",
+   "resumo": "Aponta o medo de perder como o que contamina a visão.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 72.3,
+   "fim": 91.6,
+   "texto": "tirar um pouquinho desse apego pra você ver, tenta olhar um pouco do lado de fora. Olha o comportamento por si só. É",
+   "resumo": "Sugere afrouxar o apego e observar o comportamento isoladamente, de fora.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "REFL",
+   "ini": 91.6,
+   "fim": 100.0,
+   "texto": "saudável? É justificável? Será que eu posso romantizar isso?",
+   "resumo": "Termina com perguntas para testar se aquilo é saudável e justificável.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Por favor, pare de romantizar atitudes que te machucam, pare de justificar atitudes não justificáveis.",
+ "legenda": {
+  "texto": "não é romântico \n#psicologia#relacionamento#reflexão#explore",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "não é romântico"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicologia#relacionamento#reflexão#explore"
+   }
+  ],
+  "acrescenta": "Nomeia a conclusão em duas palavras: isso não é romântico.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "apego"
+ ]
+}

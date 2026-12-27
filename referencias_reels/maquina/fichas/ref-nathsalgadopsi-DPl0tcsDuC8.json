@@ -1,0 +1,97 @@
+{
+ "id": "ref-nathsalgadopsi-DPl0tcsDuC8",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DPl0tcsDuC8",
+ "url": "https://www.instagram.com/reel/DPl0tcsDuC8/",
+ "data": "2025-10-09",
+ "duracao_s": 70.6,
+ "palavras": 166,
+ "visualizacoes": 1138027,
+ "curtidas": 112519,
+ "comentarios": 647,
+ "seguidores_perfil": 28000,
+ "razao": 94.9226,
+ "alcance": 40.6438,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "implorar-amor",
+  "relacionamento-amoroso",
+  "termino-e-separacao"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "clarice-lispector",
+   "papel": "base",
+   "trecho": "quando fazemos tudo para que nos amem e não conseguimos, resta-nos um último recurso. Não fazer mais nada.",
+   "nome": "Clarice Lispector"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Lê um texto atribuído a Clarice Lispector sobre desistir de mendigar amor e deixar de fazer esforços inúteis.",
+ "tese": "Quando se fez tudo para ser amado e não deu, resta não fazer mais nada, pois o amor não nasce por imposição.",
+ "crenca_contestada": "Que insistir e se esforçar demais faz o outro nos amar.",
+ "virada": null,
+ "exemplo_central": "o texto de Clarice Lispector sobre desistir de mendigar amor",
+ "forma_central": "UNI | Esforço demais não produz amor, que nasce espontaneamente ou não nasce.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 100.0,
+   "texto": "A Clarice Lispector poderia só ter dito, se essa pessoa não te quer, mete o pé, vai embora. A fila anda. Mas ela disse assim, quando fazemos tudo para que nos amem e não conseguimos, resta-nos um último recurso. Não fazer mais nada. Por isso digo, quando não obtivermos o amor, o afeto ou a ternura que havíamos solicitado, melhor será desistirmos e procurar mais adiante os sentimentos que nos negaram. Não fazer esforços inúteis, pois o amor nasce ou não espontaneamente, mas nunca, por força de imposição. Às vezes é inútil esforçar-se demais, nada se consegue. Outras vezes nada damos e o amor se rende aos nossos pés. Os sentimentos são sempre uma surpresa. Nunca foram uma caridade, mendigada, uma compaixão ou um favor concedido. Quase sempre amamos a quem nos ama mal e desprezamos quem melhor nos quer. Assim, repito, quando tivermos feito tudo para conseguir um amor. E falhado, resta-nos um só caminho, o de mais nada a fazer. Clarice!",
+   "resumo": "Contrapõe a resposta seca de mandar a pessoa embora com o texto de Clarice, que lê inteiro: o amor não vem por esforço, e resta deixar de insistir.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "A Clarice Lispector poderia / so ter dito se essa pessoa / nao te quer, mete o",
+ "gancho_fala": "A Clarice Lispector poderia só ter dito, se essa pessoa não te quer, mete o pé, vai embora.",
+ "legenda": {
+  "texto": "Poxa, chega devagar, Clarice. Tem criança chorando aqui ✋🏼😔",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Poxa, chega devagar, Clarice. Tem criança chorando aqui ✋🏼😔"
+   }
+  ],
+  "acrescenta": "Só comenta com humor o impacto emocional do texto.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

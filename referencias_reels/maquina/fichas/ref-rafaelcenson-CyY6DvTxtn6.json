@@ -1,0 +1,154 @@
+{
+ "id": "ref-rafaelcenson-CyY6DvTxtn6",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "CyY6DvTxtn6",
+ "url": "https://www.instagram.com/reel/CyY6DvTxtn6/",
+ "data": "2023-10-14",
+ "duracao_s": 103.1,
+ "palavras": 386,
+ "visualizacoes": 2711,
+ "curtidas": 120,
+ "comentarios": 5,
+ "seguidores_perfil": 192000,
+ "razao": 0.1748,
+ "alcance": 0.0141,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "autossabotagem",
+  "funcionamento-da-mente",
+  "criacao-de-conteudo"
+ ],
+ "abordagens": [
+  "analise-do-comportamento"
+ ],
+ "formato": "ANA",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra que muitos limites profissionais são prisões criadas por nós mesmos e que o jeito de sair é testá-los.",
+ "tese": "Os rótulos que você se impõe são limites falsos, e só testando-os você sai deles.",
+ "crenca_contestada": "Que você realmente não consegue escrever todo dia, atender cinco clientes ou acordar cedo.",
+ "virada": "Passa de descrever a impotência aprendida para dizer que são limites artificiais e que você é ao mesmo tempo prisioneiro e carcereiro.",
+ "exemplo_central": "a formiga presa no círculo",
+ "forma_central": "POS-1 | os rótulos são um círculo que você mesmo traça, e só testando as bordas você sai dele",
+ "conceitos": [
+  "impotência-aprendida",
+  "limites-autoimpostos",
+  "rótulos"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 2.6,
+   "texto": "Você já viu o vídeo daquela formiga e do círculo? É",
+   "resumo": "Abre com uma pergunta sobre um vídeo conhecido de uma formiga.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ANAL",
+   "ini": 2.6,
+   "fim": 14.2,
+   "texto": "mais ou menos a mesma coisa. Eu vou mandar aqui para você o vídeo. Se você olhar o círculo como esses rótulos que você se auto-impõe, você vai notar que a única forma de você sair desses rótulos é testando os seus limites.",
+   "resumo": "Compara o círculo do vídeo aos rótulos autoimpostos e propõe testar os limites como saída.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 14.2,
+   "fim": 33.4,
+   "texto": "Você, por exemplo, acha que não pode escrever todos os dias e você nunca tentou escrever todos os dias, então você se auto-impôs um limite falso. Você acha, por exemplo, que não consegue lidar com cinco clientes, mas você nunca teve cinco clientes. Você acha que não consegue acordar às seis da manhã, mas você acordou uma vez ou duas. Você não testou os seus limites para saber até onde você pode ir.",
+   "resumo": "Dá exemplos de limites nunca testados: escrever diariamente, ter vários clientes, madrugar.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CONC",
+   "ini": 33.4,
+   "fim": 46.6,
+   "texto": "Então você se auto-impõe isso, criando o que se chama em psicologia de impotência apreendida. Você aprende a estar impotente diante de limites artificiais que você se impõe ou outras pessoas acabam impondo a você por causa dos comentários, por causa, enfim, da influência que elas têm na sua vida.",
+   "resumo": "Nomeia o fenômeno como impotência aprendida, alimentada por si mesmo e pelos comentários alheios.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "VIRA",
+   "ini": 46.6,
+   "fim": 62.2,
+   "texto": "Mas na verdade é que eles são limites artificiais. São prisões que você cria para si mesmo e você ao mesmo tempo o prisioneiro e o carcereiro. E a chave é você testar esses limites. Porque os limites, eles são artificiais. São limites da sua profissão que normalmente você mesmo se auto-impõe para ficar mais fácil de ser entendido. Então",
+   "resumo": "Vira a chave: os limites são artificiais, e quem os cria é também o preso e o guarda.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "EXEM",
+   "ini": 62.2,
+   "fim": 93.5,
+   "texto": "você diz que você é copywriter, que você é social media, que você é gestor de tráfego. Mas todas essas profissões são passageiras. Elas vão mudar, elas vão passar. Elas vão se transformar em outras coisas. E os limites desses rótulos, desses círculos, eles vão se expandindo à medida que você mesmo vai expandindo o modo como você entende a ação dessas profissões no mundo. Se você acha que um copywriter só faz XYZ, é só isso que você acha que tem que fazer para ser um copywriter. Quanto mais você inclui dentro dessa profissão, mais amplo fica o seu campo de ação. E, portanto, mais interessante também fica ter esse tipo de profissão para você e para os outros.",
+   "resumo": "Aplica às profissões de marketing, que mudam, e mostra que ampliar o rótulo amplia o campo de ação.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "SINT",
+   "ini": 93.5,
+   "fim": 100.0,
+   "texto": "Fundamental é não confundir a sua profissão com a sua identidade. Há pessoas que não são copywriters, mas não há copywriters que não são pessoas.",
+   "resumo": "Fecha separando profissão de identidade, com uma frase de inversão.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "cé ja viu o video daquela formiga e / do circulo",
+ "gancho_fala": "Você já viu o vídeo daquela formiga e do círculo?",
+ "legenda": {
+  "texto": "Mais um \"áudio vazado\" em que respondo a um aluno sobre a necessidade de desfazer falsos limites e rótulos da profissão.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Mais um \"áudio vazado\" em que respondo a um aluno sobre a necessidade de desfazer falsos limites e rótulos da profissão."
+   }
+  ],
+  "acrescenta": "Situa o vídeo como resposta a um aluno sobre falsos limites e rótulos.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

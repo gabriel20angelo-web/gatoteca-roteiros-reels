@@ -1,0 +1,118 @@
+{
+ "id": "ref-rafaelcenson-C6UPj99vpc2",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C6UPj99vpc2",
+ "url": "https://www.instagram.com/reel/C6UPj99vpc2/",
+ "data": "2024-04-28",
+ "duracao_s": 64.3,
+ "palavras": 181,
+ "visualizacoes": 1717,
+ "curtidas": 54,
+ "comentarios": 0,
+ "seguidores_perfil": 192000,
+ "razao": 0.1107,
+ "alcance": 0.0089,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [],
+ "abordagens": [],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 28.2,
+   "texto": "A menos que você obtenha um bom feedback sobre o seu trabalho, de pessoas em cuja opinião você confia, você acabará fracassando. E vai fracassar mais cedo do que deveria, de um jeito mais grave do que precisava, talvez irremediavelmente. Há muitos pássaros feridos na escrita porque insistem em cantar sozinhos. Mas",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PERG",
+   "ini": 28.2,
+   "fim": 37.6,
+   "texto": "de quem ouvir o feedback? Os inseguros ouvem de todos, os orgulhosos só de si mesmos. O",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 37.6,
+   "fim": 70.7,
+   "texto": "feedback tem que ser honesto em vez de pessoas que sabem do que estão falando e são corajosas o suficiente para dizer o que precisa ser dito para você fazer o que precisa ser feito para te ajudar a criar o que você deseja criar. Não porque elas querem te magoar, mas porque elas querem magnificar a sua obra.",
+   "resumo": "",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 70.7,
+   "fim": 94.5,
+   "texto": "Por mais tentador que seja, não ouça feedbacks de quem te trata mal. Muitas vezes o iniciante procura um mestre com um chicote na mão para que ele confirme que a sua obra é indigna. Ser humilhado é uma prova da sua incapacidade. Não",
+   "resumo": "",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 94.5,
+   "fim": 100.0,
+   "texto": "seja tão humilde. Você não é tão bom assim.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / Sobrefeedbacks / feedback sobre o seu trabalho, / A menos que vocé obtenha um bom",
+ "gancho_fala": "A menos que você obtenha um bom feedback sobre o seu trabalho, de pessoas em cuja opinião você confia, você acabará fracassando.",
+ "legenda": {
+  "texto": "Texto completo na newsletter de hoje. Link na bio. É grátis.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Texto completo na newsletter de hoje. Link na bio. É grátis."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

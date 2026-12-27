@@ -1,0 +1,157 @@
+{
+ "id": "ref-felipetelespsi-Dav4OB-J-3c",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "Dav4OB-J-3c",
+ "url": "https://www.instagram.com/reel/Dav4OB-J-3c/",
+ "data": "2026-07-13",
+ "duracao_s": 126.7,
+ "palavras": 371,
+ "visualizacoes": 3561,
+ "curtidas": 94,
+ "comentarios": 2,
+ "seguidores_perfil": 24000,
+ "razao": 0.3473,
+ "alcance": 0.1484,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "complexo-de-edipo",
+  "psicanalise"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "filme-batman",
+   "tipo": "filme",
+   "titulo": "Batman"
+  }
+ ],
+ "em_uma_frase": "Com a analogia do personagem Batman e dos atores que o interpretam, o vídeo explica a diferença entre imaginário e simbólico na metáfora paterna.",
+ "tese": "Se o desejo materno se fixa num significado, fica no imaginário; tratá-lo como incógnita abre o campo simbólico, em que o lugar pode ser ocupado por outros.",
+ "crenca_contestada": null,
+ "virada": "Mostra que, se fixar um ator, a analogia falha com o tempo, e é preciso olhar para o personagem.",
+ "exemplo_central": "o Batman e os diferentes atores que o interpretam",
+ "forma_central": "SEN-2 | O imaginário é como um ator e o simbólico é como o personagem que muitos atores podem ocupar.",
+ "conceitos": [
+  "desejo-materno",
+  "imaginário",
+  "simbólico",
+  "metáfora-paterna"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ANAL",
+   "ini": 0.0,
+   "fim": 34.5,
+   "texto": "Então vem comigo, pensa o seguinte, vamos falar de Batman. Vocês devem conhecer o Robert Peterson, aquele monstro bonito, é um ator, pra quem não conhece, e ele fez o último filme do Batman. Pra minha analogia, vocês vão pensar no Robert Peterson como se fosse um imaginário, como se fosse um campo do DM, o desejo materno, campo do imaginário, fixação. E o que me interessa é, o Robert Peterson fez o filme do Batman, só que N atores fizeram o filme do Batman. Então eu posso ter o Batman, do Robert Peterson, do George Clooney, ou seja, eu tenho vários atores apontando pro mesmo personagem, beleza? Essa analogia que eu quero dizer é, pra gente, simbólico, é o Batman, o imaginário, Robert Peterson. Nesta analogia esquisita.",
+   "resumo": "Monta uma analogia em que o ator é o imaginário e o personagem é o simbólico, com vários atores apontando para o mesmo papel.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PONTE",
+   "ini": 34.5,
+   "fim": 45.0,
+   "texto": "Ou seja, se eu tivesse falando de um campo puramente imaginário, eu iria substituir o DM pela sua significação. Eu ia vir aqui, ó, e não ia substituir o significante. Eu ia colocar um sentido e um significado aqui.",
+   "resumo": "Explica que, no campo puramente imaginário, o significante seria trocado por um sentido fixo.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 45.0,
+   "fim": 55.8,
+   "texto": "O desejo materno é que o Neymar nunca mais jogue futebol. Um desejo materno que se fixou em algum lugar. Desejo esse, inclusive, que já foi realizado, porque mal, é só ele não sabe, mas ele já não joga mais. Em",
+   "resumo": "Dá um exemplo de desejo materno fixado num único significado, para ilustrar a fixação.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 55.8,
+   "fim": 85.2,
+   "texto": "outras palavras, se você fixa um significado, se ao invés de você trabalhar com isso, que o Lacan chama de incógnita, você faz uma produção simbólica, é aí que entra Beahum, quer dizer que você não está mais lidando a partir do campo imaginário. Você vai passar a lidar pelo campo simbólico. Por quê? Se toda vez que eu for significar o Batman, eu procurar o Robert Peterson, daqui a X anos ele não vai estar conseguindo andar de velho. E aí eu não vou ter como... Ele ficou doente, ele está fazendo outro filme. Seja lá o que for, eu não vou conseguir preencher com esse lugar. Ou",
+   "resumo": "Diz que tratar o desejo materno como incógnita leva ao simbólico e evita depender de um único ator.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 85.2,
+   "fim": 100.0,
+   "texto": "seja, eu preciso, ao invés de trabalhar no campo imaginário, não me interessa que é o Robert Peterson. O foco vai passar a ser o Batman. E a partir do Batman, ao invés de eu fixar em um só, eu vou poder fixar. Não, Robert Peterson só não pode, então eu vou chamar outro.",
+   "resumo": "Conclui que o foco passa a ser o personagem, e outro ator pode ser chamado quando um não puder.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "LACANIANDO / por Felipe Teles / METAFORA / falo -> Produgao / DM / @felipetelespsi / lacaniando.com.br / DAA",
+ "gancho_fala": "Então vem comigo, pensa o seguinte, vamos falar de Batman.",
+ "legenda": {
+  "texto": "Trecho do grupo de estudos - Fundamentos em Lacan | Ilíada que acontece quinzenalmente, segunda feira, 18h.\n\nEstamos estudando Estruturas clínicas em Lacan e nesse encontro falamos sobre a metáfora paterna e começo da diferença de falo simbólico e falo imaginário.\n\nMais informações: chamem na DM\n\nWWW.LACANIANDO.COM.BR",
+  "blocos": [
+   {
+    "b": "PUBLI",
+    "texto": "Trecho do grupo de estudos - Fundamentos em Lacan | Ilíada que acontece quinzenalmente, segunda feira, 18h."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Estamos estudando Estruturas clínicas em Lacan e nesse encontro falamos sobre a metáfora paterna e começo da diferença de falo simbólico e falo imaginário."
+   },
+   {
+    "b": "CTA",
+    "texto": "Mais informações: chamem na DM"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "WWW.LACANIANDO.COM.BR"
+   }
+  ],
+  "acrescenta": "Situa o trecho num grupo de estudo sobre estruturas clínicas, metáfora paterna e falo simbólico e imaginário.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Mais informações: chamem na DM"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

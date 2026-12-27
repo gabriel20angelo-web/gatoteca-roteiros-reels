@@ -1,0 +1,165 @@
+{
+ "id": "ref-felipetelespsi-DWAKJixiSvT",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DWAKJixiSvT",
+ "url": "https://www.instagram.com/reel/DWAKJixiSvT/",
+ "data": "2026-03-17",
+ "duracao_s": 54.3,
+ "palavras": 162,
+ "visualizacoes": 6845,
+ "curtidas": 181,
+ "comentarios": 5,
+ "seguidores_perfil": 24000,
+ "razao": 0.6676,
+ "alcance": 0.2852,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "psicanalise",
+  "inconsciente"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Questiona como alguém pode se identificar com outro e ainda ser singular, usando o nome próprio.",
+ "tese": "A identificação é impossível em última essência, porque ser idêntico apagaria a singularidade, e o nome próprio é o que marca a diferença.",
+ "crenca_contestada": "Que identificar-se com alguém signifique ser idêntico a ele.",
+ "virada": null,
+ "exemplo_central": "os quatro Felipes da escola, distinguidos pelo sobrenome",
+ "forma_central": "OPO-4 | Identificar-se e ser idêntico parecem iguais, mas o nome marca a diferença.",
+ "conceitos": [
+  "identificação",
+  "nome-próprio",
+  "traço-unário",
+  "significante"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 29.0,
+   "texto": "Se eu vir para alguém e falar assim, fulano é idêntico a mim, aí eu perguntaria, então o que garante que ele não é você, já que vocês são idênticos? Se você tem uma identificação a um alguém, como que você é você? Como que você marca?",
+   "resumo": "Pergunta como alguém idêntico a outro poderia ser ele mesmo.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 29.0,
+   "fim": 58.0,
+   "texto": "Lacan dá vários exemplos, mas um dos exemplos que o Lacan vai colocar no tracionário é o nome próprio, porque é um nome que tem a sua relação com um certo tipo de unidade, mas ele marca uma diferença. O nome é o que marca uma diferença.",
+   "resumo": "Traz o nome próprio, em Lacan, como marca de diferença dentro de uma unidade.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "RELATO",
+   "ini": 58.0,
+   "fim": 92.0,
+   "texto": "Quando eu estava na escola, tinham quatro felipes. Ou seja, nós somos idênticos um ao outro. Nós precisávamos marcar uma diferença. A gente era chamado sempre pelo sobrenome. Então, o tracionário, ao de se identificar com o tracionário, isso não está se identificando a um significante. Porque a identificação, em sua última essência, é impossível. Como",
+   "resumo": "Conta que havia quatro Felipes na escola e eram chamados pelo sobrenome.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "REFL",
+   "ini": 92.0,
+   "fim": 100.0,
+   "texto": "você garante a singularidade a partir do momento da identificação? Simples assim.",
+   "resumo": "Fecha com a pergunta de como garantir a singularidade na identificação.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "A identificacao é possivel? / @felipetelespsi / seeuviropraalguemefaloassim / Como vocéé vocé? / GRUPO DEESTUDOSSIGNIFICANTES / Como vocé é voce?",
+ "gancho_fala": "Se eu vir para alguém e falar assim, fulano é idêntico a mim, aí eu perguntaria, então o que garante que ele não é você, já que vocês são idênticos?",
+ "legenda": {
+  "texto": "Qual a diferença de falar em identificação, identidade ou idêntico?\n\nSe estamos identificados em alguém como nós somos nós?\n\nSerá que usamos identificação é alienação como sinônimos?\n\nPor que não faz sentido falar em identificação \"ao pai\", \"a mãe\" ou \"ao irmão\"??\n\nSe identificar ao ideal é se identificar consigo mesmo...\"melhor\"?\n\nTem diferente se a identificação é ao objeto ou ao significante??\n\nTantas perguntas....\n\nReferências:\n\n- Seminario 9 -  A identificação\n\nCharge do maravilhoso @umsabadoqualquer",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Qual a diferença de falar em identificação, identidade ou idêntico?"
+   },
+   {
+    "b": "PERG",
+    "texto": "Se estamos identificados em alguém como nós somos nós?"
+   },
+   {
+    "b": "PERG",
+    "texto": "Será que usamos identificação é alienação como sinônimos?"
+   },
+   {
+    "b": "PERG",
+    "texto": "Por que não faz sentido falar em identificação \"ao pai\", \"a mãe\" ou \"ao irmão\"??"
+   },
+   {
+    "b": "PERG",
+    "texto": "Se identificar ao ideal é se identificar consigo mesmo...\"melhor\"?"
+   },
+   {
+    "b": "PERG",
+    "texto": "Tem diferente se a identificação é ao objeto ou ao significante??"
+   },
+   {
+    "b": "PERG",
+    "texto": "Tantas perguntas...."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Referências:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "- Seminario 9 -  A identificação"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Charge do maravilhoso @umsabadoqualquer"
+   }
+  ],
+  "acrescenta": "Multiplica as perguntas sobre identificação, alienação e ideal, e cita o Seminário 9.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

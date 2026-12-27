@@ -1,0 +1,120 @@
+{
+ "id": "ref-nataliadadaltopsi-DVo8FMfqIMT",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DVo8FMfqIMT",
+ "url": "https://www.instagram.com/reel/DVo8FMfqIMT/",
+ "data": "2026-03-08",
+ "duracao_s": 74.9,
+ "palavras": 236,
+ "visualizacoes": 42891,
+ "curtidas": 1108,
+ "comentarios": 21,
+ "seguidores_perfil": 457000,
+ "razao": 1.0096,
+ "alcance": 0.0939,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "ANA",
+ "gancho_tipo": "ordem_alerta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ANAL",
+   "ini": 0.0,
+   "fim": 33.5,
+   "texto": "Eu vou te mostrar uma imagem e preciso que você encontre rápido três coisas com a cor roxo. Conseguiu encontrar? E agora me diz, você lembra do que era amarelo? Provavelmente não, né? E não é porque você é distraída, é porque o seu cérebro não foi feito para ver tudo. Ele foi feito para filtrar. Quando eu te mando procurar roxo, a sua atenção ignora o resto. O amarelo continua ali, mas ele deixa de existir para você. E",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PONTE",
+   "ini": 33.5,
+   "fim": 48.7,
+   "texto": "é exatamente isso que acontece nos relacionamentos. Se você entra procurando uma prova de traição, você provavelmente vai achar. Se você já acredita que ninguém presta, o seu cérebro vai virar um detector de defeitos.",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 48.7,
+   "fim": 75.8,
+   "texto": "E o nome disso na psicologia é viés de confirmação. A gente seleciona as informações que confirmam aquilo que a gente já acredita que é verdade. O problema não é só o que o outro faz, é o filtro que você usa para interpretar. Como na imagem, não é que o amarelo não exista, é porque você decidiu procurar só o que era roxo.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 75.8,
+   "fim": 92.8,
+   "texto": "O que eu quero te ensinar é que quando você muda o foco, você muda toda a experiência dessa relação. Porque relacionamento não é só sobre quem está na sua frente. É sobre o que você decide buscar e enxergar. Se",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 92.8,
+   "fim": 100.0,
+   "texto": "você quer aprender outras técnicas da psicologia para ter um relacionamento saudável, já me segue aqui.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Nada é tao / nossos sonhoe / nosso,quanto / nossos sonhos",
+ "gancho_fala": "Eu vou te mostrar uma imagem e preciso que você encontre rápido três coisas com a cor roxo.",
+ "legenda": {
+  "texto": "TE EXPLICO AQUI ⬇️ \n\nO viés de confirmação não é místico nem só “força do pensamento”. \n\nQuando alguém acredita, que será traída, ela começa a prestar mais atenção em qualquer sinal que pareça confirmar isso. \n\nA pessoa passa a vigiar mais, questionar demais, desconfiar, cobrar provas constantes de amor e criar um clima de tensão na relação.\n\nCom o tempo, essa pressão desgasta e pode gerar afastamento do parceiro. E aí surge a confirmação: “eu sabia que isso ia acontecer”.\n\nPra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Pra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": [
+  "psicologia-cognitiva"
+ ]
+}

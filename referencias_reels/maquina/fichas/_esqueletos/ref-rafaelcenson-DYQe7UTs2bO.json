@@ -1,0 +1,118 @@
+{
+ "id": "ref-rafaelcenson-DYQe7UTs2bO",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DYQe7UTs2bO",
+ "url": "https://www.instagram.com/reel/DYQe7UTs2bO/",
+ "data": "2026-05-12",
+ "duracao_s": 101.1,
+ "palavras": 304,
+ "visualizacoes": 5805,
+ "curtidas": 350,
+ "comentarios": 77,
+ "seguidores_perfil": 192000,
+ "razao": 0.3742,
+ "alcance": 0.0302,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [],
+ "abordagens": [],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 4.6,
+   "texto": "Aceitar parecer estúpido é o melhor sinal de que você será uma pessoa competente.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 4.6,
+   "fim": 35.2,
+   "texto": "Eu acho que as pessoas que vêm para a internet, assim como eu, e têm uma reputação de que elas gostariam de ser inteligentes, que elas se dedicaram a carreiras inteligentes como medicina, odontologia, artes, literatura, elas são as pessoas com mais dificuldade de desenvolverem as capacidades necessárias para serem percebidas como inteligentes na internet. Elas podem ser muito inteligentes fora da internet, mas para virem para a internet elas precisam desenvolver outras habilidades e principalmente a habilidade de passar um pouco de vergonha em público enquanto elas não encontram a própria voz. Esse",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "RELATO",
+   "ini": 35.2,
+   "fim": 53.6,
+   "texto": "inclusive é o desafio meu pessoal de fazer esse tipo de vídeo curto. Eu acho que eu ainda não encontrei exatamente a maneira como me comunicar com vocês por meio desses vídeos curtos. Eu já sei fazer isso por textos ou por vídeos extremamente longos, mas os vídeos curtos ainda são um mistério para mim.",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 53.6,
+   "fim": 78.9,
+   "texto": "Eu acho que as crianças, por exemplo, elas aprendem muito mais rapidamente porque elas não têm uma reputação para defender. Mas nós, quando nós começamos a produzir conteúdo na internet, nós queremos defender a nossa reputação. Nós não queremos que as pessoas nos entendam de uma maneira errada. Nós queremos que elas nos percebam por quem nós realmente somos. Mas no fundo elas só têm isso aqui para interpretar e o resto fica para a imaginação delas.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 78.9,
+   "fim": 100.0,
+   "texto": "Então a sua capacidade de tolerar longos períodos de mediocridade, de estupidez e passar um pouco de vergonha talvez seja o melhor sinal de que você vai ser uma pessoa muito competente e que você se interessa de fato pelos produtos e conteúdos que você faz. Bom, é o que eu acho. Não espero ter falado nenhuma estupidez. Bom, é o que eu acho.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "AKG",
+ "gancho_fala": "Aceitar parecer estúpido é o melhor sinal de que você será uma pessoa competente.",
+ "legenda": {
+  "texto": "Eu escrevi um texto mais longo sobre esse assunto. Se você quiser ler, comente “sim” para receber. É gratuito.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Eu escrevi um texto mais longo sobre esse assunto. Se você quiser ler, comente “sim” para receber. É gratuito."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

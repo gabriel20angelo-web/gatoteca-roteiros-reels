@@ -1,0 +1,100 @@
+{
+ "id": "ref-psimyrelaferracini-CljHIkpgIyh",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "CljHIkpgIyh",
+ "url": "https://www.instagram.com/reel/CljHIkpgIyh/",
+ "data": "2022-11-29",
+ "duracao_s": 31.0,
+ "palavras": 78,
+ "visualizacoes": 3794,
+ "curtidas": 258,
+ "comentarios": 1,
+ "seguidores_perfil": 55000,
+ "razao": 0.1626,
+ "alcance": 0.069,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "sofrimento-emocional",
+  "mudanca-de-vida",
+  "tempo-e-envelhecimento"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Reflexão sobre aprendizados dolorosos da vida e sobre a caminhada que, mesmo assim, costuma valer a pena.",
+ "tese": "Com a vida aprendemos coisas dolorosas, como que crescer dói e as coisas raramente saem como queremos, mas a caminhada geralmente vale a pena.",
+ "crenca_contestada": null,
+ "virada": "Depois de listar aprendizados dolorosos, o Reel diz que a caminhada geralmente vale a pena.",
+ "exemplo_central": "os aprendizados dolorosos ao longo da vida",
+ "forma_central": "OPO-3 | Aprender dói e a dor é necessária, mas a caminhada geralmente vale a pena.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 67.9,
+   "texto": "Quanto mais vamos vivendo, mais vamos sendo capazes de aprender algumas coisas. Mesmo que doa, aprendemos que às vezes as pessoas não nos dão a mesma importância que damos a elas. Aprendemos que as coisas raramente acontecem como e quando desejamos. Aprendemos também que crescer dói e que infelizmente a dor é necessária.",
+   "resumo": "Enumera aprendizados dolorosos: importâncias desiguais, desejos que não se realizam no tempo esperado, crescimento e dor.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "VALID",
+   "ini": 67.9,
+   "fim": 100.0,
+   "texto": "Mas mesmo assim, continuamos a caminhada da vida, que é cheia de altos e baixos, mas na grande maioria das vezes vale muito a pena.",
+   "resumo": "Valida seguir adiante, pois a vida tem altos e baixos mas costuma compensar.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "quanto mais vamos vivendo / aprender algumas coisas",
+ "gancho_fala": "Quanto mais vamos vivendo, mais vamos sendo capazes de aprender algumas coisas.",
+ "legenda": {
+  "texto": "ao longo da vida vamos sendo capazes de aprender algumas coisas, nem todos os aprendizados são prazerosos, mas todo são necessários ☁️",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "ao longo da vida vamos sendo capazes de aprender algumas coisas, nem todos os aprendizados são prazerosos, mas todo são necessários ☁️"
+   }
+  ],
+  "acrescenta": "Reforça que nem todo aprendizado é prazeroso, mas todos são necessários.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

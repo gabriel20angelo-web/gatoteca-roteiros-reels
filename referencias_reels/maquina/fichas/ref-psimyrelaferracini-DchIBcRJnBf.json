@@ -1,0 +1,159 @@
+{
+ "id": "ref-psimyrelaferracini-DchIBcRJnBf",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DchIBcRJnBf",
+ "url": "https://www.instagram.com/reel/DchIBcRJnBf/",
+ "data": "2026-08-26",
+ "duracao_s": 102.4,
+ "palavras": 288,
+ "visualizacoes": 31162,
+ "curtidas": 3,
+ "comentarios": 12,
+ "seguidores_perfil": 55000,
+ "razao": 1.3358,
+ "alcance": 0.5666,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "autoestima",
+  "apego-e-dependencia-afetiva",
+  "emocoes-e-corpo"
+ ],
+ "abordagens": [
+  "neurociencia",
+  "psicologia-social"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica que a rejeição ativa áreas da dor física e pede cuidado para não fazer do outro o juiz do seu valor.",
+ "tese": "A rejeição dói mais quando tomamos a escolha do outro como sentença sobre nosso valor.",
+ "crenca_contestada": "Que ser rejeitada significa não ser suficiente.",
+ "virada": null,
+ "exemplo_central": "a rejeição lida como sentença de valor",
+ "forma_central": "LIG-1 | Ler a rejeição como prova de insuficiência aumenta a dor dela.",
+ "conceitos": [
+  "rejeicao-social"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 6.2,
+   "texto": "A rejeição dói ainda mais quando enxergamos a escolha do outro como uma sentença do nosso próprio valor.",
+   "resumo": "Afirma que a dor aumenta quando a escolha alheia vira julgamento de valor.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 6.2,
+   "fim": 20.5,
+   "texto": "Quando nos sentimos rejeitados por alguém, por muitas vezes, vamos para a conclusão de que como esse outro não nos escolheu, então não somos o suficiente. E é exatamente aí que a rejeição ganha um peso e um significado muito maior. No",
+   "resumo": "Descreve a conclusão de não ser suficiente que dá peso à rejeição.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "DADO",
+   "ini": 20.5,
+   "fim": 44.1,
+   "texto": "livro social do Matthew Lieberman, ele traz a ideia de que como nosso cérebro leva a sério as nossas conexões sociais. E que sentimentos como a exclusão e a rejeição podem ativar no nosso cérebro áreas relacionadas ao processamento da dor física. Ou seja, não é estranho então que a rejeição seja sentida de uma forma tão visceral e tenha um peso tão significativo quando a sentimos. E",
+   "resumo": "Cita um livro sobre cérebro social e a rejeição ativando áreas ligadas à dor física.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "RESS",
+   "ini": 44.1,
+   "fim": 50.3,
+   "texto": "por sermos seres sociais, o olhar e as percepções do outro irão nos atravessar, isso faz parte.",
+   "resumo": "Admite que o olhar do outro nos atinge por sermos seres sociais.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "APLIC",
+   "ini": 50.3,
+   "fim": 72.2,
+   "texto": "Mas é importante que a gente tome cuidado para que a gente não se torne refém daquilo que o outro pensa e escolhe. Porque senão a nossa percepção a respeito de nós mesmas acaba dependendo desse movimento do outro. E aí a aprovação se torna uma prova do nosso valor, enquanto a rejeição se torna uma sentença de que não somos o suficiente.",
+   "resumo": "Alerta para não depender do outro para o valor próprio, entre aprovação e rejeição.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "PUBLI",
+   "ini": 72.2,
+   "fim": 87.5,
+   "texto": "Social é um dos quatro livros do Box Conexões da editora Mevi Books, que reúne obras inéditas no Brasil, que através da psicologia e neurociência nos faz refletir sobre como as nossas relações, conexões e o senso de pertencimento atravessam o nosso bem-estar.",
+   "resumo": "Divulga a coleção de livros de psicologia e neurociência da editora.",
+   "funcao": "vender",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 7,
+   "b": "CTA",
+   "ini": 87.5,
+   "fim": 100.0,
+   "texto": "E vocês podem ter acesso ao Box Conexões através do link que está na minha bio. Agora me conta, o quanto da forma como você se enxerga depende de se sentir escolhida por esse outro? Obrigado.",
+   "resumo": "Indica o link na bio e pergunta quanto o autoolhar depende de ser escolhida.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "MatthewD.Lieberman / Social / A rejeicao doi / ainda mais quando",
+ "gancho_fala": "A rejeição dói ainda mais quando enxergamos a escolha do outro como uma sentença do nosso próprio valor.",
+ "legenda": {
+  "texto": "Tenha acesso ao Box Conexões da @editoramevbooks pelo link da bio 💚 \n\n*publicidade",
+  "blocos": [
+   {
+    "b": "PUBLI",
+    "texto": "Tenha acesso ao Box Conexões da @editoramevbooks pelo link da bio 💚"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "*publicidade"
+   }
+  ],
+  "acrescenta": "Sinaliza a publicidade e direciona ao box de livros pelo link da bio.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "neurociencia"
+ ]
+}

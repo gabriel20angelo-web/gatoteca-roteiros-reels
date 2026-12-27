@@ -1,0 +1,123 @@
+{
+ "id": "ref-nataliadadaltopsi-DbJOgTRRn8s",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DbJOgTRRn8s",
+ "url": "https://www.instagram.com/reel/DbJOgTRRn8s/",
+ "data": "2026-07-23",
+ "duracao_s": 60.0,
+ "palavras": 231,
+ "visualizacoes": 57639,
+ "curtidas": 1566,
+ "comentarios": 27,
+ "seguidores_perfil": 457000,
+ "razao": 1.3567,
+ "alcance": 0.1261,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "agradar-os-outros",
+  "relacionamento-amoroso",
+  "autoestima"
+ ],
+ "abordagens": [
+  "autoajuda"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "ordem_alerta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Em entrevista, a psicóloga alerta sobre se moldar para agradar em encontros e conta como fez diferente.",
+ "tese": "Pare de ir a encontros querendo agradar o outro, pois você se anula e não consegue ser você mesmo.",
+ "crenca_contestada": "Em um encontro é preciso agradar a outra pessoa.",
+ "virada": "Passa do alerta para o relato pessoal do encontro leve que acabou em casamento.",
+ "exemplo_central": "o primeiro date dela, marcado no caminho do trabalho, no shopping",
+ "forma_central": "UNI | Em encontros, tentar agradar faz você se anular, e o date serve para observar como você age.",
+ "conceitos": [
+  "performance-social",
+  "anulacao-de-si"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 7.8,
+   "texto": "As pessoas, elas têm que parar de ir pra date querendo agradar outra pessoa, gente. É muito difícil. Você",
+   "resumo": "Afirma que as pessoas devem parar de ir a encontros para agradar.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 7.8,
+   "fim": 35.1,
+   "texto": "já começa se anulando ali. Você já começa um possível relacionamento se anulando. Você não consegue ser você mesmo. Você fica performando o tempo todo pra... Se eu falar isso aqui, será que a pessoa vai achar? Será que a pessoa tem essa opinião? E se eu mexer aqui o cabelo, a pessoa vai me olhar desse ângulo que não tá legal. Tenha",
+   "resumo": "Descreve como a pessoa se anula e performa, monitorando cada gesto e opinião.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 35.1,
+   "fim": 58.0,
+   "texto": "muito cuidado em ficar se gerenciando, sabe? A cada comportamento seu pra querer agradar o outro. Então, o date, eu acho que é uma experiência social maravilhosa pra você ver como você se comporta. Se você fica se moldando pra agradar muito o outro. Ou se não. Ou se você consegue relaxar.",
+   "resumo": "Sugere usar o date para observar se você se molda ou relaxa.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "RELATO",
+   "ini": 58.0,
+   "fim": 100.0,
+   "texto": "Você tem que fazer igual a mim. O meu primeiro date, o único date, graças a Deus. Eu marquei de encontrar com a pessoa num trabalho que eu já ia fazer. Já tinha que ir pra um lugar. Eu falei assim, quer me encontrar lá? Peguei o treco falando, tô indo pro trabalho, não tô indo pro date. A gente foi no shopping comer um treco qualquer na praça de alimentação. Depois eu fui trabalhar, a pessoa ficou me seguindo. E foi isso. Foi maravilhoso. Ficou me seguindo, ótimo. Estamos casados até hoje. Ficou me solta, galera.",
+   "resumo": "Conta o próprio primeiro encontro, marcado a caminho do trabalho, que levou ao casamento.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  }
+ ],
+ "gancho_tela": "Sair para um date é uma / otima experiencia social / as pessoas elas tem / que parar de ir pra date / querendo agradar a outra / pessoa gente é muito dificil",
+ "gancho_fala": "As pessoas, elas têm que parar de ir pra date querendo agradar outra pessoa, gente.",
+ "legenda": {
+  "texto": "Natalia Dadalto analisa relações tóxicas, episódio #049 do #TodoDiacomBetaBoechat com a participação de @nataliadadaltopsi! Tá lá no meu canal Beta Boechat no Youtube!",
+  "blocos": [
+   {
+    "b": "PUBLI",
+    "texto": "Natalia Dadalto analisa relações tóxicas, episódio #049 do #TodoDiacomBetaBoechat com a participação de @nataliadadaltopsi! Tá lá no meu canal Beta Boechat no Youtube!"
+   }
+  ],
+  "acrescenta": "Só situa o trecho como parte de um episódio de podcast em outro canal.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

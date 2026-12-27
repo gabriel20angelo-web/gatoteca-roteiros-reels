@@ -1,0 +1,112 @@
+{
+ "id": "ref-nataliadadaltopsi-DVww6e8RByF",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DVww6e8RByF",
+ "url": "https://www.instagram.com/reel/DVww6e8RByF/",
+ "data": "2026-03-11",
+ "duracao_s": 51.4,
+ "palavras": 149,
+ "visualizacoes": 49669,
+ "curtidas": 439,
+ "comentarios": 15,
+ "seguidores_perfil": 457000,
+ "razao": 1.1691,
+ "alcance": 0.1087,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "RES",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 1
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 7.4,
+   "texto": "Eu recebo muito essa pergunta aqui e existem dois caminhos possíveis. O",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ITEM",
+   "ini": 7.4,
+   "fim": 52.3,
+   "texto": "primeiro é, ele namora com você e nunca postou nada com você, mesmo tendo ali um Instagram mais ou menos ativo, né, que posta algumas coisas da vida dele, e você sente que ele tá te escondendo, né, tá reservando demais essa relação, não quer que os outros saibam que você existe. E aí te causa uma insegurança porque ele não está te passando confiança necessária.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 52.3,
+   "fim": 96.6,
+   "texto": "O outro lado é, ele já postou foto com você, né, mas ele não é um cara muito ativo, ele não é de postar muito, mas todo mundo sabe que você existe, a família, né, ele reposta algumas coisas, ele tá ali, e você quer que ele poste demais, você quer que ele seja como você idealizou, faça mil declarações no Instagram pra todo mundo ver.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 96.6,
+   "fim": 100.0,
+   "texto": "Então tem esses dois lados.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Mandasuadornoamor / Elenaopostafotoscomigo",
+ "gancho_fala": "Eu recebo muito essa pergunta aqui e existem dois caminhos possíveis.",
+ "legenda": {
+  "texto": "Qual dos 2 é o seu caso? ⬇️\n\nPra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅\n\n#relacionamentosaudavel #terapiadecasal #ciumes #dependenciaemocional",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Pra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#relacionamentosaudavel #terapiadecasal #ciumes #dependenciaemocional"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

@@ -1,0 +1,140 @@
+{
+ "id": "ref-felipetelespsi-DIPgDn2J4E6",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DIPgDn2J4E6",
+ "url": "https://www.instagram.com/reel/DIPgDn2J4E6/",
+ "data": "2025-04-09",
+ "duracao_s": 101.1,
+ "palavras": 230,
+ "visualizacoes": 7894,
+ "curtidas": 236,
+ "comentarios": 2,
+ "seguidores_perfil": 24000,
+ "razao": 0.7699,
+ "alcance": 0.3289,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "tecnica-clinica",
+  "lacan-e-conceitos-lacanianos",
+  "transtornos-e-diagnosticos"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Ensina a escutar o que o paciente diz como resultado de uma construção, procurando de onde vem, em vez de aceitá-lo como verdade.",
+ "tese": "Tomar o dito do paciente como conclusão, e não como premissa, obriga o analista a buscar as premissas e evita que ele fique preso na neurose.",
+ "crenca_contestada": "Que o que o paciente diz seja uma verdade da qual se parte.",
+ "virada": "Pergunta se tomar o dito como premissa não seria entender rápido demais.",
+ "exemplo_central": "o paciente que chega dizendo que está viciado em sexo",
+ "forma_central": "ESC-1 | Se o dito é tomado como conclusão, então é preciso buscar suas premissas.",
+ "conceitos": [
+  "conclusão-e-premissa",
+  "sintoma",
+  "neurose"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MEC",
+   "ini": 0.0,
+   "fim": 28.3,
+   "texto": "Do ponto de vista da neurose, se a gente toma obrigatoriamente todos os ditos de um paciente neurótico como conclusão, isso nos força a entender isso do ponto de vista lógico, logo a gente procura dentro dessa conclusão as suas premissas. Nesse sentido, a gente pode brincar como se eu estivesse escutando um paciente pela via da conclusão, logo pela via de uma articulação simbólica. Se",
+   "resumo": "Propõe escutar o dito como conclusão e procurar as premissas por articulação simbólica.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 28.3,
+   "fim": 43.0,
+   "texto": "eu tomo o que um paciente fala como premissa, isso significa que eu estou tomando isso como uma certa verdade. Eu posso dizer que tomando como conclusão eu não estou entendendo rápido demais?",
+   "resumo": "Questiona se tomar o dito como premissa é entender rápido demais.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 43.0,
+   "fim": 56.5,
+   "texto": "O paciente chega e diz, estou com problemas, estou viciado em sexo. O que significa tomar isso como conclusão? O que eu vou ser obrigado a procurar dentro do texto clínico?",
+   "resumo": "Exemplifica com o paciente viciado em sexo e pergunta o que buscar no texto clínico.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 56.5,
+   "fim": 78.3,
+   "texto": "Ao perceber o eu como uma construção de uma conclusão, me obriga a tentar entender quais são as suas premissas. Outra coisa que eu uso como conclusão, o sintoma. o sintoma como conclusão me obriga a entender quais são suas premissas tudo isso que aparece num texto como uma resposta senão",
+   "resumo": "Diz que o eu e o sintoma como conclusão obrigam a procurar as premissas.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ARG",
+   "ini": 78.3,
+   "fim": 100.0,
+   "texto": "eu vou tomar isso como uma verdade absoluta sou viciado em sexo logo fulano de tal me abandonou logo perdi o meu emprego eu estou neurótico junto com ele estou preso na neurose dele só escutando os efeitos daquele dito e não entendendo uma construção de onde aquilo veio",
+   "resumo": "Alerta que tomar como verdade absoluta deixa o analista preso na neurose, ouvindo só efeitos.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "ofelipetelespsi / PREMISSAECONCLUSAONA / ESCUTACLINICA? / cofelipetelespsi",
+ "gancho_fala": "Do ponto de vista da neurose, se a gente toma obrigatoriamente todos os ditos de um paciente neurótico como conclusão, isso nos força a entender isso do ponto de vista lógico, logo a gente procura dentro dessa conclusão as suas premissas.",
+ "legenda": {
+  "texto": "Corte do Grupo de Lógica de segunda às 19h.\n\nDiscussões do usa DAS lógicas na clinica Lacaniana\n\n🎥@fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Corte do Grupo de Lógica de segunda às 19h."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Discussões do usa DAS lógicas na clinica Lacaniana"
+   },
+   {
+    "b": "CTA",
+    "texto": "🎥@fernandaestessi"
+   }
+  ],
+  "acrescenta": "Situa o corte no grupo de Lógica e o tema, lógicas na clínica lacaniana.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "🎥@fernandaestessi"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

@@ -1,0 +1,731 @@
+{
+  "lente": "raposa",
+  "versao": 2,
+  "data": "2026-12-17",
+  "feita_por": "OS O5 LENTES DESENHO (juízo opus medium) + OS O5 D3 (campos do gerador, 17/12)",
+  "formato": "E:/PerfilGabriel/referencias_reels/acervo/lentes/LEIA_LENTE.md",
+  "nota_da_lente": "E:/PerfilGabriel/referencias_reels/acervo/lentes/raposa/nota.md",
+  "regra_desta_lente": "Reproduz o que o código faz hoje com --linha raposa. Cada valor pronto traz o script e a linha de onde saiu. O que o código não decide (a nota por script) vem como proposto. O guia é o GUIA de estilo da Raposa; nada do Cartão Allos entra aqui.",
+  "pontos": {
+    "publico_e_naturezas": {
+      "publico_no_codigo": {
+        "estado": "pronto",
+        "valor": {
+          "esquema": "publico da ficha gerada é leigo ou psicólogo (binário)",
+          "uso_no_gerador": "nenhum filtro: o sorteio e o dossiê não leem o público; o GUIA manda falar a leigo"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/esquema/ficha_gerada.schema.json",
+            "onde": "linha 20, enum publico"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/esquema/ficha.schema.json",
+            "onde": "linha 38, enum publico"
+          }
+        ]
+      },
+      "publico_alvo": {
+        "estado": "pronto",
+        "valor": "leigo",
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/plano/acervo_geral_1312/PLANO_ACERVO_GERAL.md",
+            "onde": "seção 2.11, tabela das quatro lentes, linha raposa"
+          }
+        ]
+      },
+      "publico_aceito_na_faceta": {
+        "estado": "proposto",
+        "valor": {
+          "faceta": "publico",
+          "aceitos": [
+            "leigo"
+          ],
+          "meio_ponto": [
+            "paciente",
+            "leitor_ou_cinefilo",
+            "misto"
+          ],
+          "sem_ponto": [
+            "estudante",
+            "psicologo_iniciante",
+            "psicologo_estabelecido",
+            "adolescente"
+          ]
+        },
+        "porque": "O código não pontua público; a nota por script precisa de uma regra. Paciente e leitor ficam com meio ponto porque a Raposa fala a eles sem trocar a voz; público de colega não derruba (a ideia pode servir), só não soma."
+      },
+      "naturezas_aceitas": {
+        "estado": "pronto",
+        "valor": {
+          "aceitas": [
+            "reflexao",
+            "obra"
+          ],
+          "faceta_lida": "natureza",
+          "observacao": "leitura de obra da tabela 2.11 é obra no vocabulário de natureza; o gerador de hoje não filtra natureza, o valor serve à nota"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/plano/acervo_geral_1312/PLANO_ACERVO_GERAL.md",
+            "onde": "seção 2.11, tabela das quatro lentes, linha raposa (reflexão; leitura de obra)"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/registro/vocabulario_v2.json",
+            "onde": "facetas.natureza"
+          }
+        ]
+      }
+    },
+    "pesos_e_riscos": {
+      "nota_raposa_de_hoje": {
+        "estado": "pronto",
+        "valor": {
+          "onde": "campo notas.raposa da ficha (0 a 5, inteiro) e 407 linhas da tabela aproveitamento com lente raposa, escritas por IA (categorias/raposa.jsonl@2026-12-11)",
+          "destino": "ficam como estão (plano 2.11); a nota por script vai ao lado, com versao própria"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/esquema/ficha.schema.json",
+            "onde": "linhas 33 a 37, notas.raposa"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/acervo.sqlite",
+            "onde": "tabela aproveitamento, lente raposa, 407 linhas (contadas em 17/12)"
+          }
+        ]
+      },
+      "pesos_de_tema": {
+        "estado": "proposto",
+        "valor": {
+          "faceta": "temas",
+          "padrao": 1.0,
+          "excecoes": {}
+        },
+        "porque": "O código não pesa tema (o sorteio é uniforme, sortear.py linha 269). Peso 1,00 para todo tema mantém o comportamento; o peso medido virá do efeito do tema em views_z (efeitos.py, plano 2.9) quando ele pedir."
+      },
+      "riscos_barrados": {
+        "partidario": {
+          "estado": "proposto",
+          "valor": {
+            "na_nota": "derruba",
+            "no_roteiro": "sem script hoje; primeira revisão dele"
+          },
+          "porque": "Faceta risco já existe com esse valor; a Raposa fala a leigo sobre a psique e não toma partido. Não há linha do código que barre isso."
+        },
+        "acusacao_a_pessoa_real": {
+          "estado": "proposto",
+          "valor": {
+            "na_nota": "derruba",
+            "no_roteiro": "sem script hoje"
+          },
+          "porque": "Mesmo motivo: o Reel que acusa pessoa real não serve de molde para um canal autoral."
+        },
+        "caso_clinico": {
+          "estado": "proposto",
+          "valor": {
+            "na_nota": "derruba",
+            "no_roteiro": "o conferir_pd --publico roda em toda ficha e barra os graves"
+          },
+          "porque": "conferir_roteiro.py roda checar_pd sem olhar a linha (linhas 100 a 116 e 243); como faceta de nota, derrubar caso clínico é escolha a confirmar."
+        },
+        "cta_no_fecho": {
+          "estado": "pronto",
+          "valor": {
+            "regra": "fecho sem CTA (ROT-4): bloco CTA ou PUBLI barra",
+            "no_roteiro": "barra"
+          },
+          "fonte": [
+            {
+              "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+              "onde": "linhas 162 a 167, checar_rot4, só se linha == raposa"
+            }
+          ]
+        }
+      }
+    },
+    "regras_de_escrita": {
+      "canal_e_guia": {
+        "estado": "pronto",
+        "valor": {
+          "canal": "Raposa Analítica",
+          "guia": "C:/Users/gabri/ferramentas_producao/preferencias/manual/GUIA_DE_ESTILO.md",
+          "nao_herda": "o Cartão Allos não vale aqui"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/montar_regras.py",
+            "onde": "linha 6, GUIA"
+          }
+        ]
+      },
+      "regras": {
+        "estado": "pronto",
+        "valor": {
+          "ids_do_guia_com_teto_de_caracteres": [
+            [
+              "ROT-1",
+              900
+            ],
+            [
+              "ROT-2",
+              300
+            ],
+            [
+              "ROT-3",
+              300
+            ],
+            [
+              "ROT-4",
+              500
+            ],
+            [
+              "ROT-6",
+              600
+            ],
+            [
+              "ROT-8",
+              900
+            ],
+            [
+              "ROT-9",
+              2600
+            ],
+            [
+              "REL-1",
+              900
+            ],
+            [
+              "REL-2",
+              500
+            ],
+            [
+              "REL-4",
+              800
+            ],
+            [
+              "CTX-3",
+              2600
+            ],
+            [
+              "TXT-2",
+              400
+            ]
+          ],
+          "blocos_fixos": [
+            "cacoetes vigiados (CTX-3, aviso)",
+            "fala indireta (preferência de 11/12)",
+            "fora dos acervos (D5)",
+            "o que devolver (ponte primeiro, sem_ponte, fontes com verbatim)"
+          ],
+          "gerado_em": "E:/PerfilGabriel/referencias_reels/maquina/prompts/regras_raposa.md",
+          "molde": "raposa",
+          "guia": "C:/Users/gabri/ferramentas_producao/preferencias/manual/GUIA_DE_ESTILO.md",
+          "ids": {
+            "ROT-1": 900,
+            "ROT-2": 300,
+            "ROT-3": 300,
+            "ROT-4": 500,
+            "ROT-6": 600,
+            "ROT-8": 900,
+            "ROT-9": 2600,
+            "REL-1": 900,
+            "REL-2": 500,
+            "REL-4": 800,
+            "CTX-3": 2600,
+            "TXT-2": 400
+          }
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/montar_regras.py",
+            "onde": "linhas 10 e 11 (RAPOSA), 52 a 58 (FALA_INDIRETA), 60 a 81 (raposa())"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/escrever.py",
+            "onde": "linha 153: o system prompt é regras_<linha>.md"
+          }
+        ]
+      },
+      "teto_de_caracteres": {
+        "estado": "pronto",
+        "valor": {
+          "por_regra": "ver regras.valor.ids_do_guia_com_teto_de_caracteres",
+          "corte": "em fim de frase (. ; :) se cair depois da metade do teto"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/montar_regras.py",
+            "onde": "linhas 38 a 43, cortar()"
+          }
+        ]
+      },
+      "fala": {
+        "estado": "pronto",
+        "valor": {
+          "palavras_por_segundo": 2.86,
+          "teto_s": 179.5,
+          "palavras_teto": 510,
+          "legenda": "REL-4, Comenta <palavra> que eu te mando o vídeo, sem hashtag"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/montar_regras.py",
+            "onde": "linhas 79 e 80"
+          }
+        ]
+      }
+    },
+    "conferidores": {
+      "teto_de_duracao": {
+        "estado": "pronto",
+        "valor": {
+          "segundos": 179.5,
+          "efeito": "barra",
+          "regra": "ROT-8",
+          "modo": "barra"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "linhas 22 e 23 (PAL_S, TETO_RAPOSA) e 123 e 124"
+          }
+        ]
+      },
+      "regra_de_fecho": {
+        "estado": "pronto",
+        "valor": {
+          "barra": "CTA ou PUBLI no fecho (ROT-4)",
+          "avisa": "fecho com conselho ou instrução (RX_CONSELHO nos 3 últimos blocos)",
+          "sem_cta": true
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "linhas 162 a 167 e 212, 224 a 227"
+          }
+        ]
+      },
+      "regra_de_voz": {
+        "estado": "pronto",
+        "valor": {
+          "avisa": "nenhum seu, sua ou a gente ligado a mecanismo (cérebro, memória, corpo...)",
+          "so_nesta_lente": true,
+          "fala_indireta": true
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "linhas 213, 214 e 217 a 230, checar_fala_indireta"
+          }
+        ]
+      },
+      "conferidor_de_acervo": {
+        "estado": "pronto",
+        "valor": {
+          "citacao_jung": "id CO, EP, HE ou TC de 5 dígitos e verbatim achado nos bancos das passadas (pasta Perguntas do Gabriel nunca é lida)",
+          "fonte_externa": "aviso D5",
+          "aspas_sem_fonte": "barra a partir de 6 palavras"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "linhas 18, 24 e 32 a 89"
+          },
+          {
+            "caminho": "C:/Users/gabri/_PASSADAS_CONCEITO_HEURISTICA/separado",
+            "onde": "conceito.tsv, epistemologia.tsv, heuristica.tsv, tema_clinico.tsv"
+          }
+        ]
+      },
+      "comuns_as_duas_linhas": {
+        "estado": "pronto",
+        "valor": [
+          "validar_ficha (esquema e vocabulário)",
+          "conferir_copia (anti-cópia)",
+          "conferir_pd --publico (graves barram)",
+          "maiúscula do texto de tela (TXT-2)",
+          "legenda REL-4 (2.000 a 2.200 caracteres, palavra-chave nos 125, Comenta, sem hashtag)"
+        ],
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "linhas 233 a 247, conferir()"
+          }
+        ]
+      },
+      "cacoetes": {
+        "estado": "pronto",
+        "valor": {
+          "lista": "C:/Users/gabri/ferramentas_producao/anti_vicio/cacoetes.txt",
+          "coluna_da_linha": "ambos ou raposa",
+          "efeito": "aviso CTX-3",
+          "historico": "últimas 5 peças de maquina/historico_raposa.jsonl; mais de 2 com o mesmo formato, forma central, abertura ou fecho avisa",
+          "canais": [
+            "ambos",
+            "raposa"
+          ]
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "linhas 21, 170 a 209 (206: p[0] in ambos, linha)"
+          }
+        ]
+      },
+      "conferidor_de_publico_pd": {
+        "estado": "pronto",
+        "valor": {
+          "comando": "conferir_pd.py --publico",
+          "efeito": "graves barram"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/conferir_roteiro.py",
+            "onde": "conferir(): conferir_pd --publico"
+          }
+        ]
+      }
+    },
+    "lastro": {
+      "vault_teoria": {
+        "estado": "pronto",
+        "valor": {
+          "colecoes": [
+            "jung:verbete (famílias conceito, simbolo, tema-clinico, heuristica, tensao, cotejo)",
+            "jung:passagem",
+            "jung:obra",
+            "jung:tese"
+          ],
+          "pasta_proibida": "perguntas do gabriel",
+          "busca": "pesquisa.py das passadas"
+        },
+        "observacao": "O caminho do vault não vai escrito neste json (o conferidor de lente barra o padrão do vault Teoria em todas as pastas); a fonte é a constante do sortear.py.",
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/sortear.py",
+            "onde": "linhas 21 a 23 (NAV, SEPARADO, VAULT_TEORIA), 26 (PROIBIDA), 38 e 227 a 231"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/dossie.py",
+            "onde": "linhas 26 e 399 a 401, pesquisa_jung"
+          }
+        ]
+      },
+      "fichas_de_referencia": {
+        "estado": "pronto",
+        "valor": {
+          "colecao": "ref",
+          "pasta": "E:/PerfilGabriel/referencias_reels/maquina/fichas"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/sortear.py",
+            "onde": "linhas 19, 169 a 190 (_ref) e 223"
+          }
+        ]
+      },
+      "pool_do_dossie_mistura_os_dois_vaults": {
+        "estado": "pronto",
+        "valor": "o pool da ponte e dos mediadores junta fichas, verbetes de Jung e itens da Prática deliberada para as duas linhas; a lente reproduz isso até o degrau 3",
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/dossie.py",
+            "onde": "linhas 493 a 523, construir_pool (sem olhar a linha)"
+          }
+        ]
+      },
+      "colecoes_do_sorteio": {
+        "estado": "pronto",
+        "valor": [
+          "ref",
+          "jung:verbete",
+          "jung:conceito",
+          "jung:simbolo",
+          "jung:tema-clinico",
+          "jung:heuristica",
+          "jung:tensao",
+          "jung:cotejo",
+          "jung:passagem",
+          "jung:obra",
+          "jung:tese",
+          "tema",
+          "abordagem",
+          "autor",
+          "obra",
+          "gancho",
+          "proprio",
+          "gerado"
+        ],
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/sortear.py",
+            "onde": "COLECOES e RECEITAS (nomes das colecoes que o sorteio de hoje aceita)"
+          }
+        ]
+      }
+    },
+    "receitas_de_sorteio": {
+      "receita": {
+        "estado": "pronto",
+        "valor": {
+          "nome": "raposa",
+          "modo": "par",
+          "colecoes": [
+            "ref",
+            "jung:verbete"
+          ],
+          "peso": "uniforme (secrets.SystemRandom)",
+          "padrao_no_roteiro_do_dia": "raposa"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/sortear.py",
+            "onde": "linhas 31 e 32 (RECEITAS), 269"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/roteiro_do_dia.py",
+            "onde": "linha 15 (RECEITA)"
+          }
+        ]
+      },
+      "outras_receitas_do_codigo": {
+        "estado": "pronto",
+        "valor": {
+          "conversa": [
+            "ref",
+            "ref"
+          ],
+          "jung-par": [
+            "jung:verbete",
+            "jung:verbete"
+          ],
+          "passagem": [
+            "jung:passagem",
+            "ref"
+          ]
+        },
+        "ressalva": "não são de lente nenhuma; servem a --receita à mão. Ficam no sortear.py.",
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/sortear.py",
+            "onde": "linhas 34 a 36"
+          }
+        ]
+      },
+      "outras": {
+        "estado": "pronto",
+        "valor": {
+          "conversa": {
+            "modo": "par",
+            "colecoes": [
+              "ref"
+            ]
+          },
+          "jung-par": {
+            "modo": "par",
+            "colecoes": [
+              "jung:verbete"
+            ]
+          },
+          "passagem": {
+            "modo": "par",
+            "colecoes": [
+              "jung:passagem",
+              "ref"
+            ]
+          }
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/sortear.py",
+            "onde": "RECEITAS"
+          }
+        ]
+      },
+      "estrutura": {
+        "estado": "pronto",
+        "valor": {
+          "canal": "raposa",
+          "restringir": {}
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/producao/roteiros/_vicio_1712/CATALOGO_ESTRUTURA.json",
+            "onde": "os 39 moldes do catalogo"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/producao/roteiros/_vicio_1712/sortear.py",
+            "onde": "sortear_estrutura"
+          }
+        ],
+        "observacao": "restringir vazio = os 39 moldes, como hoje"
+      },
+      "moldes_de_outro_canal": {
+        "estado": "espera",
+        "espera_de": "decisão do Gabriel",
+        "opcoes": [
+          "os 39 moldes do catálogo, como hoje",
+          "só os moldes de Linha Raposa no catálogo (o catálogo marca em \"como_funciona\" qual é de qual linha)"
+        ],
+        "proposta": "Manter os 39 até ele decidir; o sorteio de estrutura não muda o que a Raposa e a Allos fazem hoje."
+      }
+    },
+    "ponte_entre_sementes": {
+      "estrategia": {
+        "estado": "pronto",
+        "valor": {
+          "nome": "jung_pmi",
+          "passos": [
+            "termos em comum pelo tesauro dos dois vaults",
+            "conceitos de Jung tocados por cada semente",
+            "vizinhança no corpus de Jung (PMI por trecho)",
+            "conceito mediador no corpus de Jung",
+            "mediadores do pool",
+            "contraste das teses"
+          ],
+          "linha_nao_muda_nada": true,
+          "tesauros": [
+            "temas",
+            "pd",
+            "jung"
+          ],
+          "pool": [
+            "fichas",
+            "verbetes_jung",
+            "pd"
+          ],
+          "pesquisa": [
+            "jung",
+            "pd"
+          ],
+          "regras_do_dossie": "padrao"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/dossie.py",
+            "onde": "linhas 561 a 656, pmi_par e ponte (iguais para raposa e allos)"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/dossie.py",
+            "onde": "tags_de, construir_pool, pesquisa_jung e pesquisa_pd (o comportamento de hoje)"
+          }
+        ]
+      }
+    },
+    "adaptacao_dos_formatos": {
+      "por_formato": {
+        "estado": "pronto",
+        "valor": {
+          "campo": "escrito.adaptacao_raposa",
+          "formatos_com_campo": 8,
+          "lido_pelo_gerador": false,
+          "o_que_o_gerador_le": "escrito.exige e calculado (compativeis no dossiê)"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/formatos/formatos.json",
+            "onde": "adaptacao_raposa em 8 formatos (contado em 17/12)"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/formatos_escrever.py",
+            "onde": "linhas 13 a 16"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/dossie.py",
+            "onde": "linhas 730 a 753, compativeis"
+          }
+        ]
+      }
+    },
+    "destino": {
+      "historico": {
+        "estado": "pronto",
+        "valor": "E:/PerfilGabriel/referencias_reels/maquina/historico_raposa.jsonl",
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/roteiro_do_dia.py",
+            "onde": "linha 50"
+          }
+        ]
+      },
+      "notas": {
+        "estado": "pronto",
+        "valor": {
+          "onde": "tabela aproveitamento, lente raposa; as 407 de IA ficam; a de script entra com versao script_v1"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/CONTRATO.md",
+            "onde": "tabela aproveitamento"
+          }
+        ]
+      },
+      "paginas": {
+        "estado": "proposto",
+        "valor": "acervo/paginas/raposa até o vault de conteúdo existir",
+        "caminho_a_criar": "E:/PerfilGabriel/referencias_reels/acervo/paginas/raposa",
+        "porque": "Mesma regra da lente profissional (decisão 7 da seção 10 é dele)."
+      }
+    },
+    "vocabulario_extra": {
+      "blocos": {
+        "estado": "pronto",
+        "valor": {
+          "usa": [
+            "obra_assunto (só na leitura de obra)"
+          ],
+          "vocabulario_do_gerador": "maquina/vocab (temas, abordagens, autores, obras.tsv de Jung)"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/registro/vocabulario_v2.json",
+            "onde": "blocos.obra_assunto"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/vocab",
+            "onde": "vocabulário único de hoje"
+          }
+        ]
+      }
+    }
+  },
+  "extras": {
+    "campos_da_nota": {
+      "estado": "proposto",
+      "valor": {
+        "natureza": "natureza",
+        "publico": "publico",
+        "risco": "risco",
+        "comercial": "comercial",
+        "assunto": "temas",
+        "assunto_tipo": "tema",
+        "views_z": "views_z",
+        "maduro": "maduro",
+        "posicao": null
+      },
+      "porque": "Nome exato da faceta do banco que a nota lê em cada parcela (NOTA_LENTE_SPEC.md). A Raposa pesa por tema, não por pilar."
+    },
+    "parametros_da_nota": {
+      "estado": "proposto",
+      "valor": {
+        "multiplicador_do_assunto": 2,
+        "ponto_publico_aceito": 1,
+        "ponto_publico_misto": 0.5,
+        "multiplicador_views_z": 0.5,
+        "views_z_limite": 2,
+        "ponto_de_posicao": 0,
+        "teto_de_molde": 2.0,
+        "corte": 2.5,
+        "comerciais_molde": [
+          "publi_de_terceiro",
+          "produto_proprio_embutido",
+          "chamada_de_curso",
+          "convite_para_evento"
+        ]
+      },
+      "porque": "Os mesmos números da lente profissional, para que as notas das lentes se comparem; sem ponto de posição porque a Raposa não tem lugar vazio declarado. Com todo tema em 1,00, o assunto dá 2, o público até 1 e o views_z desempata."
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+ "id": "ref-rafaelcenson-C7otnpuuw_N",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C7otnpuuw_N",
+ "url": "https://www.instagram.com/reel/C7otnpuuw_N/",
+ "data": "2024-05-31",
+ "duracao_s": 90.6,
+ "palavras": 236,
+ "visualizacoes": 2137,
+ "curtidas": 103,
+ "comentarios": 3,
+ "seguidores_perfil": 192000,
+ "razao": 0.1378,
+ "alcance": 0.0111,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [],
+ "abordagens": [],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 3
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 8.1,
+   "texto": "Escrever é telepatia, é transferência emocional. Como você se sente ao escrever é como eles se sentirão ao ler. Cada",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 8.1,
+   "fim": 32.2,
+   "texto": "truque para produzir conteúdo estratégico é o hábito insensível de alguém que é movido pelas métricas do sistema. E você acaba atraindo pessoas interessadas em te medir com esse método. A roda continua girando, mas nunca no seu caminho. Comece a trazer coisas de fora da internet para a internet e você verá a mágica acontecer.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 32.2,
+   "fim": 49.6,
+   "texto": "Se você ler o que todo mundo lê, escreverá o que todo mundo escreve, porque você pensa da mesma forma que todo mundo pensa. Em um negócio que vive de diferenciação, como é o marketing, não lhe parece burrice insistir nisso? Portanto,",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 49.6,
+   "fim": 88.1,
+   "texto": "para nós, aqueles que vêm na escrita, não só um meio de sustento, mas uma arte de ver e pensar melhor, o esforço e o volume estão a serviço de um critério rigoroso de qualidade. O objetivo não é escrever loucamente o máximo que pudermos. O objetivo é dar sentido ao mundo, aos outros e à sua própria vida. Aqueles que valorizam e desejam a expressão humana autêntica se separam das criações automatizadas, feitas por gente ou feitas por máquinas, tanto faz. Serão oásis de arte num deserto de conteúdo.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 88.1,
+   "fim": 100.0,
+   "texto": "Teremos assim dois tipos de internet, a dos autores e a dos criadores de conteúdo. A internet morta ficará mais morta e a internet real ficará mais real.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / Odesertodoconteudo / emocional. / Escrever é telepatia, é transferencia",
+ "gancho_fala": "Escrever é telepatia, é transferência emocional.",
+ "legenda": {
+  "texto": "Nova newsletter disponível. Link na bio. É grátis. (E essa é curta também).",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Nova newsletter disponível. Link na bio. É grátis. (E essa é curta também)."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

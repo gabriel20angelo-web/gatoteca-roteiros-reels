@@ -1,0 +1,144 @@
+{
+ "id": "ref-felipetelespsi-DIe8C6FprMc",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DIe8C6FprMc",
+ "url": "https://www.instagram.com/reel/DIe8C6FprMc/",
+ "data": "2025-04-15",
+ "duracao_s": 128.7,
+ "palavras": 369,
+ "visualizacoes": 13184,
+ "curtidas": 564,
+ "comentarios": 34,
+ "seguidores_perfil": 24000,
+ "razao": 1.2859,
+ "alcance": 0.5493,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "estudo-de-caso-clinico",
+  "lacan-e-conceitos-lacanianos",
+  "desejo-e-escolhas",
+  "tecnica-clinica"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Com um caso fictício, mostra que o paciente nega e aceita o mesmo lugar para não ser reduzido a objeto, e isso mantém o desejo.",
+ "tese": "A contradição aparente do paciente é uma tensão criada para não desaparecer como objeto do outro e manter o desejo.",
+ "crenca_contestada": "Que querer algo e depois não querer mais seja bipolaridade ou contradição.",
+ "virada": "Do caso da contradição passa a dizer que ela é uma tensão necessária para separar-se do objeto e manter o desejo.",
+ "exemplo_central": "o paciente que não quer pagar tudo para o outro e paga uma sessão das três de férias",
+ "forma_central": "FOR-3 | A tensão entre ser objeto do outro e não ser nasce de uma decisão própria que sustenta o desejo.",
+ "conceitos": [
+  "relação-de-objeto",
+  "castração",
+  "angústia",
+  "desejo"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CASO",
+   "ini": 0.0,
+   "fim": 22.5,
+   "texto": "Dentro do texto do caso, o paciente dizia assim, eu não quero me relacionar com fulano porque o fulano quer que eu fique pagando tudo para ele. E eu não quero ser essa pessoa que paga tudo para o outro provedor. Não é o lugar que eu quero estar. Momento seguinte, eu vou tirar férias da análise, mas eu quero te pagar. Não acho justo eu tirar férias e você ficar sem receber. Vocês conseguem entender uma aparente contradição? Desequilibrado eu sou mesmo Num",
+   "resumo": "Narra o caso: recusa ser quem paga tudo, mas insiste em pagar nas férias, e pergunta se há contradição.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 22.5,
+   "fim": 53.1,
+   "texto": "discurso eu estou mostrando alguém que está dizendo Está vendo esse objeto aí na linguagem? Que se chama provedor Se eu passo a ser esse objeto aí Eu desapareço Eu vou ser só isso aí Desequilibradíssima Eu vou me afastar disso Mas no exato momento, depois vem Você é essa pessoa que vai pagar as sessões Se a questão é pagamento Que a gente sabe que não é Como assim? A que pode e a que não pode Você é o que? Tem o que? E a belíssima resposta que amarra o caso do paciente foi É porque aqui eu decido Ô Denise, sai da live filha, ninguém chamou você aqui caralho",
+   "resumo": "Explica que ser o objeto provedor o faria desaparecer e que a resposta do paciente é que ali é ele quem decide.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 53.1,
+   "fim": 73.7,
+   "texto": "E é isso que diz da relação de objeto Tá fazendo o que aqui? A negociação de alguém Eu não estou sendo colocado em uma posição que eu desapareço enquanto tenho interesses nisso Tenho vontades, tenho desejo, tenho... Não, eu não sou puramente um objeto Olha que interessantíssimo Na sessão ele diz, já que vou ficar três semanas fora, eu vou pagar três sessões. O que ele fez? Pagou uma. Ah, toma vergonha na tua cara.",
+   "resumo": "Interpreta como negociação para não desaparecer como objeto, pois ele tem desejo.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 73.7,
+   "fim": 85.9,
+   "texto": "Só que quando o outro me coloca como única alternativa, que a outra seria a falta, a outra seria a perda, a outra seria a castração, a única alternativa é me posicionar nesse lugar, isso é angustia. Vocês vão escutar na clínica essa tensão existir.",
+   "resumo": "Diz que ser empurrado a uma única alternativa, a falta ou a perda, gera angústia.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CENA",
+   "ini": 85.9,
+   "fim": 100.0,
+   "texto": "Quem nunca passou por um paciente que vai dizer Não, eu queria tal coisa, na sessão seguinte ele disse Consegui tal coisa, mas agora não quero mais O que é isso? Bipolaridade? Na psiquiatria? Não, é uma tensão precisando ser criada Porque eu preciso me separar desse objeto Para manter o desejo",
+   "resumo": "Aponta que querer e depois não querer é tensão criada para separar-se do objeto e manter o desejo.",
+   "funcao": "prender",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi",
+ "gancho_fala": "Dentro do texto do caso, o paciente dizia assim, eu não quero me relacionar com fulano porque o fulano quer que eu fique pagando tudo para ele.",
+ "legenda": {
+  "texto": "Trecho do grupo Lacaniando Fundamentos - Odisséia comentando um caso fictício para entender a posição de objeto no texto clínico, no falasser.\n\nInteressados, vagas abertas para o grupo, sexta, 14h, 100 reais por mês, semanal, gravado.\n\nESSA AULA COMPLETA VAI PARA O YOUTUBE NESSA QUARTA, 16/04\n\n🎥 @fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Trecho do grupo Lacaniando Fundamentos - Odisséia comentando um caso fictício para entender a posição de objeto no texto clínico, no falasser."
+   },
+   {
+    "b": "CTA",
+    "texto": "Interessados, vagas abertas para o grupo, sexta, 14h, 100 reais por mês, semanal, gravado."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "ESSA AULA COMPLETA VAI PARA O YOUTUBE NESSA QUARTA, 16/04"
+   },
+   {
+    "b": "TAGS",
+    "texto": "🎥 @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Informa que o caso é fictício, as vagas e o preço do grupo e a data da aula no YouTube.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Interessados, vagas abertas para o grupo, sexta, 14h, 100 reais por mês, semanal, gravado."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

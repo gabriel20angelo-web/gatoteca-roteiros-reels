@@ -1,0 +1,131 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-Crl0WufJgeW",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "Crl0WufJgeW",
+ "url": "https://www.instagram.com/reel/Crl0WufJgeW/",
+ "data": "2023-04-28",
+ "duracao_s": 79.6,
+ "palavras": 222,
+ "visualizacoes": 21743,
+ "curtidas": 1124,
+ "comentarios": 49,
+ "seguidores_perfil": 55000,
+ "razao": 0.9573,
+ "alcance": 0.3953,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "divulgacao-do-psicologo",
+  "profissao-do-psicologo",
+  "etica-do-psicologo"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "RES",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 0,
+  "sociedade_ideias": 2
+ },
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga alerta colegas para não negligenciarem a formação clínica ao estudar marketing.",
+ "tese": "Investir só em marketing sem formação na prática clínica é arriscado, pois a divulgação precisa se sustentar no consultório.",
+ "crenca_contestada": "Que o psicólogo precisa estudar muito marketing e divulgação, em detrimento da prática clínica.",
+ "virada": "Ela diz que poderia vender seu curso, mas precisa ser sincera.",
+ "exemplo_central": "o cliente que chega e não encontra o que viu na rede social",
+ "forma_central": "OPO-3 | A divulgação é importante, mas a prática clínica pesa mais.",
+ "conceitos": [
+  "divulgacao-etica",
+  "slow-content"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ARG",
+   "ini": 0.0,
+   "fim": 61.3,
+   "texto": "Eu poderia usar essa pergunta para vender agora o meu curso de divulgação ética e slow content, mas eu preciso ser muito sincera com vocês. Eu tenho visto alguns colegas recém-formados, não só recém-formados, estão meio que se perdendo aí em relação a essa necessidade de estudar muito sobre marketing, sobre divulgação, e acabam negligenciando de alguma forma o aspecto da formação na prática clínica. É claro que eu considero que é muito importante que a gente invista na divulgação do nosso trabalho, eu acredito na potência do digital para ser um meio, uma forma da gente fazer isso, mas não adianta você investir pesado na sua divulgação aqui, se quando o seu cliente chega no seu consultório, aquilo que ele viu na sua rede social não se confirma, não se sustenta na prática. Segundo",
+   "resumo": "Abre renunciando a vender o curso e alerta que a divulgação não vale se não se sustenta na prática clínica.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 61.3,
+   "fim": 100.0,
+   "texto": "ponto, eu acredito que seja muito mais fácil a gente adquirir conhecimento sobre marketing, sobre divulgação, de forma autodidata. Tem muitos eventos gratuitos, muitos livros, muitos posts disponíveis aqui nas redes sociais para a gente estudar e aprender sobre isso. E eu acredito também que não exista só essa forma de divulgação. Eu acredito muito na potência do digital, mas eu sei que existem outras formas da gente alcançar as pessoas que podem vir a ser usuárias, beneficiárias aí do nosso serviço. Obrigado. Obrigado. Obrigado.",
+   "resumo": "Argumenta que marketing se aprende sozinho e que o digital não é a única forma de divulgar.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Podeperguntar / Praquemtacomecandosem / primeiro em MKT digital ou cursos / Voltadosa pratica clinica? / eu poderia usar essa / pergunta pra vender agora / pacientes nenhum indica investir / o meu curso de divulgacao",
+ "gancho_fala": "Eu poderia usar essa pergunta para vender agora o meu curso de divulgação ética e slow content, mas eu preciso ser muito sincera com vocês.",
+ "legenda": {
+  "texto": "Se puder investir nos dois, invista. Se não puder, cuidado! \n\nObs.: profissionais de marketing e cursos de marketing tem MUITO valor, não estou diminuindo a importância e validade desse conhecimento, nem dizendo que é algo fácil e simples de aprender. Mas às vezes precisaremos priorizar o conhecimento da nossa prática profissional e quem sabe até delegar pra quem realmente sabe 🤓\n\nMe conta nos comentários como você vê essa questão 👀\n.\n.\n.\n.\n#psicologia #psicologiaclinica #psicoterapia #psicoterapionline #psicologiaonline #marketingparapsicologos #digitalizapsi #psiqueempreende",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Se puder investir nos dois, invista. Se não puder, cuidado!"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Obs.: profissionais de marketing e cursos de marketing tem MUITO valor, não estou diminuindo a importância e validade desse conhecimento, nem dizendo que é algo fácil e simples de aprender. Mas às vezes precisaremos priorizar o conhecimento da nossa prática profissional e quem sabe até delegar pra quem realmente sabe 🤓"
+   },
+   {
+    "b": "PERG",
+    "texto": "Me conta nos comentários como você vê essa questão 👀"
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicologia #psicologiaclinica #psicoterapia #psicoterapionline #psicologiaonline #marketingparapsicologos #digitalizapsi #psiqueempreende"
+   }
+  ],
+  "acrescenta": "Ressalva que o marketing tem valor e que às vezes é melhor delegá-lo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

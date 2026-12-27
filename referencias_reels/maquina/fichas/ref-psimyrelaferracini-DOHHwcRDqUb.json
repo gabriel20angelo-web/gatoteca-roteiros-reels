@@ -1,0 +1,134 @@
+{
+ "id": "ref-psimyrelaferracini-DOHHwcRDqUb",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DOHHwcRDqUb",
+ "url": "https://www.instagram.com/reel/DOHHwcRDqUb/",
+ "data": "2025-09-02",
+ "duracao_s": 69.1,
+ "palavras": 189,
+ "visualizacoes": 5070,
+ "curtidas": 216,
+ "comentarios": 3,
+ "seguidores_perfil": 55000,
+ "razao": 0.2173,
+ "alcance": 0.0922,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "comparacao-e-felicidade",
+  "autocobranca",
+  "sentido-da-vida"
+ ],
+ "abordagens": [
+  "psicologia-positiva"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga mostra que viver pela falta transforma a vida em pendências e faz esquecer o que já existe.",
+ "tese": "Quando focamos só no que falta, nada nunca é suficiente.",
+ "crenca_contestada": "Que só seremos felizes quando tudo se encaixar e estiver perfeito.",
+ "virada": "Reconhece que o que falta pode motivar, mas não deve roubar a capacidade de viver o presente.",
+ "exemplo_central": "a lista interminável de pendências",
+ "forma_central": "OPO-2 | Olhar para o que falta de um lado, reconhecer o que já existe do outro.",
+ "conceitos": [
+  "falta",
+  "gratidão",
+  "presente"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 5.8,
+   "texto": "Quando focamos apenas no que falta, nada nunca é o suficiente.",
+   "resumo": "Abre afirmando que focar na falta impede o suficiente.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 5.8,
+   "fim": 58.2,
+   "texto": "Quando passamos a viver a partir daquilo que ainda não temos, daquilo que ainda não alcançamos, a vida vira uma lista interminável de pendências. E a gente passa a acreditar que só vamos estar bem, só vamos ser felizes quando tudo se encaixar, quando tudo estiver perfeito. E nessa busca pelo ideal, a gente esquece de olhar para aquilo que já existe, para os momentos e pelas coisas que fazem sentido e dão sentido à vida, para os momentos bons, para as relações e para as pessoas que estão ao nosso lado, nos fazem bem mesmo não sendo perfeitas.",
+   "resumo": "Descreve a vida como lista de pendências que esconde o que já tem sentido.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "RESS",
+   "ini": 58.2,
+   "fim": 77.2,
+   "texto": "O que falta pode até guiar os nossos próximos passos, nos motivar de alguma forma, mas não deveria roubar a nossa capacidade de viver e aproveitar o aqui e agora, o que já se faz presente.",
+   "resumo": "Concede que a falta guia, mas não deve tirar o aproveitar do presente.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 77.2,
+   "fim": 89.4,
+   "texto": "Porque se a gente foca apenas naquilo que falta, nas ausências, a gente esquece de usufruir daquilo que já temos, que já conquistamos.",
+   "resumo": "Argumenta que olhar só ausências faz perder o que se conquistou.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "APLIC",
+   "ini": 89.4,
+   "fim": 100.0,
+   "texto": "Então, talvez seja importante passar a reconhecer aquilo que já existe e deixar de olhar tanto para aquilo que falta.",
+   "resumo": "Convida a reconhecer o que já existe.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Ouando focamos",
+ "gancho_fala": "Quando focamos apenas no que falta, nada nunca é o suficiente.",
+ "legenda": {
+  "texto": "te convido a passar a reconhecer e olhar mais para aquilo que já existe e menos para aquilo que falta 💫",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "te convido a passar a reconhecer e olhar mais para aquilo que já existe e menos para aquilo que falta 💫"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "te convido a passar a reconhecer e olhar mais para aquilo que já existe e menos para aquilo que falta 💫"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

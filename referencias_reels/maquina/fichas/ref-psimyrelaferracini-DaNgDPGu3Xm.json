@@ -1,0 +1,134 @@
+{
+ "id": "ref-psimyrelaferracini-DaNgDPGu3Xm",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DaNgDPGu3Xm",
+ "url": "https://www.instagram.com/reel/DaNgDPGu3Xm/",
+ "data": "2026-06-30",
+ "duracao_s": 61.6,
+ "palavras": 159,
+ "visualizacoes": 87607,
+ "curtidas": 3,
+ "comentarios": 21,
+ "seguidores_perfil": 55000,
+ "razao": 3.7553,
+ "alcance": 1.5929,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "relacao-toxica",
+  "apego-e-dependencia-afetiva"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Propõe medir a relação pelo que se repete no dia a dia e não pelas promessas de mudança.",
+ "tese": "Olhe para as repetições da relação, não para as promessas, para saber quem o outro está sendo.",
+ "crenca_contestada": "Que a promessa de mudança e o potencial do outro bastam para sustentar a relação.",
+ "virada": "Admite que as pessoas podem mudar, mas lembra que entre querer e ser há um caminho, e a relação não vive de expectativa.",
+ "exemplo_central": "a promessa de mudança que se repete",
+ "forma_central": "OPO-4 | Promessa parece prova de quem o outro é, mas só a repetição mostra o que ele sustenta.",
+ "conceitos": [
+  "padrão-de-comportamento",
+  "idealização",
+  "potencial-do-outro"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 13.8,
+   "texto": "Se você olhar para as repetições dessa relação e não para as promessas, quem esse outro está te mostrando o que é?",
+   "resumo": "Pergunta o que as repetições da relação revelam sobre o outro, em vez das promessas.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 13.8,
+   "fim": 29.6,
+   "texto": "Porque promessas falam por muitas vezes sobre intenções. Já as repetições nos mostram quem esse outro está conseguindo ser e sustentar dentro dessa relação hoje. E",
+   "resumo": "Distingue promessa, que indica intenção, de repetição, que mostra o que a pessoa consegue sustentar hoje.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VALID",
+   "ini": 29.6,
+   "fim": 64.8,
+   "texto": "eu sei que pode ser difícil olhar para isso, porque quando gostamos de alguém é natural nos apegarmos ao potencial de quem essa pessoa pode ser. Daquilo que pode mudar, daquilo que pode ser diferente. Mas enquanto você espera que essa próxima promessa aconteça, existe uma relação que já está sendo, que já está acontecendo. E",
+   "resumo": "Acolhe a dificuldade de enxergar isso por se apegar ao potencial, lembrando que a relação real já acontece enquanto se espera.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 4,
+   "b": "RESS",
+   "ini": 64.8,
+   "fim": 78.6,
+   "texto": "isso não significa que as pessoas não possam mudar ou não queiram mudar. Por muitas vezes elas podem e até querem.",
+   "resumo": "Ressalva que o outro pode querer e conseguir mudar.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 78.6,
+   "fim": 100.0,
+   "texto": "Mas entre o querer e o ser existe uma ponte. E nenhuma relação consegue se sustentar apenas pela expectativa daquilo que ela pode se tornar a ser. Então, vamos lá. Vamos lá. Vamos lá.",
+   "resumo": "Fecha dizendo que há distância entre querer e ser, e que expectativa sozinha não sustenta vínculo.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "AAM / Se voce olhar",
+ "gancho_fala": "Se você olhar para as repetições dessa relação e não para as promessas, quem esse outro está te mostrando o que é?",
+ "legenda": {
+  "texto": "💭 o que as repetições dessa relação te mostram sobre ela?",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "💭 o que as repetições dessa relação te mostram sobre ela?"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

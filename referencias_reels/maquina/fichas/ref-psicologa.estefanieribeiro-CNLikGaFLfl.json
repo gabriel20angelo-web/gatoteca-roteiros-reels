@@ -1,0 +1,94 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-CNLikGaFLfl",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "CNLikGaFLfl",
+ "url": "https://www.instagram.com/reel/CNLikGaFLfl/",
+ "data": "2021-04-02",
+ "duracao_s": 65.5,
+ "palavras": 75,
+ "visualizacoes": 12775,
+ "curtidas": 878,
+ "comentarios": 37,
+ "seguidores_perfil": 55000,
+ "razao": 0.5624,
+ "alcance": 0.2323,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "emocoes-e-corpo",
+  "ansiedade"
+ ],
+ "abordagens": [
+  "contextuais"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Guia passo a passo um banho vivido com atenção às sensações de temperatura, cheiro, textura e som.",
+ "tese": "Tomar banho com atenção plena aos sentidos é um exercício simples de mindfulness.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o banho",
+ "forma_central": "TEM-1 | Cada etapa do banho, de despir-se a secar-se, é um convite a sentir.",
+ "conceitos": [
+  "mindfulness",
+  "atencao-plena"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "APLIC",
+   "ini": 0.0,
+   "fim": 100.0,
+   "texto": "Dispa-se com calma, sinta a diferença de temperatura quando você tira sua roupa, abra bem devagar o chuveiro, sinta a temperatura da água, sinta o cheiro e a textura dos produtos que você utilizar, sinta a água massageando, a água tocando a sua pele, ouça o barulho dessa água caindo, sinta a mudança de temperatura quando você sai do chuveiro, sinta o toque da toalha na sua pele enquanto você se seca, respire, sinta,",
+   "resumo": "Conduz o ouvinte por todo o banho, da roupa saindo à toalha na pele, pedindo atenção a cada sensação e à respiração.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Ja tomou um banho / usando de fato os",
+ "gancho_fala": "Dispa-se com calma, sinta a diferença de temperatura quando você tira sua roupa, abra bem devagar o chuveiro, sinta a temperatura da água, sinta o cheiro e a textura dos produtos que você utilizar, sinta a água massageando, a água tocando a sua pele, ouça o barulho dessa água caindo, sinta a mudança de temperatura quando você sai do chuveiro, sinta o toque da toalha na sua pele enquanto você se seca, respire, sinta,",
+ "legenda": {
+  "texto": "Um exercício simples de mindfulness que pode te ajudar no dia-a-dia.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Um exercício simples de mindfulness que pode te ajudar no dia-a-dia."
+   }
+  ],
+  "acrescenta": "Nomeia o exercício como mindfulness para o cotidiano.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "contextuais"
+ ]
+}

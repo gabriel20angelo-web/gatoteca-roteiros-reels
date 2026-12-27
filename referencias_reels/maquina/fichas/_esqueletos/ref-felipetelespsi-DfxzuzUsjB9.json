@@ -1,0 +1,117 @@
+{
+ "id": "ref-felipetelespsi-DfxzuzUsjB9",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DfxzuzUsjB9",
+ "url": "https://www.instagram.com/reel/DfxzuzUsjB9/",
+ "data": "2026-11-15",
+ "duracao_s": 197.1,
+ "palavras": 602,
+ "visualizacoes": null,
+ "curtidas": 1980,
+ "comentarios": 91,
+ "seguidores_perfil": 24000,
+ "razao": null,
+ "alcance": null,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [],
+ "abordagens": [],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 0.8,
+   "texto": "Como um analista lacaniano escuta?",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 0.8,
+   "fim": 13.1,
+   "texto": "Quando a gente está escutando um paciente, a gente não leva em conta só a história que ele está contando. Mas se Lacan disse que o inconsciente é estruturado como linguagem, a gente presta atenção em como esse inconsciente pode ou não aparecer. Então a gente leva em conta também como é dito. Entre outras coisas, a gente percebe a repetição na fala de alguém. E o Lacan vai explicar isso com a matemática.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ANAL",
+   "ini": 13.1,
+   "fim": 69.8,
+   "texto": "Então vamos pegar o exemplo dele. Imagina uma moeda. Quando você joga para cima, você pode ter cara ou joga e pega de novo e tem a coroa. Não importa muito se é x, y, verde, amarelo, mais, menos. Importa que seja uma variação. Agora a gente vai usar o mais e menos só para exemplo. Imagina que a gente joga essa moeda para cima várias vezes, de forma aleatória. Eu vou ter essa sequência aparentemente aleatória. Mas será que ela é aleatória mesmo? Agora a gente vai agrupar essa sequência. Como por exemplo, quando a gente agrupa em uma aula de dança. Ao invés do professor virar e falar toda vez para você. Levanta o braço direito, levanta o braço esquerdo. Agora dá um pulinho. O professor pode simplesmente combinar que essa sequência vai se chamar 1. Quando eu falar outra sequência, abaixa e dá um giro. Ele só vai ficar falando 1, 2, 1, 1, 2. Então ele nomeou combos. Agora a gente vai fazer a mesma coisa com aquela sequência. Então a gente vai pegando sempre de 3 em 3 e estabelecendo sequências. Quando for mais, mais, mais ou menos, menos, menos, a gente vai chamar de número 1. Quando for mais, menos e mais ou menos, mais e menos, ou seja, invertido, a gente vai chamar de 3. Outras combinações, a gente vai chamar de 2. E com isso a gente já consegue estabelecer uma regra, uma sequência. É uma sequência supostamente aleatória. Mas eu nunca consigo ter um número 1 de sequência seguido do número 3. Todas as vezes, se você pedir para uma meia da vida fazer mil lances aleatórios, nunca você vai ter um 1 seguido de 3 ou um 3 seguido de 1. Sempre que passar do 1, do 3, você precisa passar pelo 2. Imagina no metrô. Tem várias linhas, você quer chegar num determinado destino que é a linha 3. Só que você precisa passar pela linha 2. Ou seja, você precisa passar pela linha 2 para chegar até a 3. Se",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "PONTE",
+   "ini": 69.8,
+   "fim": 90.0,
+   "texto": "eu joguei a moeda de forma aleatória, como que criou um padrão? Nenhuma fala é aleatória. A gente pode ter falas e pessoas que pareçam aleatórias. Mas por trás disso, o analista percebe que tem um padrão se repetindo. Então algum paciente chega e começa a te contar coisas aleatórias. E o analista vai percebendo que tem um padrão nessa repetição. Aquilo que normalmente a gente chama de dedo podre, tem uma mudança das pessoas. Mas a posição inconsciente, ela sempre se repete. É aí que o analista trabalha. Essa repetição, o Lacan vai chegar depois com ela nas letras gregas, alfa, beta, gama e delta. Que ele vai chamar de repartitório. Mas isso eu vou deixar para a parte 2.",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "PUBLI",
+   "ini": 90.0,
+   "fim": 100.0,
+   "texto": "Esse é um dos assuntos que a gente vai conversar e começar a estudar a partir da próxima terça, 17 do 11. Mas também depois fica gravado e o carta roubado e o repartitório é um tema 4 dessa sequência. Então a gente vai entender como a lógica no funcionamento do inconsciente, inclusive na escuta do analista. Até a próxima.",
+   "resumo": "",
+   "funcao": "vender",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "LACANIANDO·@felipetelespsi / Como um analista lacaniano escuta? / RHUD",
+ "gancho_fala": "Como um analista lacaniano escuta?",
+ "legenda": {
+  "texto": "Associação livre é realmente livre? 🪙\n\nLacan responde com uma moeda, no Seminário sobre A carta roubada. Em poucos passos:\n\nJogue uma moeda várias vezes:\nCara é +, coroa é −. \nA série que sai é puro acaso.\n\nAgora leia a série de três em três, andando uma casa por vez (como num combo de dança: vários passos ganham um nome só).\n• três iguais (+++ ou −−−) viram 1\n• três alternados (+−+ ou −+−) viram 3\n• os outros (++−, −++…) viram 2\n\nAparece uma regra que a moeda não tinha: depois de um 1 nunca vem um 3. \nPara ir do 1 ao 3, é obrigatório passar pelo 2, como uma baldeação no metrô.\n\nA moeda não tem memória. A cadeia tem. O acaso, quando é lido e escrito, produz lei.\n\nNa clínica: nenhuma fala é aleatória. As pessoas mudam (o chefe, o pai, o namorado, o “dedo podre”), mas a posição inconsciente se repete. \n\nEntre outras coisas, é isso que o analista escuta.\n\nNa parte 2: as letras α, β, γ, δ e o repartitório.\n\n*****************\n\n📚 Esse é o tema 4 do curso “A lógica e o tempo em Lacan”, que começa nesta terça (17/11), ao vivo e gravado.\n\nLINK NA BIO ou www.lacaniando.com.br/cursos\n\n***********************\n\nIMPORTANTE: É claro que isto é um grande resumo, feito para instigar o estudo, e não para fechar o conteúdo. \n\nSugiro aprofundar nas referências abaixo:\n— Jacques Lacan, “O seminário sobre ‘A carta roubada’”, em Escritos\n— Luciana Salum, Lacan e \"A estrutura da cadeia significante\" pela editora @toro.editora @lucianakpsalum\n— Bruce Fink, \"O sujeito lacaniano: entre a linguagem e o gozo\", Cáp. 2\n\nBons estudos!!!",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "LINK NA BIO ou www.lacaniando.com.br/cursos"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

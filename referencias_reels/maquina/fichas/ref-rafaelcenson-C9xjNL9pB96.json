@@ -1,0 +1,142 @@
+{
+ "id": "ref-rafaelcenson-C9xjNL9pB96",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C9xjNL9pB96",
+ "url": "https://www.instagram.com/reel/C9xjNL9pB96/",
+ "data": "2024-07-23",
+ "duracao_s": 57.9,
+ "palavras": 154,
+ "visualizacoes": 42227,
+ "curtidas": 1110,
+ "comentarios": 16,
+ "seguidores_perfil": 192000,
+ "razao": 2.7222,
+ "alcance": 0.2199,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "escrita-e-oficio-do-conteudo",
+  "arte-literatura-e-cinema"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 0,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "machado-de-assis",
+   "papel": "citado",
+   "trecho": "Machado de Assis ... alternam orações, períodos mais elaborados, com períodos curtos de impacto.",
+   "nome": "Machado de Assis"
+  },
+  {
+   "slug": "fiodor-dostoievski",
+   "papel": "citado",
+   "trecho": "Os três têm a mesma característica, que é, eles alternam orações, períodos mais elaborados, com períodos curtos de impacto.",
+   "nome": "Fiódor Dostoiévski"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Uma escritora explica que mesmo a leitura silenciosa tem uma voz interna e por isso ela cuida do ritmo, como fazem Machado e Dostoiévski.",
+ "tese": "Bons autores cuidam do som do texto, alternando frases longas e elaboradas com frases curtas de impacto.",
+ "crenca_contestada": "Quem lê em silêncio não percebe o som do texto, então ele não importa.",
+ "virada": null,
+ "exemplo_central": "a alternância de períodos longos e frases curtas sozinhas na linha",
+ "forma_central": "VOL-3 | o texto bom vai ora de períodos longos, ora de frases curtas",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ARG",
+   "ini": 0.0,
+   "fim": 43.5,
+   "texto": "eu sempre me preocupo muito com o aspecto auditivo da caca. Porque as pessoas, mesmo que elas leiam em voz baixa, que elas leiam muda, só na cabeça, existe invariavelmente uma voz que está ali lendo. Então, por exemplo, eu me preocupo muito com essa parte estética. Uma coisa que eu faço intuitivamente nas minhas leituras, e eu percebo que todos os meus autores favoritos têm isso.",
+   "resumo": "Defende que toda leitura carrega uma voz interna, por isso a estética sonora entra na escrita.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "EXEM",
+   "ini": 43.5,
+   "fim": 74.0,
+   "texto": "Então, por exemplo, vou pegar três dos autores favoritos. Machado de Assis, Gustavo Corstão e Dostoiévski. Os três têm a mesma característica, que é, eles alternam orações, períodos mais elaborados, com períodos curtos de impacto. Então, uma frase curta, às vezes uma frase sozinha numa linha, sabe?",
+   "resumo": "Cita autores favoritos que misturam frases longas e curtas de impacto, às vezes uma só numa linha.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 74.0,
+   "fim": 100.0,
+   "texto": "Como é e-mail, eu faço parágrafos bem mais curtos que se eu fizesse um texto em prosa para um livro, eu não faria. Eu me preocupo com isso, por exemplo. Então, essa parte estética e sonora, eu busco muito.",
+   "resumo": "Mostra como adapta isso ao formato de e-mail, com parágrafos mais curtos que os de um livro.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "EUSEMPRE / ME / PREOCUPO",
+ "gancho_fala": "eu sempre me preocupo muito com o aspecto auditivo da caca.",
+ "legenda": {
+  "texto": "Além de escritora talentosa, Lara se destacou neste mundão da internet como exatíssima e cristalina oradora (a moliér sabe falar de forma elegante, vamos combinar) \n\nSe ela (além de Corção, Dostoiévski, C. S. Lewis e tantos outros) diz que se preocupa com o som da  escrita, você faz o quê?\n\nApura os ouvidos.\n\nFoi uma alegria conversar com você, @larabrennerqueiroz — e até descobrir sua forma COMPLETAMENTE MALUCA de escrever! Hahaha\n\nO episódio do “Como você Escreve” com a Lara Brenner vai ao ar amanhã!\n \nNão seja tonto de perder 🫡",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Além de escritora talentosa, Lara se destacou neste mundão da internet como exatíssima e cristalina oradora (a moliér sabe falar de forma elegante, vamos combinar)"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Se ela (além de Corção, Dostoiévski, C. S. Lewis e tantos outros) diz que se preocupa com o som da  escrita, você faz o quê?"
+   },
+   {
+    "b": "CTA",
+    "texto": "Apura os ouvidos."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Foi uma alegria conversar com você, @larabrennerqueiroz — e até descobrir sua forma COMPLETAMENTE MALUCA de escrever! Hahaha"
+   },
+   {
+    "b": "CTA",
+    "texto": "O episódio do “Como você Escreve” com a Lara Brenner vai ao ar amanhã!"
+   },
+   {
+    "b": "CTA",
+    "texto": "Não seja tonto de perder 🫡"
+   }
+  ],
+  "acrescenta": "Apresenta a convidada, amplia a lista de autores atentos ao som e anuncia o episódio do podcast.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Apura os ouvidos."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,158 @@
+{
+ "id": "ref-rafaelcenson-DcUVo0BtJEK",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DcUVo0BtJEK",
+ "url": "https://www.instagram.com/reel/DcUVo0BtJEK/",
+ "data": "2026-08-21",
+ "duracao_s": 169.5,
+ "palavras": 532,
+ "visualizacoes": 18398,
+ "curtidas": 1287,
+ "comentarios": 838,
+ "seguidores_perfil": 192000,
+ "razao": 1.186,
+ "alcance": 0.0958,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [],
+ "abordagens": [],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 0,
+  "sociedade_ideias": 2
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 10.9,
+   "texto": "Qual que é o futuro para quem vende educação, agora que nós temos a inteligência artificial? O futuro para quem trabalha com infoprodutos, para quem vende cursos, e-books, mentorias? Será que agora todos nós vamos ter que voltar para a sala de aula e enfrentar aquelas crianças de 8 anos jogando pedras e canivetes na sua cara?",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PROM",
+   "ini": 10.9,
+   "fim": 14.3,
+   "texto": "Eu acho que 4 coisas podem acontecer com o infoproduto, segundo as leis da mídia do Marshall McLuhan. Marshall",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CIT",
+   "ini": 14.3,
+   "fim": 28.8,
+   "texto": "McLuhan é um pensador canadense que em 1988 publicou as leis da mídia. O Marshall McLuhan, na verdade, é mais conhecido por aquela frase, o meio é a mensagem. E nesse livro, ele vai dizer que uma nova tecnologia pode fazer 4 coisas. Ela altera a realidade da experiência que nós temos com um produto ou com um serviço de 4 formas diferentes. Eu vou usar o exemplo do fone de ouvido para ficar mais claro. Ele",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 28.8,
+   "fim": 39.5,
+   "texto": "diz primeiro que uma nova tecnologia amplifica uma capacidade que não existia ou que pode ser melhorada. Então, no caso do fone de ouvido, ele pode criar uma bolha pessoal. Então, você pode, independentemente do ambiente, escutar aquilo que você quer escutar. É um tipo de hiperpersonalização sonora. Você tem um isolamento em relação à realidade. A",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ITEM",
+   "ini": 39.5,
+   "fim": 53.6,
+   "texto": "segunda coisa que essa tecnologia faz é que ela obscurece. Quer dizer, ela torna mais difícil, mais inacessível, embora não elimine essa outra alternativa. Uma dessas coisas é o silêncio coletivo, a serendipidade. Ela elimina os ruídos da cidade. Você não precisa interagir com o entorno físico, com as outras pessoas. Você transforma, na verdade, o espaço público em um tipo de experiência individual. Então, isso torna a interação com outras pessoas mais difícil. E",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "ITEM",
+   "ini": 53.6,
+   "fim": 69.5,
+   "texto": "a terceira coisa que uma tecnologia faz é que ela recupera algo do passado. Então, normalmente, a cada nova tecnologia, assim como uma coisa foi obscurecida, outra coisa é recuperada. Uma coisa que o fone de ouvido recupera é a concretude sensorial. Você agora consegue recuperar a figura do bardo, a figura da tradição oral, de contar histórias no seu ouvido. Tanto que o maior sucesso que os fones fazem é naqueles vídeos de ASMR. Você volta a ter alguém sussurrando no seu ouvido.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "ITEM",
+   "ini": 69.5,
+   "fim": 86.5,
+   "texto": "E a quarta coisa e última coisa que uma tecnologia pode fazer é, se ela é usada em excesso, ela se torna o contrário. E aí, no caso do fone de ouvido, se ele é levado ao limite, o fone de ouvido se torna um tipo de prisão sensorial. Uma dissociação da realidade. A tecnologia que prometia uma liberdade sonora de você escolher ouvir aquilo que você queria, gera essa alienação e essa desconexão crônica com o mundo real. Então, essas leis da mídia, elas acontecem todas ao mesmo tempo. Então,",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "PONTE",
+   "ini": 86.5,
+   "fim": 94.7,
+   "texto": "em relação aos infoprodutos, nós podemos fazer quatro perguntas. O que a IA amplifica nos infoprodutos? O que ela obscurece nos infoprodutos? O que ela recupera nos infoprodutos? E se nós colocarmos IA demais, o que será que vai acontecer com os infoprodutos?",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 9,
+   "b": "CTA",
+   "ini": 94.7,
+   "fim": 100.0,
+   "texto": "Eu não consigo explicar todas essas coisas nesse vídeo curto, mas se você quiser receber essa análise completa, é só você comentar futuro que eu mando pra você.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Qual que é o futuro para quem vende educação, agora que nós temos a inteligência artificial?",
+ "legenda": {
+  "texto": "Eu assisti e li vários relatórios nacionais e internacionais sobre o futuro dos infoprodutos e eu resumi usando as 4 leis da mídia, que explicam melhor o que parece ser só opinião. \nBasta comentar “Futuro” para receber essa aula gratuita.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Eu assisti e li vários relatórios nacionais e internacionais sobre o futuro dos infoprodutos e eu resumi usando as 4 leis da mídia, que explicam melhor o que parece ser só opinião. \nBasta comentar “Futuro” para receber essa aula gratuita."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

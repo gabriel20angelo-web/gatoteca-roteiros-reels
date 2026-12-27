@@ -1,0 +1,43 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "ficha_gerada.schema.json",
+ "title": "O que a IA devolve na escrita (subconjunto do ficha.schema.json; o script completa id, origem, linha, sorteio, sementes, checagens, modelo e tokens)",
+ "type": "object",
+ "properties": {
+  "sem_ponte": {"type": "string", "description": "saída alternativa: motivo de não haver ponte honesta entre as sementes; devolva só este campo"},
+  "ponte": {"type": "string"},
+  "tese": {"type": "string"},
+  "em_uma_frase": {"type": "string"},
+  "forma_central": {"type": "string", "description": "ID do guia de 55 formas (ou UNI) + a relação numa frase de leigo"},
+  "formato": {"enum": ["EXP","CON","POL","LIS","ANA","REF","ENC","QUI"]},
+  "formato_motivo": {"type": "string"},
+  "gancho_tipo": {"enum": ["afirmacao_forte","pergunta","referencia","dentro_da_cena","promessa","ordem_alerta","identificacao"]},
+  "gancho_tela": {"type": "string"},
+  "gancho_fala": {"type": "string"},
+  "tema_macro": {"enum": ["REL","AUT","EMO","FAM","MEN","PSI","VID","LIM","CLI","TER","TRA","TEC","SOC","OUT"]},
+  "temas": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 4},
+  "abordagens": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+  "publico": {"enum": ["leigo", "psicólogo"]},
+  "autores": {"type": "array", "items": {"type": "object", "required": ["slug", "papel"], "properties": {
+    "slug": {"type": "string"}, "papel": {"enum": ["citado", "base", "contraponto"]}}}},
+  "obras": {"type": "array", "items": {"type": "object", "required": ["slug", "tipo"], "properties": {
+    "slug": {"type": "string"}, "tipo": {"enum": ["livro","filme","série","poema","estudo","notícia","post"]}}}},
+  "blocos": {"type": "array", "minItems": 1, "items": {"type": "object",
+    "required": ["ordem", "b", "texto", "resumo", "funcao", "registro"],
+    "properties": {"ordem": {"type": "integer"}, "b": {"type": "string"}, "texto": {"type": "string"},
+                   "resumo": {"type": "string"}, "funcao": {"type": "string"}, "registro": {"type": "string"},
+                   "imagem": {"type": "string", "description": "objeto ou ação marcados por frase (ROT-9)"}}}},
+  "fontes": {"type": "array", "items": {"type": "object", "required": ["id", "verbatim"], "properties": {
+    "id": {"type": "string"}, "verbatim": {"type": "string"}, "minuto": {"type": ["string", "null"]}}}},
+  "legenda": {"type": "object", "required": ["blocos"], "properties": {
+    "blocos": {"type": "array", "items": {"type": "object", "required": ["b", "texto"], "properties": {
+      "b": {"enum": ["ABRE","EXPANDE","FONTE","PERG","CTA","PUBLI"]}, "texto": {"type": "string"}}}},
+    "palavra_chave_125": {"type": "string"}, "pergunta_de_busca": {"type": "string"}, "cta": {"type": "string"}}}
+ },
+ "oneOf": [
+  {"required": ["sem_ponte"], "not": {"required": ["tese"]}},
+  {"required": ["ponte", "tese", "em_uma_frase", "forma_central", "formato", "formato_motivo", "gancho_tipo", "gancho_tela",
+                "tema_macro", "temas", "abordagens", "publico", "autores", "obras", "blocos", "fontes", "legenda"],
+   "not": {"required": ["sem_ponte"]}}
+ ]
+}

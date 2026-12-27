@@ -1,0 +1,142 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DdT83N1IRAd",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DdT83N1IRAd",
+ "url": "https://www.instagram.com/reel/DdT83N1IRAd/",
+ "data": "2026-09-15",
+ "duracao_s": 58.9,
+ "palavras": 137,
+ "visualizacoes": 14734,
+ "curtidas": 669,
+ "comentarios": 4,
+ "seguidores_perfil": 55000,
+ "razao": 0.6487,
+ "alcance": 0.2679,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "terapia-para-o-paciente",
+  "divulgacao-do-psicologo",
+  "mudanca-de-vida"
+ ],
+ "abordagens": [
+  "filosofia-sociedade"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "friedrich-nietzsche",
+   "papel": "base",
+   "trecho": "Ninguém pode construir em teu lugar as pontes que precisarás passar para atravessar o rio da vida.",
+   "nome": "Friedrich Nietzsche"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Ela lê um trecho de Nietzsche sobre o caminho que só cada um percorre e o usa para alertar contra promessas fáceis na psicologia.",
+ "tese": "Ninguém pode percorrer por você o caminho da própria vida, e quem promete atalhos na psicoterapia ou nas redes deve despertar cautela.",
+ "crenca_contestada": "Que existem atalhos ou caminhos fáceis para a transformação pessoal.",
+ "virada": "Do trecho filosófico ela passa para uma crítica às promessas de profissionais nas redes.",
+ "exemplo_central": "as pontes do rio da vida, no texto de Nietzsche",
+ "forma_central": "SEN-2 | O caminho da vida é como um rio cujas pontes só você pode construir.",
+ "conceitos": [
+  "atalhos",
+  "processo-terapêutico"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 66.4,
+   "texto": "Nietzsche poderia ter dito cada um com seus B.O.s, mas ao invés disso ele preferiu dizer Ninguém pode construir em teu lugar as pontes que precisarás passar para atravessar o rio da vida. Ninguém, exceto tu, só tu. Existem, por certo, atalhos sem números e pontes e semideuses que se oferecerão para levar-te além do rio, mas isso te custaria a tua própria pessoa. Tu te hipotecarias e te perderias. Existe no mundo um único caminho por onde só tu podes passar. Onde leva? Não perguntes. Segue-o.",
+   "resumo": "Brinca com a expressão popular sobre problemas de cada um e lê o texto sobre pontes que só cada pessoa atravessa.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PONTE",
+   "ini": 66.4,
+   "fim": 90.5,
+   "texto": "Isso aqui diz muito sobre a psicoterapia e diz muito também sobre essas promessas que a gente vê de profissionais de psicologia e de outros tipos de profissionais, principalmente aqui nas redes sociais.",
+   "resumo": "Relaciona o texto à psicoterapia e às promessas de profissionais nas redes sociais.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 90.5,
+   "fim": 100.0,
+   "texto": "Então, tomemos muito cuidado com essas promessas de caminhos fáceis e de atalhos.",
+   "resumo": "Pede cuidado com ofertas de caminhos fáceis e atalhos.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Nietzsche poderia ter dito cada um com seus B.O.s, mas ao invés disso ele preferiu dizer Ninguém pode construir em teu lugar as pontes que precisarás passar para atravessar o rio da vida.",
+ "legenda": {
+  "texto": "Existem caminhos que só você poderá percorrer ✨\n.\n.\n.\n.\n\n#psicologia #psicoterapia #psicologiaonline psicoterapiaonline psicologiaclínica",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Existem caminhos que só você poderá percorrer ✨"
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicologia #psicoterapia #psicologiaonline psicoterapiaonline psicologiaclínica"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "filosofia-sociedade"
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "ref-nathsalgadopsi-DUYEsE8DnHn",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DUYEsE8DnHn",
+ "url": "https://www.instagram.com/reel/DUYEsE8DnHn/",
+ "data": "2026-02-05",
+ "duracao_s": 107.1,
+ "palavras": 320,
+ "visualizacoes": 9967,
+ "curtidas": 331,
+ "comentarios": 23,
+ "seguidores_perfil": 28000,
+ "razao": 0.8313,
+ "alcance": 0.356,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TER",
+ "temas": [],
+ "abordagens": [],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 6.2,
+   "texto": "Deixa eu te contar uma fofoca aqui? Nenhuma terapia no mundo vai te consertar ou te livrar dos seus defeitos.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CREN",
+   "ini": 6.2,
+   "fim": 22.8,
+   "texto": "É muito comum que as pessoas cheguem na terapia se queixando das suas características e meio que com o propósito de exterminar tudo aquilo que elas não gostam nelas mesmas. Mas vamos lá, né, Mona? Calma, a terapia não vai ser uma poção mágica que vai simplesmente apagar os traços da sua personalidade.",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 22.8,
+   "fim": 37.8,
+   "texto": "O que ela pode fazer é te dar mais compreensão, ferramentas e te ajudar a fazer algumas escolhas mais conscientes. Muitas características suas que provavelmente você vê como ruins, elas são partes de você e provavelmente estão aí com alguma função, seja de proteção, de sobrevivência, de identidade.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "EXEM",
+   "ini": 37.8,
+   "fim": 56.6,
+   "texto": "Às vezes a pessoa que é muito crítica aprendeu a evitar erros para chegar em algum lugar. Às vezes uma pessoa que evita contato social desenvolveu segurança evitando riscos sociais em algum momento. As nossas características são um reflexo da nossa história, de alguma maneira. Na terapia você aprende quando esses traços te atrapalham e quando esses traços te ajudam. E",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "RESS",
+   "ini": 56.6,
+   "fim": 87.2,
+   "texto": "é claro que buscar desenvolvimento, crescimento pessoal é importante pra caramba. Mas a gente precisa alinhar as nossas expectativas e ter a consciência de que não importa quanto tempo leva esse processo de terapia, a gente não vai se livrar de nós mesmos. A gente vai continuar tendo características que a gente talvez não goste tanto. Nós somos seres humanos e nós somos imperfeitos. A nossa personalidade está justamente nessas nuances contrastantes que nos tornam únicos de alguma maneira. Como tudo e qualquer coisa na vida vai ter o seu lado bom e o seu lado ruim. Crescimento",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 87.2,
+   "fim": 90.0,
+   "texto": "pessoal não é sobre a ausência de defeitos.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "CIT",
+   "ini": 90.0,
+   "fim": 100.0,
+   "texto": "Porque até Clarice Lispector disse uma vez que até cortar os próprios defeitos pode ser perigoso. Nunca se sabe qual é o defeito que sustenta o nosso edifício inteiro. Então, olha lá.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Deixa eu te contar uma / fofoca aqui / Nenhuma terapia no mundo",
+ "gancho_fala": "Deixa eu te contar uma fofoca aqui?",
+ "legenda": {
+  "texto": "Quando Clarice disse: “Até cortar os próprios defeitos pode ser perigoso. Nunca se sabe qual é o defeito que sustenta nosso edifício inteiro.” ✍️✍️✍️\n\n#terapia #psicologia #psicoterapia",
+  "blocos": [
+   {
+    "b": "TAGS",
+    "texto": "#terapia #psicologia #psicoterapia"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

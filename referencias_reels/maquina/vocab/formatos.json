@@ -1,0 +1,67 @@
+{
+ "EXP": {
+  "nome": "explicação de conceito ou mecanismo",
+  "definicao": "Explica como algo funciona ou o que um conceito quer dizer.",
+  "gera_maquina": true
+ },
+ "CON": {
+  "nome": "conselho ou reflexão em fala direta",
+  "definicao": "Uma frase-tese desenvolvida falando para a câmera.",
+  "gera_maquina": true
+ },
+ "POL": {
+  "nome": "opinião que contesta crença comum",
+  "definicao": "Polêmica ou correção de senso comum.",
+  "gera_maquina": true
+ },
+ "LIS": {
+  "nome": "lista, ranking ou pares",
+  "definicao": "Itens enumerados (ex.: sinais, dicas, tóxico x saudável).",
+  "gera_maquina": true
+ },
+ "ANA": {
+  "nome": "analogia, metáfora ou demonstração",
+  "definicao": "Imagem, objeto ou desenho que carrega a ideia.",
+  "gera_maquina": true
+ },
+ "REF": {
+  "nome": "obra ou citação comentada",
+  "definicao": "Livro, filme, série ou frase de autor como ponto de partida.",
+  "gera_maquina": true
+ },
+ "HIS": {
+  "nome": "história pessoal ou trajetória",
+  "definicao": "Relato do que aconteceu com quem fala ou com alguém.",
+  "gera_maquina": false
+ },
+ "ENC": {
+  "nome": "encenação ou esquete roteirizada",
+  "definicao": "Personagens, cena montada, narrativa encenada.",
+  "gera_maquina": true
+ },
+ "QUI": {
+  "nome": "quiz ou jogo de perguntas",
+  "definicao": "Perguntas para o espectador responder.",
+  "gera_maquina": true
+ },
+ "REA": {
+  "nome": "reação a post, notícia ou vídeo",
+  "definicao": "Comenta material de terceiros.",
+  "gera_maquina": false
+ },
+ "RES": {
+  "nome": "resposta a pergunta de seguidor",
+  "definicao": "Parte de uma pergunta recebida.",
+  "gera_maquina": false
+ },
+ "AUL": {
+  "nome": "trecho de aula, podcast ou conversa",
+  "definicao": "Recorte de conversa ou aula mais longa.",
+  "gera_maquina": false
+ },
+ "TUT": {
+  "nome": "tutorial ou dicas de ferramenta",
+  "definicao": "Passo a passo, ferramenta ou produto.",
+  "gera_maquina": false
+ }
+}

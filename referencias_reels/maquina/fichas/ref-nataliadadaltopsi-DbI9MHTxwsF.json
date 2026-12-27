@@ -1,0 +1,166 @@
+{
+ "id": "ref-nataliadadaltopsi-DbI9MHTxwsF",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DbI9MHTxwsF",
+ "url": "https://www.instagram.com/reel/DbI9MHTxwsF/",
+ "data": "2026-07-23",
+ "duracao_s": 40.6,
+ "palavras": 122,
+ "visualizacoes": 47340,
+ "curtidas": 1003,
+ "comentarios": 4,
+ "seguidores_perfil": 457000,
+ "razao": 1.1143,
+ "alcance": 0.1036,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "ciume",
+  "apego-e-dependencia-afetiva",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "autoajuda"
+ ],
+ "formato": "LIS",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Por meio de situações, mostra quando a insegurança é culpa dele e quando é de quem sente.",
+ "tese": "Há insegurança que vem do parceiro e insegurança que vem de você; é preciso saber a origem.",
+ "crenca_contestada": "A insegurança sempre é culpa de quem a sente, ou sempre do parceiro.",
+ "virada": null,
+ "exemplo_central": "cenas como ele sumir até o dia seguinte versus exigir garantias de nunca ser rejeitada",
+ "forma_central": "OPO-4 | Insegurança parece uma só, mas pode vir do comportamento dele ou das exigências suas.",
+ "conceitos": [
+  "inseguranca"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 8.2,
+   "texto": "A insegurança é a culpa sua ou dele? Vamos lá. Você",
+   "resumo": "Pergunta de quem é a culpa da insegurança.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ITEM",
+   "ini": 8.2,
+   "fim": 23.8,
+   "texto": "não gosta que ele saia sozinho porque ele some do mapa e só volta no outro dia? Dele. Você",
+   "resumo": "Primeiro caso: ele some e volta no outro dia, e a insegurança é dele.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 23.8,
+   "fim": 37.7,
+   "texto": "não quer que ele saia sozinho porque acha errado ele ter momentos felizes sem você? Sua.",
+   "resumo": "Segundo caso: não querer que ele tenha momentos felizes sozinho, e a insegurança é sua.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 37.7,
+   "fim": 52.5,
+   "texto": "Você não gosta que ele siga curtindo fotos de mulheres com quem já flertou ou teve interesse? Dele. Você",
+   "resumo": "Terceiro caso: ele curte fotos de mulheres com quem flertou, e é dele.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ITEM",
+   "ini": 52.5,
+   "fim": 63.1,
+   "texto": "se sente insegura porque ele mente, omite informações e quebra combinados? Dele.",
+   "resumo": "Quarto caso: ele mente, omite e quebra combinados, e é dele.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "ITEM",
+   "ini": 63.1,
+   "fim": 76.2,
+   "texto": "Você se sente insegura porque exige garantias impossíveis de que nunca será rejeitada ou abandonada? Sua.",
+   "resumo": "Quinto caso: exigir garantias de nunca ser rejeitada, e é sua.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "SINT",
+   "ini": 76.2,
+   "fim": 92.6,
+   "texto": "O problema não é ter insegurança, mas você precisa saber de onde que ela vem e como lidar com ela.",
+   "resumo": "Conclui que o problema não é sentir insegurança, mas entender sua origem e como lidar.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "CTA",
+   "ini": 92.6,
+   "fim": 100.0,
+   "texto": "E para mais vídeos como esse, segue meu perfil.",
+   "resumo": "Pede para seguir o perfil.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "A INSEGURANCA E / CULPA SUA OU DELE? / AINSEGURANCAE",
+ "gancho_fala": "A insegurança é a culpa sua ou dele?",
+ "legenda": {
+  "texto": "Como funciona por aí? A insegurança geralmente vem de traumas passados ou seu parceiro realmente não te passa confiança? Me conta nos comentários! 👀\n\nE para trabalhar isso de forma EFICAZ, terapia focada em relacionamento com meu time de confiança e valores variados na minha bio ✅ @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Como funciona por aí? A insegurança geralmente vem de traumas passados ou seu parceiro realmente não te passa confiança? Me conta nos comentários! 👀"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "E para trabalhar isso de forma EFICAZ, terapia focada em relacionamento com meu time de confiança e valores variados na minha bio ✅ @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": "Pergunta ao público se a insegurança vem de traumas ou do parceiro e oferece terapia.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

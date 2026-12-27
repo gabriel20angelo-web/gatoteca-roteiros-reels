@@ -1,0 +1,173 @@
+{
+ "id": "ref-rafaelcenson-DcMulTVy_Wn",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DcMulTVy_Wn",
+ "url": "https://www.instagram.com/reel/DcMulTVy_Wn/",
+ "data": "2026-08-18",
+ "duracao_s": 174.9,
+ "palavras": 583,
+ "visualizacoes": 9816,
+ "curtidas": 717,
+ "comentarios": 21,
+ "seguidores_perfil": 192000,
+ "razao": 0.6328,
+ "alcance": 0.0511,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "tempo-e-envelhecimento",
+  "comparacao-e-felicidade",
+  "mudanca-de-vida"
+ ],
+ "abordagens": [
+  "autoajuda"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "identificacao",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Consola quem se sente atrasado mostrando late bloomers como Cézanne e dados de idade de grandes realizações.",
+ "tese": "Sucesso não é corrida: quem começa tarde acumula repertório e constrói raízes, vantagem que a velocidade não dá.",
+ "crenca_contestada": "Quem não conquistou nada cedo está atrasado na corrida da vida.",
+ "virada": "Quando aponta o problema da conta: grandes nomes estavam só começando quando deveriam ter desistido.",
+ "exemplo_central": "Paul Cézanne, exposto individualmente só aos 56 anos",
+ "forma_central": "OPO-1 | a vida não é corrida de velocidade; certas vantagens só vêm com o tempo",
+ "conceitos": [
+  "late-bloomer",
+  "precocidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 16.1,
+   "texto": "Você tem se sentido um pouco atrasado na vida, com a sensação de que aos 25 anos você já deveria ter se formado, aos 30 você já deveria estar ganhando bem, e aos 35 você deveria ter pelo menos um carro e uma casa no seu nome. Então quando você vê um adolescente de 22 anos num camelo em Dubai, você fica com a sensação de que a única coisa que você vai deixar pra sua família é um legado de dívidas, que é um jeito da sua família lembrar de você pra sempre.",
+   "resumo": "Descreve a angústia de se sentir atrasado diante de metas de idade e jovens bem-sucedidos.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 16.1,
+   "fim": 22.3,
+   "texto": "Mas existe um problema nessa conta. Algumas das pessoas mais importantes da história estavam apenas começando quando elas já deveriam ter desistido. Elas eram o que nós chamamos de late bloomers, e talvez vocês sejam também. Esse",
+   "resumo": "Vira apontando falha na conta e apresenta os late bloomers.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 22.3,
+   "fim": 36.5,
+   "texto": "é o Paul Cezanne, ele queria ser artista. Só que por 10 anos, todas as pinturas dele foram rejeitadas em todos os salões da França. Graças a Deus, ele tinha um melhor amigo que publicou um romance com um personagem que era inspirado nele. Era um pintor fracassado que, infelizmente, se mata no final. Amigo é tudo na vida, né? Só com 56 anos que ele teve a sua primeira exposição individual. Hoje ele é considerado um dos fundadores da arte moderna.",
+   "resumo": "Conta Cézanne, rejeitado por uma década e reconhecido tardiamente.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 36.5,
+   "fim": 50.3,
+   "texto": "Esse é um caso fácil de entender, mas difícil de acreditar, porque a nossa cultura trata o sucesso como se fosse uma corrida. E tratamos o sucesso como uma corrida porque os modelos de sucesso em todas as áreas, principalmente no empreendedorismo, são atletas. O atleta precisa começar cedo pra dar certo cedo, porque ele tem pouco tempo. Existem ranks, medalhas, prêmios. Então fica fácil saber onde você está na vida. Ou você está atrás, ou você está na frente. Só",
+   "resumo": "Atribui a ideia de corrida aos modelos de sucesso atléticos, com ranks e prêmios.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "DIST",
+   "ini": 50.3,
+   "fim": 63.1,
+   "texto": "que se algumas coisas ficam melhores com a velocidade, outras ficam melhores com o tempo. Os late bloomers não são necessariamente pessoas atrasadas, incompetentes ou procrastinadoras. Elas são pessoas diferentes. E elas são diferentes porque elas buscam vantagens que se acumulam com o tempo. Elas exploram mais, então elas podem combinar áreas diferentes. E por isso, elas demoram mais tempo pra descobrir aquilo que vale a pena fazer. E isso aparece em vários campos.",
+   "resumo": "Distingue coisas que melhoram com velocidade e outras com tempo, ligando late bloomers a exploração.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "DADO",
+   "ini": 63.1,
+   "fim": 70.8,
+   "texto": "A idade média em que os vencedores de Nobel fizeram as suas descobertas foi 44 anos. A idade média de um candidato a patente nos Estados Unidos é 45 anos. A idade média dos fundadores de empresas bem-sucedidas é entre 44 e 50 anos.",
+   "resumo": "Traz dados de idade média de Nobel, patentes e fundadores de empresas.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "RESS",
+   "ini": 70.8,
+   "fim": 75.0,
+   "texto": "Isso não significa que a idade produz automaticamente a excelência. É que existem coisas que o tempo pode produzir que a velocidade não pode. E",
+   "resumo": "Ressalva que idade não gera excelência sozinha, mas o tempo produz o que a velocidade não produz.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "MEC",
+   "ini": 75.0,
+   "fim": 89.9,
+   "texto": "talvez esse seja o nosso maior problema. Nós confundimos precocidade com potencial. Então a internet transforma pessoas jovens em exemplos de sucesso. E aí você começa a otimizar a sua vida pra parecer bom antes de ser bom. Só que os late bloomers fizeram basicamente o contrário. Por isso eles têm a vantagem de quem começa tarde. E quando você começa tarde, você chega com repertório. Você já fracassou em outras coisas. Já descobriu o que não quer. Você já descobriu a arte de dizer não. Talvez",
+   "resumo": "Aponta a confusão entre precocidade e potencial e as vantagens de quem chega com repertório.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 9,
+   "b": "SINT",
+   "ini": 89.9,
+   "fim": 100.0,
+   "texto": "a pergunta não seja porque eu ainda não consegui nada com 20 anos. Talvez você precise ver a vida como um artista. Porque talvez algumas pessoas não sejam late bloomers porque elas demoraram pra dar certo. Talvez elas tenham demorado pra dar certo porque elas estão fazendo algo muito mais difícil do que correr, que é construir raízes.",
+   "resumo": "Fecha trocando a pergunta do atraso pela imagem de construir raízes.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Você tem se sentido um pouco atrasado na vida, com a sensação de que aos 25 anos você já deveria ter se formado, aos 30 você já deveria estar ganhando bem, e aos 35 você deveria ter pelo menos um carro e uma casa no seu nome.",
+ "legenda": {
+  "texto": "Você é um late bloomer?",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Você é um late bloomer?"
+   }
+  ],
+  "acrescenta": "Só lança a pergunta de identificação do leitor com o tema.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

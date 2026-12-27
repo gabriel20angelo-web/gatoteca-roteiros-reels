@@ -1,0 +1,205 @@
+{
+ "id": "ref-rafaelcenson-Df3ErH4PK6k",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "Df3ErH4PK6k",
+ "url": "https://www.instagram.com/reel/Df3ErH4PK6k/",
+ "data": "2026-11-17",
+ "duracao_s": 179.1,
+ "palavras": 709,
+ "visualizacoes": 100257,
+ "curtidas": 6002,
+ "comentarios": 278,
+ "seguidores_perfil": 192000,
+ "razao": 6.4632,
+ "alcance": 0.5222,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "homens-e-mulheres-no-amor",
+  "desejo-no-casal",
+  "arte-literatura-e-cinema"
+ ],
+ "abordagens": [
+  "neurociencia",
+  "sem-abordagem-clara"
+ ],
+ "formato": "ENC",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 5,
+  "psicologia": 1,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Compara três romances de sucesso para explicar por que a fantasia feminina pede um homem poderoso que só se entrega a uma mulher.",
+ "tese": "O herói do romance é frio com o mundo e caloroso só com ela, porque a fantasia feminina quer ser a única que o conquista.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o herói de romance (Christian Grey, Edward Cullen, Cowboy Cage)",
+ "forma_central": "OPO-2 | Ele fantasia ser irresistível para todas; ela fantasia ser a única irresistível para ele.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 3.2,
+   "texto": "CEO vampiro ou macho bruto que dorme de conchinha. Por que todo galã de livro romântico manda em todo mundo, menos a mulher?",
+   "resumo": "Abre perguntando por que o galã de romance manda em todos menos nela.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PERS",
+   "ini": 3.2,
+   "fim": 11.1,
+   "texto": "Essa é a Jéssica, ela acabou de ser promovida. Tem duas faculdades, uma pós e um marido que acha que lavar louça é passar água no prato. Pra desestressar, ela lê no Kindle, com brilho no mínimo, para o marido não perguntar, o que você tá lendo aí? Ela leu estes três romances nas últimas semanas.",
+   "resumo": "Apresenta a Jéssica, leitora de romances às escondidas do marido.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 11.1,
+   "fim": 18.9,
+   "texto": "O primeiro foi o clássico com 50 tons de cinza. O herói é o CEO Christian Grey, bilionário, lindo e frio com todas. Até conhecer a heroína, que não liga para o fato de o nosso herói ter um helicóptero com o nome ridículo de Charlie Tangle. Deve ser porque ele carrega um trauma secreto. O",
+   "resumo": "Descreve o primeiro livro com bilionário frio que cede a uma só mulher.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "CASO",
+   "ini": 18.9,
+   "fim": 27.5,
+   "texto": "segundo foi Crepúsculo, Edward Cullen, vampiro, rico, tem mais de 100 anos e não saiu do ensino médio. E frio com todas. Até conhecer Bela. Ele pode ler a mente de todo mundo, menos a dela. Finalmente, um homem que presta atenção no que a mulher diz, porque não tem outra opção. Deve ser porque ele carrega um trauma secreto.",
+   "resumo": "Descreve o segundo livro, com vampiro rico e frio que só se abre para ela.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CASO",
+   "ini": 27.5,
+   "fim": 34.3,
+   "texto": "O último foi Sem Coração, o herói agora é o Cowboy Cage. Pai Solo, mal-humorado. E frio com todas. Até conhecer a heroína, quando ela deixa sua calcinha cair numa cafeteria, ele devolve sem perceber que era uma calcinha. Deve ser porque ele carrega um trauma secreto. Por",
+   "resumo": "Descreve o terceiro livro, com cowboy ranzinza e o mesmo molde do trauma secreto.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 6,
+   "b": "MEC",
+   "ini": 34.3,
+   "fim": 55.0,
+   "texto": "que isso vem de tanto? Porque o homem fantasia uma mulher que tira a roupa para ele. A mulher fantasia um homem que tira a armadura, mas só pra ela. Na fantasia masculina, ele é um cara comum, com trabalho comum, mas que de repente tem um final feliz. A mulher aparece, deseja ele loucamente, como se nunca tivesse visto um encanador ou entregador de iFood antes. Não trabalha, ganha diária, ainda se diverte sem compromisso. Será que eu ia pedir muito, meu Deus? Na fantasia dela, o homem aparece, ele recua, ele avança, ele recua e finalmente se entrega. Mas no capítulo seguinte, tudo volta do começo. São 400 páginas para ele admitir que gosta dela. E a Jéssica ainda acha pouco. Ele quer ver o que a mulher esconde debaixo da roupa. Ela também, mas principalmente o que ele esconde debaixo dessa casca grossa.",
+   "resumo": "Contrasta a fantasia masculina de ser desejado com a feminina de ver um homem recuar e avançar até se entregar.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "DIST",
+   "ini": 55.0,
+   "fim": 59.2,
+   "texto": "O homem fantasia ser irresistível para todas. A mulher fantasia ser a única irresistível para ele. O herói manda na empresa, no hospital, no rancho, mas só ela manda nele.",
+   "resumo": "Resume o contraste: ele quer ser irresistível a todas, ela quer ser a única.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "CIT",
+   "ini": 59.2,
+   "fim": 60.2,
+   "texto": "Shakespeare fala disso em algum lugar, sabe?",
+   "resumo": "Faz uma referência vaga a Shakespeare sem desenvolver.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 9,
+   "b": "DADO",
+   "ini": 60.2,
+   "fim": 73.2,
+   "texto": "Em 2011, dois neurocientistas analisaram bilhões de pesquisas na internet e descobriram o seguinte. Para eles, o desejo masculino é um interruptor. Um vislumbre de sovaco, a calça do uniforme que encolheu na máquina e tá apertando as bananinhas. Pronto, ligou. O feminino é uma receita. Bonito e poderoso, interessante e vulnerável. Na ordem certa. Se errou a ordem, desanda. Os autores chamam esse sistema de Miss Marple. Investiga antecedentes, convoca testemunhas, confere quantas mulheres que ele segue no Instagram. E por que a ex segue a mãe dele ainda? Por quê?",
+   "resumo": "Traz estudo de buscas na internet: desejo masculino como interruptor e feminino como receita em ordem certa.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 10,
+   "b": "MEC",
+   "ini": 73.2,
+   "fim": 81.7,
+   "texto": "Para os nossos antepassados, um erro custava para ele uma noite. Para ela, nove meses, uma criança e uma fofoca da caverna inteira. Por isso, o romance precisa de drama. Cada aproximação, cada recuo é uma prova nova no inquérito. Manda nos outros? Sim. Tem algo de frágil? Sim. Mostra isso só para mim? Sim. Pode beijar. Se ela deixar. É",
+   "resumo": "Explica com custo reprodutivo ancestral por que o romance precisa de drama e provas graduais.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 11,
+   "b": "ARG",
+   "ini": 81.7,
+   "fim": 90.3,
+   "texto": "por isso que todo herói é absurdamente bom em alguma coisa. O cowboy doma um cavalo de 500 quilos. E depois dá uma madeira para o bezerrinho. O lobisomem arranca a cabeça de três vampiros. Mas com ela, é um filhotinho. O herói de romance é as duas coisas ao mesmo tempo. Competente com o mundo, caloroso só com ela. É",
+   "resumo": "Mostra que o herói é excelente no mundo e dócil só com ela.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 12,
+   "b": "SINT",
+   "ini": 90.3,
+   "fim": 100.0,
+   "texto": "que romance de fantasia feminina faz uma coisa escassa nos relacionamentos atuais. Ele faz com que a mulher seja vista, cuidada e desejada pelo homem que ela escolheu. Que ele enxergue nela o que ninguém mais enxergou. Que com ele, ela não precise ser tão forte como precisa ser no mundo lá fora. E, claro, que ele jogue ela na parede como uma lagartixa. Não vou pedir muito.",
+   "resumo": "Conclui que o romance dá a ela o que falta hoje: ser vista, cuidada e desejada por quem escolheu.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "CEO vampiro ou macho bruto que dorme de conchinha.",
+ "legenda": {
+  "texto": "Será que a gente deve explicar por que as mulheres leem tanto true crime na próxima?\n\nVocê prefere:",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Será que a gente deve explicar por que as mulheres leem tanto true crime na próxima?"
+   },
+   {
+    "b": "PERG",
+    "texto": "Você prefere:"
+   }
+  ],
+  "acrescenta": "Anuncia um possível próximo vídeo sobre mulheres e true crime e propõe uma enquete.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

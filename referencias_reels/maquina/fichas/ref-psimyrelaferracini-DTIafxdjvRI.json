@@ -1,0 +1,103 @@
+{
+ "id": "ref-psimyrelaferracini-DTIafxdjvRI",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DTIafxdjvRI",
+ "url": "https://www.instagram.com/reel/DTIafxdjvRI/",
+ "data": "2026-01-05",
+ "duracao_s": 48.6,
+ "palavras": 127,
+ "visualizacoes": 31800,
+ "curtidas": 2110,
+ "comentarios": 14,
+ "seguidores_perfil": 55000,
+ "razao": 1.3631,
+ "alcance": 0.5782,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "lealdade-a-si",
+  "mudanca-de-vida",
+  "limites"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Faz um desejo de ano novo: que a pessoa seja mais fiel a si e se afaste de relações que não a respeitam.",
+ "tese": "Para 2026, desejo que você seja mais fiel a si mesma, para fazer escolhas alinhadas ao que é inegociável para você.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": "LIG-2 | Mais fidelidade a si leva a voltar ao inegociável, sobra menos espaço para o que desrespeita e vêm escolhas mais alinhadas.",
+ "conceitos": [
+  "inegociável",
+  "lealdade-a-si"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 71.7,
+   "texto": "Para 2026 eu desejo que você seja mais fiel a si mesma, porque quanto mais fiel você é a si mesma, você volta quantas vezes forem necessárias naquilo que é inegociável para você, e com isso sobra menos espaço para permanecer dentro de ambientes e relações que não te respeitam a partir daquilo que você é, a partir daquilo que você sente e deseja, e te aproximam mais de escolhas e relações que respeitam a sua história, os seus valores, os seus sentimentos e a sua forma de estar no mundo, por",
+   "resumo": "Deseja mais fidelidade a si, que reduz a permanência em ambientes que desrespeitam e aproxima de escolhas que respeitam a própria história.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "SINT",
+   "ini": 71.7,
+   "fim": 100.0,
+   "texto": "isso para 2026 eu desejo que você seja mais fiel e confie mais em si mesma, para que faça escolhas que estejam mais alinhadas àquilo que você deseja e àquilo que é inegociável para você.",
+   "resumo": "Repete o desejo: confiar mais em si para escolher conforme o que é inegociável.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Para2026eu / desejo que vocer",
+ "gancho_fala": "Para 2026 eu desejo que você seja mais fiel a si mesma, porque quanto mais fiel você é a si mesma, você volta quantas vezes forem necessárias naquilo que é inegociável para você, e com isso sobra menos espaço para permanecer dentro de ambientes e relações que não te respeitam a partir daquilo que você é, a partir daquilo que você sente e deseja, e te aproximam mais de escolhas e relações que respeitam a sua história, os seus valores, os seus sentimentos e a sua forma de estar no mundo, por isso para 2026 eu desejo que você seja mais fiel e confie mais em si mesma, para que faça escolhas que estejam mais alinhadas àquilo que você deseja e àquilo que é inegociável para você.",
+ "legenda": {
+  "texto": "que em 2026 você esteja mais alinhada aquilo que é inegociável para você 💌",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "que em 2026 você esteja mais alinhada aquilo que é inegociável para você 💌"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

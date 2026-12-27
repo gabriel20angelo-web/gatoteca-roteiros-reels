@@ -1,0 +1,161 @@
+{
+ "id": "ref-psimyrelaferracini-DgSVJEdBmPt",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DgSVJEdBmPt",
+ "url": "https://www.instagram.com/reel/DgSVJEdBmPt/",
+ "data": "2026-11-28",
+ "duracao_s": 103.9,
+ "palavras": 280,
+ "visualizacoes": 49683,
+ "curtidas": 1905,
+ "comentarios": 17,
+ "seguidores_perfil": 55000,
+ "razao": 2.1297,
+ "alcance": 0.9033,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "agradar-os-outros",
+  "genero-e-feminismo",
+  "conversa-dificil-no-casal",
+  "homens-e-mulheres-no-amor"
+ ],
+ "abordagens": [
+  "psicologia-social",
+  "filosofia-sociedade"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "elisama-santos",
+   "papel": "base",
+   "obra": "Conversas Corajosas",
+   "trecho": "Essas reflexões eu tive lendo o livro e assistindo o curso Conversas Corajosas da Elisama Santos",
+   "nome": "Elisama Santos"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Usa um estudo da limonada com sal para mostrar como meninas aprendem a não reclamar e leva isso às relações adultas.",
+ "tese": "Muitas mulheres aprenderam a engolir a limonada salgada nas relações para não incomodar, e isso não é justo nem sustentável.",
+ "crenca_contestada": "Que ser compreensiva e não reclamar é o melhor jeito de se portar numa relação.",
+ "virada": "Passa do estudo com crianças para o que isso significa em relações com quem elas realmente se importam.",
+ "exemplo_central": "a limonada salgada",
+ "forma_central": "SEN-5 | Um estudo com limonada salgada ilustra como mulheres aprendem a engolir o desconforto.",
+ "conceitos": [
+  "socialização-de-gênero",
+  "boazinha"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 3.9,
+   "texto": "Quantas mulheres aprenderam a engolir limonada salgada dentro das suas relações?",
+   "resumo": "Abre com pergunta sobre mulheres que engolem a limonada salgada.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "DADO",
+   "ini": 3.9,
+   "fim": 38.2,
+   "texto": "Um estudo realizado pela ABC News com a Universidade da Califórnia colocou meninos e meninas dentro de uma sala com um entrevistador homem e ofereceram a eles limonada com sal ao invés de açúcar. A ideia era ver como eles reagiriam ao beber essa bebida. E a maioria das meninas não reclamaram e algumas tomaram tudo. Já os meninos não tomaram e reclamaram do gosto da bebida. Quando questionaram as meninas por que elas não tinham dito nada elas disseram que elas não queriam chatear o entrevistador que era alguém que elas tinham acabado de conhecer.",
+   "resumo": "Relata estudo em que meninas bebiam a limonada sem reclamar, ao contrário dos meninos, para não chatear o entrevistador.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 38.2,
+   "fim": 49.3,
+   "texto": "Agora imagina o tamanho disso dentro de uma relação com alguém que elas realmente se importam. Quantas mulheres cresceram acreditando que era obrigação delas engolir a limonada salgada sem dizer nada. É",
+   "resumo": "Estende o caso a relações com pessoas importantes.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "VALID",
+   "ini": 49.3,
+   "fim": 61.1,
+   "texto": "importante reconhecermos como pode ser difícil nos posicionarmos quando desde pequenas, na grande maioria das vezes fomos ensinadas e aprendemos a ser boazinhas e a não reclamar, mesmo quando algo nos incomoda. Só",
+   "resumo": "Reconhece a dificuldade de se posicionar quando se aprendeu a ser boazinha.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 5,
+   "b": "ARG",
+   "ini": 61.1,
+   "fim": 81.4,
+   "texto": "que o problema é que quando a gente engole a limonada salgada para não causar um desconforto ao outro onde é que fica o nosso? Quanto dos nossos incômodos e desconfortos nós não levamos para as nossas conversas e relações porque nós aprendemos que era melhor não. e o quanto isso é justo, saudável e sustentável.",
+   "resumo": "Questiona onde fica o desconforto próprio e se calar é justo, saudável e sustentável.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "PUBLI",
+   "ini": 81.4,
+   "fim": 100.0,
+   "texto": "Essas reflexões eu tive lendo o livro e assistindo o curso Conversas Corajosas da Elisama Santos que está disponível na Casa do Saber e eu super indico que vocês possam também assistir e ler para que assim vocês possam refletir mais sobre essas questões que nos atravessam tanto como mulheres. E aí",
+   "resumo": "Indica livro e curso de Elisama Santos na Casa do Saber.",
+   "funcao": "vender",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Ouantas mulheres / aprenderam a",
+ "gancho_fala": "Quantas mulheres aprenderam a engolir limonada salgada dentro das suas relações?",
+ "legenda": {
+  "texto": "O que você diria se não sentisse que precisa ser compreensiva o tempo todo? \n\n— 60% de desconto na assinatura da @casadosaber com 🏷️MYRELAOFF\n\n*publicidade",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "O que você diria se não sentisse que precisa ser compreensiva o tempo todo?"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "— 60% de desconto na assinatura da @casadosaber com 🏷️MYRELAOFF"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "*publicidade"
+   }
+  ],
+  "acrescenta": "Faz uma pergunta ao leitor e traz o cupom e o aviso de publicidade.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,133 @@
+{
+ "id": "ref-psimyrelaferracini-DMF7WO8uXA5",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DMF7WO8uXA5",
+ "url": "https://www.instagram.com/reel/DMF7WO8uXA5/",
+ "data": "2025-07-14",
+ "duracao_s": 67.0,
+ "palavras": 171,
+ "visualizacoes": 6700,
+ "curtidas": 244,
+ "comentarios": 4,
+ "seguidores_perfil": 55000,
+ "razao": 0.2872,
+ "alcance": 0.1218,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "termino-e-separacao",
+  "implorar-amor"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga questiona quem fica numa relação ruim esperando que volte a ser como antes.",
+ "tese": "Memórias boas não deveriam justificar permanecer numa relação que hoje já não faz sentido.",
+ "crenca_contestada": "Que as boas lembranças justifiquem continuar numa relação que já não faz sentido.",
+ "virada": "Diz que não há garantia de a relação voltar a ser o que foi, e você também já não é a mesma.",
+ "exemplo_central": "as boas memórias da relação",
+ "forma_central": "OPO-3 | As memórias são boas, mas o presente real pesa mais.",
+ "conceitos": [
+  "esperança",
+  "presente-vivido"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 15.2,
+   "texto": "Será que vale mesmo a pena continuar investindo numa relação que já não faz mais sentido, apenas pelas boas memórias que um dia ela te proporcionou?",
+   "resumo": "Abre perguntando se vale insistir numa relação só por lembranças.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 15.2,
+   "fim": 36.8,
+   "texto": "Muitas vezes você escolhe permanecer dentro de relações falidas com a esperança de que volte a ser o que já foi um dia, que esse outro volte a te proporcionar aquilo que já te proporcionou um dia.",
+   "resumo": "Descreve a permanência movida pela esperança de que o outro volte a ser como foi.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 36.8,
+   "fim": 56.1,
+   "texto": "Mas a verdade é que não existe nenhuma garantia de que essa relação ou essa pessoa vai voltar a ser o que já foi, até porque você já não é mais a mesma.",
+   "resumo": "Vira ao dizer que nada garante esse retorno e que a própria pessoa mudou.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 56.1,
+   "fim": 76.6,
+   "texto": "E permanecer dentro de uma relação pela esperança de sentir de novo aquilo que você já sentiu, acaba sendo muito injusto com aquilo que você é, com aquilo que você está recebendo hoje dessa relação.",
+   "resumo": "Argumenta que ficar pelo passado é injusto com quem se é e com o que se recebe hoje.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 76.6,
+   "fim": 100.0,
+   "texto": "E a verdade é que as memórias, por melhores que sejam, não deveriam justificar a sua permanência diante de um presente e de uma vivência real no hoje, que não é mais boa, que não faz mais sentido pra você.",
+   "resumo": "Conclui que lembranças não sustentam a permanência diante de um presente ruim.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "mesmoapena",
+ "gancho_fala": "Será que vale mesmo a pena continuar investindo numa relação que já não faz mais sentido, apenas pelas boas memórias que um dia ela te proporcionou?",
+ "legenda": {
+  "texto": "Será que é justo que as memórias sirvam de justificativa para sua escolha de permanecer em uma relação que já não faz mais sentido para você? 🤯",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Será que é justo que as memórias sirvam de justificativa para sua escolha de permanecer em uma relação que já não faz mais sentido para você? 🤯"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

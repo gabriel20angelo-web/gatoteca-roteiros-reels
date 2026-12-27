@@ -1,0 +1,11 @@
+Amostra de 10 paginas geradas por scripts\gerar_paginas.py --amostra 10 (17/12). Nao e o vault inteiro. Gerada por script; apagar nao perde nada.
+Nenhuma pagina por Reel: Reels aparecem so como codigo no texto. Links [[ ]] so para paginas desta pasta.
+
+Discussao D001.md, D002.md, D003.md: tres discussoes (as de mais perguntas): pergunta, polos, perfis, ganchos, desempenho do grupo.
+Obra - A Arte de Amar.md, Obra - Sociedade do Cansaco.md: obras com 3+ Reels: variantes, formas de falar, perguntas, cenas, trechos.
+Perfil - casadosaber.md, Perfil - ajuvichagas.md: ficha do perfil, numeros, estruturas, quadros, o que rende.
+Formatos.md: os 13 formatos da ficha antiga com definicao, numeros e exemplos.
+Lente - gestao-clinica.md: cobertura do bloco profissional, pilares, melhores Reels, perfis.
+Efeitos de atributo.md: os 25 efeitos fortes em views_z (de _construcao\experimentos\efeitos.tsv).
+
+Dor - <id>.md (26) e Dores.md (indice): geradas de lastro\gestao-clinica\dores.jsonl via tabela dor (OS F DORES, 17/12). Polo por Reel, "batido" e "o que ninguem disse" nao existem nos dados.

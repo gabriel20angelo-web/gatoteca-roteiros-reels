@@ -1,0 +1,176 @@
+{
+ "id": "ref-felipetelespsi-DYLLcWys9OM",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DYLLcWys9OM",
+ "url": "https://www.instagram.com/reel/DYLLcWys9OM/",
+ "data": "2026-05-10",
+ "duracao_s": 92.1,
+ "palavras": 239,
+ "visualizacoes": 5860,
+ "curtidas": 214,
+ "comentarios": 0,
+ "seguidores_perfil": 24000,
+ "razao": 0.5715,
+ "alcance": 0.2442,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "culpa-e-vergonha",
+  "familia",
+  "religiao-e-espiritualidade",
+  "psicanalise"
+ ],
+ "abordagens": [
+  "lacan",
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "argumentativo",
+ "notas": null,
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "citado",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "No Dia das Mães, o vídeo alerta que mandar perdoar a mãe gera culpa e que uma análise que adapta o paciente não é psicanálise.",
+ "tese": "A culpa e o dever de perdoar ou não perdoar a mãe só servem ao sistema adaptativo, e psicanálise que adapta ou prega perdão deixou de ser psicanálise.",
+ "crenca_contestada": "Que o paciente deve perdoar (ou não perdoar) a mãe e que a terapia deve guiá-lo para isso.",
+ "virada": "Passa de falar da culpa em relação à mãe para criticar terapeutas que dizem o que o paciente deve fazer.",
+ "exemplo_central": "o dever de perdoar a mãe no Dia das Mães",
+ "forma_central": "OPO-4 | Psicanálise parece terapia adaptativa ou religiosa, mas é outra coisa.",
+ "conceitos": [
+  "culpa",
+  "adaptação"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 28.0,
+   "texto": "O assunto chato, meio polêmico, mas importante, que é nesse dia das mães, feliz dia das mães, maravilhoso pra todas elas, é lógico, esse trabalho que é tão difícil e inclusive dificultado em todos os sentidos, mas eu preciso lembrar que nesse dia também, rede social, mídia, traz à tona um tema que às vezes é pouco falado fora da clínica, fora das sessões, então tudo bem,",
+   "resumo": "Apresenta, no Dia das Mães, um assunto incômodo pouco falado fora da clínica.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 28.0,
+   "fim": 41.8,
+   "texto": "Mas que a culpa Que gera coisas como Você tem que perdoar sua mãe Você tem que não perdoar sua mãe Também não é o caso E esse tem que Só gera culpa",
+   "resumo": "Aponta que as ordens de perdoar ou não perdoar a mãe só produzem culpa.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 41.8,
+   "fim": 65.3,
+   "texto": "E a culpa só é boa pro sistema Pro sistema adaptativo Pro sistema que tá dizendo Vai, se cura logo Para de sofrer pra você vir produzir Pra você gerar melhor É só isso que a culpa ajuda E é muito difícil A gente tem que levar esse lado em conta não, você não tem nada e",
+   "resumo": "Argumenta que a culpa interessa ao sistema que quer a pessoa curada para produzir mais.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 65.3,
+   "fim": 83.7,
+   "texto": "por fim, lembre-se sempre que se você está numa terapia, numa psicanálise que está te dizendo que você tem que perdoar alguém ou que você tem que fazer tal coisa corre, isso não é nem um pouco psicanálise de novo, é adaptativo isso",
+   "resumo": "Dá um sinal de alerta: terapeuta que manda perdoar ou agir de certo modo adapta, não analisa.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ARG",
+   "ini": 83.7,
+   "fim": 100.0,
+   "texto": "me lembra psicanálise religiosa psicanálise evangélica e eu estou criticando evangélico, católico tanto faz, a mitologia o que eu estou dizendo é mistura das coisas. Uma coisa, uma coisa, outra coisa, outra coisa. Não tem a menor lógica.",
+   "resumo": "Critica a mistura entre psicanálise e religião, dizendo que é uma confusão sem lógica.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "FREUD",
+ "gancho_fala": "O assunto chato, meio polêmico, mas importante, que é nesse dia das mães, feliz dia das mães, maravilhoso pra todas elas, é lógico, esse trabalho que é tão difícil e inclusive dificultado em todos os sentidos, mas eu preciso lembrar que nesse dia também, rede social, mídia, traz à tona um tema que às vezes é pouco falado fora da clínica, fora das sessões, então tudo bem, Mas que a culpa Que gera coisas como Você tem que perdoar sua mãe Você tem que não perdoar sua mãe Também não é o caso E esse tem que Só gera culpa E a culpa só é boa pro sistema Pro sistema adaptativo Pro sistema que tá dizendo Vai, se cura logo Para de sofrer pra você vir produzir Pra você gerar melhor É só isso que a culpa ajuda E é muito difícil A gente tem que levar esse lado em conta não, você não tem nada e por fim, lembre-se sempre que se você está numa terapia, numa psicanálise que está te dizendo que você tem que perdoar alguém ou que você tem que fazer tal coisa corre, isso não é nem um pouco psicanálise de novo, é adaptativo isso me lembra psicanálise religiosa psicanálise evangélica e eu estou criticando evangélico, católico tanto faz, a mitologia o que eu estou dizendo é mistura das coisas.",
+ "legenda": {
+  "texto": "A quem a culpa serve? Qual seu Deus, culpa?\n\nLacan sempre falou do perigo de psicologizar a psicanálise.\n\nPsicanálise não ABORDA a psicologia de uma forma X ou Y, ela é outra coisa,  então ela não é uma ABORDAGEM., cuidado com isso.\nLacan era anti-psicologia (bebeu muito de Politzer) principalmente por esse aspecto adaptativo de parte dela.\n\nPara pra pensar o seguinte, se eu, Felipe, sem perceber ou percebendo tentasse adaptar que o paciente fizesse X ou Z já que é o \"certo\", concorda que em anos eu criaria vários \"felipinhos\"? Será que análise é isso?\n\nDito isso, fica meu alerta em misturas, assim como psicanálise evangélica, católica e qualquer religião.\n\n\"Religião\" vem de \"religare\" que é unir, religar... e toda religião segue \"leis\" escritas, etc etc\n\nPra você que é chato e tá perdido aqui, não eatou criticando nenhuma religião, a mitologia de cada um é respeitada.\n\nEstou destacando que uma coisa é uma coisa e outra coisa é outra coisa.\n\nFeliz dia das mães.",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "A quem a culpa serve? Qual seu Deus, culpa?"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Lacan sempre falou do perigo de psicologizar a psicanálise."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Psicanálise não ABORDA a psicologia de uma forma X ou Y, ela é outra coisa,  então ela não é uma ABORDAGEM., cuidado com isso."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Lacan era anti-psicologia (bebeu muito de Politzer) principalmente por esse aspecto adaptativo de parte dela."
+   },
+   {
+    "b": "PERG",
+    "texto": "Para pra pensar o seguinte, se eu, Felipe, sem perceber ou percebendo tentasse adaptar que o paciente fizesse X ou Z já que é o \"certo\", concorda que em anos eu criaria vários \"felipinhos\"? Será que análise é isso?"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Dito isso, fica meu alerta em misturas, assim como psicanálise evangélica, católica e qualquer religião."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "\"Religião\" vem de \"religare\" que é unir, religar... e toda religião segue \"leis\" escritas, etc etc"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Pra você que é chato e tá perdido aqui, não eatou criticando nenhuma religião, a mitologia de cada um é respeitada."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Estou destacando que uma coisa é uma coisa e outra coisa é outra coisa."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Feliz dia das mães."
+   }
+  ],
+  "acrescenta": "Traz a posição anti-psicologia de Lacan, o risco de o analista criar cópias suas e a etimologia de religião.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

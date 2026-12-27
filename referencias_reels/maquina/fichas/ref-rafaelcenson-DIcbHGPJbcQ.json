@@ -1,0 +1,142 @@
+{
+ "id": "ref-rafaelcenson-DIcbHGPJbcQ",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DIcbHGPJbcQ",
+ "url": "https://www.instagram.com/reel/DIcbHGPJbcQ/",
+ "data": "2025-04-14",
+ "duracao_s": 107.4,
+ "palavras": 190,
+ "visualizacoes": 250970,
+ "curtidas": 5620,
+ "comentarios": 98,
+ "seguidores_perfil": 192000,
+ "razao": 16.1791,
+ "alcance": 1.3071,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "sentido-da-vida",
+  "sofrimento-emocional",
+  "arte-literatura-e-cinema"
+ ],
+ "abordagens": [
+  "filosofia-sociedade"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Argumenta que a tecnologia resolveu muitos problemas, mas não o de viver, e que contar histórias transforma a dor em sentido.",
+ "tese": "A história é a tecnologia que resolve o problema de ser gente.",
+ "crenca_contestada": "Que o progresso tecnológico resolve os problemas humanos.",
+ "virada": "Pergunta qual tecnologia resolve o problema de ser gente e responde que são as histórias.",
+ "exemplo_central": "a história como tecnologia da vida",
+ "forma_central": "SEN-2 | a história serve ao caos da vida como o fogo serve ao frio",
+ "conceitos": [
+  "sentido",
+  "narrativa",
+  "caos"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 12.6,
+   "texto": "A vida? A vida é um problema. Não quero dizer que a vida tenha problemas, eu quero dizer que a vida é um problema.",
+   "resumo": "Afirma que a vida em si é um problema, não que ela tenha problemas.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 12.6,
+   "fim": 30.0,
+   "texto": "E ela é um problema porque somos humanos. Prometemos e não cumprimos, desejamos e não possuímos, e quando possuímos não desejamos mais, ferimos quem mais amamos a nós mesmos e não conseguimos parar.",
+   "resumo": "Aponta o paradoxo humano: promessas quebradas e desejos que morrem quando realizados.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 30.0,
+   "fim": 64.2,
+   "texto": "E o engraçado é que nos distraímos com tecnologia. Fomos para a lua, jogamos uma bomba atômica, criamos a internet. E mesmo assim, não conseguimos responder quem somos e o que fazemos com a nossa própria vida. O maior problema do ser humano permanece sem solução. Porque quando temos frio, inventamos o fogo. Quando temos fome, inventamos o forno. Quando temos pressa, inventamos o carro.",
+   "resumo": "Mostra que inventamos tecnologias para frio, fome e pressa, mas não resolvemos quem somos.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "VIRA",
+   "ini": 64.2,
+   "fim": 73.2,
+   "texto": "Então, qual tecnologia resolve o problema de ser gente? Histórias. Quando temos o caos, inventamos as histórias. Contar",
+   "resumo": "Vira a pergunta para qual tecnologia resolve ser gente, e responde com as histórias.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 73.2,
+   "fim": 100.0,
+   "texto": "uma história é converter a dor em significado, é transformar o passado em legado, é ver ordem no caos e propósito no acaso. Nascemos em histórias, vivemos por histórias e deixamos histórias quando partimos. Fazemos isso porque quando precisamos ser gente, inventamos histórias. A história é a tecnologia da vida.",
+   "resumo": "Fecha dizendo que contar histórias dá sentido à dor, ao passado e ao acaso, e que somos feitos delas.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "A vida?",
+ "legenda": {
+  "texto": "O que resolve o problema de ser gente?\n\nComente “história” aqui nos comentários e participe do Storylab conosco. \n\nAprenda a contar e analisar histórias — aprenda a ser gente.",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "O que resolve o problema de ser gente?"
+   },
+   {
+    "b": "CTA",
+    "texto": "Comente “história” aqui nos comentários e participe do Storylab conosco."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Aprenda a contar e analisar histórias — aprenda a ser gente."
+   }
+  ],
+  "acrescenta": "Convida a comentar e divulga um curso de narrativa.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Comente “história” aqui nos comentários e participe do Storylab conosco."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

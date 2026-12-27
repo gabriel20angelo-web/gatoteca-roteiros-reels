@@ -1,0 +1,124 @@
+{
+ "id": "ref-nataliadadaltopsi-DdZ7vV8qsf_",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DdZ7vV8qsf_",
+ "url": "https://www.instagram.com/reel/DdZ7vV8qsf_/",
+ "data": "2026-09-17",
+ "duracao_s": 50.3,
+ "palavras": 160,
+ "visualizacoes": 29952,
+ "curtidas": 582,
+ "comentarios": 5,
+ "seguidores_perfil": 457000,
+ "razao": 0.705,
+ "alcance": 0.0655,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "apego-e-dependencia-afetiva",
+  "relacionamento-amoroso",
+  "lealdade-a-si"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "ANA",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Conta a cena de uma mulher que se entrega a um namorado fragilizado, se apaga e é abandonada por ele.",
+ "tese": "Doar-se inteira a um parceiro que não retribui deixa você apagada e sozinha para recomeçar.",
+ "crenca_contestada": "Que dar tudo de si ao parceiro fará com que ele retribua.",
+ "virada": "Em vez de retribuir, ele vai embora e a deixa reconstruindo tudo sozinha.",
+ "exemplo_central": "a mulher que sustenta o namorado sem confiança e sem carreira",
+ "forma_central": "LIG-2 | Ela se doa, se apaga, ele não retribui e vai embora, e ela recomeça sozinha.",
+ "conceitos": [
+  "reciprocidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ANAL",
+   "ini": 0.0,
+   "fim": 75.0,
+   "texto": "Essa aqui é você, e esse aqui é o carinha que você começou a namorar. Você percebe que ele tá sem confiança, a carreira não tá indo bem, tem muitos problemas na família, não se diverte, não tem hobbies, e aí o que você faz? Compartilha um pouco de tudo que você tem com ele. Então começa a cuidar dele, ajudar ele na carreira, no trabalho, leva ele pra todo lugar e oferece tudo de melhor que você tem. E depois de um tempo, ele vira pra você e fala, nossa, mas você era tão cheia de vida quando a gente se conheceu, você tá tão apagada, mas você fez isso na esperança de que um dia ele pudesse retribuir.",
+   "resumo": "Conta uma cena: a moça percebe o namorado fragilizado, entrega tudo de si para sustentá-lo e acaba apagada, esperando reciprocidade.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 75.0,
+   "fim": 86.2,
+   "texto": "Só que pelo contrário, ele pega e vai embora. Te deixa sozinha, tendo que reconstruir tudo do zero.",
+   "resumo": "Reviravolta: em vez de retribuir, ele sai e a deixa recomeçando sozinha.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CTA",
+   "ini": 86.2,
+   "fim": 100.0,
+   "texto": "Se você quer parar de se doar inteira por pessoas que não são recíprocas, já me segue aqui que eu te ensino.",
+   "resumo": "Convite para seguir o perfil e aprender a parar de se entregar a quem não devolve.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Essa aqui é você, e esse aqui é o carinha que você começou a namorar.",
+ "legenda": {
+  "texto": "NÃO TEM PROBLEMA se doar pelo parceiro. O problema é quando, no processo de amar, você começa a se esquecer de si: \n\nabandona seus amigos, seus interesses, seus sonhos, sua rotina e tudo aquilo que fazia você ser VOCÊ.\n\nPorque, quando você se doa, doa, doa e deixa de cuidar de si, você vai se anulando e perdendo a própria vida e, junto com ela, partes do que havia de mais interessante em você.\n\nTerapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "NÃO TEM PROBLEMA se doar pelo parceiro. O problema é quando, no processo de amar, você começa a se esquecer de si:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "abandona seus amigos, seus interesses, seus sonhos, sua rotina e tudo aquilo que fazia você ser VOCÊ."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Porque, quando você se doa, doa, doa e deixa de cuidar de si, você vai se anulando e perdendo a própria vida e, junto com ela, partes do que havia de mais interessante em você."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Terapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": "Delimita que o problema não é se doar, e sim se esquecer de si e perder amigos, sonhos e rotina.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

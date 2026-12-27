@@ -1,0 +1,118 @@
+{
+ "id": "ref-psimyrelaferracini-DUQm68rjmpg",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DUQm68rjmpg",
+ "url": "https://www.instagram.com/reel/DUQm68rjmpg/",
+ "data": "2026-02-02",
+ "duracao_s": 78.6,
+ "palavras": 222,
+ "visualizacoes": 37721,
+ "curtidas": 3045,
+ "comentarios": 23,
+ "seguidores_perfil": 55000,
+ "razao": 1.6169,
+ "alcance": 0.6858,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "EMO",
+ "temas": [],
+ "abordagens": [],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 6.3,
+   "texto": "Desejo que você consiga se curar de quem nunca reconheceu o que te feriu.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 6.3,
+   "fim": 29.7,
+   "texto": "Porque ficar esperando um pedido de desculpas é muitas vezes a forma mais dolorosa e injusta de continuar presa à pessoa que te machucou. Nem sempre quem nos fere vai ter a coragem de reconhecer o que nos fez. Muitas vezes nem vai acreditar que o que fez foi tão grave assim.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VALID",
+   "ini": 29.7,
+   "fim": 60.4,
+   "texto": "E isso dói, porque a gente espera que no mínimo o outro reconheça aquilo que nos causou. Mas muitas vezes essa validação e esse pedido de desculpas nunca vem. E a partir disso muitas vezes a dor continua. E nem sempre mais pelo que fizeram. Mas por essa esperança que temos de que o outro se responsabilize por aquilo que talvez ele nem enxergue que nos fez sentir. Mas",
+   "resumo": "",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 4,
+   "b": "VIRA",
+   "ini": 60.4,
+   "fim": 82.4,
+   "texto": "a verdade é que o nosso processo de cura não deveria depender do arrependimento do outro. Porque ficar esperando por algo que pode ser que nunca venha além de muito doloroso, é também muito injusto. Porque faz com que você permaneça ali e não consiga seguir em frente.",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "APLIC",
+   "ini": 82.4,
+   "fim": 100.0,
+   "texto": "Por isso, volte o seu olhar para aquilo que é seu para aquilo que você sentiu se responsabilize pelo seu processo de cura e a partir disso, elabore para que você consiga seguir em frente. E aí E aí",
+   "resumo": "",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Desejo que / voce consiga / nb",
+ "gancho_fala": "Desejo que você consiga se curar de quem nunca reconheceu o que te feriu.",
+ "legenda": {
+  "texto": "depender do arrependimento do outro para que assim você consiga se curar, além de muito injusto é também muito perigoso, porque te torna refém de algo que pode ser que nunca aconteça!",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "depender do arrependimento do outro para que assim você consiga se curar, além de muito injusto é também muito perigoso, porque te torna refém de algo que pode ser que nunca aconteça!"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

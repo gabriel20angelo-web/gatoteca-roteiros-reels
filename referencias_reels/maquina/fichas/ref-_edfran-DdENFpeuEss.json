@@ -1,0 +1,142 @@
+{
+ "id": "ref-_edfran-DdENFpeuEss",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "_edfran",
+ "codigo": "DdENFpeuEss",
+ "url": "https://www.instagram.com/reel/DdENFpeuEss/",
+ "data": "2026-09-09",
+ "duracao_s": 58.9,
+ "palavras": 189,
+ "visualizacoes": 1548,
+ "curtidas": 86,
+ "comentarios": 0,
+ "seguidores_perfil": 2406,
+ "razao": 0.5603,
+ "alcance": 0.6434,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "tecnologia-e-vida-digital",
+  "funcionamento-da-mente",
+  "sociedade-e-cultura"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 1,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "O vídeo compara a perda do esforço físico com as máquinas à perda do esforço mental com a tecnologia, e defende exercitar a mente.",
+ "tese": "Como o corpo ganhou academias quando o trabalho deixou de exigi-lo, a mente precisará de exercício próprio num mundo de tarefas cognitivas terceirizadas.",
+ "crenca_contestada": null,
+ "virada": "Pergunta se uma nova revolução das máquinas agora substitui o exercício mental, não o físico.",
+ "exemplo_central": "a academia de ginástica",
+ "forma_central": "SEN-2 | O que a academia fez pelo corpo, quando o trabalho deixou de exigi-lo, a mente precisa agora.",
+ "conceitos": [
+  "terceirizacao-cognitiva"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MEC",
+   "ini": 0.0,
+   "fim": 18.0,
+   "texto": "Durante grande parte da história da humanidade, o trabalho exigia esforço físico. Mas a revolução das máquinas mudou completamente isso. O exercício físico deixou de ser uma consequência do trabalho e virou uma atividade. E",
+   "resumo": "Lembra que a revolução das máquinas transformou o exercício físico de consequência do trabalho em atividade.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 18.0,
+   "fim": 31.2,
+   "texto": "se hoje estivermos presenciando uma nova revolução das máquinas? Mas não as que substituem o nosso exercício físico, mas sim o nosso exercício mental.",
+   "resumo": "Sugere que uma nova revolução atinja agora o exercício mental.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 31.2,
+   "fim": 49.2,
+   "texto": "Hoje cada vez mais tarefas cognitivas são terceirizadas. Para memorizar você usa a agenda do celular, para calcular a calculadora, para navegar usa GPS. Até para lembrar de compromissos você usa aplicativos de lembrete.",
+   "resumo": "Dá exemplos de tarefas entregues à tecnologia: agenda, calculadora, GPS e lembretes.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "RESS",
+   "ini": 49.2,
+   "fim": 69.8,
+   "texto": "E a questão não é dizer que usar essas ferramentas são ruins. Eu mesmo uso muito no meu dia a dia. A questão é que quanto menos nós usarmos nossa capacidade cerebral, menos elas irão funcionar de forma espontânea.",
+   "resumo": "Ressalva que as ferramentas não são ruins, mas o menos uso do cérebro reduz seu funcionamento espontâneo.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "ARG",
+   "ini": 69.8,
+   "fim": 81.0,
+   "texto": "E é por isso que eu acredito que atividades como ler, escrever, memorizar, vão ganhar ainda mais força daqui para frente. Quando",
+   "resumo": "Prevê que ler, escrever e memorizar ganhem força.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 81.0,
+   "fim": 100.0,
+   "texto": "o trabalho deixou de exigir tanto do nosso corpo, nós criamos lugares para exercitá-lo. E hoje com tanta tecnologia nós deixamos de exigir da nossa mente. Então é preciso aprender a exercitá-la também.",
+   "resumo": "Fecha com o paralelo: criamos lugares para exercitar o corpo e será preciso exercitar também a mente.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Durante grande parte da história da humanidade, o trabalho exigia esforço físico.",
+ "legenda": {
+  "texto": "Será que existe a possibilidade de surgir uma academia da mente?",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Será que existe a possibilidade de surgir uma academia da mente?"
+   }
+  ],
+  "acrescenta": "Só levanta a pergunta sobre uma academia da mente.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

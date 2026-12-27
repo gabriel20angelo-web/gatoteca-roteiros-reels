@@ -1,0 +1,118 @@
+{
+ "id": "ref-nataliadadaltopsi-DdHKRE4xb2_",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DdHKRE4xb2_",
+ "url": "https://www.instagram.com/reel/DdHKRE4xb2_/",
+ "data": "2026-09-10",
+ "duracao_s": 55.1,
+ "palavras": 151,
+ "visualizacoes": 53877,
+ "curtidas": 743,
+ "comentarios": 4,
+ "seguidores_perfil": 457000,
+ "razao": 1.2681,
+ "alcance": 0.1179,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 17.9,
+   "texto": "Estou esperando uma paciente entrar, mas parei rapidinho pra te falar uma coisa. Se você é dependente emocional do seu parceiro, não adianta nada você ser ciumenta. Porque",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 17.9,
+   "fim": 56.3,
+   "texto": "se você vigiar, se você controlar, se você achar alguma coisa ali que você não aceita, como você é dependente dele, você não vai conseguir ir embora, você não vai conseguir terminar. Porque o seu medo de perder esse homem, de ficar sozinha, vai ser muito maior do que as suas coisas que são inegociáveis pra você. Então,",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 56.3,
+   "fim": 74.2,
+   "texto": "antes de ir procurar se ele tá te traindo, vigiar celular, pedir senha, localização, se pergunta se você consegue sair desse relacionamento, romper com esse cara. Porque",
+   "resumo": "",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 74.2,
+   "fim": 89.4,
+   "texto": "como psicólogo, eu já vi diversas mulheres que vão atrás, descobrem, sabem de algo que elas não gostariam e não conseguem largar.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 89.4,
+   "fim": 100.0,
+   "texto": "E eu te ensino como quebrar a dependência aqui no meu perfil, então já me segue.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "emocional, vocé nao / pode ser ciumenta / emocional, voce nao",
+ "gancho_fala": "Estou esperando uma paciente entrar, mas parei rapidinho pra te falar uma coisa.",
+ "legenda": {
+  "texto": "Fortalecer sua rede de apoio, independência financeira, seus interesses e sua vida fora do relacionamento NÃO é se preparar para terminar: \n\né construir a segurança interna de saber que, se um dia precisar escolher entre a relação e você mesma, você consegue escolher você.\n\nTerapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "é construir a segurança interna de saber que, se um dia precisar escolher entre a relação e você mesma, você consegue escolher você."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

@@ -1,0 +1,1206 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "ficha leve v2 (uma linha JSON por Reel)",
+ "vocabulario": "registro/vocabulario_v2.json@2026-12-16",
+ "modos": {
+  "inteiro": {
+   "type": "object",
+   "properties": {
+    "codigo": {
+     "type": "string",
+     "minLength": 1
+    },
+    "natureza": {
+     "enum": [
+      "reflexao",
+      "obra",
+      "atualidade",
+      "humor",
+      "publi",
+      "vlog",
+      "tutorial",
+      "sem_fala_propria"
+     ]
+    },
+    "origem": {
+     "enum": [
+      "fala_direta",
+      "corte_de_aula_ou_podcast",
+      "reacao_a_clipe",
+      "resposta_a_pergunta",
+      "texto_lido",
+      "encenacao",
+      "narracao_sobre_imagens",
+      null
+     ]
+    },
+    "estrutura": {
+     "enum": [
+      "ideia_unica",
+      "lista",
+      "comparacao",
+      "narrativa",
+      "pergunta_e_resposta",
+      "circular",
+      null
+     ]
+    },
+    "assunto_tipo": {
+     "enum": [
+      "uma_ideia",
+      "uma_obra",
+      "uma_pessoa",
+      "um_fato",
+      null
+     ]
+    },
+    "tema_macro": {
+     "enum": [
+      "REL",
+      "AUT",
+      "EMO",
+      "FAM",
+      "MEN",
+      "PSI",
+      "VID",
+      "LIM",
+      "CLI",
+      "TER",
+      "TRA",
+      "TEC",
+      "SOC",
+      "OUT",
+      "genero_e_feminismo",
+      "oficio_do_psicologo",
+      "redes_e_tecnologia",
+      "estudo_e_metodo",
+      "politica_e_polarizacao",
+      "filosofia_politica",
+      "trabalho_e_burnout",
+      "saude_mental_publica",
+      "preco_e_plataformas_de_terapia",
+      "lingua_e_linguagem",
+      null
+     ]
+    },
+    "temas": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "relacionamento-amoroso",
+       "ciume",
+       "termino-e-separacao",
+       "traicao-e-infidelidade",
+       "desejo-no-casal",
+       "amor-e-paixao",
+       "implorar-amor",
+       "relacao-toxica",
+       "apego-e-dependencia-afetiva",
+       "homens-e-mulheres-no-amor",
+       "conversa-dificil-no-casal",
+       "autoestima",
+       "autocobranca",
+       "lealdade-a-si",
+       "sindrome-do-impostor",
+       "agradar-os-outros",
+       "sofrimento-emocional",
+       "ansiedade",
+       "ressentimento-e-perdao",
+       "luto-e-perda",
+       "tristeza-e-depressao",
+       "raiva-e-agressividade",
+       "culpa-e-vergonha",
+       "solidao",
+       "familia",
+       "maternidade-e-paternidade",
+       "trauma-de-infancia",
+       "funcionamento-da-mente",
+       "autossabotagem",
+       "vieses-cognitivos",
+       "habitos-e-repeticao",
+       "defesas-psiquicas",
+       "inconsciente",
+       "emocoes-e-corpo",
+       "sonhos",
+       "psicanalise",
+       "lacan-e-conceitos-lacanianos",
+       "complexo-de-edipo",
+       "psicologia-analitica-junguiana",
+       "psicologia-comportamental-e-cognitiva",
+       "fenomenologia-e-existencialismo",
+       "sentido-da-vida",
+       "desejo-e-escolhas",
+       "tempo-e-envelhecimento",
+       "comparacao-e-felicidade",
+       "mudanca-de-vida",
+       "limites",
+       "amizade",
+       "narcisismo",
+       "manipulacao-e-poder",
+       "profissao-do-psicologo",
+       "etica-do-psicologo",
+       "divulgacao-do-psicologo",
+       "supervisao-e-pratica-deliberada",
+       "estudo-de-caso-clinico",
+       "tecnica-clinica",
+       "relacao-terapeutica",
+       "terapia-para-o-paciente",
+       "terapia-e-resistencia",
+       "transtornos-e-diagnosticos",
+       "tecnologia-e-vida-digital",
+       "inteligencia-artificial",
+       "criacao-de-conteudo",
+       "vicio-em-telas",
+       "sociedade-e-cultura",
+       "genero-e-feminismo",
+       "consumo-e-propaganda",
+       "classe-e-desigualdade",
+       "arte-literatura-e-cinema",
+       "mitologia-e-tragedia",
+       "religiao-e-espiritualidade",
+       "outros-assuntos",
+       "escrita-e-oficio-do-conteudo",
+       "politica_e_polarizacao",
+       "burnout_e_trabalho",
+       "saude_mental_publica",
+       "preco_e_plataformas_de_terapia",
+       "filosofia_politica",
+       "lingua",
+       "redes_sociais",
+       "inteligencia_artificial",
+       "limites",
+       "genero"
+      ]
+     },
+     "maxItems": 2,
+     "uniqueItems": true
+    },
+    "gancho_fala_forma": {
+     "enum": [
+      "pergunta",
+      "afirmacao",
+      "ordem",
+      "cena",
+      "citacao",
+      "lista_prometida",
+      "confissao",
+      "nenhum",
+      "nao_se_aplica",
+      null
+     ]
+    },
+    "gancho_tela_forma": {
+     "enum": [
+      "pergunta",
+      "afirmacao",
+      "ordem",
+      "cena",
+      "citacao",
+      "lista_prometida",
+      "confissao",
+      "rotulo",
+      "nenhum",
+      null
+     ]
+    },
+    "mecanismo_de_atencao": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "polemica",
+       "curiosidade",
+       "identificacao",
+       "promessa",
+       "medo_ou_alerta",
+       "humor",
+       "beleza_da_frase",
+       "indignacao",
+       "fofura",
+       "carona_em_assunto_do_momento"
+      ]
+     },
+     "maxItems": 2,
+     "uniqueItems": true
+    },
+    "tom": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "acolhedor",
+       "provocador",
+       "didatico",
+       "confessional",
+       "ironico",
+       "indignado",
+       "lirico",
+       "bronca"
+      ]
+     },
+     "maxItems": 2,
+     "uniqueItems": true
+    },
+    "intencao": {
+     "enum": [
+      "explicar",
+      "convencer",
+      "consolar",
+      "indicar",
+      "vender",
+      "divertir",
+      "convocar",
+      null
+     ]
+    },
+    "quem_fala": {
+     "enum": [
+      "dono",
+      "convidado",
+      "clipe_alheio",
+      "personagem_de_obra",
+      "misto",
+      null
+     ]
+    },
+    "porta": {
+     "enum": [
+      "voce",
+      "eu",
+      "terceiro",
+      "paciente",
+      "geral",
+      null
+     ]
+    },
+    "onde_mora_o_conteudo": {
+     "enum": [
+      "fala",
+      "texto_na_tela",
+      "legenda",
+      "video_alheio",
+      "musica",
+      null
+     ]
+    },
+    "validade_no_tempo": {
+     "enum": [
+      "perene",
+      "de_epoca",
+      "perecivel",
+      "calendario",
+      null
+     ]
+    },
+    "alvo": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "crenca",
+       "grupo",
+       "pessoa_real_nomeada",
+       "colega_de_profissao",
+       "instituicao"
+      ]
+     },
+     "maxItems": 2,
+     "uniqueItems": true
+    },
+    "risco": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "partidario",
+       "acusacao_a_pessoa_real",
+       "caso_clinico",
+       "tema_sensivel",
+       "promessa_de_renda"
+      ]
+     },
+     "maxItems": 2,
+     "uniqueItems": true
+    },
+    "frase_citavel": {
+     "anyOf": [
+      {
+       "type": "integer",
+       "minimum": 1
+      },
+      {
+       "enum": [
+        null
+       ]
+      }
+     ]
+    },
+    "frase_citavel_atribuicao": {
+     "enum": [
+      "propria",
+      "de_autor",
+      "cunhada_por_terceiro",
+      "nao_se_aplica",
+      null
+     ]
+    },
+    "recurso": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "metafora_mae",
+       "analogia",
+       "anafora",
+       "narradora_que_se_entrega",
+       "revelacao_tardia_do_autor",
+       "parodia_de_formato",
+       "classico_em_giria"
+      ]
+     },
+     "maxItems": 2,
+     "uniqueItems": true
+    },
+    "comercial": {
+     "enum": [
+      "nenhuma",
+      "produto_proprio_embutido",
+      "publi_de_terceiro",
+      "chamada_de_curso",
+      "convite_para_evento"
+     ]
+    },
+    "publico": {
+     "enum": [
+      "leigo",
+      "paciente",
+      "estudante",
+      "psicologo_iniciante",
+      "psicologo_estabelecido",
+      "dono_de_clinica",
+      "leitor_ou_cinefilo",
+      "adolescente",
+      "misto"
+     ]
+    },
+    "tela_x_fala": {
+     "enum": [
+      "repete",
+      "completa_titulo",
+      "completa_pergunta",
+      "completa_outro",
+      "contradiz",
+      "so_identificacao",
+      "sem_tela",
+      "nao_se_aplica",
+      null
+     ]
+    },
+    "pergunta_plantada": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "x-max_palavras": 20
+    },
+    "curiosidade_tipo": {
+     "enum": [
+      "definicao",
+      "redefinicao",
+      "mito_em_xeque",
+      "causa_do_paradoxo",
+      "causa_de_fenomeno",
+      "como_fazer",
+      "leitura_de_caso",
+      "historia_de_alguem",
+      "bastidor_do_oficio",
+      "indicacao",
+      "nao_se_aplica",
+      null
+     ]
+    },
+    "bloco_que_paga": {
+     "anyOf": [
+      {
+       "type": "integer",
+       "minimum": 1
+      },
+      {
+       "enum": [
+        "nao_se_aplica",
+        null
+       ]
+      }
+     ]
+    },
+    "molde_da_tese": {
+     "enum": [
+      "inversao_da_aparencia",
+      "efeito_contrario",
+      "distincao",
+      "desmascarar",
+      "raiz_antiga",
+      "raiz_comum",
+      "dentro_nao_fora",
+      "caminho_que_transforma",
+      "cena_reveladora",
+      "chamado_ou_posicionamento",
+      "leitura_de_obra",
+      "lista_comentada",
+      "passo_a_passo",
+      "nao_se_aplica",
+      null
+     ]
+    },
+    "exemplo_tipo": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "cena_do_cotidiano",
+       "relato_proprio",
+       "caso_de_consultorio",
+       "noticia_ou_viral",
+       "obra_ou_personagem",
+       "mito_ou_fabula",
+       "imagem_ou_objeto",
+       "comparacao",
+       "etimologia",
+       "dado_ou_pesquisa",
+       "pergunta_de_seguidor",
+       "lista_de_indicacoes"
+      ]
+     },
+     "maxItems": 2,
+     "uniqueItems": true
+    },
+    "profundidade": {
+     "enum": [
+      "senso_comum",
+      "fundamentado",
+      "teorico",
+      "poetico_ou_literario",
+      null
+     ]
+    },
+    "abordagens": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "psicanalise",
+       "psicanalise_lacaniana",
+       "psicanalise_outras_escolas",
+       "psicologia_analitica",
+       "comportamental_e_cognitiva",
+       "neurociencia_e_psiquiatria",
+       "feminista",
+       "filosofia",
+       "esquizoanalise",
+       "outras_psicologias"
+      ]
+     },
+     "maxItems": 2,
+     "uniqueItems": true
+    },
+    "legenda_rotulos": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "abre",
+       "expande",
+       "tags",
+       "fonte",
+       "cta",
+       "perg",
+       "publi"
+      ]
+     },
+     "maxItems": 4,
+     "uniqueItems": true
+    },
+    "profissional": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "properties": {
+      "pilar": {
+       "type": "array",
+       "items": {
+        "enum": [
+         "dinheiro",
+         "pagamento",
+         "agenda",
+         "enquadre",
+         "registro",
+         "fiscal",
+         "captacao",
+         "canal_de_trabalho",
+         "carreira",
+         "desgaste",
+         "etica_e_regra",
+         "politica_da_profissao",
+         "equipe"
+        ]
+       },
+       "maxItems": 2,
+       "uniqueItems": true,
+       "minItems": 1
+      },
+      "estagio": {
+       "type": "array",
+       "items": {
+        "enum": [
+         "estudante",
+         "recem_formado",
+         "em_convenio_ou_plataforma",
+         "particular_enchendo_agenda",
+         "agenda_cheia_sobrecarregado",
+         "dono_de_clinica_com_equipe",
+         "nao_e_psicologo"
+        ]
+       },
+       "maxItems": 2,
+       "uniqueItems": true
+      },
+      "funcao": {
+       "enum": [
+        "alcance",
+        "autoridade",
+        "relacionamento",
+        "venda",
+        null
+       ]
+      },
+      "prova": {
+       "type": "array",
+       "items": {
+        "enum": [
+         "relato_proprio",
+         "numero",
+         "noticia_ou_norma",
+         "estudo_citado",
+         "demonstracao_de_tela",
+         "caso_tipico",
+         "autoridade_de_terceiro"
+        ]
+       },
+       "maxItems": 2,
+       "uniqueItems": true
+      },
+      "oferta": {
+       "type": "array",
+       "items": {
+        "enum": [
+         "nenhuma",
+         "curso",
+         "mentoria_ou_supervisao",
+         "pos_graduacao",
+         "ebook_ou_manual",
+         "evento_gratuito",
+         "sistema_de_gestao",
+         "contabilidade",
+         "planilha",
+         "comunidade_ou_clube",
+         "cupom_de_terceiro"
+        ]
+       },
+       "maxItems": 2,
+       "uniqueItems": true,
+       "minItems": 1
+      },
+      "chamada": {
+       "type": "array",
+       "items": {
+        "enum": [
+         "comente_a_palavra",
+         "link_na_bio",
+         "lista_de_espera"
+        ]
+       },
+       "maxItems": 2,
+       "uniqueItems": true
+      },
+      "e_publi": {
+       "enum": [
+        "sim",
+        "nao"
+       ]
+      },
+      "publi_de_quem": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "x-max_palavras": 6
+      },
+      "disputa": {
+       "enum": [
+        "valor_social",
+        "plataforma_e_convenio",
+        "agenda_lotada_como_meta",
+        "psicologo_influenciador",
+        "neutralidade",
+        "regulamentar_a_psicoterapia",
+        "gravar_sessao",
+        "formacao_aligeirada",
+        null
+       ]
+      },
+      "disputa_posicao": {
+       "enum": [
+        "a_favor",
+        "contra",
+        "pondera",
+        "nao_se_aplica",
+        null
+       ]
+      }
+     },
+     "required": [
+      "pilar",
+      "estagio",
+      "funcao",
+      "prova",
+      "oferta",
+      "chamada",
+      "e_publi",
+      "publi_de_quem",
+      "disputa",
+      "disputa_posicao"
+     ],
+     "additionalProperties": false,
+     "description": "publico em estudante, psicologo_iniciante, psicologo_estabelecido ou dono_de_clinica; ou publico misto com um pilar claro. Nunca por perfil."
+    },
+    "obra_assunto": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "properties": {
+      "obra": {
+       "type": [
+        "string"
+       ],
+       "x-max_palavras": 12
+      },
+      "autor": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "x-max_palavras": 8
+      },
+      "obra_tipo": {
+       "enum": [
+        "livro",
+        "poesia",
+        "filme",
+        "serie",
+        "animacao_ou_quadrinho",
+        "musica",
+        "jogo",
+        "arte_visual",
+        "mito_ou_texto_antigo"
+       ]
+      },
+      "forma_de_falar": {
+       "enum": [
+        "indicacao",
+        "resenha",
+        "leitura_de_trecho",
+        "analise_de_personagem",
+        "lista_de_obras",
+        "reacao",
+        null
+       ]
+      },
+      "personagem": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "x-max_palavras": 6
+      },
+      "tema_humano": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "x-max_palavras": 8
+      },
+      "situacao_do_leitor": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "x-max_palavras": 12
+      },
+      "pergunta_de_debate": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "x-max_palavras": 15
+      },
+      "trecho_citado": {
+       "enum": [
+        "sim",
+        "nao"
+       ]
+      },
+      "cena_citada": {
+       "enum": [
+        "sim",
+        "nao"
+       ]
+      },
+      "spoiler": {
+       "enum": [
+        "nenhum",
+        "leve",
+        "pesado",
+        null
+       ]
+      },
+      "veredito": {
+       "enum": [
+        "recomenda",
+        "recomenda_com_ressalva",
+        "nao_recomenda",
+        "sem_veredito",
+        null
+       ]
+      },
+      "estado_da_leitura": {
+       "enum": [
+        "lendo",
+        "terminou",
+        "releitura",
+        null
+       ]
+      },
+      "porta_de_entrada": {
+       "enum": [
+        "sim",
+        "nao",
+        null
+       ]
+      }
+     },
+     "required": [
+      "obra",
+      "autor",
+      "obra_tipo",
+      "forma_de_falar",
+      "personagem",
+      "tema_humano",
+      "situacao_do_leitor",
+      "pergunta_de_debate",
+      "trecho_citado",
+      "cena_citada",
+      "spoiler",
+      "veredito",
+      "estado_da_leitura",
+      "porta_de_entrada"
+     ],
+     "additionalProperties": false,
+     "description": "assunto_tipo uma_obra, ou natureza obra. Obra só citada como exemplo não abre o bloco."
+    },
+    "sugestao": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "x-max_palavras": 30,
+     "description": "Valor que falta no vocabulario, com uma linha de porque. Nunca slug inventado."
+    },
+    "duvida": {
+     "type": "array",
+     "description": "Opcional (gabarito): facetas em que houve hesitacao, com o segundo valor.",
+     "items": {
+      "type": "object",
+      "required": [
+       "faceta",
+       "outro"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "faceta": {
+        "type": "string",
+        "minLength": 1
+       },
+       "outro": {
+        "type": [
+         "string",
+         "integer",
+         "array",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   },
+   "required": [
+    "codigo",
+    "natureza",
+    "origem",
+    "estrutura",
+    "assunto_tipo",
+    "tema_macro",
+    "temas",
+    "gancho_fala_forma",
+    "gancho_tela_forma",
+    "mecanismo_de_atencao",
+    "tom",
+    "intencao",
+    "quem_fala",
+    "porta",
+    "onde_mora_o_conteudo",
+    "validade_no_tempo",
+    "alvo",
+    "risco",
+    "frase_citavel",
+    "frase_citavel_atribuicao",
+    "recurso",
+    "comercial",
+    "publico",
+    "tela_x_fala",
+    "pergunta_plantada",
+    "curiosidade_tipo",
+    "bloco_que_paga",
+    "molde_da_tese",
+    "exemplo_tipo",
+    "profundidade",
+    "abordagens",
+    "legenda_rotulos",
+    "profissional",
+    "obra_assunto"
+   ],
+   "additionalProperties": false
+  },
+  "complemento": {
+   "type": "object",
+   "properties": {
+    "codigo": {
+     "type": "string",
+     "minLength": 1
+    },
+    "natureza": {
+     "enum": [
+      "reflexao",
+      "obra",
+      "atualidade",
+      "humor",
+      "publi",
+      "vlog",
+      "tutorial",
+      "sem_fala_propria"
+     ]
+    },
+    "origem": {
+     "enum": [
+      "fala_direta",
+      "corte_de_aula_ou_podcast",
+      "reacao_a_clipe",
+      "resposta_a_pergunta",
+      "texto_lido",
+      "encenacao",
+      "narracao_sobre_imagens",
+      null
+     ]
+    },
+    "assunto_tipo": {
+     "enum": [
+      "uma_ideia",
+      "uma_obra",
+      "uma_pessoa",
+      "um_fato",
+      null
+     ]
+    },
+    "tom": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "acolhedor",
+       "provocador",
+       "didatico",
+       "confessional",
+       "ironico",
+       "indignado",
+       "lirico",
+       "bronca"
+      ]
+     },
+     "maxItems": 2,
+     "uniqueItems": true
+    },
+    "intencao": {
+     "enum": [
+      "explicar",
+      "convencer",
+      "consolar",
+      "indicar",
+      "vender",
+      "divertir",
+      "convocar",
+      null
+     ]
+    },
+    "quem_fala": {
+     "enum": [
+      "dono",
+      "convidado",
+      "clipe_alheio",
+      "personagem_de_obra",
+      "misto",
+      null
+     ]
+    },
+    "porta": {
+     "enum": [
+      "voce",
+      "eu",
+      "terceiro",
+      "paciente",
+      "geral",
+      null
+     ]
+    },
+    "validade_no_tempo": {
+     "enum": [
+      "perene",
+      "de_epoca",
+      "perecivel",
+      "calendario",
+      null
+     ]
+    },
+    "frase_citavel": {
+     "anyOf": [
+      {
+       "type": "integer",
+       "minimum": 1
+      },
+      {
+       "enum": [
+        null
+       ]
+      }
+     ]
+    },
+    "frase_citavel_atribuicao": {
+     "enum": [
+      "propria",
+      "de_autor",
+      "cunhada_por_terceiro",
+      "nao_se_aplica",
+      null
+     ]
+    },
+    "publico": {
+     "enum": [
+      "leigo",
+      "paciente",
+      "estudante",
+      "psicologo_iniciante",
+      "psicologo_estabelecido",
+      "dono_de_clinica",
+      "leitor_ou_cinefilo",
+      "adolescente",
+      "misto"
+     ]
+    },
+    "profundidade": {
+     "enum": [
+      "senso_comum",
+      "fundamentado",
+      "teorico",
+      "poetico_ou_literario",
+      null
+     ]
+    },
+    "profissional": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "properties": {
+      "funcao": {
+       "enum": [
+        "alcance",
+        "autoridade",
+        "relacionamento",
+        "venda",
+        null
+       ]
+      },
+      "publi_de_quem": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "x-max_palavras": 6
+      },
+      "disputa_posicao": {
+       "enum": [
+        "a_favor",
+        "contra",
+        "pondera",
+        "nao_se_aplica",
+        null
+       ]
+      }
+     },
+     "required": [
+      "funcao",
+      "publi_de_quem",
+      "disputa_posicao"
+     ],
+     "additionalProperties": false,
+     "description": "publico em estudante, psicologo_iniciante, psicologo_estabelecido ou dono_de_clinica; ou publico misto com um pilar claro. Nunca por perfil."
+    },
+    "obra_assunto": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "properties": {
+      "obra_tipo": {
+       "enum": [
+        "livro",
+        "poesia",
+        "filme",
+        "serie",
+        "animacao_ou_quadrinho",
+        "musica",
+        "jogo",
+        "arte_visual",
+        "mito_ou_texto_antigo"
+       ]
+      },
+      "situacao_do_leitor": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "x-max_palavras": 12
+      },
+      "pergunta_de_debate": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "x-max_palavras": 15
+      },
+      "trecho_citado": {
+       "enum": [
+        "sim",
+        "nao"
+       ]
+      },
+      "cena_citada": {
+       "enum": [
+        "sim",
+        "nao"
+       ]
+      },
+      "spoiler": {
+       "enum": [
+        "nenhum",
+        "leve",
+        "pesado",
+        null
+       ]
+      },
+      "veredito": {
+       "enum": [
+        "recomenda",
+        "recomenda_com_ressalva",
+        "nao_recomenda",
+        "sem_veredito",
+        null
+       ]
+      },
+      "estado_da_leitura": {
+       "enum": [
+        "lendo",
+        "terminou",
+        "releitura",
+        null
+       ]
+      },
+      "porta_de_entrada": {
+       "enum": [
+        "sim",
+        "nao",
+        null
+       ]
+      }
+     },
+     "required": [
+      "obra_tipo",
+      "situacao_do_leitor",
+      "pergunta_de_debate",
+      "trecho_citado",
+      "cena_citada",
+      "spoiler",
+      "veredito",
+      "estado_da_leitura",
+      "porta_de_entrada"
+     ],
+     "additionalProperties": false,
+     "description": "assunto_tipo uma_obra, ou natureza obra. Obra só citada como exemplo não abre o bloco."
+    },
+    "sugestao": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "x-max_palavras": 30,
+     "description": "Valor que falta no vocabulario, com uma linha de porque. Nunca slug inventado."
+    },
+    "duvida": {
+     "type": "array",
+     "description": "Opcional (gabarito): facetas em que houve hesitacao, com o segundo valor.",
+     "items": {
+      "type": "object",
+      "required": [
+       "faceta",
+       "outro"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "faceta": {
+        "type": "string",
+        "minLength": 1
+       },
+       "outro": {
+        "type": [
+         "string",
+         "integer",
+         "array",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   },
+   "required": [
+    "codigo",
+    "natureza",
+    "origem",
+    "assunto_tipo",
+    "tom",
+    "intencao",
+    "quem_fala",
+    "porta",
+    "validade_no_tempo",
+    "frase_citavel",
+    "frase_citavel_atribuicao",
+    "publico",
+    "profundidade",
+    "profissional",
+    "obra_assunto"
+   ],
+   "additionalProperties": false
+  }
+ }
+}

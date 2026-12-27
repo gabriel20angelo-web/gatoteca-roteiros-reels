@@ -1,0 +1,112 @@
+{
+ "id": "ref-psimyrelaferracini-DGdVUnFOPgm",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DGdVUnFOPgm",
+ "url": "https://www.instagram.com/reel/DGdVUnFOPgm/",
+ "data": "2025-02-24",
+ "duracao_s": 30.5,
+ "palavras": 82,
+ "visualizacoes": 5509,
+ "curtidas": 135,
+ "comentarios": 5,
+ "seguidores_perfil": 55000,
+ "razao": 0.2361,
+ "alcance": 0.1002,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "autoestima",
+  "autocobranca",
+  "trauma-de-infancia"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Questiona se a necessidade de se provar e a sensação de ser difícil de amar vêm de crenças impostas por outros.",
+ "tese": "Muitas vezes não somos aquilo que nos fizeram acreditar, e vale questionar quem somos além do que nos disseram.",
+ "crenca_contestada": "Que só merecemos ser amados se formos perfeitos ou que somos difíceis de amar.",
+ "virada": null,
+ "exemplo_central": "a pessoa que se prova o tempo todo para ser amada",
+ "forma_central": "PAR-4 | O que nos disseram sobre nós é visto como se fosse a nossa verdade, mas veio de fora.",
+ "conceitos": [
+  "crencas-nucleares"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 54.9,
+   "texto": "Será mesmo que você precisa ficar se provando o tempo todo? Ou só faz isso porque te fizeram acreditar que só merece ser amada se for perfeita? Será mesmo que você é uma pessoa tão difícil assim de ser amada? Ou alguém te convenceu disso? A",
+   "resumo": "Levanta perguntas sobre se precisamos nos provar sempre e se somos mesmo difíceis de amar ou fomos convencidos disso.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "SINT",
+   "ini": 54.9,
+   "fim": 75.6,
+   "texto": "verdade é que nós não somos, por muitas vezes, aquilo que nos fizeram acreditar que sim.",
+   "resumo": "Afirma que muitas vezes não somos aquilo em que nos fizeram acreditar.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 75.6,
+   "fim": 100.0,
+   "texto": "Por isso, se ore com mais gentileza e se questione o que eu sou para além daquilo que me disseram.",
+   "resumo": "Convida a ter mais gentileza consigo e a se perguntar quem é além do que disseram.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "provando o tempo todo",
+ "gancho_fala": "Será mesmo que você precisa ficar se provando o tempo todo?",
+ "legenda": {
+  "texto": "o que você é para além daquilo que te disseram? ❤️‍🩹🫂🥹",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "o que você é para além daquilo que te disseram? ❤️‍🩹🫂🥹"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

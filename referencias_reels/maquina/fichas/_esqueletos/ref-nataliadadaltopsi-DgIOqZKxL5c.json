@@ -1,0 +1,128 @@
+{
+ "id": "ref-nataliadadaltopsi-DgIOqZKxL5c",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DgIOqZKxL5c",
+ "url": "https://www.instagram.com/reel/DgIOqZKxL5c/",
+ "data": "2026-11-24",
+ "duracao_s": 66.4,
+ "palavras": 213,
+ "visualizacoes": 13969,
+ "curtidas": 182,
+ "comentarios": 3,
+ "seguidores_perfil": 457000,
+ "razao": 0.3288,
+ "alcance": 0.0306,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [],
+ "abordagens": [],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 4
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 16.4,
+   "texto": "Nos últimos tempos parece que rolou uma normalização de tratar as funções cognitivas das mulheres como limitadas A gente normalizou falar Igual nos anos 90 a gente fazia piadinha com loira burra e isso parou",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PERG",
+   "ini": 16.4,
+   "fim": 23.5,
+   "texto": "Por que agora a gente voltou a chamar a mulher de burra de forma aceitável? É",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 23.5,
+   "fim": 49.8,
+   "texto": "muito perigoso quando a gente, mulher, sente orgulho de dizer Ah, eu não entendo nada de dinheiro, sou consumista mesmo, só quero saber de maquiagem, bolsa, de roupa Porque enquanto você trabalha pra gastar dinheiro com coisas que perdem valor Tem gente trabalhando pra construir patrimônio, pra comprar imóvel, pra investir Pra conquistar poder econômico Não",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "RESS",
+   "ini": 49.8,
+   "fim": 66.2,
+   "texto": "tem nenhum problema em gostar de beleza e consumo O problema é quando você sabe tudo sobre produtos de beleza Mas não sabe quanto você ganha, quanto você gasta ou como fazer mais dinheiro Enquanto",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "APLIC",
+   "ini": 66.2,
+   "fim": 91.1,
+   "texto": "você se preocupa em ser bonita, em ter, cuidar ali da sua autoestima Não se esqueça de aprender a ser financeiramente independente Porque quem não entende de dinheiro pode acabar dependendo de quem entende E a gente sabe que o poder econômico também é poder de decisão dentro de um relacionamento amoroso Se",
+   "resumo": "",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "CTA",
+   "ini": 91.1,
+   "fim": 100.0,
+   "texto": "você quer viver uma relação saudável, com autonomia, sem se sentir dependente do outro Já me segue aqui",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Avidaé / HOJE",
+ "gancho_fala": "Nos últimos tempos parece que rolou uma normalização de tratar as funções cognitivas das mulheres como limitadas A gente normalizou falar Igual nos anos 90 a gente fazia piadinha com loira burra e isso parou Por que agora a gente voltou a chamar a mulher de burra de forma aceitável?",
+ "legenda": {
+  "texto": "Para conhecer meu time especializado em relacionamentos amorosos com Psis de confiança e valores variados, comenta TERAPIA ✅❤️‍🩹\n\nOu clica no link da bio @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Para conhecer meu time especializado em relacionamentos amorosos com Psis de confiança e valores variados, comenta TERAPIA ✅❤️‍🩹"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

@@ -1,0 +1,180 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DW3gPnLiPO0",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DW3gPnLiPO0",
+ "url": "https://www.instagram.com/reel/DW3gPnLiPO0/",
+ "data": "2026-04-08",
+ "duracao_s": 167.0,
+ "palavras": 439,
+ "visualizacoes": 30112,
+ "curtidas": 1312,
+ "comentarios": 66,
+ "seguidores_perfil": 55000,
+ "razao": 1.3257,
+ "alcance": 0.5475,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "profissao-do-psicologo",
+  "comparacao-e-felicidade",
+  "sindrome-do-impostor",
+  "divulgacao-do-psicologo"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "LIS",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 1,
+  "sociedade_ideias": 3
+ },
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Lista seis expectativas irreais da internet sobre a vida de psicólogo clínico e lembra que não são a regra.",
+ "tese": "Muita coisa que a internet mostra como normal na clínica é exceção, e comparar o palco dos outros com os seus bastidores adoece.",
+ "crenca_contestada": "Que agenda cheia logo, consultório perfeito, crescimento rápido e estudo sem parar sejam normais.",
+ "virada": null,
+ "exemplo_central": "a vida de psicólogo idealizada nas redes",
+ "forma_central": "COM-1 | Seis coisas que parecem normais na internet e não são.",
+ "conceitos": [
+  "sindrome-do-impostor",
+  "comparacao-social"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 4.1,
+   "texto": "Coisas que a internet te fez acreditar que era normal na psicologia clínica, quando na verdade não é.",
+   "resumo": "Anuncia a lista do que a internet faz parecer normal na clínica.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ITEM",
+   "ini": 4.1,
+   "fim": 14.1,
+   "texto": "Primeira delas, sair da graduação já com lista de espera. Agenda cheia com menos de um ano de formado. Gente, isso não é a regra, isso é a exceção. Pode ser que um ou outro aí tenha essa experiência, mas não é algo comum.",
+   "resumo": "Diz que lista de espera logo após a graduação é exceção.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 14.1,
+   "fim": 21.6,
+   "texto": "Dois, consultório ou home office todo montado, com móveis planejados, decoração impecável. Como se isso, inclusive, fosse quase que um pré-requisito para se atender bem e para ser um bom profissional, né?",
+   "resumo": "Aponta que consultório impecável não é requisito para atender bem.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 21.6,
+   "fim": 36.7,
+   "texto": "Terceiro, estante lotada de cima até embaixo de recurso terapêutico, de livro, de jogos para quem atende crianças. Gente, isso é uma coisa que a gente também constrói com o tempo. Ninguém começa já com um acervo enorme, a não ser que seja uma pessoa que tenha muito dinheiro, muito recurso para investir de uma vez só. Em geral, a gente constrói isso com o tempo. Quarto,",
+   "resumo": "Lembra que acervo de recursos se constrói com o tempo.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ITEM",
+   "ini": 36.7,
+   "fim": 46.0,
+   "texto": "psicólogo online que vive viajando, liberdade, liberdade geográfica, atendo de qualquer lugar, como se todo mundo tivesse estabilidade e condições financeiras para isso. Não é porque você tem a liberdade para viver isso que você vai conseguir viver esta experiência.",
+   "resumo": "Questiona a vida de psicólogo online viajante como se fosse acessível a todos.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "ITEM",
+   "ini": 46.0,
+   "fim": 59.2,
+   "texto": "Quinto, criar conteúdo todo santo dia, fazer conteúdos super profundos ou com insights incríveis e maravilhosos e crescer 5k de seguidores toda semana. Gente, isso não é normal, nem para quem já tem um perfil maior e acaba tendo mais facilidade para isso, como eu, por exemplo. Então, não vá nessa ilusão de que isso é o normal.",
+   "resumo": "Desmente o ritmo de conteúdo diário e crescimento semanal.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "ITEM",
+   "ini": 59.2,
+   "fim": 81.1,
+   "texto": "E por último, estar sempre fazendo algum curso, alguma pós, alguma atualização, alguma formação. Como assim, gente? Calma, vocês estão conseguindo absorver o que vocês estão aprendendo? Está dando tempo de processar todas essas informações? Será que não tem uma síndrome da impostora presente aí, gente, que te faz achar que nunca é o suficiente, que tem que estar constantemente fazendo alguma coisa nova? Não estou dizendo que a gente não deva se atualizar, mas não é normal estar o tempo inteiro emendando uma pós-graduação na outra, tá? Tem outras formas aí de estudar também. Então,",
+   "resumo": "Questiona o excesso de cursos e liga isso à síndrome do impostor.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "VALID",
+   "ini": 81.1,
+   "fim": 100.0,
+   "texto": "assim, são só lembretes, só lembretes, tá? Lembretinhos gentis aqui de que talvez você esteja comparando o palco dos outros com os seus bastidores e que nem todo mundo vem do mesmo lugar, nem todo mundo vive a mesma realidade, nem todo mundo está inserido no mesmo contexto. A gente fala isso para os nossos pacientes o tempo todo. E aí, quando chegar na nossa vez, a gente esquece, né? Então, estou aqui para te lembrar, tá bom, querida? Beijo! E aí",
+   "resumo": "Fecha com lembrete gentil de não comparar bastidores com palco alheio.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "Coisas que a internet te / normalna",
+ "gancho_fala": "Coisas que a internet te fez acreditar que era normal na psicologia clínica, quando na verdade não é.",
+ "legenda": {
+  "texto": "O que mais você acrescentaria nessa lista? \n.\n.\n.\n#psicologiaonline #psicoterapiaonline #psiqueempreende #psicologiaclinica #marketingparapsicologos",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "O que mais você acrescentaria nessa lista?"
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicologiaonline #psicoterapiaonline #psiqueempreende #psicologiaclinica #marketingparapsicologos"
+   }
+  ],
+  "acrescenta": "Convida o público a complementar a lista.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

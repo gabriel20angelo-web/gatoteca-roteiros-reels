@@ -1,0 +1,210 @@
+{
+ "id": "ref-felipetelespsi-DWpDqpPiTF_",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DWpDqpPiTF_",
+ "url": "https://www.instagram.com/reel/DWpDqpPiTF_/",
+ "data": "2026-04-02",
+ "duracao_s": 179.7,
+ "palavras": 608,
+ "visualizacoes": 11541,
+ "curtidas": 553,
+ "comentarios": 39,
+ "seguidores_perfil": 24000,
+ "razao": 1.1256,
+ "alcance": 0.4809,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "autoestima",
+  "psicanalise"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "obra": "lacan-seminario-2",
+   "papel": "base",
+   "trecho": "no seminário 2, Lacan vai trazer o famoso esquema L",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-seminario-2",
+   "tipo": "livro",
+   "titulo": "Seminário 2 (O eu na teoria de Freud)"
+  }
+ ],
+ "em_uma_frase": "Usa o esquema L, a massinha misturada e a piada do peixe para explicar por que a psicanálise lacaniana não trabalha com ideias de indivíduo como autoestima.",
+ "tese": "O eu é efeito do outro e da linguagem, por isso o analista lacaniano não fala de autoestima, autopunição ou autossabotagem.",
+ "crenca_contestada": "O eu é um indivíduo autônomo que se estima, se pune ou se sabota sozinho.",
+ "virada": "Depois de apresentar o eu como determinado pelo outro, passa a dizer que falamos para marcar um lugar, não para comunicar conteúdo.",
+ "exemplo_central": "a massinha vermelha e azul misturada",
+ "forma_central": "PAR-3 | O eu e o outro estão misturados como massas de cor, sem separação possível.",
+ "conceitos": [
+  "esquema-l",
+  "imixtao-de-otredad",
+  "constituicao-do-sujeito",
+  "campo-da-linguagem"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 2.0,
+   "texto": "Eu queria falar de um assunto, mas é teoria. Não gostou? Tchau. Bom,",
+   "resumo": "Avisa que o assunto é teórico e dá a chance de o espectador desistir antes de começar.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CONC",
+   "ini": 2.0,
+   "fim": 12.3,
+   "texto": "primeiro, no seminário 2, Lacan vai trazer o famoso esquema L. Se você reparar no esquema L, você vai perceber que ele tem quatro posições. Pequeno outro em cima e grande outro embaixo. As duas setas, elas apontam em direção ao eu. Porque ele é determinado. O eu não determina absolutamente nada, mas ele é determinado pelo mundo. Guarda aí no coração.",
+   "resumo": "Apresenta o esquema L do Seminário 2, com quatro posições, e destaca que as setas fazem do eu algo determinado pelo mundo.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 12.3,
+   "fim": 19.1,
+   "texto": "No seminário 2, esse sonho de injeção de Irma, ele começa a falar lá o que ele chama de imigração do sujeito. E depois ele vai falar imigração do outro. Isso é muito melhor explicado num texto chamado Conferência de Baltimore. Imagina",
+   "resumo": "Liga o sonho da injeção de Irma à ideia de mistura entre sujeito e outro, remetendo à Conferência de Baltimore.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ANAL",
+   "ini": 19.1,
+   "fim": 29.3,
+   "texto": "a imicção como se fosse mistura, tá? Imagina quando você está brincando com uma criança, você dá massinha para a criança, você dá uma massinha vermelha, você dá uma massinha azul. Essa criança vai misturar as duas e nunca mais você vai separar essas cores. Isso se chama imicção de outra idade. É como se fosse o eu e o outro. Somos",
+   "resumo": "Usa a analogia da massinha de duas cores misturada por uma criança para ilustrar a mistura entre eu e outro.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "PONTE",
+   "ini": 29.3,
+   "fim": 41.6,
+   "texto": "seres em imicção de outra idade, porque somos sempre um resultado do outro. Por isso que a gente diz que o sujeito é o efeito da linguagem, constituição do sujeito. Somos seus misturados com o outro. Você não diz quem você é. Você aponta quem você é. Quando eu digo eu sou o Felipe, eu estou apontando para a linguagem e dizendo nisso tudo que existe aí, foi este o lugar que me deram.",
+   "resumo": "Conclui que o sujeito resulta do outro e da linguagem, e que dizer o próprio nome é apontar o lugar recebido.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "EXEM",
+   "ini": 41.6,
+   "fim": 55.3,
+   "texto": "Mais um conceito. É o exemplo do bombom. Posso falar bombom em inglês falando goody-good? Não, porque a tradução não é direta. Tem algo entre. Se deste lado eu tenho goody-good e deste lado eu tenho bombom, imagina um X aqui. Como eu digo isso em inglês? Candy. E em português? É bombom. Mas como eu digo isso? Em português? Bombom. Não, como eu digo isso? Inglês? Candy. Isto daqui eu não posso dizer. Não consigo. É o limite da linguagem. Lacan",
+   "resumo": "Mostra com bombom e candy que a tradução esbarra num resto impossível de dizer, o limite da linguagem.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "TESE",
+   "ini": 55.3,
+   "fim": 58.7,
+   "texto": "funciona em campo da falha da linguagem. A gente não fala pra comunicar. A gente fala pra marcar um lugar.",
+   "resumo": "Formula a tese: falar não serve para comunicar, e sim para marcar um lugar.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "ANAL",
+   "ini": 58.7,
+   "fim": 68.6,
+   "texto": "E aí eu vou contar a historinha do peixe. Porque ela envolve inclusive a denunciação. Tinha uma galera procurando um peixe dourado que fala. Depende de um cara, senta assim no meio de um lago. Da repente ele olha e ele vê um peixe dourado. Eu tô procurando um peixe dourado que fala. É você? E o peixe diz. Não. Se",
+   "resumo": "Conta a piada do peixe dourado que fala para mostrar a diferença entre o conteúdo do que se diz e o ato de falar.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 9,
+   "b": "PONTE",
+   "ini": 68.6,
+   "fim": 82.6,
+   "texto": "eu tô preocupado com o conteúdo da fala, o não dele me faz embora. Agora, se eu tô interessado no ato dele falar, isso me interessa pra caramba. A gente fala pra marcar um lugar. Você fala e aponta o lugar que você tá. É pra isso que a gente fala. Pra marcar um lugar pro outro. Pra marcar um lugar na linguagem. Levando em conta a emissão de autoridade, o esquema L. Levando em conta que a gente fala pra marcar um lugar. É",
+   "resumo": "Retoma que o interesse está no ato de falar como marca de lugar na linguagem, ligando ao esquema L.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 10,
+   "b": "ARG",
+   "ini": 82.6,
+   "fim": 100.0,
+   "texto": "por isso que do ponto de vista da psicanálise lacaniana, que você não vai ouvir falando sobre autoestima, autopunição. Porque não existe esse alto ponto de vista do indivíduo. Porque ela é sempre um resultado do social. E a gente não pode trabalhar com as ideias de qual é a sua responsabilidade. Que sua? Nem tem seu. Ele já é o resultado. Ah, porque você goza com esse sintoma. Você quem? Que nem tem você na fita. E a gente tá falando de seminário 2, que coincidentemente se chama O EU nos escritos técnicos de Freud. O EU. Então ele tá falando aí do EU.",
+   "resumo": "Argumenta que, para o lacaniano, noções como autoestima e responsabilidade individual não cabem, pois o eu já é efeito do social.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Eu queria falar de um assunto, mas é teoria.",
+ "legenda": {
+  "texto": "O motivo de analista lacaniano não falar em AUTOsabotagem, AUTOpunição, AUTOestima... etc\n\nUma leitura possível claro.\n\nDo story para reels\n\nO que tu acha?",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "O motivo de analista lacaniano não falar em AUTOsabotagem, AUTOpunição, AUTOestima... etc"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Uma leitura possível claro."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Do story para reels"
+   },
+   {
+    "b": "PERG",
+    "texto": "O que tu acha?"
+   }
+  ],
+  "acrescenta": "Ressalta que é uma leitura possível e informa que o conteúdo veio do story.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

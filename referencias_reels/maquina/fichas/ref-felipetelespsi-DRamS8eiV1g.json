@@ -1,0 +1,176 @@
+{
+ "id": "ref-felipetelespsi-DRamS8eiV1g",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DRamS8eiV1g",
+ "url": "https://www.instagram.com/reel/DRamS8eiV1g/",
+ "data": "2025-11-23",
+ "duracao_s": 172.4,
+ "palavras": 701,
+ "visualizacoes": 20119,
+ "curtidas": 944,
+ "comentarios": 18,
+ "seguidores_perfil": 24000,
+ "razao": 1.9623,
+ "alcance": 0.8383,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "inconsciente",
+  "tecnica-clinica"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "trecho": "não há recalque sem retorno do recalcado",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-seminario-3",
+   "tipo": "livro",
+   "titulo": "Seminário 3 (As psicoses)"
+  },
+  {
+   "slug": "lacan-seminario-5",
+   "tipo": "livro",
+   "titulo": "Seminário 5 (As formações do inconsciente)"
+  },
+  {
+   "slug": "lacan-escritos",
+   "tipo": "livro",
+   "titulo": "Escritos"
+  }
+ ],
+ "em_uma_frase": "Explica com o exemplo de dizer que alguém é um doce como a metáfora funciona em Lacan e como isso ajuda a escutar sintomas.",
+ "tese": "Para Lacan, a metáfora é uma operação de substituição de significantes, não uma analogia, e o sintoma funciona assim, como retorno do recalcado.",
+ "crenca_contestada": "Que metáfora seja apenas analogia, como se aprende na escola, com sentido que se pode decifrar.",
+ "virada": "Do exemplo escolar de metáfora passa a dizer que na clínica o analista não deve buscar o que ela quer dizer, e chega ao sintoma.",
+ "exemplo_central": "dizer que alguém é um doce para dizer que é meigo",
+ "forma_central": "SEN-1 | Metáfora é a operação em que um significante substitui outro, que fica elidido.",
+ "conceitos": [
+  "metáfora",
+  "significante",
+  "elisão",
+  "retorno-do-recalcado"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CONC",
+   "ini": 0.0,
+   "fim": 5.8,
+   "texto": "Quando eu estou falando de uma metáfora, eu vou falar de um movimento de signos. Então eu vou ter aqui um significante sobre um significado. Vai acontecer uma substituição de significantes. Esta substituição de significantes precisa, no caso, de dois signos.",
+   "resumo": "Define a metáfora como movimento de substituição entre dois signos.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "EXEM",
+   "ini": 5.8,
+   "fim": 36.1,
+   "texto": "Imagina aqui que eu tenho dois signos, tá? O significante doce tem como significado o conceito de doce. Que é essa coisa que você mastiga, esse negocinho que você come depois do almoço. Eu posso até colocar entre aspas como se fosse um significante. E o significado é esse minúsculo. Para eu fazer uma substituição de significantes, eu vou precisar de um outro signo. E esse outro signo que eu vou pegar, por exemplo, é o meigo. Ainda sem relação nenhuma, neste outro, eu tenho um conceito. do que é meigo. Uma pessoa que é uma pessoa gentil. Quando eu estou dizendo fulano é um doce, isso cria uma metáfora. E aí eu vou chamar isso de doce, que tem como significado o conceito de meigo. E como esta operação foi feita? Eu vou fazer a substituição dos significantes. E a partir disso eu vou trabalhar com os dois signos. A metáfora então é S1 e S'. Eu tenho este signo que vai ser substituído pelo outro signo, pelo outro significante. Doce, conceito de doce, meigo, do conceito de meigo. Então eu tenho esses dois signos, vou fazer uma operação. Lembrando que toda vez que a gente pensa em metáfora, Eu preciso pensar em uma operação, em um movimento, em um acontecimento. Como",
+   "resumo": "Usa dois signos, doce e meigo, para mostrar como a substituição ocorre ao dizer que alguém é um doce.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 36.1,
+   "fim": 58.6,
+   "texto": "que eu vou fazer o processo de metáfora? Este significante meigo vai ser substituído pelo significante doce. Doce vai ser substituído pelo significante meigo. Neste momento, o significante meigo fica elidido. Elidido não é separado. Elidido é. Ele fica no canto, mas ele ainda mantém algum tipo de relação. O significante doce agora vai passar a remeter para o significado de meigo. E o conceito de doce também fica elidido nessa cena. Com isso, eu estou construindo uma nova metáfora, onde eu tenho doce e remete a um conceito de meigo. Por isso, eu posso dizer, fulano é meigo. doce que substitui significante meigo que mantém o seu significado conceito de meigo. Eu corto este aqui, ou seja, a mesma coisa que eu falo que ele fica elidido e o doce remete ao conceito de meigo. Isso é uma operação de metáfora quando eu tenho uma produção de um outro sentido entre a articulação dos dois signos.",
+   "resumo": "Detalha como o significante meigo fica elidido e doce passa a remeter ao conceito de meigo, produzindo outro sentido.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "DIST",
+   "ini": 58.6,
+   "fim": 82.7,
+   "texto": "Isso pode ser comparado a um efeito de metáfora enquanto analogia, que é aquela que a gente aprende na escola. Tanto doce como meigo consistem, que ele existe na linguagem, eu trabalho com eles eu posso fazer substituições. Mas, a gente tem que pensar o seguinte aqui eu dei o exemplo de uma metáfora. Agora eu preciso pensar que eu vou ter um significante que remete a outro significante, que remete a outro significante, que remete a outro significante, que remete a outro significante, que não substitui nada que consiste na linguagem. Não posso pensar isso como uma origem. O princípio de tudo isso é objetuar. E aí eu preciso pensar que um efeito metafórico na escuta do analista, eu não posso pensar o que essa metáfora está querendo dizer. Esta metáfora já é uma produção metafórica partindo de um lugar tentando dar consistência a algo que não tem consistência. Que a operação substitui algo que não é do campo do substituível. Não tem por objetivo fechar um sentido.",
+   "resumo": "Distingue essa operação da analogia escolar e diz que, na escuta, a metáfora não deve ser decifrada nem fechar sentido.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "PONTE",
+   "ini": 82.7,
+   "fim": 100.0,
+   "texto": "Então isso serve para pensar sintoma. Logo, sintoma está substituindo o quê? Sintoma é o retorno recalcado. O que é retorno do recalcado para Lacan? Não há recalque sem retorno do recalcado. A operação de recalque não é uma operação de fazer desaparecer, é uma substituição. Eu tenho um significante que apresenta, aponta, engenda algum conteúdo recalcado. Eu preciso manter este daqui, e aqui esse não apareça. Não é desaparecer, é substituir. Você está fazendo um trabalho ao qual ele está chegando tão perto das amarrações de um conteúdo que está próximo do que está recalcado, mas está tão próximo que ele precisa colocar sintomas. Então esse é o objetivo da metáfora. Esse é o lugar da metáfora do nosso trabalho.",
+   "resumo": "Aplica ao sintoma: o recalque substitui em vez de apagar, e o sintoma é o retorno do recalcado.",
+   "funcao": "virar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Metafora nao é analogia!! / Entao como ela funciona?? / @felipetelespsi / EU / metafora para gramatica / metafora para Lacan / GRUPO DE ESTUDOS SEMINARIO 14",
+ "gancho_fala": "Quando eu estou falando de uma metáfora, eu vou falar de um movimento de signos.",
+ "legenda": {
+  "texto": "Lacan vai apresentar o funcionamento metáfora dos significantes desde o Seminário 3, dá muito foco no Seminário 5 e continua fazendo uso.\n\nNo texto \"metáfora do sujeito\" que está no final do \"Escritos\" ele fala de como para psicanálise lacaniana não podemos pensar na metáfora como uma analogia, se não sempre partimos de uma consistência.\n\nSubstituição de significantes não é substituição de signos, detalhe importante. \n\nAh, para quem interessar, tem curso de metáfora e metonímia em Lacan, com e-book no link de cursos da BIO.\n\nBons estudos \n\n🎥 @fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Lacan vai apresentar o funcionamento metáfora dos significantes desde o Seminário 3, dá muito foco no Seminário 5 e continua fazendo uso."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "No texto \"metáfora do sujeito\" que está no final do \"Escritos\" ele fala de como para psicanálise lacaniana não podemos pensar na metáfora como uma analogia, se não sempre partimos de uma consistência."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Substituição de significantes não é substituição de signos, detalhe importante."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Ah, para quem interessar, tem curso de metáfora e metonímia em Lacan, com e-book no link de cursos da BIO."
+   },
+   {
+    "b": "CTA",
+    "texto": "Bons estudos"
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥 @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Situa a metáfora nos Seminários 3 e 5 e nos Escritos, destaca que é substituição de significantes e divulga um curso.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Bons estudos"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

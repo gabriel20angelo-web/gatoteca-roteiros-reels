@@ -1,0 +1,131 @@
+{
+ "id": "ref-rafaelcenson-CxdWdjvrKto",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "CxdWdjvrKto",
+ "url": "https://www.instagram.com/reel/CxdWdjvrKto/",
+ "data": "2023-09-21",
+ "duracao_s": 62.6,
+ "palavras": 184,
+ "visualizacoes": 2732,
+ "curtidas": 81,
+ "comentarios": 4,
+ "seguidores_perfil": 192000,
+ "razao": 0.1761,
+ "alcance": 0.0142,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "criacao-de-conteudo",
+  "funcionamento-da-mente",
+  "ansiedade"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Defende o pensamento lateral: em vez de responder 'isto ou aquilo', questionar a pergunta, como em 'procrastinação é mesmo um problema?'.",
+ "tese": "Opinar bem na internet exige fazer perguntas melhores, questionando as premissas em vez de escolher entre respostas prontas.",
+ "crenca_contestada": "A pergunta está certa e basta dar a resposta correta.",
+ "virada": "Em vez de responder a pergunta, questiona-se a própria premissa.",
+ "exemplo_central": "perguntar se o copywriter é mesmo especialista em vendas e se procrastinação é um problema",
+ "forma_central": "OPO-1 | em vez de aceitar a pergunta, corrige-se a premissa dela",
+ "conceitos": [
+  "pensamento-lateral",
+  "premissa"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 22.8,
+   "texto": "Uma das tarefas de quem quer opinar na internet é ser capaz não de apenas dar respostas melhores, mas de fazer perguntas melhores. Ter a habilidade de ver a pergunta por trás da pergunta é o que no fundo produz respostas melhores.",
+   "resumo": "Sustenta que a habilidade-chave é enxergar a pergunta escondida atrás da pergunta.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 22.8,
+   "fim": 46.7,
+   "texto": "Isso deprime os inseguros porque em vez de responder apenas é isto ou aquilo, você responde nenhum ou os dois. É ruim para os negócios porque a insegurança é o melhor mercado do mundo. Todo mundo quer a resposta certa, ninguém quer a verdade.",
+   "resumo": "Aponta que isso incomoda os inseguros e prejudica negócios, que lucram vendendo certeza.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 46.7,
+   "fim": 63.6,
+   "texto": "Vamos fazer um exercício do que os psicólogos chamam de pensamento lateral. Em vez de tomar os caminhos conhecidos ou começar a raciocinar a partir de premissas, questionamos as próprias premissas. Se",
+   "resumo": "Propõe o exercício de pensamento lateral, que questiona premissas em vez de seguir caminhos conhecidos.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "EXEM",
+   "ini": 63.6,
+   "fim": 100.0,
+   "texto": "perguntam se o copywriter é um especialista em vendas porque ele não consegue vender os próprios serviços, devemos perguntar, o copywriter é um especialista em vendas? Da mesma forma, quando me perguntam como vencer a procrastinação, eu respondo, mas procrastinação é mesmo um problema ser vencido? Quando foi quebra é um papel deine Moore Eu construí um papel ali Eu construí um papel ali você pronto",
+   "resumo": "Aplica a dois casos, o copywriter e a procrastinação; o fim do bloco está truncado na transcrição.",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / DaProcrastinacao / Uma das tarefas de quem quer opinar / na internet é ser capaz nao de apenas / dar respostas melhores, mas de fazer / perguntas melhores.",
+ "gancho_fala": "Uma das tarefas de quem quer opinar na internet é ser capaz não de apenas dar respostas melhores, mas de fazer perguntas melhores.",
+ "legenda": {
+  "texto": "Por que fazer quando é tão bom sonhar? \n\nNovo texto na newsletter sobre a tal da \"Procrastinação\". \n\nLink na bio e nos stories.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Por que fazer quando é tão bom sonhar?"
+   },
+   {
+    "b": "CTA",
+    "texto": "Novo texto na newsletter sobre a tal da \"Procrastinação\"."
+   },
+   {
+    "b": "CTA",
+    "texto": "Link na bio e nos stories."
+   }
+  ],
+  "acrescenta": "Indica que o tema do vídeo é a procrastinação, tratada em texto na newsletter.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Novo texto na newsletter sobre a tal da \"Procrastinação\"."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,122 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DaAwZtBoFq8",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DaAwZtBoFq8",
+ "url": "https://www.instagram.com/reel/DaAwZtBoFq8/",
+ "data": "2026-06-25",
+ "duracao_s": 59.6,
+ "palavras": 233,
+ "visualizacoes": 11592,
+ "curtidas": 456,
+ "comentarios": 9,
+ "seguidores_perfil": 55000,
+ "razao": 0.5103,
+ "alcance": 0.2108,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "vicio-em-telas",
+  "tecnologia-e-vida-digital"
+ ],
+ "abordagens": [
+  "psicologia-cognitiva"
+ ],
+ "formato": "REA",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga comenta o show do Iron Maiden com celulares lacrados e pergunta ao público se a ideia ajuda a viver o momento ou exagera.",
+ "tese": "Um show sem celulares abre a questão se vale proteger a presença no momento ou se isso é radical demais.",
+ "crenca_contestada": null,
+ "virada": "Depois de defender a presença sem tela, ela mostra o outro lado: gravar guarda lembranças, compartilha e dá segurança.",
+ "exemplo_central": "o show do Iron Maiden com celulares lacrados em bolsas",
+ "forma_central": "OPO-2 | De um lado viver o momento sem tela, do outro registrar e compartilhar com o celular.",
+ "conceitos": [
+  "atenção-dividida",
+  "presença"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CASO",
+   "ini": 0.0,
+   "fim": 31.3,
+   "texto": "A banda Iron Maiden, uma das maiores bandas de rock do mundo, decidiu fazer uma coisa que para muita gente parece impensável hoje, que é a realização de um show sem celulares. Eles anunciaram que um dos shows da turnê vai ter uma área livre de celulares, os aparelhos vão precisar ficar guardados em bolsas lacradas durante todo o evento e eles só vão poder ser acessados em locais específicos ali da arena.",
+   "resumo": "Relata a decisão da banda de criar uma área sem celulares, com aparelhos guardados em bolsas lacradas.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 31.3,
+   "fim": 57.9,
+   "texto": "A gente entende que é uma ação que busca incentivar as pessoas a viverem o momento, a olhar para o palco, a experienciar a apresentação, a interagir com quem está do lado, a sentir a música, a emoção, a vivenciar a experiência real mesmo, sem a mediação constante de uma tela e sem assistir o show também através da câmera do celular.",
+   "resumo": "Interpreta a medida como estímulo a estar presente, olhar o palco e sentir a música sem intermediação da tela.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 57.9,
+   "fim": 81.1,
+   "texto": "Ao mesmo tempo existe um outro lado, porque a gente sabe que muitas pessoas gostam de gravar para guardar aquela lembrança e hoje a gente tem essa possibilidade com a tecnologia, ou então para compartilhar aquela experiência com outras pessoas, ou simplesmente para se sentirem mais seguras mesmo tendo o celular ali por perto.",
+   "resumo": "Muda de lado e lembra que muita gente grava por memória, para compartilhar ou por sensação de segurança.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "CTA",
+   "ini": 81.1,
+   "fim": 100.0,
+   "texto": "Então eu quero saber a opinião de vocês, vocês acham que essa iniciativa do Iron Mini é uma forma interessante de incentivar essa presença e essa conexão com o momento? Ou você acha que é uma postura radical demais? Me conta aqui nos comentários.",
+   "resumo": "Pede a opinião do público: iniciativa interessante ou postura radical.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "A banda Iron Maiden, uma das maiores bandas de rock do mundo, decidiu fazer uma coisa que para muita gente parece impensável hoje, que é a realização de um show sem celulares.",
+ "legenda": {
+  "texto": "Nossa atenção é limitada, quanto mais dividimos o foco entre viver uma experiência e registrá-la, menos nos dedicamos ao que está acontecendo diante de nós. A consequência não é apenas prestar menos atenção, mas também perceber menos detalhes, emoções e conexões daquele momento. Um show sem celulares pode ser visto como um convite para experimentar algo cada vez mais raro, que é estar inteiramente presente. Mas você acha essa ideia interessante ou radical demais? Iria a um show com essa proposta?",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Nossa atenção é limitada, quanto mais dividimos o foco entre viver uma experiência e registrá-la, menos nos dedicamos ao que está acontecendo diante de nós. A consequência não é apenas prestar menos atenção, mas também perceber menos detalhes, emoções e conexões daquele momento. Um show sem celulares pode ser visto como um convite para experimentar algo cada vez mais raro, que é estar inteiramente presente. Mas você acha essa ideia interessante ou radical demais? Iria a um show com essa proposta?"
+   }
+  ],
+  "acrescenta": "Explica que dividir a atenção entre viver e registrar reduz a percepção de detalhes e emoções, e repete a pergunta ao leitor.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

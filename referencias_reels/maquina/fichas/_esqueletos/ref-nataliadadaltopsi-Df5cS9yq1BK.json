@@ -1,0 +1,120 @@
+{
+ "id": "ref-nataliadadaltopsi-Df5cS9yq1BK",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "Df5cS9yq1BK",
+ "url": "https://www.instagram.com/reel/Df5cS9yq1BK/",
+ "data": "2026-11-18",
+ "duracao_s": 56.8,
+ "palavras": 171,
+ "visualizacoes": 45288,
+ "curtidas": 508,
+ "comentarios": 11,
+ "seguidores_perfil": 457000,
+ "razao": 1.066,
+ "alcance": 0.0991,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "CON",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 5.3,
+   "texto": "Você quer terminar o relacionamento, mas não consegue ainda? Fica",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PROM",
+   "ini": 5.3,
+   "fim": 14.0,
+   "texto": "nesse vídeo que eu vou te dar um truque da psicologia pra você conseguir.",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 14.0,
+   "fim": 75.4,
+   "texto": "Você já ouviu aquela frase, finja até ser real? Pois é, coloca na sua cabeça que você vai terminar. Mesmo que você esteja muito longe disso e saiba que você não tem forças pra fazer isso agora. Mas começa a agir como se você fosse terminar. Dando mais atenção pra você mesma, priorizando suas amizades que você deixou de lado durante o relacionamento, retornando aos esportes, hobbies, momentos de prazer que você deixou de lado, vai fundo na sua carreira, nos seus estudos, entra naquela aula de inglês que você sempre quis e sempre deixou pra depois. Enfim, haja como se isso já fosse acontecer.",
+   "resumo": "",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 75.4,
+   "fim": 88.3,
+   "texto": "Porque quando você menos perceber, a sua dependência já vai estar muito menor e você vai estar muito mais forte pra terminar.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 88.3,
+   "fim": 100.0,
+   "texto": "Se você já fez isso, comenta aqui embaixo se funcionou. E pra mais dicas de relacionamento, já me segue aqui.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Truque infalivel da psicologia / pra conseguir terminar",
+ "gancho_fala": "Você quer terminar o relacionamento, mas não consegue ainda?",
+ "legenda": {
+  "texto": "O nome dessa técnica é ativação comportamental: é parar de esperar ter vontade ou forças para agir e começar a agir, mesmo sem vontade. \n\nComenta TERAPIA para conhecer meu time especializado em relacionamentos amorosos com Psis de confiança e valores variados ❤️‍🩹 \n\nOu clica no link da bio @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Comenta TERAPIA para conhecer meu time especializado em relacionamentos amorosos com Psis de confiança e valores variados ❤️‍🩹"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": [
+  "analise-do-comportamento"
+ ]
+}

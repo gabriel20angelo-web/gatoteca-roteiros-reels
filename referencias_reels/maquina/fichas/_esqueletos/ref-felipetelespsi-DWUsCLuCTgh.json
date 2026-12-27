@@ -1,0 +1,121 @@
+{
+ "id": "ref-felipetelespsi-DWUsCLuCTgh",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DWUsCLuCTgh",
+ "url": "https://www.instagram.com/reel/DWUsCLuCTgh/",
+ "data": "2026-03-25",
+ "duracao_s": 162.9,
+ "palavras": 540,
+ "visualizacoes": 2430,
+ "curtidas": 32,
+ "comentarios": 2,
+ "seguidores_perfil": 24000,
+ "razao": 0.237,
+ "alcance": 0.1013,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [],
+ "abordagens": [],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "comercial",
+ "notas": null,
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 9.1,
+   "texto": "E aí, pessoal, tudo bem? Boa noite. Não sei quando você está ouvindo isso. Eu vim aqui, como sempre, para falar dos próximos grupos e cursos. Esses vão começar semana que vem. Eu vou tentar falar rápido, porque o Instagram limita o tempo para aparecer os vídeos. Enfim, neoliberal. O",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PUBLI",
+   "ini": 9.1,
+   "fim": 38.5,
+   "texto": "primeiro é quarta-feira que vem, então daqui a uma semana, o primeiro dia do curso de lógica, teve ano passado. Eu gosto de grupo pequeno nesse curso. Então, agora eu estou lançando a turma 2. eu acho que deve ter umas 4 vagas e aí na lógica a gente vai ver, começando pela lógica clássica vou falar basicamente das lógicas, os princípios tabela da verdade, etc e aí vou passar isso pra Lacan e o que o Lacan diz de tudo isso, beleza? são dois encontros, duas próximas quartas-feiras, dia 1 e dia 8 se não me engano, 145 reais mas tem umas mudanças pra quem é membro do Youtube, se você se inscreve junto com o grupo do gráfico, vai começar semana que vem também, é mais barato, etc tá bom? E vai um e-book junto, depois eu falo sobre ele. Semana que vem, então, eu tô começando o curso de lógica pra lacanianos.",
+   "resumo": "",
+   "funcao": "vender",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 3,
+   "b": "PUBLI",
+   "ini": 38.5,
+   "fim": 75.0,
+   "texto": "Semana que vem também começa o novo grupo do grafo do Desejo de Lacan. A gente vai estudar o grafo e eu vou falar, vou usar como base um pouquinho o livro do próprio Alfredo, mas vou falar de cibernética, a gente vai falar de George Bulli, que é lógica usada por Lacan no seminário 2, vou falar de Markov, que é o que ele usa no seminário da carta roubada, vou usar os escritos, vou usar seminário 5, seminário 6, falar de teoria dos grafos abrindo o grupo na semana que vem então é isso, beleza? O grupo começa a gente tem turmas na quinta, a gente, eu e eu tem grupo, tem turma quinta-feira quinta-feira às seis da tarde e sexta-feira às quatro da tarde. Eu acho que o de quinta ainda tem vaga, preciso conferir, mas todas as informações estão no meu site ele está no link da bio e lá fica mais fácil de organizar isso, tem os formulários beleza? E aí nos próximos dias eu vou colocando Mais informações sobre o grafo, sobre o curso de lógica, sobre a lógica em Lacan, para a gente amarrar um pouco mais.",
+   "resumo": "",
+   "funcao": "vender",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 4,
+   "b": "PUBLI",
+   "ini": 75.0,
+   "fim": 93.1,
+   "texto": "Ah, semana que vem, não sei se semana que vem é uma outra, também vai começar o grupo de quinta-feiras 17, sobre o Seminário da Carta Roubada. Não vou ler o texto inteiro, mas a gente vai apresentar e fazer uma leitura desde a história do Edgar Allan Poe, as matrizes ali variando, do ministro, rei, rainha, etc. um jogo de saber e não saber até chegar no repartitório a parte matemática do texto de 66 é isso, como eu falei, todas as informações estão no site, esse vídeo é só pra dar uma divulgada no trampo,",
+   "resumo": "",
+   "funcao": "vender",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 93.1,
+   "fim": 100.0,
+   "texto": "eu acho que é isso tá bom, se eu esquecer alguma coisa as informações estão nesse lugar que eu falei, um beijo e um abraço pra quem abraço como é que eu faço agora aqui pra pá",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Sobre curso de logica / para lacanianos E",
+ "gancho_fala": "E aí, pessoal, tudo bem?",
+ "legenda": {
+  "texto": "SOBRE OS PRÓXIMOS PROJETOS DO LACANIANDO\n\nCURSO DE LOGICA PARA LACANIANOS, TURMA 2\n\nGRUPO NOVO DO GRAFO DO DESEJO\n\nGRUPO NOVO DO SEMINÁRIO DA CARTA ROUBADA\n\nMAIS INFORMAÇÕES NO SITE:\nFELIPETELESPSI.COM.BR\n\nLINK NA BIO \n\n☺️BORA ESTUDAR",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "MAIS INFORMAÇÕES NO SITE:\nFELIPETELESPSI.COM.BR"
+   },
+   {
+    "b": "CTA",
+    "texto": "LINK NA BIO"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": [
+  "lacan",
+  "sistemica"
+ ]
+}

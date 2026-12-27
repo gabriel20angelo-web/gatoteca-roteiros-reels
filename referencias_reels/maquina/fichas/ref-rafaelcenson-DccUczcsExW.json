@@ -1,0 +1,164 @@
+{
+ "id": "ref-rafaelcenson-DccUczcsExW",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DccUczcsExW",
+ "url": "https://www.instagram.com/reel/DccUczcsExW/",
+ "data": "2026-08-24",
+ "duracao_s": 177.0,
+ "palavras": 588,
+ "visualizacoes": 61462,
+ "curtidas": 7832,
+ "comentarios": 111,
+ "seguidores_perfil": 192000,
+ "razao": 3.9622,
+ "alcance": 0.3201,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "consumo-e-propaganda",
+  "sociedade-e-cultura",
+  "autoestima"
+ ],
+ "abordagens": [
+  "filosofia-sociedade"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 1,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Segue a trajetória do Nirvana, da camisa xadrez à marca, para explicar como as coisas perdem sentido no consumo.",
+ "tese": "Pelo simulacro de Baudrillard, objetos perdem a ligação com a origem e circulam como signos; entender isso devolve a escolha do significado.",
+ "crenca_contestada": null,
+ "virada": "Quando rejeita a conclusão cínica de que só resta consumir sem entender e propõe que conhecer a origem devolve a escolha do significado.",
+ "exemplo_central": "a camiseta do Nirvana",
+ "forma_central": "LIG-2 | a banda vira camisa xadrez, depois camiseta e por fim marca solta da origem",
+ "conceitos": [
+  "simulacro",
+  "signo",
+  "sociedade-de-consumo"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 4.8,
+   "texto": "Como a banda Nirvana virou uma camisa xadrez, depois virou uma camiseta de shopping e terminou como uma marca chamada Nirvana, com os integrantes errados. Esse cara explica. O",
+   "resumo": "Promete explicar como o Nirvana virou camisa, camiseta e marca.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CIT",
+   "ini": 4.8,
+   "fim": 15.5,
+   "texto": "filósofo francês Jean Baudrillard dizia que na sociedade do consumo, os objetos deixam de ser consumidos por aquilo que eles fazem por nós e passam a ser consumidos por o que eles significam para os outros. Quer dizer, uma coisa começa a significar algo completamente diferente do seu sentido original. E o pior é que a gente até prefere que seja assim. Por",
+   "resumo": "Apresenta Baudrillard: consumimos pelo que os objetos significam para os outros.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 15.5,
+   "fim": 51.2,
+   "texto": "exemplo, Nirvana era uma banda grunge que usava camisa xadrez porque remetia aos trabalhadores e os trabalhadores usavam camisa xadrez porque elas eram quentinhas e confortáveis. Com a ascensão da banda Nirvana, virou a camisa xadrez do grunge. A banda ainda existe, mas você não precisa mais ouvir ou gostar de Nirvana, porque agora a camisa xadrez representa um estilo chamado grunge. Depois vem a camiseta do Nirvana. Você não precisa agora nem mais ouvir Nirvana, nem mais fazer parte da cena grunge. A camiseta faz isso tudo por você. Como uma marca de roupa. E hoje você pode encontrar uma pessoa usando uma camiseta da banda Nirvana, que talvez nunca tenha ouvido um disco inteiro da banda, nem pretenda ouvir e talvez queira saber até quando sai a nova coleção. A questão é que agora você pode usar o nome de uma banda para representar uma estética que você conheceu antes mesmo de escutar a banda, que foi quem tornou o estilo popular. Você perde qualquer tipo de relação com a experiência de origem. Nesse ponto, a coisa muda de categoria. A camiseta não representa mais Nirvana, nem finge representar. Ela representa outras coisas associadas a ela, como eu sou underground, grunge, eu sou alternativo, eu sou vintage. Isso",
+   "resumo": "Percorre o Nirvana da camisa xadrez de trabalhador à camiseta que dispensa ouvir a banda.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CONC",
+   "ini": 51.2,
+   "fim": 57.1,
+   "texto": "é o que Baudrillard chama de simulacro. É uma representação que perdeu qualquer ligação com aquilo que originalmente ela representava, e passa a circular sozinha, entre outras representações, como um carro que dirige sozinho.",
+   "resumo": "Define simulacro como representação sem vínculo com o original, que circula sozinha.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "EXEM",
+   "ini": 57.1,
+   "fim": 78.6,
+   "texto": "Isso não é só coisa de banda de rock. É basicamente um motor de boa parte do que você vê no seu feed. Um laptop com uma caneca passa a significar eu empreendo e tenho liberdade geográfica de dois quilômetros. Eu não moro em um bairro seguro e silencioso, mas você nunca vai saber. E não para no digital. A NASA virou um signo de futuro, mesmo para quem nunca chegou perto de um foguete ou acredita que a Terra é plana. Harvard virou o signo de elite, mesmo quem nunca pisou lá. Basta você comprar um moletom no AliExpress. Che Guevara virou um rosto de revolução no seu quarto, sem você ter a menor intenção de revolucionar nem o seu horário de dormir ou acordar. A",
+   "resumo": "Estende a ideia a laptops, NASA, Harvard e Che Guevara no feed.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "PONTE",
+   "ini": 78.6,
+   "fim": 88.8,
+   "texto": "questão é que as coisas não precisam mais representar aquilo que elas fazem e são, mas sim quem nós queremos ser quando compramos essas coisas. Você pode comprar o significado, sem viver a experiência que deu origem a esse significado. Você pode comprar um sapato de escalada, quando a única coisa que você quer escalar é o seu negócio. Falando",
+   "resumo": "Resume que compramos quem queremos ser, sem viver a experiência de origem.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "VIRA",
+   "ini": 88.8,
+   "fim": 98.6,
+   "texto": "assim, você pode tirar a conclusão cínica, de que o único sentido que temos hoje é estourar o nosso limite para comprar coisas que nós não entendemos. Eu acho que entender de onde vem as coisas não destrói o significado delas. Devolve a você a possibilidade de, entre tantos significados, escolher o que elas significam para você.",
+   "resumo": "Rejeita a conclusão cínica e diz que conhecer a origem devolve a escolha do significado.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "SINT",
+   "ini": 98.6,
+   "fim": 100.0,
+   "texto": "Assim você pode ser você mesmo, de propósito.",
+   "resumo": "Fecha com a ideia de ser você mesmo de propósito.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "NIRVANA / NEVERMINO",
+ "gancho_fala": "Como a banda Nirvana virou uma camisa xadrez, depois virou uma camiseta de shopping e terminou como uma marca chamada Nirvana, com os integrantes errados.",
+ "legenda": {
+  "texto": "Como as coisas perdem sentido? Assim.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Como as coisas perdem sentido? Assim."
+   }
+  ],
+  "acrescenta": "Só repete a pergunta do tema em tom de título.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

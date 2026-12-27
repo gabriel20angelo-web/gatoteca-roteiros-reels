@@ -1,0 +1,123 @@
+{
+ "id": "ref-felipetelespsi-DdovtOiMM2s",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DdovtOiMM2s",
+ "url": "https://www.instagram.com/reel/DdovtOiMM2s/",
+ "data": "2026-09-23",
+ "duracao_s": 113.7,
+ "palavras": 313,
+ "visualizacoes": 9823,
+ "curtidas": 263,
+ "comentarios": 55,
+ "seguidores_perfil": 24000,
+ "razao": 0.9581,
+ "alcance": 0.4093,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "psicanalise",
+  "lacan-e-conceitos-lacanianos",
+  "profissao-do-psicologo"
+ ],
+ "abordagens": [
+  "lacan",
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "argumentativo",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Em desabafo bem-humorado, o psicólogo compara as barreiras de entrada nas escolas lacanianas com a abertura das millerianas.",
+ "tese": "As escolas lacanianas têm acesso confuso, caro ou fechado, enquanto a escola milleriana abre eventos gratuitos e sem inscrição; a conta não fecha.",
+ "crenca_contestada": null,
+ "virada": "Depois de listar as barreiras das escolas lacanianas, passa à escola milleriana, aberta, gratuita e com café.",
+ "exemplo_central": "o evento aberto com café na escola milleriana",
+ "forma_central": "OPO-2 | De um lado escolas fechadas e caras, do outro eventos abertos e gratuitos.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "RELATO",
+   "ini": 0.0,
+   "fim": 27.2,
+   "texto": "Estava pensando sobre as escolas de psicanálise, vocês já repararam? Eu acho um bagulho muito impressionante, se liga, a cada seis meses eu tenho um bagulho, a cada seis meses eu penso em circular, em conhecer lugares diferentes, escolas diferentes, estudar com pessoas diferentes, porque senão não chama igreja, não chama psicanálise. E eu gosto de circular para conhecer, às vezes me meto umas merda aí, mas às vezes eu acho gente boa. E acho muito interessante contar a experiência para vocês, de que assim, escolas",
+   "resumo": "Conta que circula por escolas de psicanálise a cada seis meses para conhecer gente e lugares, e introduz a experiência com as lacanianas.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "EXEM",
+   "ini": 27.2,
+   "fim": 86.3,
+   "texto": "lacanianas, normalmente você, ah, eu queria participar desse grupo, eu queria conhecer vocês, eu queria participar desse evento. Ah, beleza, aí manda um boleto, só pagar isso aí, você vai se inscrever, ou então não aberto, não precisa, só você se inscrever e você participa, mas é um evento só online, ou ele é fechado só para membros, ou você precisa mandar uma foto que você está de ponta cabeça, com um cachimbo na orelha, segurando a mão direita, ou é preço, ou não, é só fechado só para quem é exclusivo, ou então, depois eu falo mais de outras escolas, ou então, ah, beleza, só precisa passar por uma entrevista, aí você vai ver a vaga, talvez você receba a vaga, quais são os critérios? Ah, a gente não tem um critério, é muito do coração, e aí você pode ser aceito ou não, mas gente, ou então, ah, pode, não, claro, uma das mais famosas aqui de São Paulo, né, pode, mas é só no começo do ano, e custa não sei quanto, mas as vagas acabaram, você não conhece nenhuma escola. Aí",
+   "resumo": "Ironiza os caminhos de entrada: boleto, evento fechado, exigências absurdas, entrevista sem critério claro e vagas esgotadas.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 86.3,
+   "fim": 94.9,
+   "texto": "vamos para a escola mileriana, evento aberto, gratuito, não precisa de inscrição, é só chegar, presencial, com café e os caracotes, e como é que fica? Não",
+   "resumo": "Contrasta com a escola milleriana, aberta, gratuita, presencial e com café.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 94.9,
+   "fim": 100.0,
+   "texto": "faz sentido, a conta não fecha, não vou nem falar o que eu estou pensando.",
+   "resumo": "Conclui que isso não faz sentido e deixa a própria opinião sem dizer.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Estava pensando sobre as escolas de psicanálise, vocês já repararam?",
+ "legenda": {
+  "texto": "Série desabafos: Escolas lacanianas X escolas Millerianas\n\nJá aconteceu por ai???",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Série desabafos: Escolas lacanianas X escolas Millerianas"
+   },
+   {
+    "b": "PERG",
+    "texto": "Já aconteceu por ai???"
+   }
+  ],
+  "acrescenta": "Enquadra o vídeo como série de desabafos e pergunta se o público já viveu algo parecido.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise"
+ ]
+}

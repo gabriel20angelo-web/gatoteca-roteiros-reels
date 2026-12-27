@@ -1,0 +1,176 @@
+{
+ "id": "ref-felipetelespsi-DI2O9znpUIZ",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DI2O9znpUIZ",
+ "url": "https://www.instagram.com/reel/DI2O9znpUIZ/",
+ "data": "2025-04-24",
+ "duracao_s": 65.9,
+ "palavras": 272,
+ "visualizacoes": 18576,
+ "curtidas": 774,
+ "comentarios": 25,
+ "seguidores_perfil": 24000,
+ "razao": 1.8118,
+ "alcance": 0.774,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "desejo-e-escolhas",
+  "tecnica-clinica",
+  "estudo-de-caso-clinico"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "trecho": "Quando o Lacan vai puxar essa ideia... ele vai usar demanda de amor",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-escritos",
+   "tipo": "livro",
+   "titulo": "Escritos"
+  }
+ ],
+ "em_uma_frase": "Explica a diferença lacaniana entre pedir uma coisa e pedir amor, e mostra que o analista deve ouvir o que está por trás do pedido.",
+ "tese": "Quando alguém pede algo, é preciso tomar o pedido como demanda de amor e não de necessidade, partindo de que o que a pessoa diz querer não é o que ela quer.",
+ "crenca_contestada": "Que o que a pessoa diz querer é exatamente o que ela quer.",
+ "virada": "Do pedido aparente (necessidade) para a demanda de amor que ele esconde, ilustrada pelo caso da paciente que exigia falar.",
+ "exemplo_central": "o caso da paciente de Lacan que pedia para falar e falou duas horas com ele em silêncio",
+ "forma_central": "OPO-4 | Demanda de necessidade e demanda de amor parecem o mesmo pedido, mas a segunda pede algo que nenhum objeto satisfaz.",
+ "conceitos": [
+  "demanda-de-necessidade",
+  "demanda-de-amor",
+  "desejo"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 8.1,
+   "texto": "Por que o fato da pessoa estar dizendo que quer tal coisa ou vocês estão achando que ela quer tal coisa? Eita! Tem",
+   "resumo": "Abre com a pergunta que questiona por que se acredita que o dito pela pessoa é o que ela quer.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "DIST",
+   "ini": 8.1,
+   "fim": 37.9,
+   "texto": "uma grandissíssima diferença entre demanda de necessidade e demanda de amor. Tomar alguma demanda como uma demanda de necessidade é como se a gente tirasse a barra do sujeito e ele passasse a ser possível. Quando o Lacan vai puxar essa ideia de que não dá pra se falar de amor, é por isso que ele vai usar demanda de amor. Porque demandar amor é demandar algo que não é possível de ser recíproco. Essa correspondência do amor não acontece. pedir",
+   "resumo": "Separa pedido de necessidade e pedido de amor, apontando que o segundo não encontra reciprocidade possível.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 37.9,
+   "fim": 48.5,
+   "texto": "amor efetivamente é quando você articula algumas palavras que dão a entender indiretamente que o que você espera daquilo é amor e não aquilo que você está pedindo",
+   "resumo": "Descreve como o amor é pedido de modo indireto, por palavras que apontam para além do objeto solicitado.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CASO",
+   "ini": 48.5,
+   "fim": 77.6,
+   "texto": "então um caso famoso do Lacan ela chega na sessão e diz toda vez você encerra a sessão e você não me deixa falar eu preciso falar ele diz, tá bom, fala e ela fala numa sessão por duas horas e ele em silêncio, não dá como ela fala, você não falou nada, você não falou o que ele ia falar fazer o outro perceber que aquilo que ele está articulando na fala não é o que ele quer só",
+   "resumo": "Conta um caso de Lacan em que a paciente reclama de não poder falar e, ao ser atendida, percebe que não era isso que buscava.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "PONTE",
+   "ini": 77.6,
+   "fim": 88.6,
+   "texto": "que vocês percebem que pra gente poder fazer isso A gente tem que partir da ideia que aquilo que a pessoa está falando não é o que ela quer",
+   "resumo": "Conclui que o método exige partir de uma suposição: o dito pelo paciente e o desejado por ele divergem.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 88.6,
+   "fim": 100.0,
+   "texto": "É uma frase que eu uso muito em discussão de casos Por que o fato da pessoa estar dizendo que é tal coisa Vocês estão achando que ela quer tal coisa",
+   "resumo": "Fecha repetindo a pergunta como frase de uso frequente nas discussões de caso.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "porquequeofato / DEMANDADENECESSIDADE / DEMANDADEAMOR / dapessoaestardizendo",
+ "gancho_fala": "Por que o fato da pessoa estar dizendo que quer tal coisa ou vocês estão achando que ela quer tal coisa?",
+ "legenda": {
+  "texto": "A diferença de DEMANDA de necessidade é DEMANDA de amor, explicada por Lacan no texto \"Direção do Tratamento e os princípios do seu poder\".\n\nParte 1\n\nTrecho do grupo de estudos Escritos 2,  onde estudamos esse texto.\n\nSegundas às 18h, quinzenalmente, gravado\n\nE aí? Faz sentido a diferença?\n\n🎥 @fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "A diferença de DEMANDA de necessidade é DEMANDA de amor, explicada por Lacan no texto \"Direção do Tratamento e os princípios do seu poder\"."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Parte 1"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Trecho do grupo de estudos Escritos 2,  onde estudamos esse texto."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Segundas às 18h, quinzenalmente, gravado"
+   },
+   {
+    "b": "PERG",
+    "texto": "E aí? Faz sentido a diferença?"
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥 @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Indica o texto de Lacan de origem (A direção do tratamento) e o grupo de estudos de onde o trecho foi tirado.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "id": "ref-nataliadadaltopsi-DYV1v2bxSKe",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DYV1v2bxSKe",
+ "url": "https://www.instagram.com/reel/DYV1v2bxSKe/",
+ "data": "2026-05-14",
+ "duracao_s": 36.9,
+ "palavras": 114,
+ "visualizacoes": 24819,
+ "curtidas": 369,
+ "comentarios": 5,
+ "seguidores_perfil": 457000,
+ "razao": 0.5842,
+ "alcance": 0.0543,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "lealdade-a-si",
+  "autoestima",
+  "agradar-os-outros"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Pergunta se você aceitaria uma traição e vira a pergunta para as vezes em que você mesma se trai.",
+ "tese": "Trair a si mesma, nas pequenas escolhas do dia a dia, é a traição mais sutil e a que mais destrói a autoconfiança.",
+ "crenca_contestada": "Que traição é só algo que o parceiro faz.",
+ "virada": "Quando pergunta e se a traição vem de você mesma.",
+ "exemplo_central": "as pequenas traições a si mesma, como rir de uma piada ofensiva",
+ "forma_central": "PAR-4 | A traição que se condena no parceiro é vista também em si mesma, nas pequenas escolhas.",
+ "conceitos": [
+  "autotraicao",
+  "autoconfianca"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 10.5,
+   "texto": "Você aceitaria uma traição? Eu aposto que você respondeu que não, né?",
+   "resumo": "Pergunta se aceitaria uma traição, apostando que a resposta é não.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 10.5,
+   "fim": 18.4,
+   "texto": "Mas e quando essa traição vem de você mesma?",
+   "resumo": "Muda o foco para a traição que vem de si mesma.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CENA",
+   "ini": 18.4,
+   "fim": 54.4,
+   "texto": "Você se trai quando se promete coisas e nunca cumpre? Se trai quando ri de uma piada que te ofendeu? Se trai quando prioriza o outro ao invés de se priorizar? Se trai quando abaixa sua voz pra não gerar desconforto? E",
+   "resumo": "Dá exemplos do cotidiano: promessas não cumpridas, rir do que ofende, priorizar o outro e baixar a voz.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 54.4,
+   "fim": 89.5,
+   "texto": "esse é o jeito mais sutil de traição e que mais destrói a sua autoconfiança. A gente foca tanto numa traição de um parceiro que a gente não para pra reparar que a gente se trai todos os dias. Se",
+   "resumo": "Afirma que é a traição mais sutil e a que mais abala a autoconfiança, ignorada por quem só olha o parceiro.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 89.5,
+   "fim": 100.0,
+   "texto": "você quiser confiar mais em você mesma, já me segue aqui.",
+   "resumo": "Convida a seguir quem quer confiar mais em si.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Euapostoguevoce",
+ "gancho_fala": "Você aceitaria uma traição?",
+ "legenda": {
+  "texto": "Não tem como querer ter mais autoconfiança se você continua se traindo ⬇️\n\nPra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Não tem como querer ter mais autoconfiança se você continua se traindo ⬇️"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Pra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅"
+   }
+  ],
+  "acrescenta": "Liga a autotraição à autoconfiança em uma frase e divulga a terapia.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

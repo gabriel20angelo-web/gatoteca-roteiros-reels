@@ -1,0 +1,148 @@
+{
+ "id": "ref-felipetelespsi-DKMnSOCOtPm",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DKMnSOCOtPm",
+ "url": "https://www.instagram.com/reel/DKMnSOCOtPm/",
+ "data": "2025-05-28",
+ "duracao_s": 157.4,
+ "palavras": 483,
+ "visualizacoes": 73665,
+ "curtidas": 4068,
+ "comentarios": 69,
+ "seguidores_perfil": 24000,
+ "razao": 7.1847,
+ "alcance": 3.0694,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "tecnica-clinica",
+  "lacan-e-conceitos-lacanianos",
+  "relacao-terapeutica"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "trecho": "Lacan disse que não tem separação entre teoria e técnica",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Um psicanalista ensina colegas a ouvir qualquer queixa como um pedido escondido de que alguém confirme a verdade do paciente, e mostra por que concordar com ele é armadilha.",
+ "tese": "Toda queixa neurótica, ouvida com a troca de 'eu sou' por 'me disseram que sou', revela um outro e uma demanda dirigida ao analista.",
+ "crenca_contestada": "Que uma frase do paciente como 'eu sou ciumento' seja uma simples afirmação sobre si.",
+ "virada": "Quando a frase aparentemente afirmativa passa a ser escutada como demanda, com o analista ocupando o lugar de terceiro.",
+ "exemplo_central": "o paciente que diz que é ciumento",
+ "forma_central": "POS-3 | A frase que parece afirmar algo sobre si esconde um pedido de que o outro reconheça a verdade do paciente.",
+ "conceitos": [
+  "demanda",
+  "escuta-do-analista",
+  "falo",
+  "outro"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 6.2,
+   "texto": "Isso vale para qualquer caso neurótico que vocês têm. Sabe aqueles casos que vocês estão patinando? Ah, estou perdido. Pega qualquer queixa de um paciente. Absolutamente qualquer queixa. Vem comigo.",
+   "resumo": "Convida colegas a testar um método de escuta com qualquer queixa de paciente neurótico.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "EXEM",
+   "ini": 6.2,
+   "fim": 43.1,
+   "texto": "O paciente diz o seguinte. Eu sou ciumento. Então, quando eu estou dizendo eu sou, você vai substituir isso na frase, na sua anotação, por me disseram que sou. Então, toda vez que eu sou, vocês vão substituir na escuta, na sua anotação. Me disseram que sou. Olha quantos elementos eu tenho, quantas posições. Uma. Eu sou ciumento. Me disseram que sou ciumento. Estou incluindo um outro nessa cena, só da escuta do analista. Bom, teve algum dito que veio de algum lugar dizendo isso, já estou pensando aqui, que ele acolheu isso e foi isso que ele... Beleza, continua. Aí você vai lembrar do Felipeira um dia virando para vocês e falando que vocês vão pegar como exemplo didático, vão pegar qualquer frase neurótica, colocar no final dela, um vírgula, né, em ponto de interrogação, que eu preciso que o outro reconheça a minha verdade. Então, começou como? Eu sou ciumento. Me disseram que sou ciumento. Dois. Me disseram que sou ciumento, né? Três. Quem é o terceiro? O analista. Por isso a demanda aparece nessa cena. Estão",
+   "resumo": "Demonstra com o ciúme como a troca do verbo faz surgir um outro na cena e o analista como terceiro, transformando a queixa em pedido de reconhecimento.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 43.1,
+   "fim": 53.6,
+   "texto": "vendo que uma frase que parece afirmativa é uma demanda. Olha como qualquer frase que você tem na clínica. Eu sou ciumento. Me disseram que sou ciumento. Tem algum outro que eu vou ter que em algum momento falar sobre ele na sessão. me disseram que eu sou sumento, né?",
+   "resumo": "Reforça que enunciados com cara de afirmação trazem sempre uma demanda a ser endereçada a alguém.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 53.6,
+   "fim": 68.1,
+   "texto": "E aí o que a demanda quer com isso? Que apareça uma confirmação, um quarto elemento um saber pra que essa verdade deixe de ser não toda e seja completa. Me fala isso que eu preciso saber, essa dúvida que eu tenho, se eu sou ou não sumento. Sou sumento, né? É esse o lugar que eu deveria estar, né? Olha como você faz isso com uma operação de falo.",
+   "resumo": "Explica que a demanda busca um saber extra que complete a verdade do paciente e relaciona isso a uma operação fálica.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ARG",
+   "ini": 68.1,
+   "fim": 100.0,
+   "texto": "E o que o analista faz com isso? Porque se ele diz assim É, sumei. Eu concordo com a verdade dele. Olha que roubada que a gente fica, né? Como que responde isso? Isso não acontece uma, duas, três vezes. A 55% é o que a gente diz assim. Não, é que é isso, né? Eu sou carente, preciso de muita atenção. Me disseram que eu sou carente, preciso de muita atenção. Me disseram que eu sou carente e eu preciso de muita atenção, né? O analista devolve. Mas que tensão toda é essa? Que você está tenso o tempo todo. O que essa mensagem faz? Desmonte isso aqui. Eu montei uma demanda tão bonitinha aqui. ela fez uma voltinha bem retinha e aí você ferrou minha demanda o que eu vou ter que fazer? tudo de novo e isso acontece em cada queixa vocês podem pegar absolutamente qualquer coisa que eu venho falar",
+   "resumo": "Mostra que concordar com o paciente prende o analista, enquanto devolver uma pergunta desmonta a demanda e o obriga a recomeçá-la a cada queixa.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / isso vale pra qualquer caso / neuroticoquevocestenham",
+ "gancho_fala": "Isso vale para qualquer caso neurótico que vocês têm.",
+ "legenda": {
+  "texto": "Importante dizer que não existe passo a passo na clinica Lacaniana, essa fala foi um exemplo de como pensar a teoria junto com a técnica (o que inclusive Lacan disse que não tem separação).\n\nTrecho do grupo \"Fundamentos Odisseia\" de toda sexta feira.\n\n🎥@fernandaestessi",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Importante dizer que não existe passo a passo na clinica Lacaniana, essa fala foi um exemplo de como pensar a teoria junto com a técnica (o que inclusive Lacan disse que não tem separação)."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Trecho do grupo \"Fundamentos Odisseia\" de toda sexta feira."
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥@fernandaestessi"
+   }
+  ],
+  "acrescenta": "Avisa que não existe passo a passo na clínica lacaniana e que o exemplo serve para pensar teoria e técnica juntas.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

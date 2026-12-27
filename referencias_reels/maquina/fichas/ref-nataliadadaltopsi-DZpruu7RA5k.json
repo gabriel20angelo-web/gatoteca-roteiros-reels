@@ -1,0 +1,122 @@
+{
+ "id": "ref-nataliadadaltopsi-DZpruu7RA5k",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DZpruu7RA5k",
+ "url": "https://www.instagram.com/reel/DZpruu7RA5k/",
+ "data": "2026-06-16",
+ "duracao_s": 37.8,
+ "palavras": 107,
+ "visualizacoes": 54191,
+ "curtidas": 561,
+ "comentarios": 20,
+ "seguidores_perfil": 457000,
+ "razao": 1.2755,
+ "alcance": 0.1186,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "tecnologia-e-vida-digital",
+  "conversa-dificil-no-casal"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "RES",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga responde se o namorado esconde a parceira, separando quem é reservado de quem exclui só ela.",
+ "tese": "Se o namorado não posta você mas posta tudo o mais, pode ser que esteja escondendo; se não posta nada, é só jeito dele.",
+ "crenca_contestada": "Que não postar foto com a pessoa significa sempre que ela está sendo escondida.",
+ "virada": null,
+ "exemplo_central": "o namorado que posta academia, cachorro e almoço, mas não a namorada",
+ "forma_central": "OPO-4 | Não postar ninguém é reserva; postar tudo menos você é esconder.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 8.4,
+   "texto": "Meu namorado não posta foto comigo. O que fazer?",
+   "resumo": "Apresenta a pergunta sobre o namorado que não posta foto com ela.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "DIST",
+   "ini": 8.4,
+   "fim": 85.0,
+   "texto": "Bom, vamos lá. Tem uma pergunta que é a mais importante. Ele não posta nada da vida dele ou ele não posta você? Porque tem algumas pessoas que simplesmente não gostam de expor o relacionamento. Não postam nada de amigos, família, da rotina, né? Mantenham a vida privada ali. Isso é uma coisa. Agora, se ele posta tudo no Instagram. Academia, cachorro, almoço, amigos, viagem, periquito, papagaio. Mas faz questão de não postar você. Vai parecer realmente que ele está te escondendo.",
+   "resumo": "Distingue quem mantém a vida privada de quem posta tudo menos a parceira.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 85.0,
+   "fim": 100.0,
+   "texto": "E vale uma conversa mais profunda, né? Para entender o motivo e se atentar aos sinais.",
+   "resumo": "Sugere conversa mais profunda para entender o motivo e atentar aos sinais.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Manda / meu namorado nao postafoto comigo / Se faca EssA pergunta: / o quefazer?",
+ "gancho_fala": "Meu namorado não posta foto comigo.",
+ "legenda": {
+  "texto": "Pode ser que ele esteja te escondendo? Pode! Mas também pode ser que ele simplesmente não goste de fotos ou redes sociais.\n\nA resposta não está na sua ansiedade, está no contexto. Converse com ele e observe: ele te apresenta para os amigos? Te inclui nos planos? Fala de você com orgulho? Demonstra publicamente que está com você de outras formas?\n\nUma foto não responde tudo. Mas a ausência de reconhecimento em todas as áreas do relacionamento responde bastante coisa! \n\nMe segue que aqui você para de ser surtada! @nataliadadaltopsi Terapia focada em relacionamentos com meu time de confiança e valores variados na bio ✅",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Pode ser que ele esteja te escondendo? Pode! Mas também pode ser que ele simplesmente não goste de fotos ou redes sociais."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "A resposta não está na sua ansiedade, está no contexto. Converse com ele e observe: ele te apresenta para os amigos? Te inclui nos planos? Fala de você com orgulho? Demonstra publicamente que está com você de outras formas?"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Uma foto não responde tudo. Mas a ausência de reconhecimento em todas as áreas do relacionamento responde bastante coisa!"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Me segue que aqui você para de ser surtada! @nataliadadaltopsi Terapia focada em relacionamentos com meu time de confiança e valores variados na bio ✅"
+   }
+  ],
+  "acrescenta": "Sugere observar se ele a apresenta, inclui nos planos e fala dela com orgulho, e lembra que a foto não responde tudo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

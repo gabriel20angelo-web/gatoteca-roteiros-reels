@@ -1,0 +1,127 @@
+{
+ "id": "ref-psimyrelaferracini-DWjSWESjdK8",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DWjSWESjdK8",
+ "url": "https://www.instagram.com/reel/DWjSWESjdK8/",
+ "data": "2026-03-31",
+ "duracao_s": 60.0,
+ "palavras": 170,
+ "visualizacoes": 22308,
+ "curtidas": 1127,
+ "comentarios": 3,
+ "seguidores_perfil": 55000,
+ "razao": 0.9562,
+ "alcance": 0.4056,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "limites",
+  "conversa-dificil-no-casal"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Lembra que, ao valorizar limites e sentimentos próprios, é preciso não deixar a relação girar só em torno de si e abrir espaço para o que o outro sente.",
+ "tese": "O que você sente importa, mas o que o outro sente importa tanto quanto, e a relação precisa ter espaço para os dois.",
+ "crenca_contestada": "Que bastar validar e comunicar o que se sente dentro da relação.",
+ "virada": "Alerta que, de tanto focar no próprio incômodo, a relação pode girar em torno disso e não sobrar espaço para o outro.",
+ "exemplo_central": "a relação que gira só em torno do que uma pessoa sente",
+ "forma_central": "OPO-3 | Validar o que se sente é importante, mas o sentimento do outro pesa igual e não pode ficar sem lugar.",
+ "conceitos": [
+  "reciprocidade",
+  "autocentramento"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 8.2,
+   "texto": "Será que existe espaço dentro dessa relação para aquilo que o outro sente também?",
+   "resumo": "Abre perguntando se a relação comporta também o sentimento do outro.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CREN",
+   "ini": 8.2,
+   "fim": 50.6,
+   "texto": "A gente fala muito e com razão sobre a importância de impor limites, de comunicar sentimentos, de validar aquilo que nós sentimos dentro de uma relação. Mas dentro disso a gente não pode se esquecer que existe algo essencial ali que é um outro que também faz parte desse relacionamento. E aquilo que você sente ou aquilo que o outro sente não é mais ou menos importante. Precisa ser tão importante quanto. Só",
+   "resumo": "Reconhece o valor de impor limites e validar o que se sente, mas lembra que há outra pessoa na relação, com sentimentos igualmente importantes.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 50.6,
+   "fim": 85.9,
+   "texto": "que em alguns momentos o que pode acontecer é que você pode acabar ficando tão autocentrada naquilo que você sente, naquilo que você se incomoda, aquilo que você está sentindo dentro desse relacionamento, que a relação pode acabar girando em torno disso e não existindo espaço para aquilo que o outro sente e para aquilo que também é importante. Por",
+   "resumo": "Mostra o risco de ficar tão voltada ao próprio incômodo que a relação gire em torno disso e deixe o outro sem espaço.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 85.9,
+   "fim": 100.0,
+   "texto": "isso que algumas vezes é importante olhar para a relação e questionar se está existindo espaço para aquilo que o outro sente também.",
+   "resumo": "Fecha convidando a olhar a relação e checar se há lugar para o que o outro sente.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Sera que existe / espaco dentro",
+ "gancho_fala": "Será que existe espaço dentro dessa relação para aquilo que o outro sente também?",
+ "legenda": {
+  "texto": "O que você sente importa,\nMas o que o outro sente também!",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "O que você sente importa,"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Mas o que o outro sente também!"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

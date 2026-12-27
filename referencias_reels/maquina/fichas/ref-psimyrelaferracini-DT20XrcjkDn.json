@@ -1,0 +1,112 @@
+{
+ "id": "ref-psimyrelaferracini-DT20XrcjkDn",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DT20XrcjkDn",
+ "url": "https://www.instagram.com/reel/DT20XrcjkDn/",
+ "data": "2026-01-23",
+ "duracao_s": 50.3,
+ "palavras": 121,
+ "visualizacoes": 843684,
+ "curtidas": 67698,
+ "comentarios": 215,
+ "seguidores_perfil": 55000,
+ "razao": 36.1646,
+ "alcance": 15.3397,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "conversa-dificil-no-casal",
+  "relacionamento-amoroso",
+  "limites"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica que o cansaço vem de repetir pedidos e distingue relação saudável, em que o pedido gera movimento, de uma que depende da insistência.",
+ "tese": "Ter que pedir sempre as mesmas coisas é o que mais desgasta uma relação.",
+ "crenca_contestada": "Que relação saudável é aquela em que nunca precisamos pedir.",
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": "OPO-4 | Pedir não é o problema; saudável é quando o pedido gera mudança, e não quando tudo depende de insistir.",
+ "conceitos": [
+  "desgaste-relacional"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 13.2,
+   "texto": "Ter que pedir constantemente pelas mesmas coisas é, muitas vezes, o que mais desgasta uma relação.",
+   "resumo": "Afirma que pedir repetidamente o mesmo é o que mais desgasta.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 13.2,
+   "fim": 65.3,
+   "texto": "Porque é desgastante ter que pedir o que já foi pedido, repetir o que já foi dito e explicar novamente o que já foi explicado. Acaba sendo muito cansativo estar dentro de uma relação em que você sente que precisa lembrar constantemente o outro daquilo que é importante para você. Ou que você sente que para ser ouvida e validada, você precisa insistir. Relações",
+   "resumo": "Descreve o cansaço de repetir, explicar de novo e precisar insistir para ser ouvida.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "DIST",
+   "ini": 65.3,
+   "fim": 100.0,
+   "texto": "saudáveis não são aquelas em que nós nunca precisamos pedir, mas sim aquelas que depois de pedir nós sentimos movimento de atenção e de mudança. Porque quando tudo depende da sua insistência, acaba se tornando extremamente desgastante e cansativo permanecer ali.",
+   "resumo": "Distingue: saudável não é nunca pedir, é sentir atenção e mudança depois do pedido.",
+   "funcao": "explicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "constantemente",
+ "gancho_fala": "Ter que pedir constantemente pelas mesmas coisas é, muitas vezes, o que mais desgasta uma relação.",
+ "legenda": {
+  "texto": "O quão cansativo é pedir constantemente por aquilo que já foi pedido por diversas vezes? 💭",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "O quão cansativo é pedir constantemente por aquilo que já foi pedido por diversas vezes? 💭"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,122 @@
+{
+ "id": "ref-rafaelcenson-C1AaSajJD57",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C1AaSajJD57",
+ "url": "https://www.instagram.com/reel/C1AaSajJD57/",
+ "data": "2023-12-18",
+ "duracao_s": 113.1,
+ "palavras": 312,
+ "visualizacoes": 4294,
+ "curtidas": 82,
+ "comentarios": 5,
+ "seguidores_perfil": 192000,
+ "razao": 0.2768,
+ "alcance": 0.0224,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "vieses-cognitivos",
+  "criacao-de-conteudo",
+  "comparacao-e-felicidade"
+ ],
+ "abordagens": [
+  "psicologia-cognitiva"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Usa a história de um caçador de pirarucu para mostrar como é difícil isolar a causa do sucesso e como o marketing finge saber.",
+ "tese": "Queremos achar a causa secreta do sucesso alheio, mas é difícil saber o que de fato funcionou e é fácil fingir que se sabe.",
+ "crenca_contestada": "Que existe uma causa identificável do sucesso que dá para copiar.",
+ "virada": null,
+ "exemplo_central": "o caçador de pirarucu e sua tanga",
+ "forma_central": "SEN-2 | Copiar o sucesso alheio é como tentar descobrir o que no caçador de pirarucu deu certo.",
+ "conceitos": [
+  "padroes-de-comportamento"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CREN",
+   "ini": 0.0,
+   "fim": 35.6,
+   "texto": "Se alguém parece um vencedor para nós naquilo em que gostaríamos de vencer, desejamos saber como ele conseguiu. Seja nos negócios ou nos esportes, seja na beleza ou nos estudos, você quer conhecer o segredo do sucesso naquela área ou habilidade. O que será que fez a diferença? Por que eles e não eu estão aproveitando tão satisfeitos e conscientes a vitória na vida que eu ainda não tenho? Em outras palavras, qual é a causa secreta do sucesso? No meio do marketing as pessoas fazem perguntas como Por que esse anúncio converteu e não o outro? Por que esse post flopou? Por que eu não consigo produzir tanto quanto fulano? Nós",
+   "resumo": "Mostra a vontade de saber o segredo de quem vence e as perguntas típicas do marketing.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 35.6,
+   "fim": 39.1,
+   "texto": "queremos a causa porque somos obcecados por padrões de comportamento.",
+   "resumo": "Explica que buscamos causas por obsessão com padrões.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ANAL",
+   "ini": 39.1,
+   "fim": 86.2,
+   "texto": "Imagine que você na sua última encarnação viu um homem mais velho da tribo caçando um pirarucu titânico. Você fica impressionado com o sucesso desse ché de amazônico, assim como todos os outros homens e mulheres, principalmente as mulheres. Você agora quer ter o mesmo sucesso que ele teve. Mas o que será que contribuiu para o seu sucesso? A lança? A pedra da lança? O material da lança? A pose na hora de lançar? O rio? O horário? A época do ano? A cor da tanga? Se não a cor da tanga, talvez a própria tanga, então, pelado, não daria para fazer a mesma coisa? O açaí que ele comeu horas antes? As danças que ele fez na noite anterior? Afinal, qual é o segredo para que você copie e obtenha o mesmo sucesso? Será que ele mesmo sabe o que funcionou e poderia me ensinar?",
+   "resumo": "Ilustra com a fábula de um caçador de pirarucu e a lista de possíveis fatores do seu êxito.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 86.2,
+   "fim": 100.0,
+   "texto": "Essas não são perguntas fáceis de responder. Mas são fáceis de fingir que você sabe as respostas quando você está em cima de um palco num evento de marketing digital. Isso tem tudo a ver com o que o Mastermind faz de pior.",
+   "resumo": "Conclui que as respostas são difíceis, mas fáceis de fingir num palco de marketing.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / AscensaoeQuedadosMasterminds / Se alguem parece um vencedor para nos / naquilo em que gostariamos de vencer, / desejamos saber como ele conseguiu. / Se alguém parece um vencedor para nos",
+ "gancho_fala": "Se alguém parece um vencedor para nós naquilo em que gostaríamos de vencer, desejamos saber como ele conseguiu.",
+ "legenda": {
+  "texto": "Novo ensaio gratuito da minha newsletter também gratuita com link igualmente gratuito na bio e nos stories (por 24h, como todo story). Deixe um curtir gratuito se puder.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Novo ensaio gratuito da minha newsletter também gratuita com link igualmente gratuito na bio e nos stories (por 24h, como todo story). Deixe um curtir gratuito se puder."
+   }
+  ],
+  "acrescenta": "Só divulga o ensaio gratuito da newsletter, com humor.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Novo ensaio gratuito da minha newsletter também gratuita com link igualmente gratuito na bio e nos stories (por 24h, como todo story). Deixe um curtir gratuito se puder."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

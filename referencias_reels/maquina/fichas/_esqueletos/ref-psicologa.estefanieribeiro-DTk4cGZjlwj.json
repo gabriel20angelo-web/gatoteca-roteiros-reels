@@ -1,0 +1,148 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DTk4cGZjlwj",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DTk4cGZjlwj",
+ "url": "https://www.instagram.com/reel/DTk4cGZjlwj/",
+ "data": "2026-01-16",
+ "duracao_s": 58.3,
+ "palavras": 171,
+ "visualizacoes": 10705,
+ "curtidas": 220,
+ "comentarios": 126,
+ "seguidores_perfil": 55000,
+ "razao": 0.4713,
+ "alcance": 0.1946,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [],
+ "abordagens": [],
+ "formato": "TUT",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 20.5,
+   "texto": "Uma ótima forma de iniciar na escrita terapêutica, se você não faz muito ideia do que escrever, é utilizando prompts, que nada mais são do que perguntas disparadoras. Já compartilhei, inclusive, algumas aqui com vocês. Onde",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PROM",
+   "ini": 20.5,
+   "fim": 25.1,
+   "texto": "mais a gente consegue encontrar esses prompts?",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 25.1,
+   "fim": 33.3,
+   "texto": "Sugiro que vocês procurem livros de escrita, que geralmente vêm também com várias sugestões.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 33.3,
+   "fim": 42.7,
+   "texto": "Esse aqui, Cura Pelas Palavras, é ótimo, que é um livro de exercício mesmo da escrita. Tem",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ITEM",
+   "ini": 42.7,
+   "fim": 55.6,
+   "texto": "também o 5 minutos por dia, pra você fazer no início do seu dia e ao final, na parte da noite. Tem",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "ITEM",
+   "ini": 55.6,
+   "fim": 73.1,
+   "texto": "também esse baralho aqui de escrita terapêutica, que eu gosto bastante. E uma infinidade de outros livros de exercícios de escrita também, que eu vou deixar aqui na tela. Se",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "CTA",
+   "ini": 73.1,
+   "fim": 84.8,
+   "texto": "você quiser receber o link também desses livros aqui, é só comentar a escrita que eu envio pra você. Lembrando",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 8,
+   "b": "PUBLI",
+   "ini": 84.8,
+   "fim": 100.0,
+   "texto": "que estão abertas as inscrições do meu grupo de escrita terapêutica, que inicia no dia 20. Todas as informações estão no link da minha vida.",
+   "resumo": "",
+   "funcao": "vender",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "CVETHOHOBE",
+ "gancho_fala": "Uma ótima forma de iniciar na escrita terapêutica, se você não faz muito ideia do que escrever, é utilizando prompts, que nada mais são do que perguntas disparadoras.",
+ "legenda": {
+  "texto": "Comente “escrita” se quiser receber os links 💬📚",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Comente “escrita” se quiser receber os links 💬📚"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

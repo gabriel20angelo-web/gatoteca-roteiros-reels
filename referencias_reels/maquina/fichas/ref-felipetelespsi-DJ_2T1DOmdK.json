@@ -1,0 +1,143 @@
+{
+ "id": "ref-felipetelespsi-DJ_2T1DOmdK",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DJ_2T1DOmdK",
+ "url": "https://www.instagram.com/reel/DJ_2T1DOmdK/",
+ "data": "2025-05-23",
+ "duracao_s": 164.9,
+ "palavras": 478,
+ "visualizacoes": 21143,
+ "curtidas": 1142,
+ "comentarios": 33,
+ "seguidores_perfil": 24000,
+ "razao": 2.0621,
+ "alcance": 0.881,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "desejo-e-escolhas",
+  "ansiedade",
+  "fenomenologia-e-existencialismo"
+ ],
+ "abordagens": [
+  "lacan",
+  "fenomenologia"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Explica a partir de Kierkegaard e Lacan que a angústia é liberdade sem barra e que o desejo nasce do não que protege dela.",
+ "tese": "Desejo é um anteparo para a angústia: o não do terceiro barra a liberdade absoluta e mantém a pessoa viva.",
+ "crenca_contestada": null,
+ "virada": "Passa da angústia como liberdade em Kierkegaard para Lacan, em que o não do outro barra essa liberdade.",
+ "exemplo_central": "o precipício diante do qual se tem liberdade de pular",
+ "forma_central": "POS-1 | O não do terceiro contém a liberdade sem limite da angústia, e o desejo fica como barreira.",
+ "conceitos": [
+  "angústia",
+  "desejo",
+  "castração",
+  "terceiro"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MEC",
+   "ini": 0.0,
+   "fim": 7.5,
+   "texto": "A morte é do domínio da fé. Pronto. Estamos evitando, adiando uma ideia, uma possibilidade. Esse terceiro é quem, por conta de uma intervenção, mantém a vida deste ser. Vamos aqui agora falar do tio Kikigar.",
+   "resumo": "Afirma que a morte é matéria de fé e anuncia a abordagem de Kierkegaard.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CONC",
+   "ini": 7.5,
+   "fim": 25.5,
+   "texto": "O conceito de angústia vem do conceito de liberdade. Que a ideia é o seguinte, quando você está em frente a um abismo, por que você não pula? Você tem a liberdade para isso. O que impede que eu faça isso é porque eu sei que eu vou morrer. Porque alguém me disse, esse momento ao qual você está de frente ao precipício e pode pular, você tem essa liberdade de pular? chama angústia. Então, uma angústia é a liberdade sem barra, sem interdição, sem nada.",
+   "resumo": "Define angústia como liberdade sem interdição, usando o abismo.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 25.5,
+   "fim": 46.0,
+   "texto": "Agora, vamos pegar Lacan. O que impede esta liberdade? Quando alguém vem e diz não, ele está barrando esta liberdade, em prol da vida. Tem um não que se coloca frente a esta liberdade absoluta. Já que eu não quero me deparar com angústia, eu preciso de um não, pra continuar vivo. Eu quero esse não a tal ponto que eu vou chamar esse querer de quê? De quê? Desejo. Eu desejo esse não. Pra Lacan, o desejo do homem, o desejo do outro. Se vai chegar pra mim, como um não. O não me mantém na vida.",
+   "resumo": "Passa a Lacan: o não do outro barra a liberdade e o desejo é desejar esse não.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 46.0,
+   "fim": 92.5,
+   "texto": "Tempos do ético, tá? Scenário 5. Primeiro tempo, bebezinho a mãe, bebezinho a mãe, bebezinho a mãe. Tempo mítico. Tempo 2. Essa mãe que sempre olhava pra mim, agora está procurando alguma outra coisa. Que eu não sei o que é. Significa que eu não sou tudo. Então eu percebo que algo falta em mim e também falta pra ela. Tem uma relação da falta da falta. Segundo tempo do ético, você instaura a angústia. Esse movimento da angústia faz com que eu esteja de frente ao precipício. E é por isso que vai aparecer quem? O terceiro. Esse terceiro não me salva. Ele aparece e faz o que com essa angústia? Ele não castra. Justifica a castração. Aqui tem um precipício. Vai pra lá. Olha só, o que esse não faz? Ele me tirou de onde? Da angústia. Se ele me tirou da angústia de frente ao precipício, com essa possibilidade angustiante de morrer, de parar de existir, pro outro, que me salva desse lugar, é o que ele tá dizendo. Isso que ele acabou de me dizer é o que sempre vai me salvar da angústia. Então, se efetivamente eu repetir o nome que ele deu para a castração, eu não vou para angústia. Eu, nesta posição, salvo a da angústia. Me tiro desse lugar angústia. Coloco um anteparo. Desejo. Quando",
+   "resumo": "Descreve os tempos do ético: da mãe-bebê à falta, à angústia e ao terceiro que justifica a castração, e o desejo vira anteparo.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 92.5,
+   "fim": 100.0,
+   "texto": "eu consigo estar no lugar de desejo, eu não estou no lugar de angústia. Desejo é um anteparo para angústia. Curiosamente, angústia é um anteparo para o desejo, mas eu vou deixar para outro dia.",
+   "resumo": "Resume desejo como anteparo da angústia e deixa a inversão para outro dia.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Amorte... / Death.",
+ "gancho_fala": "A morte é do domínio da fé.",
+ "legenda": {
+  "texto": "Trecho da aula relâmpago - \"O real como a vida e o simbólico como a morte\" que está disponível até sábado agora, 24/05 e depois apenas para membros.\n\nTrecho do grupo \"Lacaniando Fundamentos | Odisseia\" de toda sexta feira onde discutimos ideia de morte a partir da relação do desejo e angústia. \n\n🎥 @fernandaestessi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Trecho da aula relâmpago - \"O real como a vida e o simbólico como a morte\" que está disponível até sábado agora, 24/05 e depois apenas para membros."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Trecho do grupo \"Lacaniando Fundamentos | Odisseia\" de toda sexta feira onde discutimos ideia de morte a partir da relação do desejo e angústia."
+   },
+   {
+    "b": "CTA",
+    "texto": "🎥 @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Indica a aula relâmpago e o grupo, ligando morte, desejo e angústia.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "🎥 @fernandaestessi"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

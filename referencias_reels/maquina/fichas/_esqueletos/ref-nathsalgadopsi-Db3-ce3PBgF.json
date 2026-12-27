@@ -1,0 +1,101 @@
+{
+ "id": "ref-nathsalgadopsi-Db3-ce3PBgF",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "Db3-ce3PBgF",
+ "url": "https://www.instagram.com/reel/Db3-ce3PBgF/",
+ "data": "2026-08-10",
+ "duracao_s": 86.9,
+ "palavras": 262,
+ "visualizacoes": 10664,
+ "curtidas": 330,
+ "comentarios": 34,
+ "seguidores_perfil": 28000,
+ "razao": 0.8895,
+ "alcance": 0.3809,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "REF",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 2
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 11.5,
+   "texto": "Na psicanálise, o Freud fala que não existe amor sem ódio, aquela coisa toda que a gente já conhece. Mas aí veio a socorra-se, olhe, e escreveu isso daqui. O",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CIT",
+   "ini": 11.5,
+   "fim": 97.7,
+   "texto": "primeiro pensamento do dia era ela. Hora atrás de hora, e eu matando aquele rosto, apagando a voz, sacudindo a cabeça pra atirar de mim. Matei de tiro, de fogo, de cachaça, de ódio, e todo dia ela aparecia no meu juízo. Eu fiz esforço pra me convencer de que a paixão é hormonal. Mora no fígado, você sabia? A paixão é praticamente uma doença do fígado. O amor, o que a gente pensa que é amor, parece mais um desequilíbrio dos receptores cerebrais. Associamos a pessoa a um disparador de serotonina, dopamina, e vai virando vício. Pelo cheiro, pela pele, pelo toque da criatura, de um jeito que ficamos perdidos. E não fabricar um pílula pra isso ainda por burrice. Porque seria possível, seria perfeitamente possível, tomar um inibidor dessas substâncias e acabar com tudo. Nessa altura não faz mais diferença falar disso ou não. Eu achei que sem falar, eu iria esquecer. Se eu nunca mais dissesse nada, seguisse a vida, levasse as coisas dela pra longe, e não deixasse nada comigo, o tempo respeitaria o meu silêncio. E com alguns anos, já não sobraria mais a voz dessa mulher dentro dos meus ouvidos. O cheiro dela pregado aqui, no meu nariz, inebriante. Mas nada foi apagado. Está tudo aqui, até hoje. Nessa caixa infernal do pensamento. Socorro, se olha. Coração pra desaparecer.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 97.7,
+   "fim": 100.0,
+   "texto": "Se apaixonar é um babado fortíssimo.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "o Freud fala que nao existe / amor sem odio",
+ "gancho_fala": "Na psicanálise, o Freud fala que não existe amor sem ódio, aquela coisa toda que a gente já conhece.",
+ "legenda": {
+  "texto": "Poderia ser psicanálise, mas é literatura ✍️ @socorroacioli \n\n#socorroacioli #literatura #psicologia",
+  "blocos": [
+   {
+    "b": "TAGS",
+    "texto": "#socorroacioli #literatura #psicologia"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": [
+  "psicanalise",
+  "neurociencia"
+ ]
+}

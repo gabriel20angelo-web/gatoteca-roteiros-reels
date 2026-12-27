@@ -1,0 +1,126 @@
+{
+ "id": "ref-nataliadadaltopsi-DZODKUmqwFU",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DZODKUmqwFU",
+ "url": "https://www.instagram.com/reel/DZODKUmqwFU/",
+ "data": "2026-06-05",
+ "duracao_s": 34.9,
+ "palavras": 105,
+ "visualizacoes": 43142,
+ "curtidas": 1206,
+ "comentarios": 17,
+ "seguidores_perfil": 457000,
+ "razao": 1.0155,
+ "alcance": 0.0944,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacao-toxica",
+  "conversa-dificil-no-casal",
+  "limites"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "LIS",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Compara três pares de atitudes do casal, mostrando a versão tóxica e a saudável de cada uma.",
+ "tese": "A mesma atitude pode ser tóxica ou saudável conforme a intenção e o respeito ao outro.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o silêncio usado como punição versus a pausa para se acalmar",
+ "forma_central": "OPO-4 | Atitudes parecidas, como silêncio, hobbies e reclamação, são tóxicas ou saudáveis conforme o respeito ao outro.",
+ "conceitos": [
+  "silencio-punitivo"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "DIST",
+   "ini": 0.0,
+   "fim": 25.7,
+   "texto": "Usar o silêncio para punir o outro depois de uma discussão é tóxico. Mas pedir um tempinho ali para se acalmar e conversar melhor depois é saudável.",
+   "resumo": "Contrasta o silêncio que pune com a pausa para se acalmar e retomar a conversa.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "DIST",
+   "ini": 25.7,
+   "fim": 50.5,
+   "texto": "Proibir seu parceiro de ter os hobbies deles sem você é tóxico. Mas aproveitar esse espaço para você também ter os seus hobbies sozinha é saudável. Falar",
+   "resumo": "Contrasta proibir os hobbies do parceiro com usar o espaço para ter os seus.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "DIST",
+   "ini": 50.5,
+   "fim": 77.1,
+   "texto": "o que te incomoda achando que o outro necessariamente tem que te obedecer é tóxico. Mas comunicar os seus incômodos respeitando o espaço do outro é saudável.",
+   "resumo": "Contrasta cobrar obediência com comunicar o incômodo respeitando o outro.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CTA",
+   "ini": 77.1,
+   "fim": 100.0,
+   "texto": "Se você fica na dúvida se as suas atitudes ou a do parceiro são tóxicas ou saudáveis deixa aqui embaixo que eu vou responder.",
+   "resumo": "Convida a deixar dúvidas nos comentários para serem respondidas.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "usar o silencio pra punir o / outro depoisde uma / discussao:",
+ "gancho_fala": "Usar o silêncio para punir o outro depois de uma discussão é tóxico.",
+ "legenda": {
+  "texto": "Bate bola rápido: tóxico X saudável ⬇️\n\nMe segue @nataliadadaltopsi Terapia focada em relacionamentos com meu time de confiança e valores variados na bio! ✅",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Bate bola rápido: tóxico X saudável ⬇️"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Me segue @nataliadadaltopsi Terapia focada em relacionamentos com meu time de confiança e valores variados na bio! ✅"
+   }
+  ],
+  "acrescenta": "Só enquadra o vídeo como bate-bola e divulga a terapia.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

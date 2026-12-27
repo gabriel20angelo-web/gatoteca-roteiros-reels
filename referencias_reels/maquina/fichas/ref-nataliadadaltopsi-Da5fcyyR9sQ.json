@@ -1,0 +1,118 @@
+{
+ "id": "ref-nataliadadaltopsi-Da5fcyyR9sQ",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "Da5fcyyR9sQ",
+ "url": "https://www.instagram.com/reel/Da5fcyyR9sQ/",
+ "data": "2026-07-17",
+ "duracao_s": 49.7,
+ "palavras": 145,
+ "visualizacoes": 30252,
+ "curtidas": 385,
+ "comentarios": 2,
+ "seguidores_perfil": 457000,
+ "razao": 0.7121,
+ "alcance": 0.0662,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "apego-e-dependencia-afetiva",
+  "limites",
+  "solidao",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "autoajuda"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga alerta que ficar com alguém por medo da solidão faz você aceitar o que não deveria.",
+ "tese": "Esteja num relacionamento porque ele é bom, não por medo de ficar solteira.",
+ "crenca_contestada": "Qualquer relacionamento é melhor do que a vida de solteira.",
+ "virada": "No fim, diz que não é preciso terminar: dá para voltar a ser você mesma dentro da relação.",
+ "exemplo_central": "a mulher que flexibiliza limites e negocia o inegociável por pavor de voltar a ser solteira",
+ "forma_central": "LIG-1 | O medo de ficar sozinha leva a aceitar o que não devia e a afrouxar os próprios limites.",
+ "conceitos": [
+  "dependencia-afetiva",
+  "limites"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 15.2,
+   "texto": "Você deveria estar num relacionamento porque ele é bom, porque você está feliz e não porque você tem medo de ficar solteira. Se",
+   "resumo": "Afirma que a razão para estar numa relação deve ser a felicidade, não o medo de ficar solteira.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 15.2,
+   "fim": 71.0,
+   "texto": "você está com seu parceiro só porque você odeia a vida de solteira, porque você fica carente, você está se relacionando por necessidade, por precisar e não escolhendo com consciência. Então seja lá o que seu parceiro faça, ele pode vacilar com você e você vai se tornar muito mais propensa a flexibilizar seus limites, ajustar acordos que não deveriam, negociar o inegociável só para continuar ali porque você tem pavor de voltar para aquela vida de solteira de novo.",
+   "resumo": "Explica que quem está junto por carência e necessidade tende a ceder em limites e acordos para não voltar à vida de solteira.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 71.0,
+   "fim": 100.0,
+   "texto": "E você não precisa terminar para trabalhar essas coisas não. Você pode voltar a ser você mesma dentro do relacionamento, fazendo suas amizades, tendo seus hobbies, ficando com a sua família, estudando, vendo prazer na vida. Então fica aqui a minha dica.",
+   "resumo": "Diz que não precisa terminar para trabalhar isso e sugere retomar amizades, hobbies, família e estudos dentro da relação.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "HOJE / Podcast / Psido Amor / Tomate / estarnum / relacionamento",
+ "gancho_fala": "Você deveria estar num relacionamento porque ele é bom, porque você está feliz e não porque você tem medo de ficar solteira.",
+ "legenda": {
+  "texto": "Tapa do dia 👀\n\nPara aprender a se relacionar, já sabe: é só me seguir @nataliadadaltopsi ✅",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Tapa do dia 👀"
+   },
+   {
+    "b": "CTA",
+    "texto": "Para aprender a se relacionar, já sabe: é só me seguir @nataliadadaltopsi ✅"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Para aprender a se relacionar, já sabe: é só me seguir @nataliadadaltopsi ✅"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

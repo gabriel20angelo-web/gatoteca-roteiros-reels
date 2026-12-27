@@ -1,0 +1,117 @@
+{
+ "id": "ref-byrebeccalopez_-DgyfvL1Bfq5",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DgyfvL1Bfq5",
+ "url": "https://www.instagram.com/reel/DgyfvL1Bfq5/",
+ "data": "2026-12-10",
+ "duracao_s": 31.3,
+ "palavras": 96,
+ "visualizacoes": 1926,
+ "curtidas": 3,
+ "comentarios": 1,
+ "seguidores_perfil": 271,
+ "razao": 1.0,
+ "alcance": 7.107,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "autoestima",
+  "culpa-e-vergonha"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "identificacao",
+ "registro_dominante": "emocional",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra a incoerência de quem perdoa todo mundo e se pune sem fim, e pergunta por que ela não mereceria o mesmo carinho.",
+ "tese": "Você perdoa os outros e dá segunda chance a eles, mas se castiga pelos seus erros; isso é um pensamento irracional.",
+ "crenca_contestada": "Que os próprios erros merecem castigo, enquanto os dos outros merecem perdão.",
+ "virada": null,
+ "exemplo_central": "a pessoa que perdoa os outros, mas se castiga e rumina os próprios erros",
+ "forma_central": "OPO-2 | Perdoo os outros, mas castigo a mim mesma.",
+ "conceitos": [
+  "autocrítica",
+  "ruminação",
+  "culpa"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 19.8,
+   "texto": "Todo mundo merece ser perdoado, mas eu não. Todo mundo merece uma segunda chance, mas eu preciso ser castigado. Que",
+   "resumo": "Apresenta o contraste: todos merecem perdão e segunda chance, menos eu.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 19.8,
+   "fim": 84.4,
+   "texto": "pensamento irracional nós fazemos em nós mesmos? Olha só como a autocrítica e a culpa pode fazer a gente não enxergar que nós não teríamos coragem de agir com alguém da mesma forma que estamos agindo conosco. Você já perdoou várias pessoas na sua vida. Porque quando é um erro seu, você precisa ficar ruminando, você precisa ficar macetando e odiando. Assim",
+   "resumo": "Aponta a irracionalidade da autocrítica e da culpa, que levam a tratar a si mesma de um modo que não se trataria os outros, com ruminação e ódio.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "REFL",
+   "ini": 84.4,
+   "fim": 100.0,
+   "texto": "como as pessoas merecem essa segunda chance e esse carinho, por que eu não?",
+   "resumo": "Termina com a pergunta sobre por que o carinho e a segunda chance valem para os outros e não para si.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "TODO MUNDO MERECE",
+ "gancho_fala": "Todo mundo merece ser perdoado, mas eu não.",
+ "legenda": {
+  "texto": "por quê você não mereceria? \n#psicologia#reflexão#sentimento",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "por quê você não mereceria?"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicologia#reflexão#sentimento"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

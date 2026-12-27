@@ -1,0 +1,167 @@
+{
+ "id": "ref-_edfran-DdbW7XDzQKU",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "_edfran",
+ "codigo": "DdbW7XDzQKU",
+ "url": "https://www.instagram.com/reel/DdbW7XDzQKU/",
+ "data": "2026-09-18",
+ "duracao_s": 64.4,
+ "palavras": 190,
+ "visualizacoes": 7192,
+ "curtidas": 591,
+ "comentarios": 3,
+ "seguidores_perfil": 2406,
+ "razao": 2.603,
+ "alcance": 2.9892,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "PSI",
+ "temas": [
+  "sonhos",
+  "psicanalise",
+  "inconsciente"
+ ],
+ "abordagens": [
+  "psicanalise"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "identificacao",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 4,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "sigmund-freud",
+   "papel": "base",
+   "obra": "interpretacao-dos-sonhos",
+   "nome": "Sigmund Freud"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "interpretacao-dos-sonhos",
+   "tipo": "livro",
+   "titulo": "A interpretação dos sonhos"
+  }
+ ],
+ "em_uma_frase": "O vídeo explica as camadas do sonho em Freud: conteúdo manifesto, conteúdo latente e o trabalho do sonho entre eles.",
+ "tese": "Para Freud, o sonho lembrado é só a superfície, ligada por um trabalho de transformação a pensamentos e desejos latentes.",
+ "crenca_contestada": "A crença de que há um dicionário universal de símbolos dos sonhos.",
+ "virada": "Passa de perguntar o que significa sonhar com cobra para reconstruir o caminho entre o sonho e o que está por trás.",
+ "exemplo_central": "sonhar com cobra",
+ "forma_central": "POS-2 | O sonho lembrado é a superfície, e por trás dele ficam desejos e pensamentos latentes.",
+ "conceitos": [
+  "conteudo-manifesto",
+  "conteudo-latente",
+  "trabalho-do-sonho"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 8.4,
+   "texto": "Quando você acorda e conta seu sonho para alguém, você está contando aquilo que conseguiu lembrar.",
+   "resumo": "Parte da cena de contar o sonho ao acordar: só se conta o que se lembrou.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "CONC",
+   "ini": 8.4,
+   "fim": 24.2,
+   "texto": "Freud, no seu estudo da interpretação dos sonhos, chama isso de conteúdo manifesto. É basicamente a história que aparece na sua cabeça. As pessoas, as situações, as emoções, os objetos.",
+   "resumo": "Define o conteúdo manifesto como a história que aparece, com pessoas, situações e emoções.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 24.2,
+   "fim": 39.5,
+   "texto": "Mas existe ainda uma segunda camada do sonho. Esse chamado de conteúdo latente. São os pensamentos, desejos e elementos psíquicos que estariam por trás daquela formação absurda do sonho. E",
+   "resumo": "Define o conteúdo latente como pensamentos e desejos por trás do sonho.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CONC",
+   "ini": 39.5,
+   "fim": 56.3,
+   "texto": "existe um processo que fica entre uma camada e outra. Esse chamado de trabalho do sonho. Ele que transforma os pensamentos latentes em imagens e acontecimentos que conseguimos lembrar ao acordar.",
+   "resumo": "Apresenta o trabalho do sonho como o processo que converte o latente em imagens lembráveis.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "PONTE",
+   "ini": 56.3,
+   "fim": 88.9,
+   "texto": "Por isso que para Freud, interpretar um sonho não significa só perguntar o que significa sonhar com cobra. A real é que não existe um dicionário universal que vai falar que cobra significa isso, que água significa aquilo, morte significa outra coisa. A interpretação, ela procura reconstruir o caminho entre aquilo que apareceu no sonho e aquilo que está por trás dele.",
+   "resumo": "Recusa o dicionário de símbolos e diz que interpretar é reconstruir o caminho entre o sonho e o que o sustenta.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 88.9,
+   "fim": 100.0,
+   "texto": "Aquele sonho que você se lembra quando acorda pode ser só superfície de algo muito maior acontecendo na sua vida psíquica.",
+   "resumo": "Fecha dizendo que o sonho lembrado pode ser só a superfície de algo maior.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Quando você acorda e conta seu sonho para alguém, você está contando aquilo que conseguiu lembrar.",
+ "legenda": {
+  "texto": "**conteúdo manifesto → aquilo que lembramos.**\n\n**conteúdo latente → pensamentos e desejos que estariam na base da formação do sonho.**\n\nA passagem entre os dois é o chamado trabalho do sonho.",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "**conteúdo manifesto → aquilo que lembramos.**"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "**conteúdo latente → pensamentos e desejos que estariam na base da formação do sonho.**"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "A passagem entre os dois é o chamado trabalho do sonho."
+   }
+  ],
+  "acrescenta": "Resume em esquema as três peças: manifesto, latente e a passagem entre eles.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise"
+ ]
+}

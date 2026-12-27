@@ -1,0 +1,197 @@
+{
+ "id": "ref-felipetelespsi-DVMolyACad9",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DVMolyACad9",
+ "url": "https://www.instagram.com/reel/DVMolyACad9/",
+ "data": "2026-02-25",
+ "duracao_s": 146.5,
+ "palavras": 503,
+ "visualizacoes": 10229,
+ "curtidas": 114,
+ "comentarios": 3,
+ "seguidores_perfil": 24000,
+ "razao": 0.9977,
+ "alcance": 0.4262,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "psicanalise",
+  "divulgacao-do-psicologo"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "comercial",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  },
+  {
+   "slug": "gilles-deleuze",
+   "papel": "citado",
+   "nome": "Gilles Deleuze"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-seminario-11",
+   "tipo": "livro",
+   "titulo": "Seminário 11 (Os quatro conceitos fundamentais)"
+  },
+  {
+   "slug": "lacan-seminario-14",
+   "tipo": "livro",
+   "titulo": "Seminário 14 (A lógica do fantasma)"
+  },
+  {
+   "slug": "poe-a-carta-roubada",
+   "tipo": "livro",
+   "titulo": "A carta roubada"
+  }
+ ],
+ "em_uma_frase": "Apresenta o novo grupo de estudos sobre repetição em Lacan e mostra os livros que serão usados.",
+ "tese": "Um grupo curto de quatro meses vai estudar a repetição em Lacan e sua prática clínica, com um conjunto de livros.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "o grupo de estudos curto sobre repetição em Lacan",
+ "forma_central": "UNI | Anúncio de grupo de estudos com a lista de leituras.",
+ "conceitos": [
+  "repetição",
+  "fantasma"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 22.3,
+   "texto": "E aí pessoal, tudo bem? Boa noite. Eu vim aqui, como eu sempre faço, pra falar do grupo novo, que vai começar semana que vem, grupo curto, sobre repetição no Lacan. Eu vou falar relativamente rápido, porque esse Instagram fica cortando, boicotando, não pode ter vídeo longo. Mas eu queria apresentar pra vocês o que a gente vai ver, né? É um grupo curto, ele tem quatro meses, ele vai de março até junho, semestral. E a ideia é a gente falar um pouco da repetição no Lacan, toda sexta-feira, às 15h, gravado. Quem não puder ver, pode ver depois, a gente continua aqui nas discussões no grupo e tudo mais E",
+   "resumo": "Cumprimenta e apresenta o grupo, com duração, dia e horário, gravado.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MOSTRA",
+   "ini": 22.3,
+   "fim": 89.5,
+   "texto": "aí eu vou mostrar alguns livros, beleza? Um livro que eu vou usar e a gente usa em outros espaços também é esse daqui, da Dominique Organização da Dominique, Os Paradoxos da Repetição Tem muita coisa boa aqui, depois eu vou ler um trecho em outro vídeo Tem Safatle, tem a própria Dominique, tem Maria Rita Kell, tem o Jacóia Os textos legais Por mais que eu não goste muito do trabalho, tem coisas que eu vou pegar desse livro aqui da Colette Soler A Repetição na Experiência Clínica Principalmente os detalhezinhos ali Quando ela vai usar Kikger E também um detalhe outro Quando ela vai falar do gozo O livro da Daniela Smith Análise está andando Muita coisa mastigada Pra falar a melhor palavra Isso aqui vai ser muito bom pra gente Acabei de lembrar de um outro livro Que eu não trouxe aqui Mas depois eu trago O livro da Amanda Veloso Psicanálise e contradição Esse livro é excelente Independente do meu grupo Indico esse livro muito Levem pra casa Pra cama E ficou estranho Não sentia de você ler antes de dormir O queridíssimo Kikger Não tem como não usar Tanto conceito de angústia como livro A Repetição, que eu não tenho aqui impresso porque custa 250 mil reais, mas eu tenho PDF. Excelente. Claro, seminário 11, onde o Laca vai colocar a repetição como um dos quatro conceitos fundamentais, importantíssimo. Seminário 14, né, algumas pontes aqui onde ele vai colocar a repetição junto com a fórmula do fantasma e a prática clínica. E qualquer outra coisa que vá aparecendo, né, pra ser sincero, eu gostaria de tentar usar este livro, mas eu não sei se vai dar tempo, mas se der tempo, eu gostaria de falar da repetição, diferença e repetição do Deleuze. Tem umas articulações bem legais, principalmente quando a gente mete a carta roubada no meio. E acabei de pensar que a carta roubada do repartitório também vai fazer parte disso, porque é conceito lógico, repetição matemática ali da repetição. Beleza? A",
+   "resumo": "Mostra os livros e seminários que serão a base, de coletâneas a Seminário 11 e 14, Deleuze e a carta roubada.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PUBLI",
+   "ini": 89.5,
+   "fim": 96.4,
+   "texto": "ideia é um grupo curto, curto, como eu já falei, mas pequeno, com poucas pessoas, pra que a gente possa trocar essa proposta deste grupo especificamente, curto de quatro meses às sextas-feiras. Beleza?",
+   "resumo": "Reforça que o grupo será pequeno para favorecer a troca.",
+   "funcao": "vender",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 4,
+   "b": "CTA",
+   "ini": 96.4,
+   "fim": 100.0,
+   "texto": "Eu vou colocar em algum lugar aqui mais informações e a gente começa sexta-feira que vem. Beijos!",
+   "resumo": "Promete mais informações e marca a data de início.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "FREUD",
+ "gancho_fala": "E aí pessoal, tudo bem?",
+ "legenda": {
+  "texto": "Sobre o grupo novo da semana que vem (março):\nComeçaremos sexta, 06/03\n\nA repetição na teria Lacaniana\n\nAlguns livros que pretendo usar.\n\nQuero um grupo enxuto, poucas pessoas geram boas discussões (teoricamente,  rs)\n\nSerá toda sexta feira, das 15h às 16h, de Março até Junho (4 meses) e nossa ideia é debater a repetição em Lacan e como isso funciona na clínica.\n\nSerá gravado e seguimos debates no grupo do whatsapp para quem assistir depois.\n\nMais informações,  link na bio!!\n\nBora estudar??\n\nRef dos livros:\n@daniela.smid.rodrigues \n@eu.com.isso.psi \n@dominique_touchon",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Sobre o grupo novo da semana que vem (março):"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Começaremos sexta, 06/03"
+   },
+   {
+    "b": "ABRE",
+    "texto": "A repetição na teria Lacaniana"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Alguns livros que pretendo usar."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Quero um grupo enxuto, poucas pessoas geram boas discussões (teoricamente,  rs)"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Será toda sexta feira, das 15h às 16h, de Março até Junho (4 meses) e nossa ideia é debater a repetição em Lacan e como isso funciona na clínica."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Será gravado e seguimos debates no grupo do whatsapp para quem assistir depois."
+   },
+   {
+    "b": "CTA",
+    "texto": "Mais informações,  link na bio!!"
+   },
+   {
+    "b": "CTA",
+    "texto": "Bora estudar??"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Ref dos livros:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "@daniela.smid.rodrigues"
+   },
+   {
+    "b": "FONTE",
+    "texto": "@eu.com.isso.psi"
+   },
+   {
+    "b": "FONTE",
+    "texto": "@dominique_touchon"
+   }
+  ],
+  "acrescenta": "Traz data de início, horário, duração e crédito dos livros.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Mais informações,  link na bio!!"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

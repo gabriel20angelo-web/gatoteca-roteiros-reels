@@ -1,0 +1,126 @@
+{
+ "id": "ref-byrebeccalopez_-DfYLczZOoIN",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DfYLczZOoIN",
+ "url": "https://www.instagram.com/reel/DfYLczZOoIN/",
+ "data": "2026-11-05",
+ "duracao_s": 32.4,
+ "palavras": 119,
+ "visualizacoes": 1891,
+ "curtidas": 3,
+ "comentarios": 1,
+ "seguidores_perfil": 271,
+ "razao": 0.9818,
+ "alcance": 6.9779,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "autoestima",
+  "agradar-os-outros"
+ ],
+ "abordagens": [
+  "autoajuda"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "O vídeo mostra que a pessoa que mais fala mal de você é você mesma, e por isso só você pode se defender com amor próprio.",
+ "tese": "O amor próprio precisa ser preservado, porque a voz que mais nos ataca é a nossa e só nós podemos nos defender dela.",
+ "crenca_contestada": null,
+ "virada": "A pessoa que xinga e rebaixa, que parecia ser outra, é revelada como a própria espectadora.",
+ "exemplo_central": "a pessoa que xinga você por dentro e que ninguém mais escuta",
+ "forma_central": "PAR-4 | O agressor que parece ser outro é a própria pessoa, e a crítica interna é projetada numa figura de fora até se revelar.",
+ "conceitos": [
+  "amor-proprio",
+  "autocritica"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 16.8,
+   "texto": "O amor próprio é um dos amores mais importantes, se não o mais importante, que você tem que preservar, sabia?",
+   "resumo": "Abre afirmando a importância central de cuidar da relação consigo mesma, como um amor a ser protegido.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CENA",
+   "ini": 16.8,
+   "fim": 52.1,
+   "texto": "É que tem uma pessoa que fala mal de você, eu tento. Te xinga, te coloca lá pra baixo, só fala coisas ruins. E ninguém escuta essa pessoa, ninguém pode vir brigar com essa pessoa por você, porque eles não estão escutando.",
+   "resumo": "Descreve uma figura que humilha e rebaixa sem parar, e que ninguém além da vítima consegue ouvir, então ninguém a confronta.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 52.1,
+   "fim": 66.4,
+   "texto": "E sabe quem que é essa pessoa? Você. Só você sabe o quanto você se xinga aqui. A",
+   "resumo": "Revela que essa figura é a própria espectadora, a única que sabe o tamanho da autocrítica.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 66.4,
+   "fim": 100.0,
+   "texto": "única pessoa que pode te defender, porque a única pessoa que está ouvindo essas palavras, é você mesma. É eu me defender de mim mesma, eu tenho que ter amor próprio. Posso lugar de me defender, de mim mesma.",
+   "resumo": "Conclui que a defesa só pode vir de dentro: quem ouve os ataques é quem precisa se proteger deles, praticando amor próprio.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "O amor próprio é um dos amores mais importantes, se não o mais importante, que você tem que preservar, sabia?",
+ "legenda": {
+  "texto": "Yess \n#psicologia#conselho#mensagem#reflexão",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Yess"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicologia#conselho#mensagem#reflexão"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,178 @@
+{
+ "id": "ref-felipetelespsi-DYFT0hHO1HW",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DYFT0hHO1HW",
+ "url": "https://www.instagram.com/reel/DYFT0hHO1HW/",
+ "data": "2026-05-08",
+ "duracao_s": 261.0,
+ "palavras": 765,
+ "visualizacoes": 4829,
+ "curtidas": 133,
+ "comentarios": 5,
+ "seguidores_perfil": 24000,
+ "razao": 0.471,
+ "alcance": 0.2012,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "manipulacao-e-poder",
+  "psicanalise"
+ ],
+ "abordagens": [
+  "lacan",
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  },
+  {
+   "slug": "jacques-alain-miller",
+   "papel": "base",
+   "nome": "Jacques-Alain Miller"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-seminario-11",
+   "tipo": "livro",
+   "titulo": "Seminário 11 (Os quatro conceitos fundamentais)"
+  },
+  {
+   "slug": "lacan-seminario-1",
+   "tipo": "livro",
+   "titulo": "Seminário 1 (Os escritos técnicos de Freud)"
+  },
+  {
+   "slug": "lacan-seminario-14",
+   "tipo": "livro",
+   "titulo": "Seminário 14 (A lógica do fantasma)"
+  },
+  {
+   "slug": "lacan-seminario-20",
+   "tipo": "livro",
+   "titulo": "Seminário 20 (Mais, ainda)"
+  }
+ ],
+ "em_uma_frase": "O vídeo conta como os seminários de Lacan foram combinados, publicados fora de ordem e controlados por Jacques-Alain Miller.",
+ "tese": "A publicação dos seminários de Lacan foi marcada por acordos desfeitos, desordem editorial e o controle de Miller sobre os textos.",
+ "crenca_contestada": "Que os seminários de Lacan chegaram até nós de modo neutro e organizado.",
+ "virada": "Depois do primeiro ano de publicação, o plano de ordem se desfaz e vira bagunça.",
+ "exemplo_central": "o contrato que fez de Miller coautor dos seminários",
+ "forma_central": "TEM-2 | A história se desenrola do contrato inicial ao acordo, à desordem depois da morte de Lacan e às disputas atuais.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CASO",
+   "ini": 0.0,
+   "fim": 15.6,
+   "texto": "E aí ele volta, começa o Lacan, eles definem o nome, né? Seminário de Jacques Lacan, o título, o número, definem esses detalhes e tudo mais. Então, um detalhe importante é que quando chega o contrato, o Lacan olha esse contrato e fala assim, bom, o Miller não está tão importante nesse texto, nesse contrato, como deveria. Então, eu quero que refaça um contrato e coloque ele como co-autor do seminário. Então, oficialmente, no contrato, o Miller é co-autor. Isso vai dar umas questões lá na frente e tal. E aí passando, na verdade, os direitos, inclusive dos seminários que estão até hoje, o estabelecimento pelo Miller. Então tem a mão de Lacan nisso, literalmente, inclusive, assinando. Bom,",
+   "resumo": "Conta que Lacan exigiu um novo contrato com Miller como coautor, o que deu a ele os direitos das edições.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 15.6,
+   "fim": 38.8,
+   "texto": "dito isso, eles começam a fazer uma publicação e eles fazem um acordo. Então o negócio vai ser o seguinte, a gente vai fazer o acordo firmado, etc., com Lacan ainda vivo, lembrando que Lacan morre em 81, eles começam a ser publicados, se não me falha a memória, em 77, 76. Mas beleza, segue o baile. Ele fala, vamos fazer o seguinte, a gente vai publicar dois por ano, onde um vai ser pós-Miller e o outro vai ser pré-Miller. O que é isso? O Miller chega ali nos seminários do Lacan em 64, no seminário 11. Ele aparece ali, tem perguntas do Lacan sobre isso e tudo mais. Na época, se não me engano, com 20 anos, faz perguntas interessantíssimas, outro dia eu falo sobre isso. Então a gente vai publicar o 11, que é o primeiro da saga Miller dentro dos seminários, e o número 1, que é o primeiro ali de 53, que estava sendo estenografado. E aí por ano a gente ia fazendo assim, 12, 2, 13, 3 e assim.",
+   "resumo": "Expõe o acordo de publicar por ano um seminário anterior e um posterior à chegada de Miller, a partir do 11 e do 1.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 38.8,
+   "fim": 73.5,
+   "texto": "Beleza, então assim foi feito no primeiro ano, como eu falei, se não me engano, 73. E aí a gente tem o Seminário 11, que é o primeiro oficialmente publicado, que é o primeiro que o Miller está, depois o Seminário 1. Bom, isso no primeiro ano, né? Dali pra frente isso vira uma bagunça, isso não é respeitado, principalmente depois que o Lacan morre isso não é respeitado, mas nos próximos anos, de acordo com essa suposta desorganização que acontece, é o seminário 2, depois o seminário 3 acontece, mas aí, principalmente depois que o Lacan morre, vira uma zona, essa ordem não é firmada, Lacan redige e estabelece os seminários do jeito que ele quiser. Então você vai ter o seminário 6, depois o seminário, se eu não me engano, o próprio 8, e aí vira uma bagunça. Até hoje a gente não tem os seminários devidamente publicados, vou ver se eu consigo colocar aqui uma tabela, essa primeira tabela aqui dos primeiros seminários, depois vou colocar os outros seminários, o que tem ou não. e até hoje, inclusive se você entra no site da AMP Associação Mundial de Psicanálise e você vai lá no campo de busca, seminários, Miller você vê algumas cartas que Lacan enviava para os participantes da Associação Mundial de Psicanálise que Miller presidia na época, se não me engano até 2002 ou 2012, mas acho que 2002 e aí ele colocava, bom, vou publicar o seminário, sei lá, por exemplo, o seminário 14 até 2017 e não rolou, o seminário 14 aconteceu agora que ano passado é retrasado Bom,",
+   "resumo": "Mostra que o combinado só valeu no começo e depois a ordem virou confusão, com seminários ainda sem edição oficial.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 73.5,
+   "fim": 83.4,
+   "texto": "e aí tem outras histórias envolvendo isso, como eu falei, teve o processo judicial, já adianto que Miller ganhou, você tem extremos erros, diversos pontos, você tem o próprio Lacan comentando, ficando puto com alguns erros, erros específicos, Você tem até hoje milhares estabelecendo seminários onde muita coisa é retirada Um grande exemplo de seminário 20, um dos piores seminários Inclusive foi um dos primeiros, diga-se de passagem, nessa leva foi um dos primeiros Bom,",
+   "resumo": "Lista problemas: processo judicial vencido por Miller, erros apontados por Lacan e cortes, como no seminário 20.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "PROM",
+   "ini": 83.4,
+   "fim": 100.0,
+   "texto": "enfim, e aí outro dia eu venho para comentar todas essas problemáticas dos seminários As publicações, onde acessar os outros espaços e é isso, até hoje a gente não tem seminário 13, seminário 21, que é excelente 24, ah, e um último detalhe importante, quando o Miller começou a publicar ele, seminário como eu falei o 11, depois o 1 e tal, e aí ele não publicava mais, ele não fez aquele acordo não seguiu aquele acordo com o Lacan da Ordem, e ao mesmo tempo ele publicava recortes de alguns seminários, 22, 23, 24 em algumas revistas Alguma coisa que só ele tinha acesso E publicava Sem efetivamente publicar o próprio seminário Então ele publicava alguma coisa Que só ele tinha do jeito dele, etc",
+   "resumo": "Promete voltar ao tema e cita a prática de Miller de divulgar recortes de seminários inéditos em revistas.",
+   "funcao": "situar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "E aí ele volta, começa o Lacan, eles definem o nome, né?",
+ "legenda": {
+  "texto": "Muita gente não sabe, mas os seminários de Lacan que lemos hoje passaram por uma história cheia de disputas, cortes, atrasos e polêmicas editoriais.\n\nO próprio Lacan exigiu que Jacques-Alain Miller (seu genro) aparecesse oficialmente como coautor nos contratos dos seminários, decisão que influenciou diretamente quem teria os direitos e o controle das publicações dali em diante e que foi papel fundamental em processos judiciais futuros (depois eu volto para contar isso).\n\nA ideia e acordo inicial entre Miller e Lacan foi publicar os seminários na seguinte ordem: um “pré-Miller” e um “pós-Miller” por ano, primeiro 11 e 01, depois 12 e 02, etc. Mas depois da morte de Lacan tudo virou uma verdadeira bagunça editorial e apenas as vontades de Miller foram seguidas, sem qualquer ordem ou padrão, inclusive até hoje existem seminários importantíssimos sem publicação oficial.\n\nAlém disso, há críticas históricas sobre cortes, modificações e escolhas feitas nos textos estabelecidos por Miller, papo constante entre psicanalistas lacanianos. Miller inclusive chegou a publicar trechos de seminários não publicados com seus comentários em revistas enquanto os originais completos permaneciam inacessíveis, ou seja, ele comentava trechos que só ele tinha acesso, sem contexto e sem ter como ir na fonte (talvez um prenúncio do que se tornou seus \"Lacan elucidado\"?)\n\nA história dos seminários de Lacan (como tudo) é também uma história sobre política, poder, burguesia e ... má fé?",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Muita gente não sabe, mas os seminários de Lacan que lemos hoje passaram por uma história cheia de disputas, cortes, atrasos e polêmicas editoriais."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "O próprio Lacan exigiu que Jacques-Alain Miller (seu genro) aparecesse oficialmente como coautor nos contratos dos seminários, decisão que influenciou diretamente quem teria os direitos e o controle das publicações dali em diante e que foi papel fundamental em processos judiciais futuros (depois eu volto para contar isso)."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "A ideia e acordo inicial entre Miller e Lacan foi publicar os seminários na seguinte ordem: um “pré-Miller” e um “pós-Miller” por ano, primeiro 11 e 01, depois 12 e 02, etc. Mas depois da morte de Lacan tudo virou uma verdadeira bagunça editorial e apenas as vontades de Miller foram seguidas, sem qualquer ordem ou padrão, inclusive até hoje existem seminários importantíssimos sem publicação oficial."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Além disso, há críticas históricas sobre cortes, modificações e escolhas feitas nos textos estabelecidos por Miller, papo constante entre psicanalistas lacanianos. Miller inclusive chegou a publicar trechos de seminários não publicados com seus comentários em revistas enquanto os originais completos permaneciam inacessíveis, ou seja, ele comentava trechos que só ele tinha acesso, sem contexto e sem ter como ir na fonte (talvez um prenúncio do que se tornou seus \"Lacan elucidado\"?)"
+   },
+   {
+    "b": "PERG",
+    "texto": "A história dos seminários de Lacan (como tudo) é também uma história sobre política, poder, burguesia e ... má fé?"
+   }
+  ],
+  "acrescenta": "Resume o caso em tópicos e acrescenta a crítica ao 'Lacan elucidado' e a pergunta sobre poder e má-fé.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

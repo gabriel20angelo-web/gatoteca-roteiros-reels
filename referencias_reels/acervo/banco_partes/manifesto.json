@@ -1,0 +1,61 @@
+{
+ "arquivo": "acervo.sqlite",
+ "bytes": 437968896,
+ "sha256": "48c8af0bda6dad5131de6f76f383b8bbbd9653936456e5b81002012193301252",
+ "partes": [
+  {
+   "nome": "acervo.sqlite.00.xz",
+   "bytes": 9322876,
+   "sha256": "70d0fcdb474f5e60ef7b1326fabea5fbb026192c8d95280800884d582c8d15c0",
+   "bytes_abertos": 50331648
+  },
+  {
+   "nome": "acervo.sqlite.01.xz",
+   "bytes": 4908652,
+   "sha256": "b7bb081971637e8d18428d1b9079a242347dad514589862c28e0a8bbb13fc544",
+   "bytes_abertos": 50331648
+  },
+  {
+   "nome": "acervo.sqlite.02.xz",
+   "bytes": 4899828,
+   "sha256": "3e581726b63aee53502771b5c9173f9d04eed5376e2904722c389e62c02b8c7a",
+   "bytes_abertos": 50331648
+  },
+  {
+   "nome": "acervo.sqlite.03.xz",
+   "bytes": 4929076,
+   "sha256": "59bc163d2bc2bdbad0dfafed40054a9643cfb3df224a1f2e17da00e4bcccf9d3",
+   "bytes_abertos": 50331648
+  },
+  {
+   "nome": "acervo.sqlite.04.xz",
+   "bytes": 6798460,
+   "sha256": "aad3a66147784621d8dd7e2c5fbadfe4132d2941f8174839c3194ab338a08bcf",
+   "bytes_abertos": 50331648
+  },
+  {
+   "nome": "acervo.sqlite.05.xz",
+   "bytes": 7026392,
+   "sha256": "ddd30dffa346688b94ac58021fe0dc0653940f97b81a940f0e446fd063f5400b",
+   "bytes_abertos": 50331648
+  },
+  {
+   "nome": "acervo.sqlite.06.xz",
+   "bytes": 16663196,
+   "sha256": "7c5a38b95e7ab7834aa6b2d1dcb744393b6e4aa63c51ce3109d8409640c0327c",
+   "bytes_abertos": 50331648
+  },
+  {
+   "nome": "acervo.sqlite.07.xz",
+   "bytes": 11223156,
+   "sha256": "56e54eeaef9dcca88cd6da146f684f18f7f9aee5437a114c67adbfaecee113a3",
+   "bytes_abertos": 50331648
+  },
+  {
+   "nome": "acervo.sqlite.08.xz",
+   "bytes": 5291760,
+   "sha256": "20a9420c2606c13c4f1254b0d958c9ca4dd60e043a3e5a8651ea3b581d63a854",
+   "bytes_abertos": 35315712
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "id": "ref-nataliadadaltopsi-DV3tavSx5ye",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DV3tavSx5ye",
+ "url": "https://www.instagram.com/reel/DV3tavSx5ye/",
+ "data": "2026-03-14",
+ "duracao_s": 47.0,
+ "palavras": 145,
+ "visualizacoes": 46152,
+ "curtidas": 757,
+ "comentarios": 9,
+ "seguidores_perfil": 457000,
+ "razao": 1.0863,
+ "alcance": 0.101,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "RES",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ARG",
+   "ini": 0.0,
+   "fim": 25.5,
+   "texto": "Se fosse a frequência que você encontra o seu namorado que gerasse a dependência, todas as pessoas que são casadas ou moram juntos seriam dependentes emocionais. E quem namora à distância, por exemplo, nunca poderia ser dependente.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "DIST",
+   "ini": 25.5,
+   "fim": 36.6,
+   "texto": "A dependência emocional é muito menos física, presença e muito mais em onde sua mente está. Vamos",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 36.6,
+   "fim": 75.2,
+   "texto": "supor, você pode encontrar pouco o seu namorado, mas ficar pensando nele o dia inteiro e mesmo fazendo as suas coisas, indo na academia, organizando sua casa, estudando, trabalhando, a sua cabeça está sempre pensando o que ele está fazendo, com quem ele está, onde ele está, o que será que ele vai fazer depois. Então,",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 75.2,
+   "fim": 87.6,
+   "texto": "para vencer isso, é muito mais um trabalho psicológico do que, de fato, se afastar da pessoa. Se",
+   "resumo": "",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 87.6,
+   "fim": 100.0,
+   "texto": "você já viveu dependência em algum relacionamento, me conta aqui nos comentários como você fez para superar.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "\"Sou dependente emocional. / Preciso me afastar dele?\" / se fosse a frequencia",
+ "gancho_fala": "Se fosse a frequência que você encontra o seu namorado que gerasse a dependência, todas as pessoas que são casadas ou moram juntos seriam dependentes emocionais.",
+ "legenda": {
+  "texto": "TE EXPLICO AQUI ⬇️\n\nDependência emocional é quando você terceiriza seu valor, sua segurança e sua paz para outra pessoa, \n\npassando a sentir que só consegue ficar bem se ela estiver ali, te aprovando, te escolhendo e te tranquilizando.\n\nPra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "passando a sentir que só consegue ficar bem se ela estiver ali, te aprovando, te escolhendo e te tranquilizando."
+   },
+   {
+    "b": "CTA",
+    "texto": "Pra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

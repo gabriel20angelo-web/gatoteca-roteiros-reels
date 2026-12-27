@@ -1,0 +1,166 @@
+{
+ "id": "ref-felipetelespsi-DR4h_YTjh3-",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DR4h_YTjh3-",
+ "url": "https://www.instagram.com/reel/DR4h_YTjh3-/",
+ "data": "2025-12-05",
+ "duracao_s": 100.2,
+ "palavras": 391,
+ "visualizacoes": 9961,
+ "curtidas": 323,
+ "comentarios": 5,
+ "seguidores_perfil": 24000,
+ "razao": 0.9715,
+ "alcance": 0.415,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "inconsciente",
+  "defesas-psiquicas",
+  "lacan-e-conceitos-lacanianos"
+ ],
+ "abordagens": [
+  "lacan",
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "sigmund-freud",
+   "papel": "base",
+   "trecho": "analisa o esquecimento do nome próprio na Psicopatologia da Vida Cotidiana",
+   "nome": "Sigmund Freud"
+  },
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "trecho": "o desenho que o Lacan usa faz uma substituição",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-seminario-5",
+   "tipo": "livro",
+   "titulo": "Seminário 5 (As formações do inconsciente)"
+  }
+ ],
+ "em_uma_frase": "Explica por que Freud esqueceu o nome de um pintor e como os nomes que vieram no lugar levavam ao assunto da morte que ele queria evitar.",
+ "tese": "No esquecimento do nome próprio, o nome substituto surge para barrar o conteúdo recalcado, que mesmo assim retorna.",
+ "crenca_contestada": "Que esquecer um nome seja simples falha de memória, sem relação com o que a pessoa evita pensar.",
+ "virada": "Sai do nome esquecido para mostrar que o substituto remete ao assunto da morte que Freud tentava não pensar.",
+ "exemplo_central": "Freud esquecendo o nome do pintor e lembrando Botticelli e Boltraffio",
+ "forma_central": "LIG-5 | O nome substituto surge para impedir que apareça o conteúdo que causaria mal-estar.",
+ "conceitos": [
+  "esquecimento-do-nome-próprio",
+  "recalque",
+  "retorno-do-recalcado",
+  "metáfora"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 12.5,
+   "texto": "Você já viu esse exemplo? Esse é o famoso esquecimento do nome próprio. Que é analisada por Freud no texto Psicopatologia da Maravilha Cotidiana. Mas o desenho que o Lacan usa é muito interessante porque ele vai fazer uma substituição e o que você tem substituído é um esquecimento.",
+   "resumo": "Apresenta o exemplo clássico de Freud e avisa que o desenho de Lacan trata o esquecimento como substituição.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CASO",
+   "ini": 12.5,
+   "fim": 29.9,
+   "texto": "Em determinado momento, o Freud esquece o nome e fica naquele, sabe, o famoso, tá na ponta da língua, mas não vem. E aí ele lembra, o nome que vem na cabeça dele é Botticelli e Boutraff. O maluco lá que pintou o bagulho lá, irmão, como é que é? Ah, mas putz, não é esse, mas tá me vindo Botticelli, Boltraff, Botticelli, Boltraff. Mas não é esse.",
+   "resumo": "Conta que Freud não lembra o nome e vê surgirem outros nomes que ele sabe estarem errados.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 29.9,
+   "fim": 63.9,
+   "texto": "Como ele sabe que não é, ele não sabe o que é. Porque tem uma diferença de recalque e esquecimento. Por que que ele sabe? L, L. Tem uma parte que tá eledida, uma outra não. Isso daqui é o que deixa passar. É o que a Fandega da segurança do inconsciente deixa passar. Vou te liberar só isso aqui, porque na real mesmo isso aqui tudo te faz mal. Então vou liberar só um pedacinho pra não te causar angústia. E aí você vê o que você faz com isso. Mas o Botticelli vem de propósito pra impedir que isso apareça. Por isso, esquecimento do nome próprio, porque esse horário tá aqui e o que voltou é um, putz, esqueci. E a partir desse esquecimento, ele coloca outra coisa. Por exemplo, Botticelli.",
+   "resumo": "Explica que saber que o nome está errado mostra a diferença entre recalque e esquecimento, e que o substituto barra o que o inconsciente não deixa passar.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "CASO",
+   "ini": 63.9,
+   "fim": 87.0,
+   "texto": "O Freud tinha passado por algumas situações com o paciente e ele tava querendo não pensar no assunto da morte, que o determinado paciente dele tinha morrido. O assunto morte, ele queria impedir. E o que que acontece quando a gente fala assim, não vou pensar nisso? A gente só pensa nisso. Não, há recalco sem o retorno recalcado. Outro exemplo, que um dos lugares aos quais ele ficou sabendo da notícia da morte, Trafoe. Este lugar ao qual ele sabia, amarrado com Botticelli, Bontráfico. Bontráfico, lembra ele de Trafoe. Olha",
+   "resumo": "Liga o esquecimento ao desejo de Freud de não pensar na morte de um paciente e à notícia recebida num lugar associado ao nome substituto.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 87.0,
+   "fim": 100.0,
+   "texto": "como, de novo, alguma coisa que a gente não quer que apareça, fica voltando. Bontráfico veio, mas assim, cara, isso aqui vai te fazer mal. Então bota um bo na frente. E aí, pelo menos, você vai remeter ao Bontráfico. Lá, o maluco que pinta e não vai te incomodar.",
+   "resumo": "Conclui que o que não se quer ver volta por associações, e o nome de pintor mantém o assunto penoso à distância.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / GRUPO DE ESTUDOS -SIGNIFICANTES / Her / Trafot / (Repeesensagbes recakcada) / Se vocé esqueceu o que é, como / sabe que o quelembrou nao é? / Morme e rualidade",
+ "gancho_fala": "Você já viu esse exemplo?",
+ "legenda": {
+  "texto": "Sobre a relação do esquecimento do nome próprio de Freud  e metáfora e metonímia em Lacan...\n\nReferências:\n\n\"Psicopatologia da vida cotidiana\" - Freud\n\"Seminário 5 - As formações do inconsciente\" - Lacan",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Sobre a relação do esquecimento do nome próprio de Freud  e metáfora e metonímia em Lacan..."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Referências:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "\"Psicopatologia da vida cotidiana\" - Freud"
+   },
+   {
+    "b": "FONTE",
+    "texto": "\"Seminário 5 - As formações do inconsciente\" - Lacan"
+   }
+  ],
+  "acrescenta": "Liga o exemplo à metáfora e à metonímia em Lacan e lista as duas obras de referência.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

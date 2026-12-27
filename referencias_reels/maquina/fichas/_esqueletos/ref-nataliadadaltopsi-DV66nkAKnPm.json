@@ -1,0 +1,118 @@
+{
+ "id": "ref-nataliadadaltopsi-DV66nkAKnPm",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DV66nkAKnPm",
+ "url": "https://www.instagram.com/reel/DV66nkAKnPm/",
+ "data": "2026-03-15",
+ "duracao_s": 54.3,
+ "palavras": 186,
+ "visualizacoes": 32140,
+ "curtidas": 585,
+ "comentarios": 4,
+ "seguidores_perfil": 457000,
+ "razao": 0.7565,
+ "alcance": 0.0703,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "LIS",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 5.9,
+   "texto": "Coisas que você faz sem perceber que sabotam o seu relacionamento.",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ITEM",
+   "ini": 5.9,
+   "fim": 32.3,
+   "texto": "Se ele te manda mensagem a semana toda, te ama pra sair, te dá atenção, é super fofo, mas um dia ele faz algo que você não gosta e você esquece tudo que ele fez de positivo e lembra só da coisa ruim, você tá sabotando o seu relacionamento. Se",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 32.3,
+   "fim": 61.3,
+   "texto": "o seu parceiro chega cansado em casa, meio triste, na dele, porque ele trabalhou muito o dia inteiro e você já acha que aquilo ali é sobre você, que ele não te quer mais, que ele não te ama, que ele não se importa com você, você também tá sabotando o seu relacionamento. Se",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 61.3,
+   "fim": 88.7,
+   "texto": "você sente alguma insegurança, tem um pensamento de ciúme e já acha que aquilo ali é uma verdade absoluta sem nem checar os fatos com ele e começa a tratar ele com muita raiva e ignorância e ele fica sem entender nada, provavelmente você também tá sabotando o seu relacionamento.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 88.7,
+   "fim": 100.0,
+   "texto": "Se você se identificou com alguma dessas formas, já me segue aqui que eu vou te ajudar a quebrar esse ciclo.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "MIUA",
+ "gancho_fala": "Coisas que você faz sem perceber que sabotam o seu relacionamento.",
+ "legenda": {
+  "texto": "TE EXPLICO AQUI ⬇️\n\nA sabotagem é quando você, movida por insegurança e medo de abandono, tem certas atitudes (como cobrança excessiva, desconfiança ou dependência) que acabam desgastando EXATAMENTE a relação que você queria proteger.\n\nPra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Pra ter um amor saudável de verdade já me segue @nataliadadaltopsi Terapia com meu time de confiança e valores variados na bio! ✅"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

@@ -1,0 +1,148 @@
+{
+ "id": "ref-rafaelcenson-DbD2qC3R4As",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DbD2qC3R4As",
+ "url": "https://www.instagram.com/reel/DbD2qC3R4As/",
+ "data": "2026-07-21",
+ "duracao_s": 166.7,
+ "palavras": 605,
+ "visualizacoes": 20095,
+ "curtidas": 720,
+ "comentarios": 115,
+ "seguidores_perfil": 192000,
+ "razao": 1.2954,
+ "alcance": 0.1047,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [],
+ "abordagens": [],
+ "formato": "EXP",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 3.8,
+   "texto": "Agora roubam o seu conteúdo e você não pode nem reclamar. Esse é o jogo. Mas quem está ganhando esse jogo e como?",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PROM",
+   "ini": 3.8,
+   "fim": 7.9,
+   "texto": "Deixa eu te mostrar como as pessoas que roubam o seu conteúdo não estão apenas copiando o seu trabalho. Elas estão fazendo algo bem pior.",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "DIST",
+   "ini": 7.9,
+   "fim": 46.1,
+   "texto": "O jogo começa quando você faz uma confusão entre influência e cópia e referência e plágio. Uma influência pode ser tão inconsciente que ela aparece no seu trabalho sem que você perceba. Mas, mesmo que você perceba, você não se sente envergonhado de alguém apontar a semelhança entre o seu trabalho e o trabalho da sua referência. Ao contrário, você se sente lisonjeado de ser comparado com alguém melhor do que você. Também não tem vergonha de dar os créditos. Você não quer se passar por outra pessoa. O objetivo é passar a ser a pessoa capaz de fazer coisas tão bem quanto os seus modelos. Esse é o processo normal de aprendizagem. A gente chamava isso de educação. A cópia é quando você pega 90% do conteúdo de alguém e publica com o seu nome com o objetivo de se passar por uma pessoa que você não é. Quem copia o seu conteúdo não quer só o seu conteúdo. Quer a sua identidade. Isso é tão óbvio porque a pessoa não tem nem a coragem de comentar o seu conteúdo. De contribuir com ele de alguma forma. E assim não precisar fingir que você não existe quando alguém apontar a semelhança entre o seu conteúdo e o da outra pessoa. Pra que contribuir com 10 centavos se você pode ficar com tudo, né? Imitar e copiar são coisas completamente diferentes.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 46.1,
+   "fim": 52.7,
+   "texto": "Mas a narrativa de esse é o jogo usa o processo normal e natural da influência pra justificar a cópia descarada. Em geral, é alguém conhecido copiando alguém menos conhecido. Me chama de ladrão, mas não me chama de burro.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "ARG",
+   "ini": 52.7,
+   "fim": 66.1,
+   "texto": "Em segundo lugar, estamos num mercado onde a vergonha passou a ser vista como um obstáculo ao lucro. Na economia da atenção, o produto real nunca foi o conteúdo, mas sim a atenção. O conteúdo é só um mecanismo de captura da atenção. Logo, se o objetivo econômico é capturar a atenção, tanto faz como isso é feito. E melhor ainda, se alguém já tiver feito todo o trabalho duro pra mim. Você vai ajudar mais pessoas com este conteúdo. Claro.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "MEC",
+   "ini": 66.1,
+   "fim": 85.6,
+   "texto": "A ideologia por trás disso tudo é muito simples. Se o conteúdo deu certo e o conteúdo é só um mecanismo de captura, qualquer vergonha associada à forma como ele foi feito é prova de que ou você é burro ou você não gosta de dinheiro fácil. É como se você se recusasse a usar a internet e preferisse mandar um pombo-correio pra enviar uma simples mensagem. O meio é completamente indiferente porque todo mundo está em busca dos seus glóbulos oculares. Você vai ajudar mais pessoas com este conteúdo. Claro. Quando você quer ajudar os outros, você diz a verdade. Quando você quer ajudar a si mesmo, você diz que a culpa é da social media.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "ARG",
+   "ini": 85.6,
+   "fim": 99.2,
+   "texto": "O pior nisso tudo é que quando você reclama que copiaram o seu trabalho, te acusam de não saber jogar o jogo. Que você não conhece as regras do sucesso nessa rede e que deveria revisar os seus critérios a respeito do que é dar certo na internet. É mais fácil te culparem de inseguro a aceitarem que tem algo a aprender com você. Ou será que é mais fácil dizer que nada se cria, tudo se copia dos outros, é claro? Fique",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "PIADA",
+   "ini": 99.2,
+   "fim": 100.0,
+   "texto": "esperto. Eu tenho advogados.",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "humorístico"
+  }
+ ],
+ "gancho_tela": "Roubam o seu conteudo e / vocé nao pode nem / reclamar",
+ "gancho_fala": "Agora roubam o seu conteúdo e você não pode nem reclamar.",
+ "legenda": {
+  "texto": "“Como eu faço então?” \nComenta “aprender” que eu envio um vídeo e um artigo gratuitos para você que quer uma solução e não só reclamar comigo (o que também é legal e faz bem).",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "“Como eu faço então?” \nComenta “aprender” que eu envio um vídeo e um artigo gratuitos para você que quer uma solução e não só reclamar comigo (o que também é legal e faz bem)."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

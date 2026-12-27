@@ -1,0 +1,160 @@
+{
+ "id": "ref-felipetelespsi-DY7bZF9uOwv",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DY7bZF9uOwv",
+ "url": "https://www.instagram.com/reel/DY7bZF9uOwv/",
+ "data": "2026-05-29",
+ "duracao_s": 205.8,
+ "palavras": 541,
+ "visualizacoes": 5799,
+ "curtidas": 178,
+ "comentarios": 7,
+ "seguidores_perfil": 24000,
+ "razao": 0.5656,
+ "alcance": 0.2416,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "amizade",
+  "psicanalise"
+ ],
+ "abordagens": [
+  "lacan",
+  "psicanalise"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "narrativo",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  },
+  {
+   "slug": "claude-levi-strauss",
+   "papel": "base",
+   "trecho": "carta de recusa ao convite",
+   "nome": "Claude Lévi-Strauss"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "O vídeo conta a história da carta em que o antropólogo Lévi-Strauss disse não ao convite de Lacan para entrar na escola que ele fundou.",
+ "tese": "Lévi-Strauss recusou com elegância o convite de Lacan para a Escola Freudiana, preferindo seguir como parceiro de caminhada e não como membro.",
+ "crenca_contestada": null,
+ "virada": "Lévi-Strauss responde ao convite com uma recusa educada, apoiada em seu temperamento solitário.",
+ "exemplo_central": "a carta de recusa de Lévi-Strauss",
+ "forma_central": "OPO-3 | Lévi-Strauss admira Lacan, mas pesa mais manter a independência e os laços sem vínculo institucional.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 3.1,
+   "texto": "Vocês conhecem a história de quando o Lacan convidou o Leir Strupp para participar da escola dele?",
+   "resumo": "Abre com uma pergunta ao público sobre o episódio do convite de Lacan.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CASO",
+   "ini": 3.1,
+   "fim": 25.7,
+   "texto": "Bom, ali em 64, antes do Seminário 11, naquela parada toda do Lacan sendo expulso, que na verdade não foi ele diretamente que foi expulso, enfim, foi um rolê lá, ele adotou, estava tendo um julgamento para saber se eles iam ou não, da reunião para saber se eles iam ser ou não expulsos e tal. Mas enfim, diante disso aconteceu Quem já viu a primeira lição lá do Seminar 11 Lacan tá ali Soltando as Eu ia falar as frangas Lacan tá ali reclamando Porque fizeram Beleza E aí ele vai lá e funda A EFP EFP? É, Escola Freudiana de Paris E aí tem um famoso ato de fundação Com o texto, muito falado Pelo psicanalistas, o ato de fundação E",
+   "resumo": "Situa o contexto de 1964, a crise com a instituição anterior e a fundação da Escola Freudiana de Paris.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 25.7,
+   "fim": 46.8,
+   "texto": "aí ele manda uma carta para o Lévi-Strauss, eles conversavam por carta algumas vezes e nessa carta ele faz um convite para o Lévi-Strauss, antropólogo, enfim, estruturalista, ajudou muito, ele ajudou, usou muito a referência, não teríamos Lacan, sem Lévi-Strauss teríamos um Lacan completamente diferente, enfim, devoto de Lévi-Strauss. Sempre agradeceu muito ele por inúmeras coisas, aí ele manda uma carta, enfim, não tivesse acesso a essa carta, só notícias da carta onde diz que é irmão firmeza, só que em francês. E ele falou, você não tá afim de colar com nós lá na Escola Freudiana de Paris? Mais ou menos assim, só que um pouco mais hermético. E",
+   "resumo": "Narra o envio da carta a Lévi-Strauss, antropólogo a quem Lacan devia muito, chamando-o para a escola.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "VIRA",
+   "ini": 46.8,
+   "fim": 65.4,
+   "texto": "aí o Lévi-Strauss responde, né, dizendo, ô, queridão, ô, legal essa ideia, obrigado, mas vamos se falando. É um pouco diferente, né. O Lévi-Strauss nega a participação, rejeita, mas muito polido, muito, de uma certa forma. E aí eu vou ler o motivo, né, a ideia dele é que assim, você sabe que eu sempre fui um lobo solitário, você sabe que eu sempre gostei muito, eu sou muito mais do Batman do que da Liga da Justiça, gosto de ficar aqui na minha e tal, e acho que a gente tem uma relação até melhor nesse sentido.",
+   "resumo": "Apresenta a resposta: um não gentil, justificado pelo jeito de lobo solitário, com uma comparação com super-heróis.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CIT",
+   "ini": 65.4,
+   "fim": 97.8,
+   "texto": "E aí um pedaço, um trecho dessa carta, de 20 de julho que eu vou ler aqui pra vocês, meados de 20 de julho, o Leostroth diz, entre outras coisas, o seguinte, você sabe que eu sempre quis permanecer um solitário e que nunca me associei por assinatura ou adesão, temporária ou duradouramente duradouramente a qualquer manifesto, grupo ou equipe essa reserva inspira-se demais em meu temperamento para que eu considere me separar dela e aí ele fala da sua relação, é uma carta curta mas ele fala diretamente da sua relação com o próprio Lacan e no final ele diz sobre isso acredito que devo manter o espaço de manobra no que diz respeito a todas as formas de reflexão psicanalítica por precaução de honestidade para comigo meus leitores, fiquemos eu lhe peço como, termo em inglês como parceiros de viagem parceiros de caminhada é a forma que nunca é a forma de nunca arriscar os elos intelectuais e pessoais que me são infinitamente mais caros e você aceitando aí ghosting de crush vou",
+   "resumo": "Lê trechos da carta, em que ele recusa vínculos com grupos e propõe seguirem como companheiros de viagem.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "CTA",
+   "ini": 97.8,
+   "fim": 100.0,
+   "texto": "colocar nas referências aqui na legenda, as referências na legenda beijo",
+   "resumo": "Encerra avisando que as referências estarão na legenda.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "HISTORIA / SEXTA / #9 / QUE LA VEM / REJEICAO DE / LEVI-STRAUSS / A ESCOLA FREUDIANA / DE PARIS, DE LACAN / felipetelespsi / LACANIANDO / FELIPETELESPSI.COM.BR",
+ "gancho_fala": "Vocês conhecem a história de quando o Lacan convidou o Leir Strupp para participar da escola dele?",
+ "legenda": {
+  "texto": "Alt Text: #PraTodosVerem:\nConto sobre o momento em que Jacques Lacan, após fundar a Escola Freudiana de Paris em 1964, convidou formalmente o antropólogo Claude Lévi-Strauss para integrar sua instituição. O autor explica que, embora Lacan tivesse profunda admiração e dívida intelectual pelo pensamento estruturalista, o convite foi recusado de maneira polida através de uma carta. Na resposta, Lévi-Strauss justificou sua ausência alegando um temperamento solitário e o desejo de não se vincular formalmente a grupos ou manifestos específicos. Ele argumentou que manter uma certa distância institucional seria a melhor forma de preservar a integridade intelectual e a amizade pessoal entre ambos. Assim, o antropólogo preferiu continuar como um companheiro de jornada independente, evitando que compromissos burocráticos desgastassem os laços teóricos que os uniam.\n\nReferência: \"Lacan Redivivus\" - J. A. Miller e Christiane Alberti",
+  "blocos": [
+   {
+    "b": "TAGS",
+    "texto": "Alt Text: #PraTodosVerem:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Conto sobre o momento em que Jacques Lacan, após fundar a Escola Freudiana de Paris em 1964, convidou formalmente o antropólogo Claude Lévi-Strauss para integrar sua instituição. O autor explica que, embora Lacan tivesse profunda admiração e dívida intelectual pelo pensamento estruturalista, o convite foi recusado de maneira polida através de uma carta. Na resposta, Lévi-Strauss justificou sua ausência alegando um temperamento solitário e o desejo de não se vincular formalmente a grupos ou manifestos específicos. Ele argumentou que manter uma certa distância institucional seria a melhor forma de preservar a integridade intelectual e a amizade pessoal entre ambos. Assim, o antropólogo preferiu continuar como um companheiro de jornada independente, evitando que compromissos burocráticos desgastassem os laços teóricos que os uniam."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Referência: \"Lacan Redivivus\" - J. A. Miller e Christiane Alberti"
+   }
+  ],
+  "acrescenta": "Resume o episódio em tom mais formal e cita a fonte bibliográfica (Miller e Alberti).",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}

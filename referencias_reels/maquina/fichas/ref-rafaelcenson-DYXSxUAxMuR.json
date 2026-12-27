@@ -1,0 +1,129 @@
+{
+ "id": "ref-rafaelcenson-DYXSxUAxMuR",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DYXSxUAxMuR",
+ "url": "https://www.instagram.com/reel/DYXSxUAxMuR/",
+ "data": "2026-05-15",
+ "duracao_s": 98.2,
+ "palavras": 337,
+ "visualizacoes": 6945,
+ "curtidas": 437,
+ "comentarios": 247,
+ "seguidores_perfil": 192000,
+ "razao": 0.4477,
+ "alcance": 0.0362,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "consumo-e-propaganda",
+  "escrita-e-oficio-do-conteudo"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 0,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Rafael apresenta três razões para conhecer Howard Gossage, seu guru de marketing, e oferece um texto introdutório.",
+ "tese": "Howard Gossage merece ser lido por ter antecipado a internet na publicidade.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "Howard Gossage, o publicitário do anúncio interativo",
+ "forma_central": "COM-1 | três motivos listados para ler o mesmo autor",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 9.8,
+   "texto": "Esse é o meu guru de marketing e eu vou dar três motivos para você ler ainda hoje tudo que esse cara escreveu a respeito da internet antes da internet ter sido inventada. O",
+   "resumo": "Promete três razões para ler um autor que previu a internet antes dela existir.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ITEM",
+   "ini": 9.8,
+   "fim": 37.1,
+   "texto": "Howard Gossett foi a primeira pessoa a inventar o anúncio interativo, quer dizer, ele escreveu um anúncio em que as pessoas participavam de um movimento. Ele fez isso com campanhas de whiskeys, ele fez isso com campanhas de poço, de gasolina, ele queria que as pessoas participassem da construção daquela marca. A ideia de criar um movimento das pessoas em torno de um produto foi ele que inventou muito antes da internet, muito antes de a gente imaginar que ter um produto, ter uma marca era criar um tipo de movimento. O",
+   "resumo": "Primeira razão: ele criou anúncios em que o público participava e via a marca como um movimento.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 37.1,
+   "fim": 68.0,
+   "texto": "segundo motivo que você tem que ler, para você ler o Howard Gossett, é que ele foi uma pessoa que entendeu que vender produtos para as pessoas é mexer com a vida delas. Então existe um aspecto ético naquilo, quando as pessoas compram alguma coisa, quando elas consomem qualquer tipo de produto físico ou qualquer ideia, elas estão participando de um movimento, elas estão dizendo assim, é isso que nós queremos que exista no mundo. E ele fez isso porque ele foi um dos primeiros caras a lidar com propaganda ambiental. Ele foi a pessoa que impediu que o Grand Canyon fosse inundado. E",
+   "resumo": "Segunda razão: ele via a venda como algo ético, pois consumir é votar no mundo que se quer, e atuou em causa ambiental.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 68.0,
+   "fim": 86.9,
+   "texto": "o terceiro motivo é que ele fez com que grandes intelectuais como Marshall McLuhan fossem conhecidos. Ele era especialista em pegar pessoas que tinham ideias obscuras, pessoas que eram muito talentosas, intelectualmente falando, mas que não tinham encontrado um grande público. Então ele foi a primeira pessoa a eu ajudo a posicionar profissionais de alto nível na internet. Ele que inventou essa parada.",
+   "resumo": "Terceira razão: ele deu visibilidade a intelectuais talentosos como McLuhan, antecipando o posicionamento de profissionais online.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "CTA",
+   "ini": 86.9,
+   "fim": 100.0,
+   "texto": "E se você quiser saber mais sobre como que ele fazia isso passo a passo, eu escrevi um longo texto para você que serve como uma introdução ao pensamento do Howard Gossett, já que encontrar esse livro aqui ainda é muito difícil no Brasil.",
+   "resumo": "Chama para um texto introdutório, já que o livro é difícil de achar no Brasil.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Esse é o meu guru de marketing e eu vou dar três motivos para você ler ainda hoje tudo que esse cara escreveu a respeito da internet antes da internet ter sido inventada.",
+ "legenda": {
+  "texto": "Pode comentar “guru” para receber a introdução ao pensamento e às técnicas do meu guru de marketing favorito.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Pode comentar “guru” para receber a introdução ao pensamento e às técnicas do meu guru de marketing favorito."
+   }
+  ],
+  "acrescenta": "Define a palavra-chave para receber o material.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Pode comentar “guru” para receber a introdução ao pensamento e às técnicas do meu guru de marketing favorito."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

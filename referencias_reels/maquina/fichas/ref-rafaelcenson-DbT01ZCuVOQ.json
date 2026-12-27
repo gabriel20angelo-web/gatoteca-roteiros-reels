@@ -1,0 +1,173 @@
+{
+ "id": "ref-rafaelcenson-DbT01ZCuVOQ",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DbT01ZCuVOQ",
+ "url": "https://www.instagram.com/reel/DbT01ZCuVOQ/",
+ "data": "2026-07-27",
+ "duracao_s": 122.8,
+ "palavras": 353,
+ "visualizacoes": 14564,
+ "curtidas": 897,
+ "comentarios": 31,
+ "seguidores_perfil": 192000,
+ "razao": 0.9389,
+ "alcance": 0.0759,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "MEN",
+ "temas": [
+  "desejo-e-escolhas",
+  "funcionamento-da-mente",
+  "consumo-e-propaganda"
+ ],
+ "abordagens": [
+  "humanista",
+  "filosofia-sociedade"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "abraham-maslow",
+   "papel": "contraponto",
+   "trecho": "Maslow escreveu em 1943 que existia uma pirâmide que envolvia a hierarquia das necessidades humanas.",
+   "nome": "Abraham Maslow"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Rafael mostra que a pirâmide foi desenhada por outra pessoa, que o próprio Maslow abandonou a hierarquia e que escolhas revelam mais que necessidades.",
+ "tese": "A pirâmide de Maslow não existe e a hierarquia de necessidades é uma teoria errada que se popularizou por repetição.",
+ "crenca_contestada": "As necessidades humanas formam uma pirâmide em que se satisfaz um nível antes do outro.",
+ "virada": "Da origem da pirâmide para mostrar que a teoria é falsa e para o que explica o comportamento.",
+ "exemplo_central": "a pirâmide de Maslow, desenhada por Charles McDermott",
+ "forma_central": "OPO-1 | a pirâmide não é de Maslow nem é verdadeira; escolhas revelam quem a pessoa quer ser",
+ "conceitos": [
+  "hierarquia-das-necessidades",
+  "teoria-mimetica"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 3.4,
+   "texto": "Você sabe qual é a diferença entre essa pirâmide e essa pirâmide? A",
+   "resumo": "Pergunta sobre a diferença entre duas pirâmides, de modo a introduzir o tema.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "TESE",
+   "ini": 3.4,
+   "fim": 5.7,
+   "texto": "diferença é que essa pirâmide não existe. Abraham",
+   "resumo": "Revela que a pirâmide em questão não existe.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CASO",
+   "ini": 5.7,
+   "fim": 33.4,
+   "texto": "Maslow escreveu em 1943 que existia uma pirâmide que envolvia a hierarquia das necessidades humanas. Ele mesmo nunca desenhou a pirâmide. Quem desenhou a pirâmide foi Charles McDermott, num artigo chamado Como o Dinheiro Motiva os Homens, onde ele demonstra como alguns funcionários não respondem bem ao pix caindo na conta, porque o dinheiro é uma motivação baixa na hierarquia. E sim, há incentivos muito mais abstratos, como mudar o título de vendedor para executivo de contas e dar uma sala maior. Agora você pode aumentar o seu ROI mudando o trabalho para Somos uma família aqui.",
+   "resumo": "Conta que Maslow propôs a hierarquia em 1943, mas quem desenhou a pirâmide foi McDermott, num texto sobre dinheiro e motivação.",
+   "funcao": "provar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 33.4,
+   "fim": 52.1,
+   "texto": "A questão é que nada disso importa porque a teoria está errada. Sei que essa é a única coisa que você lembra da faculdade de administração, mas essa é a verdade e o próprio Maslow abandonou depois a ideia de que as necessidades humanas têm uma hierarquia, onde você precisa satisfazer uma para depois satisfazer a outra. E é muito fácil mostrar que isso está errado.",
+   "resumo": "Afirma que a teoria está errada e que o próprio Maslow abandonou a ideia de ordem entre as necessidades.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "EXEM",
+   "ini": 52.1,
+   "fim": 59.8,
+   "texto": "Um artista sem dinheiro para comer ainda escolhe fazer arte. Pessoas fazem dietas agressivas para terem mais estima social. Tentar parar um caminhão como forma de protesto. E",
+   "resumo": "Dá contraexemplos: o artista sem dinheiro, a dieta agressiva e o protesto diante do caminhão.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "MEC",
+   "ini": 59.8,
+   "fim": 81.9,
+   "texto": "existe um problema maior. Digamos que você precise de água. Qual água você prefere? Pós? Do fito de barro? De osmose reverso? A forma como você atende as suas necessidades é que de fato demonstra as suas motivações pessoais. Quem você quer ser? Você é o que você escolhe, não só do que você precisa. Porque uma necessidade é algo impessoal e universal. Todo mundo precisa comer, mas só um paulistano acha que precisa fazer dieta carnívora. É",
+   "resumo": "Argumenta que o modo de atender uma necessidade, como a escolha da água, revela as motivações pessoais.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "PONTE",
+   "ini": 81.9,
+   "fim": 94.9,
+   "texto": "exatamente isso que explica a teoria mimética do comportamento humano. O que é bem irônico, porque é ela que explica por que a teoria do Maslow ficou tão popular. Uma geração de professores repetindo o mesmo slide porque é mais fácil. Não porque é verdadeiro.",
+   "resumo": "Liga isso à teoria mimética e ironiza que a teoria de Maslow se difundiu por repetição de professores.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "REFL",
+   "ini": 94.9,
+   "fim": 100.0,
+   "texto": "Se nem isso eles ensinaram para você, o que será que você também aprendeu errado? Então, vamos lá.",
+   "resumo": "Termina perguntando o que mais o espectador pode ter aprendido errado.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Você sabe qual é a diferença entre essa pirâmide e essa pirâmide?",
+ "legenda": {
+  "texto": "Essa é uma das coisas erradas que eu aprendi em cursos de marketing que só fui descobrir bem mais tarde. O problema de você ter uma teoria errada sobre as pessoas é que você também pensa em soluções erradas para elas.",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Essa é uma das coisas erradas que eu aprendi em cursos de marketing que só fui descobrir bem mais tarde. O problema de você ter uma teoria errada sobre as pessoas é que você também pensa em soluções erradas para elas."
+   }
+  ],
+  "acrescenta": "Liga o erro a cursos de marketing e diz que teoria errada sobre pessoas gera soluções erradas.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "humanista"
+ ]
+}

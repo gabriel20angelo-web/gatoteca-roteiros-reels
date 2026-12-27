@@ -1,0 +1,491 @@
+{
+  "lente": "gatoteca",
+  "versao": 2,
+  "data": "2026-12-17",
+  "feita_por": "OS O5 LENTES DESENHO (juízo opus medium) + OS O5 D3 (campos do gerador, 17/12)",
+  "formato": "E:/PerfilGabriel/referencias_reels/acervo/lentes/LEIA_LENTE.md",
+  "nota_da_lente": "E:/PerfilGabriel/referencias_reels/acervo/lentes/gatoteca/nota.md",
+  "regra_desta_lente": "A lente nasce como suposição (plano, seção 5). Todo campo que é suposição leva \"suposicao\": true e estado proposto ou espera. O que tem fonte é o que o banco e a memória do clube já dizem. Ajustar é editar este arquivo.",
+  "pontos": {
+    "publico_e_naturezas": {
+      "publico_alvo": {
+        "estado": "proposto",
+        "suposicao": true,
+        "valor": "leitor (quem vai ao clube ou pensa em ir)",
+        "porque": "O plano diz leitor (2.11); a memória do clube diz comunidade em Recife e o pessoal da TULIPA, que é estudante de psicologia. Quem exatamente assiste é suposição até ele dizer."
+      },
+      "publico_aceito_na_faceta": {
+        "estado": "proposto",
+        "suposicao": true,
+        "valor": {
+          "faceta": "publico",
+          "aceitos": [
+            "leitor_ou_cinefilo"
+          ],
+          "meio_ponto": [
+            "leigo",
+            "estudante",
+            "misto"
+          ],
+          "sem_ponto": [
+            "paciente",
+            "psicologo_iniciante",
+            "psicologo_estabelecido",
+            "adolescente"
+          ]
+        },
+        "porque": "O público leitor_ou_cinefilo é o que casa com clube de leitura (1.154 Reels no banco em 17/12). Leigo e estudante ganham meio ponto porque o clube nasce perto da liga de psicologia."
+      },
+      "naturezas_aceitas": {
+        "estado": "pronto",
+        "valor": {
+          "aceitas": [
+            "obra"
+          ],
+          "faceta_lida": "natureza",
+          "mais": "reflexao só se o bloco obra_assunto abriu (uma obra é o assunto)"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/plano/acervo_geral_1312/PLANO_ACERVO_GERAL.md",
+            "onde": "seção 2.11, linha gatoteca (indicação ou leitura de obra) e seção 5"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/registro/vocabulario_v2.json",
+            "onde": "facetas.natureza (obra) e blocos.obra_assunto.cabe_se"
+          }
+        ]
+      },
+      "o_que_o_roteirista_procura": {
+        "estado": "proposto",
+        "suposicao": true,
+        "valor": [
+          "a obra",
+          "a pergunta de debate em que dá para tomar lado",
+          "o trecho citado",
+          "a situação do leitor",
+          "o nível de spoiler"
+        ],
+        "porque": "É o que o R4 inferiu e o plano repete (seção 5); a memória do clube descreve identidade e eventos, não o roteiro do encontro."
+      }
+    },
+    "pesos_e_riscos": {
+      "pesos_de_forma": {
+        "conta": "peso pela forma de falar da obra (obra_assunto_forma_de_falar); sem medida, 1,00. Suposição: o encontro pede debate e trecho, então as formas que dão os dois pesam mais.",
+        "leitura_de_trecho": {
+          "estado": "proposto",
+          "suposicao": true,
+          "valor": 1.3,
+          "porque": "Trecho lido é material direto de encontro."
+        },
+        "analise_de_personagem": {
+          "estado": "proposto",
+          "suposicao": true,
+          "valor": 1.3,
+          "porque": "Dá a pergunta de debate em que se toma lado."
+        },
+        "resenha": {
+          "estado": "proposto",
+          "suposicao": true,
+          "valor": 1.0,
+          "porque": "Opinião com motivo; neutro."
+        },
+        "indicacao": {
+          "estado": "proposto",
+          "suposicao": true,
+          "valor": 0.8,
+          "porque": "Pouco detalhe para um encontro."
+        },
+        "lista_de_obras": {
+          "estado": "proposto",
+          "suposicao": true,
+          "valor": 0.8,
+          "porque": "Várias obras, nenhuma a fundo."
+        },
+        "reacao": {
+          "estado": "proposto",
+          "suposicao": true,
+          "valor": 0.7,
+          "porque": "Reação serve pouco a quem vai ler."
+        }
+      },
+      "pesos_de_tipo_de_obra": {
+        "estado": "proposto",
+        "suposicao": true,
+        "valor": {
+          "livro": 1.0,
+          "poesia": 1.0,
+          "mito_ou_texto_antigo": 1.0,
+          "filme": 0.6,
+          "serie": 0.6,
+          "animacao_ou_quadrinho": 0.6,
+          "musica": 0.5,
+          "arte_visual": 0.5,
+          "jogo": 0.4
+        },
+        "porque": "Clube de literatura: livro e poesia valem cheio; mito entra cheio porque o primeiro tema do clube foi Lilith. Filme e série ainda servem (adaptação, debate), por isso não zeram."
+      },
+      "riscos_barrados": {
+        "spoiler_sem_aviso": {
+          "estado": "espera",
+          "suposicao": true,
+          "espera_de": "faceta obra_assunto_spoiler, que é do Sonnet de bloco e ainda não rodou (0 Reels no banco em 17/12)",
+          "proposta": "Spoiler grande sem aviso derruba o Reel da lista de indicação e passa para a de leitura de quem já leu."
+        },
+        "publi_de_livro": {
+          "estado": "proposto",
+          "suposicao": true,
+          "valor": {
+            "na_nota": "molde, com teto",
+            "faceta": "comercial"
+          },
+          "porque": "Publi de livro é uma das 14 formas do R4; serve para estudar a forma, não como modelo."
+        },
+        "partidario": {
+          "estado": "proposto",
+          "valor": {
+            "na_nota": "derruba"
+          },
+          "porque": "Clube aberto não toma partido; mesma regra das outras lentes."
+        },
+        "acusacao_a_pessoa_real": {
+          "estado": "proposto",
+          "valor": {
+            "na_nota": "derruba"
+          },
+          "porque": "Mesma regra das outras lentes."
+        }
+      }
+    },
+    "regras_de_escrita": {
+      "canal_e_guia": {
+        "estado": "espera",
+        "espera_de": "decisão do Gabriel: onde a Gatoteca fala (grupo do WhatsApp, post, Reel próprio) e qual guia vale",
+        "nao_herda": "nem o GUIA da Raposa nem o Cartão Allos",
+        "proposta": "Um guia curto do clube, escrito com ele, antes do primeiro roteiro de teste.",
+        "marca": "provisório; canal a definir por ele"
+      },
+      "regras": {
+        "estado": "proposto",
+        "valor": {
+          "guia_minimo": "E:/PerfilGabriel/referencias_reels/maquina/prompts/regras_gatoteca_sem_vicios.md",
+          "conteudo": "só as regras duras (fatos e grau das fontes, aspas retas, Prática deliberada pública quando a lente usa, teto de duração) e as travas da lente; nada do GUIA da Raposa nem do Cartão Allos",
+          "marca": "provisório; canal a definir por ele"
+        },
+        "porque": "Modo sem vícios é o padrão (OS_F_GERADOR 17/12); o guia da lente passa a ser o mínimo, gerado por montar_regras.py. provisório; canal a definir por ele."
+      },
+      "teto_de_caracteres": {
+        "estado": "proposto",
+        "valor": {
+          "teto_duracao_s": 180,
+          "marca": "provisório; canal a definir por ele"
+        },
+        "porque": "Teto de duração da fala (2,86 palavras por segundo) do guia mínimo; sem teto de legenda porque a lente não pede legenda. provisório; canal a definir por ele."
+      }
+    },
+    "conferidores": {
+      "teto_de_duracao": {
+        "estado": "proposto",
+        "suposicao": true,
+        "valor": 180,
+        "porque": "Mesmo teto das outras lentes, até o canal ser escolhido."
+      },
+      "anticopia_de_trecho": {
+        "estado": "pronto",
+        "valor": {
+          "regra": "9 palavras seguidas ou 5% de sequências de 5; trecho de obra só curto e com fonte (D5)"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/plano/acervo_geral_1312/PLANO_ACERVO_GERAL.md",
+            "onde": "seção 8, anti-cópia"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/maquina/scripts/montar_regras.py",
+            "onde": "linha 72, citação de fora dos acervos só curta e com fonte"
+          }
+        ]
+      },
+      "regra_de_fecho": {
+        "estado": "espera",
+        "espera_de": "o guia do canal"
+      },
+      "regra_de_voz": {
+        "estado": "espera",
+        "espera_de": "o guia do canal"
+      },
+      "cacoetes": {
+        "estado": "espera",
+        "espera_de": "o guia do canal e a primeira revisão dele do roteiro de teste"
+      }
+    },
+    "lastro": {
+      "obras_do_clube": {
+        "estado": "pronto",
+        "valor": {
+          "tema_conhecido": "Lilith (encontros com a TULIPA)",
+          "nome_do_clube": "Gatoteca Entrelinhas",
+          "lista_de_obras": "não existe em arquivo"
+        },
+        "fonte": [
+          {
+            "caminho": "C:/Users/gabri/.claude/projects/C--Users-gabri/memory/project_clube_literatura_entrelinhas.md",
+            "onde": "Os dois eventos (tema Lilith) e 13/11 (Gatoteca Entrelinhas)"
+          }
+        ]
+      },
+      "lista_de_obras_do_clube": {
+        "estado": "espera",
+        "espera_de": "o Gabriel dizer as obras lidas e as próximas (a memória só tem o tema Lilith)",
+        "proposta": "Um obras_do_clube.tsv nesta pasta (obra, autor, data do encontro); a nota dá ponto à obra que está nele."
+      },
+      "paginas_por_obra": {
+        "estado": "pronto",
+        "valor": {
+          "gerador": "gerar_paginas.py",
+          "amostra": [
+            "Obra - A Arte de Amar.md",
+            "Obra - Sociedade do Cansaco.md"
+          ],
+          "regra": "obra com 3 Reels ou mais; formas de falar, perguntas de debate, cenas, trechos, temas humanos, Reels por views_z"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/scripts/gerar_paginas.py",
+            "onde": "páginas de Obra"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/paginas_amostra_1712/Obra - A Arte de Amar.md",
+            "onde": "a página inteira"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/plano/acervo_geral_1312/execucao/RELATORIO_OS_O4_PAGINAS.md",
+            "onde": "desvio (f)"
+          }
+        ]
+      },
+      "bloco_obra_assunto_no_banco": {
+        "estado": "pronto",
+        "valor": {
+          "reels_com_bloco": 1404,
+          "com_obra_nomeada": 255,
+          "campos_cheios": [
+            "obra_tipo",
+            "cena_citada",
+            "trecho_citado",
+            "pergunta_de_debate",
+            "situacao_do_leitor"
+          ],
+          "campos_vazios": [
+            "spoiler",
+            "estado_da_leitura",
+            "porta_de_entrada",
+            "veredito"
+          ]
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/acervo.sqlite",
+            "onde": "tabela obra_assunto e facetas obra_assunto_* na tabela valor (contado em 17/12)"
+          }
+        ]
+      },
+      "colecoes_do_sorteio": {
+        "estado": "proposto",
+        "valor": [
+          "obr:obra",
+          "gat:reel-obra",
+          "ref"
+        ],
+        "porque": "As obras do clube não existem como arquivo (lastro.obras_do_clube). Até existirem, a obra sai do vocabulário de obras do acervo (as citadas em 2 ou mais Reels, para tirar ruído de menção única) e o Reel é o que a faceta natureza_v1 marca como obra.",
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/obras/vocabulario.jsonl",
+            "onde": "tipo obra, campos.reels 2 ou mais"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/acervo.sqlite",
+            "onde": "tabela valor, faceta natureza_v1 = obra"
+          }
+        ]
+      }
+    },
+    "receitas_de_sorteio": {
+      "receita": {
+        "estado": "proposto",
+        "valor": {
+          "nome": "gatoteca",
+          "modo": "par",
+          "colecoes": [
+            "obr:obra",
+            "gat:reel-obra"
+          ]
+        },
+        "porque": "Sortear uma obra e um Reel do acervo que seja sobre obra; quando a lista do clube existir, a obra sai dela."
+      },
+      "outras": {
+        "estado": "proposto",
+        "valor": {},
+        "porque": "Nenhuma receita avulsa."
+      },
+      "estrutura": {
+        "estado": "proposto",
+        "valor": {
+          "canal": "gatoteca",
+          "restringir": {
+            "molde": [
+              "INDICA",
+              "OBRA",
+              "LEIT",
+              "DITO",
+              "HIST",
+              "PERG",
+              "COMPARA"
+            ]
+          }
+        },
+        "porque": "Os moldes que servem a indicação ou leitura de obra: INDICA, OBRA, LEIT, DITO (trecho), HIST (bastidor de autor), PERG (pergunta de debate), COMPARA.",
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/producao/roteiros/_vicio_1712/CATALOGO_ESTRUTURA.json",
+            "onde": "os 39 moldes do catalogo"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/producao/roteiros/_vicio_1712/sortear.py",
+            "onde": "sortear_estrutura"
+          }
+        ]
+      }
+    },
+    "ponte_entre_sementes": {
+      "estrategia": {
+        "estado": "proposto",
+        "valor": {
+          "nome": "nenhuma",
+          "tesauros": [
+            "temas"
+          ],
+          "pool": [
+            "fichas",
+            "obr:obra"
+          ],
+          "pesquisa": [],
+          "pergunta": "Em que ponto desta obra dá para tomar lado?",
+          "regras_do_dossie": "gatoteca"
+        },
+        "porque": "A ponte é só a pergunta de debate: a obra e o Reel se ligam pelo ponto em que dá para tomar lado, sem o método de Jung."
+      }
+    },
+    "adaptacao_dos_formatos": {
+      "por_formato": {
+        "estado": "espera",
+        "suposicao": true,
+        "espera_de": "onda 5: campo adaptacao_gatoteca por formato",
+        "proposta": "As 6 formas de falar de obra do banco (indicação, resenha, trecho, personagem, lista, reação) servem de formato; os 13 da máquina só onde casam."
+      }
+    },
+    "destino": {
+      "notas": {
+        "estado": "pronto",
+        "valor": {
+          "onde": "tabela aproveitamento, lente gatoteca"
+        },
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/CONTRATO.md",
+            "onde": "tabela aproveitamento"
+          }
+        ]
+      },
+      "paginas": {
+        "estado": "proposto",
+        "valor": "acervo/paginas/gatoteca; as páginas por obra são comuns a todas as lentes",
+        "caminho_a_criar": "E:/PerfilGabriel/referencias_reels/acervo/paginas/gatoteca",
+        "porque": "Mesma regra das outras lentes."
+      },
+      "historico": {
+        "estado": "proposto",
+        "valor": "maquina/historico_gatoteca.jsonl, quando o gerador aceitar o nome",
+        "caminho_a_criar": "E:/PerfilGabriel/referencias_reels/maquina/historico_gatoteca.jsonl",
+        "porque": "O histórico já é por nome de linha (roteiro_do_dia.py, linha 50)."
+      }
+    },
+    "vocabulario_extra": {
+      "bloco_obra_assunto": {
+        "estado": "pronto",
+        "valor": {
+          "campos": [
+            "obra",
+            "autor",
+            "obra_tipo",
+            "forma_de_falar",
+            "cena_citada",
+            "trecho_citado",
+            "pergunta_de_debate",
+            "situacao_do_leitor",
+            "tema_humano",
+            "personagem",
+            "spoiler",
+            "estado_da_leitura",
+            "porta_de_entrada",
+            "veredito"
+          ],
+          "faceta_no_banco": "obra_assunto_<campo>"
+        },
+        "ressalva": "forma_de_falar tem hoje 6 valores, não as 14 formas do R4; spoiler, estado_da_leitura, porta_de_entrada e veredito estão vazios",
+        "fonte": [
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/registro/vocabulario_v2.json",
+            "onde": "blocos.obra_assunto"
+          },
+          {
+            "caminho": "E:/PerfilGabriel/referencias_reels/acervo/registro/facetas.tsv",
+            "onde": "linhas obra_assunto_*"
+          }
+        ]
+      }
+    }
+  },
+  "extras": {
+    "campos_da_nota": {
+      "estado": "proposto",
+      "suposicao": true,
+      "valor": {
+        "natureza": "natureza",
+        "publico": "publico",
+        "risco": "risco",
+        "comercial": "comercial",
+        "assunto": "obra_assunto_forma_de_falar",
+        "assunto_tipo": "forma",
+        "fator_extra": "obra_assunto_obra_tipo",
+        "views_z": "views_z",
+        "maduro": "maduro",
+        "posicao": "obra_assunto_pergunta_de_debate e obra_assunto_trecho_citado"
+      },
+      "porque": "A Gatoteca pesa pela forma de falar da obra e pelo tipo de obra, não por tema; o ponto de posição vai a quem traz pergunta de debate ou trecho."
+    },
+    "parametros_da_nota": {
+      "estado": "proposto",
+      "suposicao": true,
+      "valor": {
+        "multiplicador_do_assunto": 2,
+        "ponto_publico_aceito": 1,
+        "ponto_publico_misto": 0.5,
+        "multiplicador_views_z": 0.5,
+        "views_z_limite": 2,
+        "ponto_de_posicao": 0.5,
+        "posicao_quando": "pergunta_de_debate preenchida ou trecho_citado = sim",
+        "teto_de_molde": 2.0,
+        "corte": 2.5,
+        "comerciais_molde": [
+          "publi_de_terceiro",
+          "produto_proprio_embutido",
+          "chamada_de_curso",
+          "convite_para_evento"
+        ],
+        "forma_ausente": 1.0
+      },
+      "porque": "Os mesmos números das outras lentes. O peso do assunto é peso da forma vezes o fator do tipo de obra; sem forma de falar (1.149 dos 1.404 Reels do bloco), vale 1,00 vezes o tipo."
+    }
+  }
+}

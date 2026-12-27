@@ -1,0 +1,118 @@
+{
+ "id": "ref-nathsalgadopsi-DKABTMeOzk1",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DKABTMeOzk1",
+ "url": "https://www.instagram.com/reel/DKABTMeOzk1/",
+ "data": "2025-05-23",
+ "duracao_s": 76.5,
+ "palavras": 201,
+ "visualizacoes": 7095,
+ "curtidas": 3,
+ "comentarios": 23,
+ "seguidores_perfil": 28000,
+ "razao": 0.5918,
+ "alcance": 0.2534,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [],
+ "abordagens": [],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 4
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 4.5,
+   "texto": "Você também está se sentindo meio cansada do online? Não",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 4.5,
+   "fim": 40.8,
+   "texto": "é novidade para ninguém. O mundo mudou completamente nos últimos anos. E com ele, as nossas relações mudaram junto. Seja a nossa relação com o nosso trabalho, com os nossos amigos, as nossas relações românticas e até a nossa relação com nós mesmos. Eventos, trocas e gestos que antes aconteciam quase que diariamente, hoje com frequência só acontecem diante de uma tela. Então, cursos, aulas, congressos, reuniões, consultas e até treinos online. É",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 40.8,
+   "fim": 60.7,
+   "texto": "claro que o online tem vantagens e benefícios que não devem ser ignorados, mas você também não fica meio saturado de tudo o que tem que acontecer nesse formato hoje em dia? Por aqui a gente se sente assim. E",
+   "resumo": "",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "PUBLI",
+   "ini": 60.7,
+   "fim": 81.1,
+   "texto": "é pensando nisso que a gente criou o Aura Club. Nós queremos resgatar experiências para além da tela, criar rituais de desconexão e reinventar possibilidades de convivência, redescobrir o valor do encontro cara a cara e formalizar descansos sem culpa. No",
+   "resumo": "",
+   "funcao": "vender",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 81.1,
+   "fim": 100.0,
+   "texto": "fim das contas, a pergunta que fica não é nem o que eu faço online, mas sim em quem eu sou offline. E talvez aí esteja o primeiro passo para buscar experiências que te ajudem a descobrir.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Você também está se sentindo meio cansada do online?",
+ "legenda": {
+  "texto": "🫠 Já se perguntou quem você é... fora do mundo virtual?\n\nNem sempre é sobre estar online. Às vezes, é sobre sentir falta do olho no olho, do encontro sem hora, da pausa sem culpa.\n\nPor aqui a gente se sente assim. E pensando nisso, surgiu o Aura Club.⠀\n\nUm convite pra viver mais o presente. Com o corpo, com a mente, com outras mulheres.\n\n✨ Vem com a gente desconectar um pouco… pra reconectar com o que realmente importa.\n\n#AuraClub #ConexõesFemininas #ExperiênciasQueTransformam",
+  "blocos": [
+   {
+    "b": "TAGS",
+    "texto": "#AuraClub #ConexõesFemininas #ExperiênciasQueTransformam"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

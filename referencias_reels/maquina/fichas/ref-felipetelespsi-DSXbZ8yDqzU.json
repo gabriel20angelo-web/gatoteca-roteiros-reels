@@ -1,0 +1,143 @@
+{
+ "id": "ref-felipetelespsi-DSXbZ8yDqzU",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DSXbZ8yDqzU",
+ "url": "https://www.instagram.com/reel/DSXbZ8yDqzU/",
+ "data": "2025-12-17",
+ "duracao_s": 37.4,
+ "palavras": 126,
+ "visualizacoes": 11390,
+ "curtidas": 343,
+ "comentarios": 13,
+ "seguidores_perfil": 24000,
+ "razao": 1.1109,
+ "alcance": 0.4746,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "psicanalise"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "trecho": "o simbólico como x mais y igual a z",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Usa a diferença entre uma conta com números e uma com letras para explicar que o simbólico é a estrutura, não o conteúdo.",
+ "tese": "O simbólico em Lacan é a estrutura que se repete (x + y = z), não o resultado particular (2 + 2 = 4).",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "2 + 2 = 4 contra x + y = z",
+ "forma_central": "OPO-4 | Parecem a mesma conta, mas uma dá um resultado e a outra mostra a estrutura que se repete.",
+ "conceitos": [
+  "simbólico",
+  "estrutura"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 10.3,
+   "texto": "Se vocês entenderem isso que eu vou dizer agora, para mim está bom.",
+   "resumo": "Pede atenção ao ponto que vai explicar e que, se entendido, basta.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ANAL",
+   "ini": 10.3,
+   "fim": 73.0,
+   "texto": "É muito diferente eu falar que 2 mais 2 é igual a 4 e falar que x mais y é igual a z. Quando eu estou ensinando alguém a fazer conta, eu vou dizer, pego um elemento mais outro elemento igual a um terceiro elemento. Agora, se eu estou dizendo para alguém 2 mais 2 é igual a 4, isso não garante que ela vai conseguir fazer 3 mais 3 é igual a 6, porque eu expliquei com 2.",
+   "resumo": "Compara ensinar uma conta com números e ensinar a relação entre elementos, mostrando que o caso particular não garante o geral.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 73.0,
+   "fim": 85.7,
+   "texto": "Quando eu estou falando do simbólico, eu estou falando de x mais y igual a z.",
+   "resumo": "Liga a conta com letras ao que se chama de simbólico.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "SINT",
+   "ini": 85.7,
+   "fim": 100.0,
+   "texto": "A estrutura, não o resultado. O que se repete é o x mais y, não 2 mais 2.",
+   "resumo": "Fecha dizendo que o que se repete é a estrutura, não o resultado.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / GRUPO DEESTUDOS-SEM2 / GRUPODEESTUDOS-SEM2",
+ "gancho_fala": "Se vocês entenderem isso que eu vou dizer agora, para mim está bom.",
+ "legenda": {
+  "texto": "2 + 2 =4 ou x+y=z ??\nPara onde vai essa escuta analítica em Lacan??\n\n🎥 @fernandaestessi \n\nOutros cortes estão sendo colocados em @lacaniandocortes \n\nBons esfudos",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "2 + 2 =4 ou x+y=z ??"
+   },
+   {
+    "b": "PERG",
+    "texto": "Para onde vai essa escuta analítica em Lacan??"
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥 @fernandaestessi"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Outros cortes estão sendo colocados em @lacaniandocortes"
+   },
+   {
+    "b": "CTA",
+    "texto": "Bons esfudos"
+   }
+  ],
+  "acrescenta": "Formula a pergunta sobre a escuta analítica em Lacan e indica outro perfil com mais cortes.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Bons esfudos"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "ref-nataliadadaltopsi-DbmV_axq8AE",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DbmV_axq8AE",
+ "url": "https://www.instagram.com/reel/DbmV_axq8AE/",
+ "data": "2026-08-03",
+ "duracao_s": 41.4,
+ "palavras": 126,
+ "visualizacoes": 42683,
+ "curtidas": 355,
+ "comentarios": 3,
+ "seguidores_perfil": 457000,
+ "razao": 1.0047,
+ "alcance": 0.0934,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "ciume",
+  "ansiedade",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "LIS",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Lista três sinais de que o ciúme passou do limite e virou controle, o último sendo o mais difícil de admitir.",
+ "tese": "Três sinais mostram que o ciúme já virou controle: checar o celular, insônia imaginando traição e alívio quando ele erra.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "mexer no celular dele escondido",
+ "forma_central": "COM-1 | Três sinais listados de que o ciúme virou controle.",
+ "conceitos": [
+  "ciume-controlador"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 14.3,
+   "texto": "Três sinais que o seu ciúme já virou controle. E o terceiro é o mais difícil de admitir. Primeiro",
+   "resumo": "Promete três sinais de ciúme que virou controle, com o último mais difícil.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ITEM",
+   "ini": 14.3,
+   "fim": 34.9,
+   "texto": "sinal, você já mexeu no celular dele escondido, sem ele dar motivo. Só pra aliviar a ansiedade, mas a ansiedade voltou mil vezes pior depois.",
+   "resumo": "Primeiro sinal: vasculhar o celular dele às escondidas e a ansiedade voltar pior.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 34.9,
+   "fim": 60.3,
+   "texto": "O segundo sinal é perder várias noites de sono, perdendo horas ali, só imaginando em vários cenários de traição. E no dia seguinte ficar remoendo isso, mesmo sabendo que não significa nada.",
+   "resumo": "Segundo sinal: noites sem dormir imaginando traição e ruminação no dia seguinte.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 60.3,
+   "fim": 82.5,
+   "texto": "E o terceiro motivo que é o mais difícil é sentir alívio quando ele erra. Porque aí você vai ter motivo pra brigar e sentir que tem razão.",
+   "resumo": "Terceiro sinal: sentir alívio quando ele erra, pois dá razão para brigar.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "VALID",
+   "ini": 82.5,
+   "fim": 92.9,
+   "texto": "Eu sei que reconhecer isso dói, mas é o único jeito de parar. E",
+   "resumo": "Reconhece que admitir dói, mas é o único caminho para parar.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 6,
+   "b": "CTA",
+   "ini": 92.9,
+   "fim": 100.0,
+   "texto": "se você quer ajuda, já me segue aqui.",
+   "resumo": "Chama quem quer ajuda a seguir o perfil.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "3 sinais que o ciume / ja virou controle",
+ "gancho_fala": "Três sinais que o seu ciúme já virou controle.",
+ "legenda": {
+  "texto": "Terapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "PUBLI",
+    "texto": "Terapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

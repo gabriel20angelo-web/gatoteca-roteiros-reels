@@ -1,0 +1,167 @@
+{
+ "id": "ref-rafaelcenson-DdEV4ZNRspk",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DdEV4ZNRspk",
+ "url": "https://www.instagram.com/reel/DdEV4ZNRspk/",
+ "data": "2026-09-09",
+ "duracao_s": 143.3,
+ "palavras": 430,
+ "visualizacoes": 101756,
+ "curtidas": 9733,
+ "comentarios": 191,
+ "seguidores_perfil": 192000,
+ "razao": 6.5598,
+ "alcance": 0.53,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "MEN",
+ "temas": [
+  "vieses-cognitivos",
+  "consumo-e-propaganda",
+  "autocobranca"
+ ],
+ "abordagens": [
+  "psicologia-cognitiva"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra que preferimos quem parece ter talento sem esforço e que isso é usado para vender uma vida fácil.",
+ "tese": "Esconder o esforço seduz porque sinaliza abundância; é a esprezzatura, e ela vira marketing.",
+ "crenca_contestada": "Que algumas pessoas simplesmente nascem tendo sucesso sem esforço.",
+ "virada": "Quando diz que parecer natural é fruto de esconder o esforço.",
+ "exemplo_central": "o pianista tido como talentoso por natureza",
+ "forma_central": "POS-3 | o que se mostra é facilidade e o que se esconde é o esforço",
+ "conceitos": [
+  "esprezzatura",
+  "viés-de-esforço"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 4.7,
+   "texto": "Você prefere ter sucesso por causa do seu talento natural ou porque você trabalhou que nem um cachorro por ele? Em",
+   "resumo": "Pergunta se o espectador prefere sucesso por talento ou por trabalho duro.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "DADO",
+   "ini": 4.7,
+   "fim": 21.6,
+   "texto": "2011, essas pesquisadoras colocaram a mesma gravação para dois grupos de músicos profissionais. Para uma metade, disseram que o pianista tinha um talento natural. Para outra metade, disseram que ele tinha treinado décadas para estar ali. Quem você acha que eles disseram que tocou melhor? Mesmo sabendo que eles mesmos praticavam horas e horas por dia, por anos, para chegar ao nível de músico profissional, eles preferiram alguém que tinha talento natural.",
+   "resumo": "Relata um estudo em que músicos preferiram o pianista descrito como talentoso, mesmo valorizando a prática.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 21.6,
+   "fim": 32.3,
+   "texto": "Isso tem um nome bem antigo. É a esprezzatura ou viés de esforço. Em 1528, o diplomata Baldassare Castiglione já tinha catalogado isso na corte renascentista. Para você ter sucesso, você tinha que demonstrar graça. Um talento inato para fazer as coisas de uma forma natural.",
+   "resumo": "Nomeia o fenômeno e o liga a um diplomata renascentista que defendia a graça natural.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 32.3,
+   "fim": 60.5,
+   "texto": "Quando você tem um ambiente extremamente competitivo, aquelas pessoas que não parecem estar se esforçando, que parecem não precisar muito daquilo, se destacam. É como se elas tivessem algum segredo, alguma técnica secreta para fazê-las ser tão boas em algo em que todo mundo rala para fazer. Ele batizou isso de esprezzatura. É a arte do extremamente difícil parecer que saiu sem querer, sem preparo, quase por acidente, por graça. E quando acidentes acontecem, é melhor ainda. É aquele tipo de pessoa que até quando faz algo errado, ainda faz bem. O compositor que conta uma entrevista que compôs aquilo no chuveiro em 10 ou 15 minutos. O guru que faz 30 reels em 30 minutos antes de tomar café. Sabe,",
+   "resumo": "Explica como, em ambientes competitivos, quem parece não se esforçar se destaca, com exemplos de compositor e guru.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "VIRA",
+   "ini": 60.5,
+   "fim": 64.9,
+   "texto": "é como se algumas pessoas simplesmente nascessem assim, certo? Errado. O segredo está justamente em esconder o esforço. Então",
+   "resumo": "Vira ao dizer que o segredo é esconder o esforço, não nascer assim.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "MEC",
+   "ini": 64.9,
+   "fim": 83.5,
+   "texto": "por que isso é tão sedutor para tantas pessoas? Porque esconder o esforço significa abundância. Significa eu tenho tanta capacidade e tantos recursos sobrando que isso aqui não custa nada para mim. Mas mostrar o esforço significa o contrário, escassez. Que você está lutando para chegar em um lugar que ainda você não pertence. E talvez nem mereça. É como se quanto mais você mostrasse o esforço, mais você estivesse admitindo sem perceber que aquilo não está dando certo. Esse",
+   "resumo": "Explica a sedução: esconder esforço sinaliza abundância e mostrá-lo sugere escassez.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "PONTE",
+   "ini": 83.5,
+   "fim": 97.7,
+   "texto": "é um marketing de esprezzatura. Dar a entender que você já chegou lá, que tudo agora é fácil, natural e espontâneo. Como os gases intestinais. E quando você tiver chegado lá, você finalmente viverá a vida em equilíbrio. Você vai ter vida criativa, relacionamento e ainda vai ganhar uma quantidade obscena de dinheiro sem estresse. De um jeito leve, natural. Mas",
+   "resumo": "Aplica a ideia ao marketing que promete sucesso fácil e leve.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "REFL",
+   "ini": 97.7,
+   "fim": 100.0,
+   "texto": "nem todo mundo é seduzido por ele. Você é?",
+   "resumo": "Fecha perguntando se o espectador se deixa seduzir.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "Talento ou Esforco?",
+ "gancho_fala": "Você prefere ter sucesso por causa do seu talento natural ou porque você trabalhou que nem um cachorro por ele?",
+ "legenda": {
+  "texto": "Você deve mostrar que está se esforçando para conseguir um sucesso que não tem ou \n\nvocê deve se mostrar apenas quando já tiver conseguido para parecer que não se esforçou?",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "Você deve mostrar que está se esforçando para conseguir um sucesso que não tem ou"
+   },
+   {
+    "b": "PERG",
+    "texto": "você deve se mostrar apenas quando já tiver conseguido para parecer que não se esforçou?"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,141 @@
+{
+ "id": "ref-psimyrelaferracini-DdJlbFDut1c",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DdJlbFDut1c",
+ "url": "https://www.instagram.com/reel/DdJlbFDut1c/",
+ "data": "2026-09-11",
+ "duracao_s": 100.3,
+ "palavras": 252,
+ "visualizacoes": 254354,
+ "curtidas": 19628,
+ "comentarios": 81,
+ "seguidores_perfil": 55000,
+ "razao": 10.9029,
+ "alcance": 4.6246,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "conversa-dificil-no-casal",
+  "amor-e-paixao",
+  "limites"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Desfaz a ideia romântica da pessoa certa e diz que a relação saudável se constrói com disposição para mudar.",
+ "tese": "Relacionamentos saudáveis são construídos, não apenas encontrados.",
+ "crenca_contestada": "Que ao achar a pessoa certa tudo se encaixa magicamente.",
+ "virada": "Passa do ideal romântico para a bagagem que cada adulto traz à relação.",
+ "exemplo_central": "a bagagem de vivências e feridas de cada um",
+ "forma_central": "OPO-1 | A relação saudável não se encontra pronta, ela se constrói.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 5.2,
+   "texto": "Relacionamentos saudáveis são, na grande maioria das vezes, construídos e não apenas encontrados. A",
+   "resumo": "Afirma que relações saudáveis são construídas.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CREN",
+   "ini": 5.2,
+   "fim": 21.4,
+   "texto": "gente cresceu com uma ideia muito romantizada sobre o amor, como se quando encontrássemos a pessoa certa, tudo iria magicamente se encaixar. Então, essa comunicação sempre muito fácil, conflitos quase que inexistentes, como se o amor fosse quase que intuitivo.",
+   "resumo": "Descreve a visão romantizada de comunicação fácil e ausência de conflitos.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 21.4,
+   "fim": 35.3,
+   "texto": "Mas quando nos relacionamos, principalmente na fase adulta, temos que olhar que esse outro vem com uma bagagem e nós também. Uma bagagem cheia de experiências, vivências, traumas, feridas, e isso aparece dentro dessa relação.",
+   "resumo": "Contrapõe que cada adulto traz bagagem de traumas e feridas à relação.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "ini": 35.3,
+   "fim": 59.9,
+   "texto": "E é justamente por isso que um relacionamento saudável não costuma nascer pronto. Ele vai sendo construído quando essas pessoas que estão envolvidas estão dispostas a aprender a se comunicar, a reconhecer os seus erros, a reparar aquilo que machucou e fazer diferente, a não levar todo o conflito como uma ameaça de término ou uma necessidade de se defender desse outro.",
+   "resumo": "Explica que construir exige aprender a comunicar, reparar erros e não ver todo conflito como ameaça.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "RESS",
+   "ini": 59.9,
+   "fim": 84.1,
+   "texto": "É claro que isso não significa que todo relacionamento precisa ser difícil, ou que você precisa suportar qualquer coisa em nome dessa construção. Até porque construir uma relação é diferente de ter que sustentar, suportar e aceitar aquilo que por muitas vezes te desrespeita, faz com que você ultrapasse os seus limites e aceite aquilo que por muitas vezes é inegociável.",
+   "resumo": "Ressalva que construir não é suportar o que desrespeita nem aceitar o inegociável.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 84.1,
+   "fim": 100.0,
+   "texto": "A verdade é que um relacionamento saudável não é algo perfeito que a gente simplesmente encontra. Está muito mais relacionado à disponibilidade de quem está nele, de olhar para aquilo que não está funcionando e fazer de uma forma diferente.",
+   "resumo": "Conclui que a saúde depende da disponibilidade de olhar o que não funciona e mudar.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Relacionamentos",
+ "gancho_fala": "Relacionamentos saudáveis são, na grande maioria das vezes, construídos e não apenas encontrados.",
+ "legenda": {
+  "texto": "💭 essa ideia de que ao encontrar a pessoa “ideal” tudo se encaixaria perfeitamente bem é apenas enredo de conto de fadas, porque na vida real relacionamentos saudáveis são construídos diariamente.",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "💭 essa ideia de que ao encontrar a pessoa “ideal” tudo se encaixaria perfeitamente bem é apenas enredo de conto de fadas, porque na vida real relacionamentos saudáveis são construídos diariamente."
+   }
+  ],
+  "acrescenta": "Chama a ideia da pessoa ideal de conto de fadas e reforça a construção diária.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

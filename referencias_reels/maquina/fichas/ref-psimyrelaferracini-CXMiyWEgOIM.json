@@ -1,0 +1,133 @@
+{
+ "id": "ref-psimyrelaferracini-CXMiyWEgOIM",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "CXMiyWEgOIM",
+ "url": "https://www.instagram.com/reel/CXMiyWEgOIM/",
+ "data": "2021-12-07",
+ "duracao_s": 45.7,
+ "palavras": 126,
+ "visualizacoes": 31817,
+ "curtidas": 2063,
+ "comentarios": 23,
+ "seguidores_perfil": 55000,
+ "razao": 1.3638,
+ "alcance": 0.5785,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "LIM",
+ "temas": [
+  "relacao-toxica",
+  "relacionamento-amoroso",
+  "culpa-e-vergonha"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "LIS",
+ "gancho_tipo": "promessa",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Lista sinais de que uma pessoa ou relação faz mal e pede que o espectador reflita se pensou em alguém.",
+ "tese": "Receio de se expressar, vergonha de ser você e sentir peso depois do encontro indicam que uma pessoa não faz bem à sua saúde mental.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": "COM-1 | Lista de sinais de que uma pessoa não faz bem.",
+ "conceitos": [
+  "saúde-mental",
+  "insegurança"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 12.7,
+   "texto": "alguns sinais de que uma pessoa não faz bem pra você e pra sua saúde mental. Você",
+   "resumo": "Anuncia a lista de sinais de que alguém faz mal.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ITEM",
+   "ini": 12.7,
+   "fim": 35.7,
+   "texto": "tem receio de dizer como se sente, por medo do julgamento, deboche ou até mesmo que a pessoa use o que você falou contra você em algum momento.",
+   "resumo": "Primeiro sinal: medo de dizer o que sente por julgamento ou uso contra você.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "ITEM",
+   "ini": 35.7,
+   "fim": 45.2,
+   "texto": "Você sente vergonha e insegurança em ser você mesma perto dessa pessoa.",
+   "resumo": "Segundo sinal: vergonha e insegurança de ser você mesma.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ITEM",
+   "ini": 45.2,
+   "fim": 73.0,
+   "texto": "Depois de estar com essa pessoa, normalmente você se sente meio pesada ou fica procurando por alguns erros que você pode ter cometido em algum comportamento ou fala, mesmo sabendo que nada de errado aconteceu.",
+   "resumo": "Terceiro sinal: sair pesada e revisar supostos erros sem motivo.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "APLIC",
+   "ini": 73.0,
+   "fim": 100.0,
+   "texto": "Se você pensou em alguém enquanto você assistiu esse vídeo, acredito ser importante você parar pra refletir o quanto essa pessoa ou essa relação não faz bem pra você e pra sua saúde mental.",
+   "resumo": "Pede reflexão se veio alguém à mente sobre essa relação.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "nao faz bem / para voce e sua satide mental / sinais de que uma pessoa / para voce e sua satde mental",
+ "gancho_fala": "alguns sinais de que uma pessoa não faz bem pra você e pra sua saúde mental.",
+ "legenda": {
+  "texto": "✨ sinais de que uma pessoa NÃO faz bem para você e para sua saúde mental ✨",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "✨ sinais de que uma pessoa NÃO faz bem para você e para sua saúde mental ✨"
+   }
+  ],
+  "acrescenta": "Nada além do título do vídeo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

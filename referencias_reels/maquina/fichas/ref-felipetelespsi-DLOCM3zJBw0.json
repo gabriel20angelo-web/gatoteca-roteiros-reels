@@ -1,0 +1,192 @@
+{
+ "id": "ref-felipetelespsi-DLOCM3zJBw0",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DLOCM3zJBw0",
+ "url": "https://www.instagram.com/reel/DLOCM3zJBw0/",
+ "data": "2025-06-22",
+ "duracao_s": 136.3,
+ "palavras": 381,
+ "visualizacoes": 48064,
+ "curtidas": 2717,
+ "comentarios": 79,
+ "seguidores_perfil": 24000,
+ "razao": 4.6878,
+ "alcance": 2.0027,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "desejo-e-escolhas",
+  "lacan-e-conceitos-lacanianos",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "trecho": "conceitos Tique e Automaton que Lacan usa de Aristóteles",
+   "nome": "Jacques Lacan"
+  },
+  {
+   "slug": "aristoteles",
+   "papel": "citado",
+   "trecho": "conceitos Tique e Automaton que Lacan usa de Aristóteles",
+   "nome": "Aristóteles"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-seminario-2",
+   "tipo": "livro",
+   "titulo": "Seminário 2 (O eu na teoria de Freud)"
+  }
+ ],
+ "em_uma_frase": "Um psicanalista explica que quem sempre acaba com parceiros indisponíveis não tem azar, mas busca um desencontro que o proteja de desaparecer no outro.",
+ "tese": "O neurótico escolhe quem não o escolhe para ser alguém não escolhido, preservando assim o campo do seu desejo.",
+ "crenca_contestada": "Que a repetição de escolhas ruins no amor seja azar ou mau gosto, o famoso dedo podre.",
+ "virada": "Quando a escolha repetida é lida como encontro com um desencontro, e não como má sorte.",
+ "exemplo_central": "o paciente que se apaixona sempre por quem nunca quer ficar com ele",
+ "forma_central": "LIG-5 | O neurótico escolhe o desencontro para que o desejo continue vivo e ele não desapareça no outro.",
+ "conceitos": [
+  "desencontro",
+  "afânise",
+  "tique-e-automaton",
+  "sujeito-da-enunciação"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "ini": 0.0,
+   "fim": 8.9,
+   "texto": "O paciente diz assim, preciso muito ficar com a fulana, porque eu gosto muito dessa pessoa. Não pare de pensar nela, ele traz isso para a sessão, de como está sofrendo nesse lugar, etc.",
+   "resumo": "Apresenta um paciente que sofre por querer ficar com alguém que ocupa seus pensamentos.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 8.9,
+   "fim": 31.0,
+   "texto": "A teoria vai nos dizer que o uso do objeto outro, ou escolha, partindo do pressuposto que toda escolha parte também de uma porcentagem inconsciente, essa escolha não é uma escolha de objeto de amor, objeto de laço. Mas quando eu escolho um outro, é porque eu quero algo de volta desse outro. Tem um desencontro que eu espero de volta. A neurose faz uma escolha de um outro buscando, assim, a Lures, para usar a palavra chique, um determinado desencontro de um eu. Vamos",
+   "resumo": "Propõe que a escolha amorosa neurótica busca algo do outro e mira um desencontro, e não um laço.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 31.0,
+   "fim": 53.5,
+   "texto": "pegar um exemplo aleatório? Não, porque eu escolhi o fulano de tal. Mas, nossa, eu tenho muito dedo podre. Toda vez que eu quero ficar com fulano de tal, ele sempre tem alguma coisa para fazer. Ele nunca quer ficar comigo. Ele sempre escolhe outra coisa. E a gente vai escutar isso como queixa. Mas se a gente escutar que isso é uma busca por um desencontro, a gente entra naquele lugar de que o que eu estou conseguindo através desse outro? Uma não escolha.",
+   "resumo": "Usa o caso de quem sempre escolhe quem o evita para mostrar que a queixa esconde uma busca pelo não escolhido.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "DIST",
+   "ini": 53.5,
+   "fim": 64.3,
+   "texto": "É diferente a gente pensar não sou escolhido. Uma posição racional, queixosa. Uma posição de sou não escolhido. Para eu ser esse que não é escolhido, neuroticamente, Eu preciso que essa não escolha retorne. E esse retorno vem da minha escolha.",
+   "resumo": "Distingue a posição queixosa de não ser escolhido da posição de ser o não escolhido, que exige o retorno dessa não escolha.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ENCEN",
+   "ini": 64.3,
+   "fim": 84.0,
+   "texto": "Tem o Zezinho, tem o Luizinho, tem carro de som na frente da minha casa. E é flores. E me manda meme. E curte minhas stories. E que é demais, assim. Me escolhe perante qualquer outra pessoa. Eu sou sempre escolhido. Só que o que chega na clínica é... Ah, não sei. Não tem um negócio assim. Não é meu tipo. E aí justamente vai escolher o terceiro, que é esse que não me escolhe. É",
+   "resumo": "Mostra que pretendentes disponíveis são descartados para que se escolha justamente o terceiro que não corresponde.",
+   "funcao": "prender",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 6,
+   "b": "VIRA",
+   "ini": 84.0,
+   "fim": 87.7,
+   "texto": "dedo podre? É um gêmeos com capricórnio? Não. um encontro com um desencontro. O",
+   "resumo": "Desfaz a ideia de má sorte, chamando o padrão de encontro com um desencontro.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "SINT",
+   "ini": 87.7,
+   "fim": 100.0,
+   "texto": "neurótico precisa se desencontrar, porque o encontro absoluto é a famosa afânese do sujeito. Se desaparece, você vira 100% do outro, você não tem mais o movimento de desejar. Então você fica criando esse anteparo constantemente para resguardar o seu desejo, o campo do seu desejo.",
+   "resumo": "Conclui que o encontro absoluto faria o sujeito sumir no outro, por isso ele cria um anteparo que resguarda o desejo.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "@felipetelespsi / paciente diz assim né",
+ "gancho_fala": "O paciente diz assim, preciso muito ficar com a fulana, porque eu gosto muito dessa pessoa.",
+ "legenda": {
+  "texto": "Trecho grupo Fundamentos - Odisseia de toda sexta às 14h.\n\nEstudando sobre os conceitos Tique e Automaton que Lacan usa de Aristóteles pensamos como isso afeta a escuta clinica, o que está se criando no momento da fala, que sujeito surge como efeito de uma construção discursiva.\n\nO acaso, apresentado tanto pela tique como automaton envolve um encontro falho, encontro com o desencontro para salvar o sujeito de sua suposto completude e assim salvar o lugar do desejo e continuar desejando...\n\nReferências:\nSeminairo 11, Seminário 2 e texto \"Posição do inconsciente\"\n\n🎥 @fernandaestessi",
+  "blocos": [
+   {
+    "b": "PUBLI",
+    "texto": "Trecho grupo Fundamentos - Odisseia de toda sexta às 14h."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Estudando sobre os conceitos Tique e Automaton que Lacan usa de Aristóteles pensamos como isso afeta a escuta clinica, o que está se criando no momento da fala, que sujeito surge como efeito de uma construção discursiva."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "O acaso, apresentado tanto pela tique como automaton envolve um encontro falho, encontro com o desencontro para salvar o sujeito de sua suposto completude e assim salvar o lugar do desejo e continuar desejando..."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Referências:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Seminairo 11, Seminário 2 e texto \"Posição do inconsciente\""
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥 @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Liga o caso aos conceitos de acaso tique e automaton e ao efeito de salvar o lugar do desejo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

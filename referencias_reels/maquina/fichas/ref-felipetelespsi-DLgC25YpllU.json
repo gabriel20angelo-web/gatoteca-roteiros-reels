@@ -1,0 +1,181 @@
+{
+ "id": "ref-felipetelespsi-DLgC25YpllU",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DLgC25YpllU",
+ "url": "https://www.instagram.com/reel/DLgC25YpllU/",
+ "data": "2025-06-29",
+ "duracao_s": 118.7,
+ "palavras": 323,
+ "visualizacoes": 13738,
+ "curtidas": 610,
+ "comentarios": 30,
+ "seguidores_perfil": 24000,
+ "razao": 1.3399,
+ "alcance": 0.5724,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "tecnica-clinica"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "didático",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "trecho": "O real lacaniano não é algo prévio, ele é produzido no discurso",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [
+  {
+   "slug": "lacan-seminario-2",
+   "tipo": "livro",
+   "titulo": "Seminário 2 (O eu na teoria de Freud)"
+  }
+ ],
+ "em_uma_frase": "Um psicanalista explica com exemplos de clínica e uma brincadeira de criança por que o importante não é o que o paciente diz, mas o lugar de onde ele fala.",
+ "tese": "O que interessa ao analista é o real produzido na relação entre imaginário e simbólico, e a enunciação mais que o enunciado.",
+ "crenca_contestada": "Que o conteúdo da queixa, como 'meu pai não me ama', seja o que mais importa ouvir.",
+ "virada": "Quando passa de analisar o conteúdo imaginário da queixa para perguntar por que o paciente diz isso na sessão.",
+ "exemplo_central": "o paciente que diz que o pai não o ama",
+ "forma_central": "FOR-3 | Da relação entre imaginário e simbólico nasce o real, e é ele que interessa ao analista.",
+ "conceitos": [
+  "real",
+  "enunciação",
+  "enunciado",
+  "imaginário-e-simbólico"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MEC",
+   "ini": 0.0,
+   "fim": 13.3,
+   "texto": "Na relação entre imaginário e simbólico, o que nos interessa? É o real. Entre imaginário e simbólico, você tem a produção do impossível. Então me interessa o imaginário? Sim. Me interessa o simbólico? Sim. Mas me interessa muito mais a relação entre eles.",
+   "resumo": "Afirma que o interesse do analista está no real, que surge do impossível entre o imaginário e o simbólico.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "EXEM",
+   "ini": 13.3,
+   "fim": 44.0,
+   "texto": "Pensa na clínica. É diferente você se preocupar com um paciente dizendo É que meu pai não me ama. Isso é uma produção imaginária. Proveio de algum simbólico que eu poderia pegar as repetições de que O Humberto Carrão não me ama. O Pedro Pascal, não, não, não. Fazendo repetições, marcando uma mesma posição, simbólico. Mas o que mais me interessa é, por que raios você está dizendo isso nesta sessão pra mim? O que eu tenho aqui é um simbólico, produzindo o imaginário. Meu pai, não, não. Esta produção, a ação, me interessa mais do que o produzido. A",
+   "resumo": "Contrasta a queixa imaginária sobre o pai com a pergunta sobre por que ela é dita em sessão, valorizando a ação de dizer mais que o dito.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 44.0,
+   "fim": 50.5,
+   "texto": "produção é feita pelo eu, Moá. O MOA é produzido pelo G. G, sujeito da enunciação. MOA, sujeito do enunciado. Você",
+   "resumo": "Associa o eu ao sujeito do enunciado e o sujeito da enunciação a quem o produz.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ANAL",
+   "ini": 50.5,
+   "fim": 67.8,
+   "texto": "já brincou de Gatomia? Fica todo mundo no recinto, e aí um fica com a venda no olho, e todo mundo se esconde e não faz barulho. E aí você tem que fazer um som. Quando você faz um som, a pessoa que está de venda, ela escuta onde você está e aí chama Gatomia.",
+   "resumo": "Compara a situação a uma brincadeira de criança de olhos vendados que localiza o outro pelo som.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "PONTE",
+   "ini": 67.8,
+   "fim": 100.0,
+   "texto": "Entende que a partir da fala marca um lugar? É a mesma coisa com o enunciado e a enunciação. O enunciado marca a enunciação como um suporte. Imagina que você está num lugar e aí você enuncia. Há uma enunciação no canto ali da sala. O enunciado que chega para você pode ser um som de um gato, de uma gaivota, de um tô aqui. Tanto faz o conteúdo, mas vai marcar um lugar. A partir do momento que você recebe o enunciado, ele, como diz bem Veniste, o enunciado é o suporte da enunciação. O MOA é o suporte do G. E aí",
+   "resumo": "Conclui que o enunciado serve de apoio e marca o lugar de quem enuncia, independentemente do conteúdo.",
+   "funcao": "virar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "na",
+ "gancho_fala": "Na relação entre imaginário e simbólico, o que nos interessa?",
+ "legenda": {
+  "texto": "Trecho do grupo do Seminário 2.\n\nO real lacaniano não é algo prévio,  ele é produzido no discurso, tem total relação com o impossível citado por Lacan durante todo Seminário 2 e no Seminairo da Carta Roubada.\n\nÉ importante entender a articulação dos ditos do paciente para se ler o que fica de fora.\n\nReferencias: \nSeminairo 2 de Lacan\nLivro: \"Em busca do real perdido\" do Alain Badiou\n\n_________________________________________________________6\n\nGrupo do Seminário 2 acontece às quintas, semanalmente,  17h às 18h, 45 por encontro, estamos na lição 4, vagas abertas.\n\nInteressados mandem mensagem. \n\n🎥 @fernandaestessi",
+  "blocos": [
+   {
+    "b": "FONTE",
+    "texto": "Trecho do grupo do Seminário 2."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "O real lacaniano não é algo prévio,  ele é produzido no discurso, tem total relação com o impossível citado por Lacan durante todo Seminário 2 e no Seminairo da Carta Roubada."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "É importante entender a articulação dos ditos do paciente para se ler o que fica de fora."
+   },
+   {
+    "b": "FONTE",
+    "texto": "Referencias:"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Seminairo 2 de Lacan"
+   },
+   {
+    "b": "FONTE",
+    "texto": "Livro: \"Em busca do real perdido\" do Alain Badiou"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "_________________________________________________________6"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Grupo do Seminário 2 acontece às quintas, semanalmente,  17h às 18h, 45 por encontro, estamos na lição 4, vagas abertas."
+   },
+   {
+    "b": "CTA",
+    "texto": "Interessados mandem mensagem."
+   },
+   {
+    "b": "FONTE",
+    "texto": "🎥 @fernandaestessi"
+   }
+  ],
+  "acrescenta": "Define o real lacaniano como produzido no discurso, ligado ao impossível, e traz referências e dados do grupo de estudo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Interessados mandem mensagem."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan"
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "ref-nathsalgadopsi-DdXM9PrPEbC",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DdXM9PrPEbC",
+ "url": "https://www.instagram.com/reel/DdXM9PrPEbC/",
+ "data": "2026-09-16",
+ "duracao_s": 84.0,
+ "palavras": 226,
+ "visualizacoes": 18483,
+ "curtidas": 1004,
+ "comentarios": 63,
+ "seguidores_perfil": 28000,
+ "razao": 1.5417,
+ "alcance": 0.6601,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "profissao-do-psicologo",
+  "arte-literatura-e-cinema",
+  "tecnica-clinica"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga defende, como opinião polêmica, que psicólogos devem consumir arte e cultura para entender melhor as pessoas.",
+ "tese": "Para ser bom psicólogo é preciso repertório cultural além do acadêmico, porque técnica e teoria não bastam na clínica.",
+ "crenca_contestada": "Que teorias, técnicas e ferramentas bastam para uma boa prática clínica.",
+ "virada": "Esclarece que a arte não substitui a teoria, mas alcança o que a técnica não alcança.",
+ "exemplo_central": "a estante de livros de psicologia",
+ "forma_central": "OPO-3 | estudar teoria é necessário, mas o repertório cultural pesa mais para entender pessoas",
+ "conceitos": [
+  "repertório-cultural"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 11.1,
+   "texto": "Vamos pesar o clima com uma polêmica? Pra você ser realmente um bom psicólogo, você precisa ter um repertório cultural além de um repertório acadêmico. Porque,",
+   "resumo": "Lança a opinião polêmica de que um bom psicólogo precisa de cultura além da academia.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 11.1,
+   "fim": 32.7,
+   "texto": "na minha opinião, técnicas, ferramentas e teorias não são o suficiente pra suprir uma boa prática clínica. Pronto, falei. É o que eu acho. O nosso objeto de trabalho são pessoas. E pessoas são atravessadas por música, filmes, livros, religião, política, memes da internet, classe social, gênero, cultura.",
+   "resumo": "Justifica dizendo que as pessoas atendidas são marcadas por música, filmes, política, classe, gênero e cultura.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 32.7,
+   "fim": 50.4,
+   "texto": "Estuda sim, pesquisa, se dedica, mas, cara, vai ler também literatura, vai ver cinema, conheça arte, filosofia, ouça música, conheça pessoas diferentes, converse com essas pessoas, vai experienciar coisas novas, vai observar o mundo, seja curioso, vai ampliar suas referências.",
+   "resumo": "Recomenda ler, ver cinema, ouvir música, conversar com gente diferente e ampliar referências.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "RESS",
+   "ini": 50.4,
+   "fim": 87.6,
+   "texto": "Não porque a arte substitui a teoria, mas ela nos ajuda a compreender, nomear e sentir as nossas experiências de um jeito que a ciência não é capaz de fazer. A arte e a cultura atingem e conectam parte de nós, que, sinceramente, a técnica jamais poderia conectar. Porque, como seres humanos, nem tudo se resolve e se elabora no âmbito racional. A arte é um dos nossos maiores meios de comunicação como seres humanos. Ela é uma ferramenta de transformação social, cultural, pessoal.",
+   "resumo": "Explica que a arte não toma o lugar da teoria, mas ajuda a nomear e sentir o que a razão não alcança.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 87.6,
+   "fim": 100.0,
+   "texto": "Então, se o seu repertório clínico está se limitando a uma estante de livros de psicologia, e somente isso, está na hora de você sair um pouco dela.",
+   "resumo": "Desafia quem só tem livros de psicologia a sair dessa estante.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Vamo pesar o clima / com uma polemica? / pra vocé realmente ser um bom / psicologovoce precisaterum / repertorio cultural alem do repertorio / academico.",
+ "gancho_fala": "Vamos pesar o clima com uma polêmica?",
+ "legenda": {
+  "texto": "me conta aqui o que tu pensa sobre isso 🫵🏼🫣",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "me conta aqui o que tu pensa sobre isso 🫵🏼🫣"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

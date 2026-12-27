@@ -1,0 +1,539 @@
+## TESAURO PD
+abandono -> [[Viés da inação]]
+abertura -> [[Abertura e encerramento de sessão]]
+alexandre kaitel (?) -> [[Alexandre Kaitel ()]]
+aliança -> [[Aliança terapêutica]], [[Relação terapêutica (Allos)|Relação terapêutica]]
+autenticidade -> [[Autenticidade do terapeuta]]
+autenticidade do terapeuta -> [[Autenticidade]]
+autocobrança -> [[Autocobrança do terapeuta]]
+autocobrança do terapeuta -> [[Autocobrança]]
+autorrevelação -> [[Autorrevelação do terapeuta]]
+autorrevelação do terapeuta -> [[Autorrevelação]]
+bruce wampold () -> [[Bruce Wampold]]
+bruce wampold (?) -> [[Bruce Wampold]]
+caitel (?) -> [[Caitel ()]]
+catherine eubanks (?) -> [[Catherine Eubanks ()]]
+compensação -> [[Compensação (Allos)|Compensação]]
+condescendência -> [[Condescendência terapêutica]]
+condescendência terapêutica -> [[Condescendência]]
+confronto clínico -> [[Confronto terapêutico]]
+confronto terapêutico -> [[Confronto clínico]]
+credibilidade clínica -> [[Credibilidade do terapeuta]]
+credibilidade do terapeuta -> [[Credibilidade clínica]]
+criatividade clínica -> [[Dinâmica - Criatividade clínica]]
+dinâmica - leitura comentada do atendimento simulado -> [[Dinâmica - Leitura comentada de atendimento simulado]]
+dinâmica - monitoria de atendimento com paciente de ia -> [[Dinâmica - Leitura comentada de atendimento simulado]]
+discrepância entre fala e corpo -> [[Dinâmica - Discrepância entre fala e corpo]]
+edgar allan poe () -> [[Edgar Allan Poe]]
+edgar allan poe (?) -> [[Edgar Allan Poe]]
+empatia -> [[Empatia]]
+encerramento -> [[Abertura e encerramento de sessão]]
+enquadre -> [[Enquadre clínico]]
+enquadre clínico -> [[Enquadre]]
+epistemologia -> [[Epistemologia (Allos)|Epistemologia]]
+evasão -> [[Viés da inação]]
+fantasia -> [[Fantasia do terapeuta]], [[Fantasias do terapeuta]]
+fantasia do terapeuta -> [[Fantasia]], [[Fantasias do terapeuta]]
+fantasias do terapeuta -> [[Fantasia]], [[Fantasia do terapeuta]]
+filologia -> [[Filologia (Allos)|Filologia]]
+forma do conteúdo e conteúdo da forma -> [[Forma e conteúdo]]
+forma e conteúdo -> [[Forma do conteúdo e conteúdo da forma]]
+fritz perls () -> [[Fritz Perls]]
+fritz perls (?) -> [[Fritz Perls]]
+função clínica da intervenção -> [[Função da intervenção]]
+função da intervenção -> [[Função clínica da intervenção]]
+habilidade clínica -> [[Habilidades terapêuticas]]
+habilidades terapêuticas -> [[Habilidade clínica]]
+hermenêutica -> [[Hermenêutica (Allos)|Hermenêutica]]
+hermenêutica (allos) -> [[Hermenêutica clínica]]
+hermenêutica clínica -> [[Hermenêutica (Allos)|Hermenêutica]]
+hermenêutica da desconfiança -> [[Dinâmica - Hermenêutica da desconfiança]]
+inconsciente -> [[Inconsciente (Allos)|Inconsciente]]
+intervenção -> [[Intervenção (Allos)|Intervenção]]
+intervenção explícita e implícita -> [[Intervenção implícita e explícita]]
+intervenção implícita e explícita -> [[Intervenção explícita e implícita]]
+jacob levy moreno () -> [[Jacob Levy Moreno]]
+jacob levy moreno (?) -> [[Jacob Levy Moreno]]
+linguagem clínica -> [[Linguagem do paciente]]
+linguagem do paciente -> [[Linguagem clínica]]
+metáfora -> [[Metáfora clínica]], [[Metáfora do paciente]], [[Metáfora terapêutica]]
+metáfora clínica -> [[Metáfora]], [[Metáfora do paciente]], [[Metáfora terapêutica]]
+metáfora do paciente -> [[Metáfora]], [[Metáfora clínica]], [[Metáfora terapêutica]]
+metáfora terapêutica -> [[Metáfora]], [[Metáfora clínica]], [[Metáfora do paciente]]
+milton friedman (?) -> [[Milton Friedman ()]]
+negação -> [[Negação da negação]]
+negação da negação -> [[Negação]]
+neutralidade -> [[Neutralidade do terapeuta]]
+neutralidade do terapeuta -> [[Neutralidade]]
+nota de corte -> [[Nota de corte clínica]]
+nota de corte clínica -> [[Nota de corte]]
+nível do sujeito e do objeto -> [[Nível do sujeito e nível do objeto]]
+nível do sujeito e nível do objeto -> [[Nível do sujeito e do objeto]]
+objetivo de aprendizagem -> [[Objetivos de aprendizagem]]
+objetivos de aprendizagem -> [[Objetivo de aprendizagem]]
+parâmetros da intervenção -> [[Parâmetros da intervenção (distância, intensidade, forma e conteúdo)]]
+pd -> [[Prática deliberada]]
+performance e prática -> [[Prática e performance]]
+persona -> [[Persona (Allos)|Persona]]
+plausibilidade -> [[Plausibilidade clínica]]
+plausibilidade clínica -> [[Plausibilidade]]
+pragmatismo -> [[Pragmatismo (Allos)|Pragmatismo]]
+preferência clínica do terapeuta -> [[Preferências do paciente]]
+preferências do paciente -> [[Preferência clínica do terapeuta]]
+primazia do fenômeno -> [[Primazia do fenômeno clínico]]
+primazia do fenômeno clínico -> [[Primazia do fenômeno]]
+primeira sessão -> [[Primeira sessão e entrevistas iniciais]]
+propriedade emergente -> [[Propriedades emergentes]]
+propriedades emergentes -> [[Propriedade emergente]]
+provocação clínica -> [[Provocação terapêutica]]
+provocação terapêutica -> [[Provocação clínica]]
+prática deliberada -> [[Feedback clínico]], [[Prática deliberada]], [[Pseudoprática]], [[Treino às cegas]]
+prática e performance -> [[Performance e prática]]
+psicodiagnóstico -> [[Psicodiagnóstico (Allos)|Psicodiagnóstico]]
+psicoeducação -> [[Psicoeducação (Allos)|Psicoeducação]]
+qualidade da intervenção -> [[Dinâmica - Qualidade da intervenção]]
+relação terapêutica -> [[Relação terapêutica (Allos)|Relação terapêutica]]
+responsabilização -> [[Responsabilização do paciente]], [[Responsabilização do terapeuta]]
+responsabilização do paciente -> [[Responsabilização]], [[Responsabilização do terapeuta]]
+responsabilização do terapeuta -> [[Responsabilização]], [[Responsabilização do paciente]]
+robson (?) -> [[Robson ()]]
+roleplay -> [[Dinâmica - Avaliação clínica por real play]]
+setting -> [[Setting terapêutico]]
+setting terapêutico -> [[Setting]]
+si-mesmo -> [[Terapeuta de si mesmo]]
+silêncio clínico -> [[Silêncio terapêutico]]
+silêncio terapêutico -> [[Silêncio clínico]]
+steven hayes () -> [[Steven Hayes]]
+steven hayes (?) -> [[Steven Hayes]]
+supervisão -> [[Feedback clínico]], [[Monitoria (supervisão em grupo)]]
+tamanho do efeito -> [[Tamanho de efeito]]
+tempo clínico -> [[Tempo do paciente]]
+tempo do paciente -> [[Tempo clínico]]
+terapeuta de si mesmo -> [[Si-mesmo]]
+três pilares da relação terapêutica -> [[Dinâmica - Três pilares da relação terapêutica]]
+via de levare e via de porre -> [[Via di levare e via di porre]]
+via di levare e via di porre -> [[Via de levare e via de porre]]
+vínculo -> [[Aliança terapêutica]], [[Relação terapêutica (Allos)|Relação terapêutica]]
+## GLOSSÁRIO PD centrais
+Hermenêutica (Allos)
+Máximas clínicas
+Prática deliberada
+Aliança terapêutica
+Associação livre
+Estágios de mudança
+Psicologia baseada em evidências
+Resistência
+Atenção flutuante
+Círculo hermenêutico
+Equação pessoal
+Esquemas de aprofundamento
+Hipótese clínica
+Transferência
+Compensação (Allos)
+Cosmovisão
+Corte da sessão
+Empatia
+Psicologia baseada em medidas
+Psicologia comparada
+Significante
+Confronto terapêutico
+Contratransferência
+Antinomia
+Ato falho
+Expertise clínica
+Fatores comuns
+Supervisão clínica
+Autorrevelação do terapeuta
+Intensidade da intervenção
+Paciente simulado por inteligência artificial
+Parâmetros da intervenção (distância, intensidade, forma e conteúdo)
+Sujeito suposto saber
+Forma e conteúdo
+Retificação subjetiva
+Símbolo
+Teoria como escudo
+Antihermenêutica
+Aqui e agora
+Autonomia do paciente
+Congruência
+DSM
+Espelhamento
+Objetivos da terapia
+Pergunta aberta e pergunta fechada
+Pragmatismo (Allos)
+Quatro discursos de Lacan
+Ruptura e reparo da aliança
+Unilateralidade
+Análise funcional
+Complexo
+Comportamento clinicamente relevante
+Conferência da interpretação
+Conhecimento e compreensão
+Discurso pronto
+Efeito Hawthorne
+Empirismo colaborativo
+Ensaio clínico randomizado
+Expectativas sobre a terapia
+Inconsciente (Allos)
+Método comparativo
+Pensamento automático
+Plantão psicológico
+Projeção
+Psicoeducação implícita e explícita
+Timing da intervenção
+Anamnese
+Apontamento de contradição
+Caso Glória
+Efeito do terapeuta
+Entonação e pausa
+Esquema do pente
+Estrutura como segunda natureza
+Função sentimento
+Gancho clínico
+Intenção do autor
+Melhor evidência disponível
+Método filológico
+Preferências do paciente
+Protocolos clínicos
+Racionalização
+Responsabilização do terapeuta
+Session Rating Scale
+Significante mestre
+Tamanho de efeito
+Veredito do pássaro Dodô
+Amplificação
+Amplificação do contexto
+Antifragilidade
+Cadeira vazia
+Chave hermenêutica
+Construção de contexto
+Contrato terapêutico
+Critério de completude
+Cânone da atualidade
+Efeito placebo
+Encaminhamento
+Entrevistas preliminares
+Expectativas do paciente
+Fusão de horizontes
+Generalização
+Individuação
+Ironia clínica
+Leitmotiv
+Nomeação
+Psicologia transteórica
+Queixa e demanda
+Redução do contexto
+Repetição como pista
+Sigilo profissional
+Tempo clínico
+Teoria como defesa
+Transparência de hipóteses
+Viés da inação
+Viés de confirmação
+Vício da última fala
+Abandono do tratamento
+Aquecimento
+Argumento de autoridade
+Arquétipo
+Autorrevelação
+Avaliallos
+Cama de Procusto
+Complexo de Édipo
+Comunicação não verbal
+Concretude da intervenção
+Crença central
+Critérios de priorização
+Curva de melhora
+Demanda dirigida ao terapeuta
+Diagnóstico diferencial
+Dialética
+Dialética da pergunta e da resposta
+Elucidação
+Escolha de referencial teórico
+Esquema de círculos concêntricos
+Esquema do raio
+Esquiva
+Esquiva experiencial
+Explicitação do raciocínio
+Figura e fundo
+Flexibilidade psicológica
+Gravação de sessão
+Hipótese implícita
+Histericização do sujeito
+Inconsciente coletivo
+Intervenção como teste de hipótese
+Intervisão
+Introjeção
+Mapa de competências
+Metacomunicação
+Metáfora da tocha na caverna
+Metáfora do paciente
+Metáfora terapêutica
+Método dialético
+Nachträglichkeit
+Objetivo de aprendizagem
+Outcome Rating Scale
+Padrão de repetição
+Performance clínica
+Plataforma All_OS
+Primazia do fenômeno clínico
+Profecia autorrealizável
+Protointerpretação
+Psicologia baseada em processos
+Recalque
+Recorrência de traços do personagem
+Redução fenomenológica
+Repetição no discurso
+Setting terapêutico
+Silêncio terapêutico
+Tratamento por sugestão
+Violência da teoria contra os fatos
+## NOMES PRÓPRIOS NOS DADOS (freq>=3)
+Lacan 274
+Instagram 66
+Seminário 59
+Freud 57
+Você 45
+Porque 36
+Terapia 36
+Miller 33
+Deus 30
+Então 30
+Jacques Lacan 30
+Quando 29
+Como 25
+Trecho 25
+Paris 24
+Para 23
+Bruna 20
+Escritos 19
+Referências 19
+Google 17
+Talvez 17
+Odisseia 16
+Sartre 16
+Matheus 16
+Isso 15
+Brasil 15
+Sobre 13
+Zoom 13
+Grupo 13
+Mais 12
+Psicanálise 11
+Esse 11
+Paulo 11
+Essa 11
+Camus 11
+Mingau 10
+Batman 10
+Felipe 10
+Melanie Klein 10
+Amanda 10
+Lacaniando Fundamentos 9
+Fundamentos 9
+Homem 9
+Acho 9
+Julieta 9
+Botticelli 9
+Link 9
+Albert Camus 9
+Kindle 9
+Enem 9
+Nirvana 9
+Agora 8
+Enquanto 8
+Edição 8
+Bons 8
+Robert Peterson 8
+Strauss 8
+Reels 8
+Clarice 8
+Rafael 8
+Parece 7
+Deixa 7
+Édipo 7
+Lévi 7
+Zahar 7
+Romeu 7
+Judite 7
+Será 7
+Filosofia 7
+Pinterest 7
+Facebook 7
+Paulo Freire 7
+Música 6
+França 6
+Gregório 6
+Imagina 6
+Alain Miller 6
+Direção 6
+Carta Roubada 6
+Youtube 6
+Seminairo 6
+Mário 6
+Kevin 5
+Estruturas Clínicas 5
+Outro 5
+Desejo 5
+Seminários 5
+Jacques 5
+Também 5
+Vamos 5
+Dorô 5
+Adler 5
+Dora 5
+Estados Unidos 5
+Tratamento 5
+Sibili 5
+Harry Potter 5
+Clarice Lispector 5
+Literatura 5
+Fenomenologia 5
+Existencialismo 5
+Psicologia Escolar 5
+Comente 5
+Gabi 5
+Bloom 5
+Escreve 5
+Saber 4
+Qual 4
+Grafo 4
+Sexta 4
+Semanal 4
+Miami 4
+Estou 4
+Escola Freudiana 4
+Elisabeth Roudinesco 4
+Entre 4
+Dupin 4
+Lógica 4
+Beleza 4
+Sempre 4
+Bora 4
+Klein 4
+Mundo 4
+Antibes 4
+Lembrando 4
+Interpretação 4
+Sonhos 4
+Hoje 4
+Parte 4
+Seminario 4
+Kurt 4
+Encontro 4
+Mate 4
+Lacaniana 4
+Lacanês 4
+Édipo Rei 4
+Antígona 4
+Sófocles 4
+Silveira 4
+Psis 4
+Comenta 4
+Ninguém 4
+Inner Circle 4
+Sinto 4
+Hannah Arendt 4
+Peste 4
+Psicologia 4
+Netflix 4
+Volta Redonda 4
+Lucas 4
+James Bond 4
+Levy 4
+Howard Gossett 4
+Ricardo 4
+Michael Jackson 4
+Lara 4
+Como Você 4
+Barbie 4
+Depois 3
+Corte 3
+Soul 3
+Escola 3
+Outros 3
+Investigations 3
+Michele Roman 3
+Associação Psicanalítica 3
+Internacional 3
+Élisabeth Roudinesco 3
+Sneaky Snitch 3
+Ilíada 3
+Segunda 3
+Importa 3
+Estamos 3
+Sociedade Psicanalítica 3
+Sociedade Francesa 3
+Cara 3
+Sugiro 3
+Edgar Allan 3
+Quer 3
+Aponta 3
+Todos 3
+Eles 3
+Nesse 3
+Estudos 3
+Aula 3
+Alessandra 3
+Bruno 3
+Nolan 3
+Odisseu 3
+Soma 3
+Quem 3
+Repetição 3
+Psicose Ordinária 3
+Além 3
+Lobos 3
+Ratos 3
+Livro 3
+Giuseppina Zelenka 3
+Paixão 3
+Assim 3
+Quero 3
+Primeiro 3
+Gravado 3
+Interessados 3
+Fórum 3
+Tebana 3
+Colôno 3
+Falando 3
+Putz 3
+Ideal 3
+Amor 3
+Dadalto 3
+Beta Boechat 3
+Homens 3
+Existe 3
+Will 3
+Pode 3
+Fazer 3
+Arendt 3
+Byung 3
+Chul Han 3
+Simone 3
+Muitas 3
+Sísifo 3
+Continua 3
+Criar 3
+Kindle Unlimited 3
+Juiz 3
+Elisama Santos 3
+Casa 3
+Conexões 3
+Harvard 3
+Mirella 3
+Muri 3
+Jéssica 3
+Billion Years 3
+Differences 3
+Kruger 3
+Meyers 3
+Kant 3
+Marshall 3
+Granado 3
+Maslow 3
+Marina 3
+Nortz 3
+Oficina 3
+Raul 3
+Fazer Amanda 3

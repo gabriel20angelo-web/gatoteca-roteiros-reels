@@ -1,0 +1,177 @@
+{
+ "id": "ref-_edfran-DguW9QXBddt",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "_edfran",
+ "codigo": "DguW9QXBddt",
+ "url": "https://www.instagram.com/reel/DguW9QXBddt/",
+ "data": "2026-12-09",
+ "duracao_s": 55.4,
+ "palavras": 191,
+ "visualizacoes": 435,
+ "curtidas": 33,
+ "comentarios": 4,
+ "seguidores_perfil": 2406,
+ "razao": 0.1574,
+ "alcance": 0.1808,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "PSI",
+ "temas": [
+  "sonhos",
+  "inconsciente",
+  "defesas-psiquicas",
+  "psicanalise"
+ ],
+ "abordagens": [
+  "psicanalise"
+ ],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 4,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "sigmund-freud",
+   "papel": "base",
+   "nome": "Sigmund Freud"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "O vídeo explica por que pesadelos assustam mesmo que todo sonho seja desejo e ensina a olhar o sentimento do sonho em vez do seu significado.",
+ "tese": "O pesadelo não contradiz a teoria do desejo de Freud: é o desejo disfarçado, que só consegue aparecer assim.",
+ "crenca_contestada": "Se todo sonho é desejo, o pesadelo prova que Freud estava errado.",
+ "virada": "Diante da pergunta se Freud errou, o vídeo responde que não e passa a explicar o pesadelo como desejo disfarçado.",
+ "exemplo_central": "o pesadelo das 3 da manhã, com coração acelerado e perseguição",
+ "forma_central": "POS-3 | O pesadelo mostra medo na superfície e esconde um desejo que a mente não deixa aparecer.",
+ "conceitos": [
+  "desejo-disfarçado",
+  "pesadelo",
+  "deformacao-onirica"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 6.8,
+   "texto": "Se todo sonho é desejo, por que os pesadelos te fazem sentir medo?",
+   "resumo": "Abre com a dúvida de como pesadelos geram medo se todo sonho for desejo.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PROM",
+   "ini": 6.8,
+   "fim": 27.7,
+   "texto": "Essa aqui é a parte 2 de um vídeo que eu já gravei, se você quiser ficar por dentro, dá uma olhada aí no meu perfil. Lá eu expliquei a teoria, e aqui é o que fazer quando isso acontece.",
+   "resumo": "Avisa que é continuação de outro vídeo, onde a teoria foi explicada, e que aqui o foco é o que fazer diante disso.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CENA",
+   "ini": 27.7,
+   "fim": 36.6,
+   "texto": "Ninguém deseja acordar às 3 da manhã, coração acelerado, sensação de estar sendo perseguido, caindo sem chão.",
+   "resumo": "Pinta a cena de acordar de madrugada assustado, com perseguição e queda.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 4,
+   "b": "TESE",
+   "ini": 36.6,
+   "fim": 44.0,
+   "texto": "Então Freud estava errado? Não. E é aí que começa a ficar mais interessante. Para",
+   "resumo": "Pergunta se Freud errou e responde que não, deixando a explicação para o bloco seguinte.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 44.0,
+   "fim": 58.6,
+   "texto": "Freud, em interpretação do sonho, o pesadelo não é o desejo, ele é o desejo disfarçado. O desejo até tenta aparecer, mas a sua mente não deixa.",
+   "resumo": "Explica que o desejo tenta surgir no pesadelo, mas a mente o barra e o deforma.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "APLIC",
+   "ini": 58.6,
+   "fim": 81.2,
+   "texto": "Então da próxima vez não tenta buscar o significado do sonho ou do pesadelo. Busca tentar responder uma pergunta. Qual foi o sentimento? Medo, vergonha, raiva, a perseguição, a perda, a queda, a cena pode até mudar, mas a pista é o sentimento. Então",
+   "resumo": "Orienta a deixar de caçar o significado e a perguntar qual foi o sentimento, pois a cena varia e o afeto é a pista.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "SINT",
+   "ini": 81.2,
+   "fim": 91.6,
+   "texto": "o pesadelo não é o contrário do desejo, é o desejo tentando aparecer do único jeito que ele conseguiu.",
+   "resumo": "Fecha dizendo que o pesadelo é o desejo aparecendo do único modo possível.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "CTA",
+   "ini": 91.6,
+   "fim": 100.0,
+   "texto": "Me conta aí, qual o pesadelo que vive te perseguindo e que você não aguenta mais?",
+   "resumo": "Convida o público a contar qual pesadelo se repete.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "if you / HOW ARE / realize / this is / REALLY? / IT'S / ALLIN / YOUR HEAD / WHERE / EXIT",
+ "gancho_fala": "Se todo sonho é desejo, por que os pesadelos te fazem sentir medo?",
+ "legenda": {
+  "texto": "Freud dizia que até o pesadelo é um desejo, só que um desejo que a gente não quer\nadmitir.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Freud dizia que até o pesadelo é um desejo, só que um desejo que a gente não quer"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "admitir."
+   }
+  ],
+  "acrescenta": "Resume a ideia do vídeo em forma de frase, sem somar conteúdo novo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicanalise"
+ ]
+}

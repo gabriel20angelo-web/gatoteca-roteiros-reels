@@ -1,0 +1,164 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-CtMYWk8M3Jd",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "CtMYWk8M3Jd",
+ "url": "https://www.instagram.com/reel/CtMYWk8M3Jd/",
+ "data": "2023-06-07",
+ "duracao_s": 96.4,
+ "palavras": 276,
+ "visualizacoes": 23188,
+ "curtidas": 1813,
+ "comentarios": 59,
+ "seguidores_perfil": 55000,
+ "razao": 1.0209,
+ "alcance": 0.4216,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "autocobranca",
+  "profissao-do-psicologo",
+  "comparacao-e-felicidade",
+  "tecnologia-e-vida-digital"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "ordem_alerta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": "psicólogo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga lembra colegas de que a internet faz parecer que sabemos pouco, mas cada um tem seu conhecimento.",
+ "tese": "Não tem como saber tudo sobre tudo, então não se cobre por saberes desnecessários.",
+ "crenca_contestada": "Que o psicólogo deveria dominar todo o conhecimento que vê circulando na internet.",
+ "virada": null,
+ "exemplo_central": "ela sabe pouco de TCC, mas muito de autoterapia",
+ "forma_central": "OPO-3 | Sempre haverá quem saiba mais em algo, mas o que cada um sabe também vale.",
+ "conceitos": [
+  "autocobranca",
+  "comparacao"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 6.5,
+   "texto": "Querido colega psi, coloca uma coisinha na sua cabeça. Não tem como a gente saber tudo sobre tudo.",
+   "resumo": "Afirma que ninguém sabe tudo sobre tudo.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 6.5,
+   "fim": 25.4,
+   "texto": "A internet, ela traz pra gente, às vezes, a sensação de que nós somos muito burros, que a gente sabe muito pouco, por exemplo, sobre a nossa profissão. Por que que, às vezes, essa sensação surge? Porque a gente vê aqui na internet pessoas que têm um conhecimento muito diferente do nosso. Então,",
+   "resumo": "Explica que a internet cria a sensação de saber pouco ao expor conhecimentos diferentes.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "EXEM",
+   "ini": 25.4,
+   "fim": 46.7,
+   "texto": "eu vejo, por exemplo, colegas que dominam muito outras abordagens, como, por exemplo, a TCC. Que eu sei muito pouco, até porque praticamente não tive nada de TCC na minha graduação. Mas, em contrapartida, eu me esqueço que eu sei muito sobre essa autoterapia. E eu tenho conhecimento que, muitas vezes, esses outros colegas profissionais não vão ter.",
+   "resumo": "Dá o exemplo de saber pouco de TCC e muito de autoterapia.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "PONTE",
+   "ini": 46.7,
+   "fim": 83.3,
+   "texto": "E aí, o que é importante a gente se lembrar? Que a psicologia é muito vasta. E é justamente por isso que a gente escolhe abordagens e públicos-alvos pra gente trabalhar. Pra que a gente possa se aprofundar em um determinado aspecto. Mas, ainda assim, não tem como a gente saber tudo o que todo mundo sabe. Porque cada um constrói o seu conhecimento com base nas suas próprias experiências. Pode ser que tenha um colega que tenha feito a mesma graduação e a mesma pós-graduação que eu. E vá ter um arcabouço de conhecimento muito diferente do meu.",
+   "resumo": "Lembra que a psicologia é vasta e que cada um constrói saber pela experiência.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "APLIC",
+   "ini": 83.3,
+   "fim": 100.0,
+   "texto": "Então, não se cobre pra saber coisas que talvez nem sejam necessárias que você saiba. Se responsabilize, vá atrás de buscar estudar e aprender sobre aquilo que realmente faz sentido. Que é necessário, que você tenha interesse. Mas, não se cobre para saber tudo sobre tudo.",
+   "resumo": "Aconselha estudar só o que faz sentido e interessa, sem se cobrar por tudo.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "querido colega psi",
+ "gancho_fala": "Querido colega psi, coloca uma coisinha na sua cabeça.",
+ "legenda": {
+  "texto": "A internet ajuda a gente perceber nossas falhas e descobrir que conhecimentos precisamos aprimorar mais, mas se não tomarmos cuidado começaremos a nos cobrar pra saber coisas que talvez nem sejam necessárias ou importantes. Já parou pra pensar sobre isso? 💭\n.\n.\n.\n.\n.\n.\n\n#psicologia #psicologiaclinica #psicoterapia #psicologiaonline #psicoterapiaonline #psiqueempreende #digitalizapsi #marketingparapsicologos #psicologiaporamor",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "A internet ajuda a gente perceber nossas falhas e descobrir que conhecimentos precisamos aprimorar mais, mas se não tomarmos cuidado começaremos a nos cobrar pra saber coisas que talvez nem sejam necessárias ou importantes. Já parou pra pensar sobre isso? 💭"
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "."
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicologia #psicologiaclinica #psicoterapia #psicologiaonline #psicoterapiaonline #psiqueempreende #digitalizapsi #marketingparapsicologos #psicologiaporamor"
+   }
+  ],
+  "acrescenta": "Alerta que a internet mostra lacunas, mas pode gerar cobrança por saberes dispensáveis.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "tcc"
+ ]
+}

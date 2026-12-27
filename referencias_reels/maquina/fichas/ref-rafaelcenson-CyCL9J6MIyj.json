@@ -1,0 +1,121 @@
+{
+ "id": "ref-rafaelcenson-CyCL9J6MIyj",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "CyCL9J6MIyj",
+ "url": "https://www.instagram.com/reel/CyCL9J6MIyj/",
+ "data": "2023-10-05",
+ "duracao_s": 58.7,
+ "palavras": 128,
+ "visualizacoes": 2226,
+ "curtidas": 58,
+ "comentarios": 4,
+ "seguidores_perfil": 192000,
+ "razao": 0.1435,
+ "alcance": 0.0116,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [
+  "consumo-e-propaganda",
+  "escrita-e-oficio-do-conteudo"
+ ],
+ "abordagens": [
+  "psicologia-cognitiva"
+ ],
+ "formato": "AUL",
+ "gancho_tipo": "dentro_da_cena",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "daniel-kahneman",
+   "papel": "citado",
+   "trecho": "propaganda só começa a ganhar um estatuto de ciência acadêmica depois do Daniel Kahneman",
+   "nome": "Daniel Kahneman"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Explica por que trabalhar com propaganda é difícil: é preciso juntar ciência do comportamento, texto persuasivo e imagem.",
+ "tese": "Propaganda exige três saberes distintos: ciência do comportamento, linguagem da persuasão escrita e audiovisual, e isso a torna uma profissão difícil.",
+ "crenca_contestada": "Que entender o comportamento humano basta para fazer propaganda.",
+ "virada": "Depois de situar a origem científica da área, o vídeo diz que o problema é que a ciência é só uma das três peças.",
+ "exemplo_central": "Kahneman e Tversky como marco que deu estatuto científico à propaganda",
+ "forma_central": "OPO-4 | Entender o comportamento, escrever para persuadir e usar imagem parecem a mesma coisa, mas são três habilidades diferentes.",
+ "conceitos": [
+  "persuasão",
+  "comportamento-do-consumidor"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MEC",
+   "ini": 0.0,
+   "fim": 44.5,
+   "texto": "A confusão que acontece na propaganda é porque a propaganda só começa a ganhar um estatuto de ciência acadêmica, depois do Daniel Kahneman, você tinha algumas tentativas no passado, mas nada institucionalizado de ter curso disso, então é ele e o Amos Tiverso que nos anos 60 e 70 que torna a coisa um pouco mais científica,",
+   "resumo": "Situa o nascimento da propaganda como campo acadêmico na obra de Kahneman e Tversky, nas décadas de 60 e 70.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "DIST",
+   "ini": 44.5,
+   "fim": 82.0,
+   "texto": "mas o grande problema da propaganda é que entender o comportamento pela via científica é uma coisa, entender como que você usa a linguagem da persuasão, a parte escrita mesmo é outra e botar o audiovisual, as imagens e tal junto com essas três coisas é uma outra",
+   "resumo": "Separa três competências: estudo científico do comportamento, escrita persuasiva e produção audiovisual.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 82.0,
+   "fim": 100.0,
+   "texto": "então não é uma profissão fácil, mas é uma profissão para quem tem curiosidade dessas três coisas e quer ganhar dinheiro com isso",
+   "resumo": "Conclui que a profissão é exigente e serve a quem curte essas três frentes e quer render dinheiro.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "a confusao que acontece na / propaganda",
+ "gancho_fala": "A confusão que acontece na propaganda é porque a propaganda só começa a ganhar um estatuto de ciência acadêmica, depois do Daniel Kahneman, você tinha algumas tentativas no passado, mas nada institucionalizado de ter curso disso, então é ele e o Amos Tiverso que nos anos 60 e 70 que torna a coisa um pouco mais científica, mas o grande problema da propaganda é que entender o comportamento pela via científica é uma coisa, entender como que você usa a linguagem da persuasão, a parte escrita mesmo é outra e botar o audiovisual, as imagens e tal junto com essas três coisas é uma outra então não é uma profissão fácil, mas é uma profissão para quem tem curiosidade dessas três coisas e quer ganhar dinheiro com isso",
+ "legenda": {
+  "texto": "Entender o comportamento humano é uma coisa. Aprender a escrever para mudar esse comportamento e outra.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Entender o comportamento humano é uma coisa. Aprender a escrever para mudar esse comportamento e outra."
+   }
+  ],
+  "acrescenta": "Resume a distinção do vídeo entre entender o comportamento e escrever para mudá-lo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "psicologia-cognitiva"
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "id": "ref-nataliadadaltopsi-DfNCJ2-KA5E",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DfNCJ2-KA5E",
+ "url": "https://www.instagram.com/reel/DfNCJ2-KA5E/",
+ "data": "2026-11-01",
+ "duracao_s": 64.7,
+ "palavras": 175,
+ "visualizacoes": 73912,
+ "curtidas": 1133,
+ "comentarios": 20,
+ "seguidores_perfil": 457000,
+ "razao": 1.7397,
+ "alcance": 0.1617,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "amor-e-paixao",
+  "apego-e-dependencia-afetiva",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "REA",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Comenta um post viral para dizer que quem se acostumou com instabilidade confunde paz com falta de amor, mas que tranquilidade sozinha também não basta.",
+ "tese": "Um homem bom e tranquilo não obriga ninguém a se relacionar; o amor precisa de calma, mas também de desejo, conexão e reciprocidade.",
+ "crenca_contestada": "Que a pessoa deve ficar com quem é bom e tranquilo mesmo sem sentir nada.",
+ "virada": "Passa de explicar por que a calma parece estranha a quem vem de relações instáveis para afirmar que ela não basta sem sentimento.",
+ "exemplo_central": "o homem bom e tranquilo que oferece paz",
+ "forma_central": "OPO-3 | A tranquilidade vale, mas sem desejo e conexão não basta para escolher alguém.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "MOSTRA",
+   "ini": 0.0,
+   "fim": 10.9,
+   "texto": "Esse post aqui viralizou lá na rede vizinha e eu tenho uma opinião meio polêmica pra falar sobre isso. Quando",
+   "resumo": "Abre apresentando um post viral e avisando que dará uma opinião polêmica.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 10.9,
+   "fim": 36.6,
+   "texto": "a gente se acostuma com relações instáveis, a gente pode acabar associando ansiedade, insegurança, o medo de perder alguém ao amor. Por isso, quando você encontra um homem bom, que oferece uma tranquilidade, pode até parecer estranho no começo, porque você não tá acostumado. Mas",
+   "resumo": "Explica que o hábito de relações instáveis faz associar ansiedade e medo de perder ao amor, então a paz parece estranha.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 36.6,
+   "fim": 60.6,
+   "texto": "existe um outro lado disso. Um homem ser bom, ser tranquilo, não significa que você precisa se relacionar com ele, senão existe sentimento. Você também tem o direito de sentir desejo, admiração, paixão e vontade de estar com quem você escolheu. É",
+   "resumo": "Vira ao dizer que ser bom não obriga ninguém a ficar, pois também se tem direito a desejo e paixão.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "RESS",
+   "ini": 60.6,
+   "fim": 80.0,
+   "texto": "claro que o relacionamento não precisa ser uma montanha russa, cheia de instabilidades, mas também não deve ser uma escolha feita apenas por conveniência ou segurança. Apenas porque o outro gosta de você.",
+   "resumo": "Ressalva que o amor não precisa ser montanha-russa nem escolha por conveniência ou segurança.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 80.0,
+   "fim": 90.9,
+   "texto": "Você merece viver um amor tranquilo, um amor com paz, com calmaria, mas também com conexão e com reciprocidade. Se",
+   "resumo": "Defende um amor com paz, conexão e reciprocidade.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 6,
+   "b": "CTA",
+   "ini": 90.9,
+   "fim": 100.0,
+   "texto": "você quer as técnicas da psicologia pra ter um relacionamento saudável, já me segue aqui.",
+   "resumo": "Convida a seguir para ver técnicas de relacionamento saudável.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Um dia voce vai conhecer um / cara bonzinho que vocenao / vai amar e voce vai pensar / empassaroresto davida / com elesoporisso.Emuito / importante que voce stop / thewedding / RELACAO / Ser obcecada pelo / parceiro nao é savdavel, / MAS nao sentir NADA / parceiro nao é saudavel, / tambem nao é! / cara bonzinho que voce nao / comeleso porisso.Emuito / the wedding",
+ "gancho_fala": "Esse post aqui viralizou lá na rede vizinha e eu tenho uma opinião meio polêmica pra falar sobre isso.",
+ "legenda": {
+  "texto": "Comenta TERAPIA para conhecer meu time especializado em relacionamentos amorosos com Psis de confiança e valores variados ❤️‍🩹 \n\nOu clica no link da bio @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Comenta TERAPIA para conhecer meu time especializado em relacionamentos amorosos com Psis de confiança e valores variados ❤️‍🩹"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Ou clica no link da bio @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": "Só convida a comentar TERAPIA para conhecer a equipe da clínica.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Comenta TERAPIA para conhecer meu time especializado em relacionamentos amorosos com Psis de confiança e valores variados ❤️‍🩹"
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

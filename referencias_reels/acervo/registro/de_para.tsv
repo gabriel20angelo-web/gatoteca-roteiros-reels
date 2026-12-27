@@ -1,0 +1,35 @@
+faceta	codigo	extenso	outro_codigo	definicao	fonte
+tema_v1	REL	relacionamento amoroso		Namoro, casamento, término, ciúme, desejo no casal.	categorias/CATEGORIAS.md
+tema_v1	AUT	autoestima, autocrítica e amor-próprio		Como a pessoa se vê, se cobra e se trata.	categorias/CATEGORIAS.md
+tema_v1	EMO	sofrimento emocional		Ansiedade, ressentimento, dor, luto, silêncio, perdão.	categorias/CATEGORIAS.md
+tema_v1	FAM	família, pais e filhos		Relação com pais, criação, herança familiar.	categorias/CATEGORIAS.md
+tema_v1	MEN	funcionamento da mente e comportamento		Autossabotagem, vieses, hábitos, mecanismos psicológicos gerais.	categorias/CATEGORIAS.md
+tema_v1	PSI	sonhos e teoria psicanalítica		Sonhos, conceitos e história da psicanálise.	categorias/CATEGORIAS.md
+tema_v1	VID	sentido da vida, amadurecimento e bem-estar		Desejo, escolhas, tempo, comparação de vida, felicidade.	categorias/CATEGORIAS.md
+tema_v1	LIM	relações em geral, limites e conflito		Amizade e relações não amorosas, limites, gente que faz mal.	categorias/CATEGORIAS.md
+tema_v1	CLI	profissão e clínica do psicólogo		Formação, carreira, ética e divulgação do psicólogo.	categorias/CATEGORIAS.md
+tema_v1	TER	terapia para o paciente		O que esperar da terapia, como ela funciona para quem faz.	categorias/CATEGORIAS.md
+tema_v1	TRA	transtornos e diagnósticos		Quadros clínicos, sintomas e diagnósticos.	categorias/CATEGORIAS.md
+tema_v1	TEC	tecnologia, redes sociais e vida digital		Redes, IA, internet, criação de conteúdo.	categorias/CATEGORIAS.md
+tema_v1	SOC	sociedade, política, gênero e cultura		Consumo, gosto, gênero, classe, cultura e propaganda como fenômeno social.	categorias/CATEGORIAS.md
+tema_v1	OUT	outro		O que não cabe nos demais (ex.: ofício de escrita e marketing, vlog, publi).	categorias/CATEGORIAS.md
+formato_v1	EXP	explicação de conceito ou mecanismo		Explica como algo funciona ou o que um conceito quer dizer.	categorias/CATEGORIAS.md
+formato_v1	CON	conselho ou reflexão em fala direta		Uma frase-tese desenvolvida falando para a câmera.	categorias/CATEGORIAS.md
+formato_v1	POL	opinião que contesta crença comum		Polêmica ou correção de senso comum.	categorias/CATEGORIAS.md
+formato_v1	LIS	lista, ranking ou pares		Itens enumerados (ex.: sinais, dicas, tóxico x saudável).	categorias/CATEGORIAS.md
+formato_v1	ANA	analogia, metáfora ou demonstração		Imagem, objeto ou desenho que carrega a ideia.	categorias/CATEGORIAS.md
+formato_v1	REF	obra ou citação comentada		Livro, filme, série ou frase de autor como ponto de partida.	categorias/CATEGORIAS.md
+formato_v1	HIS	história pessoal ou trajetória		Relato do que aconteceu com quem fala ou com alguém.	categorias/CATEGORIAS.md
+formato_v1	ENC	encenação ou esquete roteirizada		Personagens, cena montada, narrativa encenada.	categorias/CATEGORIAS.md
+formato_v1	QUI	quiz ou jogo de perguntas		Perguntas para o espectador responder.	categorias/CATEGORIAS.md
+formato_v1	REA	reação a post, notícia ou vídeo		Comenta material de terceiros.	categorias/CATEGORIAS.md
+formato_v1	RES	resposta a pergunta de seguidor		Parte de uma pergunta recebida.	categorias/CATEGORIAS.md
+formato_v1	AUL	trecho de aula, podcast ou conversa		Recorte de conversa ou aula mais longa.	categorias/CATEGORIAS.md
+formato_v1	TUT	tutorial ou dicas de ferramenta		Passo a passo, ferramenta ou produto.	categorias/CATEGORIAS.md
+gancho_tipo_v1	pergunta	pergunta	P	Abre com uma pergunta.	categorias/CATEGORIAS.md + maquina/scripts/montar_ficha.py
+gancho_tipo_v1	afirmacao_forte	afirmação forte	F	Tese, frase contraintuitiva ou polêmica.	categorias/CATEGORIAS.md + maquina/scripts/montar_ficha.py
+gancho_tipo_v1	identificacao	identificação	I	"Sabe quando", "você que", cena comum.	categorias/CATEGORIAS.md + maquina/scripts/montar_ficha.py
+gancho_tipo_v1	promessa	promessa	R	Lista, truque, "vou te explicar".	categorias/CATEGORIAS.md + maquina/scripts/montar_ficha.py
+gancho_tipo_v1	ordem_alerta	ordem, alerta ou convite	O	"Pare de", "você precisa", "faça o teste".	categorias/CATEGORIAS.md + maquina/scripts/montar_ficha.py
+gancho_tipo_v1	dentro_da_cena	começa dentro da cena	C	Encenação, história ou vídeo já em andamento.	categorias/CATEGORIAS.md + maquina/scripts/montar_ficha.py
+gancho_tipo_v1	referencia	referência	A	Autor, conceito, frase, notícia ou fato histórico.	categorias/CATEGORIAS.md + maquina/scripts/montar_ficha.py

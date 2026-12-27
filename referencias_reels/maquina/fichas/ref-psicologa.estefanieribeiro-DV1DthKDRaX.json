@@ -1,0 +1,174 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-DV1DthKDRaX",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "DV1DthKDRaX",
+ "url": "https://www.instagram.com/reel/DV1DthKDRaX/",
+ "data": "2026-03-13",
+ "duracao_s": 168.0,
+ "palavras": 484,
+ "visualizacoes": 17672,
+ "curtidas": 377,
+ "comentarios": 13,
+ "seguidores_perfil": 55000,
+ "razao": 0.778,
+ "alcance": 0.3213,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "tecnologia-e-vida-digital",
+  "desejo-e-escolhas",
+  "fenomenologia-e-existencialismo"
+ ],
+ "abordagens": [
+  "fenomenologia"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 2,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Mostra com exemplos de música, filmes e livros que a abundância infinita paralisa e esvazia, e que escolher menos pode fazer sentir mais.",
+ "tese": "Ter tudo disponível o tempo todo não nos deixa mais livres: gera paralisia, tira atrito e diminui o desejo, e limitar as escolhas pode devolver sentido.",
+ "crenca_contestada": "Mais opções disponíveis significam mais liberdade e mais satisfação.",
+ "virada": "Do elogio do acesso a tudo para a ressalva de que isso é privilégio, mas também pode ser uma maldição silenciosa.",
+ "exemplo_central": "os poucos CDs da adolescência contra milhões de músicas no streaming",
+ "forma_central": "LIG-1 | o excesso de opções gera paralisia e enfraquece o desejo",
+ "conceitos": [
+  "paralisia-da-escolha",
+  "angustia",
+  "atrito"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 13.0,
+   "texto": "A gente está vivendo uma era em que tudo está disponível. Não só as pessoas estão disponíveis o tempo todo através do aplicativo de mensagem, ou a gente acha que deveriam estar, né? Mas também os filmes, os livros, a arte, toda a produção humana está a um cliquezinho ali de distância. E ao mesmo tempo que isso é incrível, é também esmagador.",
+   "resumo": "Apresenta a era da disponibilidade total, que é incrível e esmagadora ao mesmo tempo.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "RELATO",
+   "ini": 13.0,
+   "fim": 27.5,
+   "texto": "Quando eu era adolescente, por exemplo, se eu quisesse ouvir uma música, eu escolhi ali entre os CDs que eu tinha, que eram poucos, limitados. Meu pai tinha mais, mas ele não deixava eu mexer. E exatamente por isso, nesse momento, essa experiência era tão significativa. Hoje eu pago para ter acesso a milhões de músicas no streaming, né? Mas eu acabo ouvindo sempre as mesmas playlists, os mesmos artistas. Então",
+   "resumo": "Conta da própria adolescência com poucos CDs, onde a limitação dava significado, contra a repetição no streaming.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 27.5,
+   "fim": 30.8,
+   "texto": "ter escolha infinita não deixa a gente mais livre. Pelo contrário, às vezes gera paralisia. Quem",
+   "resumo": "Afirma que escolha infinita paralisa em vez de libertar.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "EXEM",
+   "ini": 30.8,
+   "fim": 49.2,
+   "texto": "nunca se pegou tanto tempo procurando um filme para assistir no streaming que acabou desistindo e não assistiu nada? Foi ver um Reels, um vídeo no YouTube. Hoje a gente também não escolhe mais um álbum, a gente não se compromete com uma obra, a gente não cria vínculo com aquele artista, com aquele diretor. Não tem mais também aquela capinha para a gente ver, o encarte para a gente folhear do CD. E isso não acontece só com a música, só com os filmes, com o cinema. Acontece",
+   "resumo": "Dá exemplos do filme que não se escolhe e da perda de vínculo com álbuns, artistas e obras.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "MEC",
+   "ini": 49.2,
+   "fim": 65.5,
+   "texto": "também com a leitura. A gente sabe que o Kindle hoje, o Kindle Unlimited, que é o ilimitado, ele existe, que bom que existe, mas não substitui a experiência de ir numa biblioteca, de escolher um livro, naquelas prateleiras ali empoeiradas, de pegar, de cheirar o livro. Então essa ausência de atrito nesse processo parece confortável, mas no fundo ela pode gerar também uma insatisfação. Porque quando tudo está disponível o tempo todo, às vezes o desejo diminui. E",
+   "resumo": "Estende ao livro: a ausência de atrito parece conforto mas pode gerar insatisfação e reduzir o desejo.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "ARG",
+   "ini": 65.5,
+   "fim": 89.3,
+   "texto": "talvez seja por isso também que os formatos antigos, o analógico esteja voltando, esteja tão em alta também. O vinil, a fita cassete, o livro físico. Não só por nostalgia, mas às vezes também por uma tentativa aí da gente recuperar alguma coisa que se perdeu. Essa sensação de possuir, de pertencer, de escolher, de limitar também essas escolhas. E curiosamente, são os mais jovens que têm liderado aí esse movimento. Gente que às vezes nem viveu essa época, mas que sente uma necessidade de acessar as coisas dessa forma. Porque a gente não foi feito para carregar toda a história da humanidade no nosso bolso, nem para estarmos disponíveis também o tempo inteiro. Óbvio",
+   "resumo": "Interpreta a volta do vinil, da fita e do livro físico como tentativa de recuperar posse, escolha e limite.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "RESS",
+   "ini": 89.3,
+   "fim": 96.7,
+   "texto": "que isso é sim um privilégio. Não estou dizendo aqui que sou saudosista e que gostaria de voltar para essa época. Mas eu acho que ao mesmo tempo também pode ser uma maldição aí silenciosa. Então",
+   "resumo": "Faz a ressalva de que o acesso é privilégio e que não é saudosismo.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "SINT",
+   "ini": 96.7,
+   "fim": 100.0,
+   "texto": "talvez desacelerar, limitar, escolher menos, seja uma forma de voltar a sentir um pouco mais.",
+   "resumo": "Fecha sugerindo que desacelerar e escolher menos devolve a capacidade de sentir.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "14:53 / Apps / OBTER / ABRIR / A gente esta vivendo uma",
+ "gancho_fala": "A gente está vivendo uma era em que tudo está disponível.",
+ "legenda": {
+  "texto": "Isso lembra um paradoxo discutido no existencialismo: liberdade demais também pode gerar angústia. Quanto mais possibilidades existem, mais difícil pode ser escolher, e maior parece o peso e a responsabilidade da decisão.\n\nTalvez por isso tanta gente esteja voltando ao vinil, aos livros físicos e a experiências mais limitadas.\n\nPorque, às vezes, ter menos opções torna a escolha mais simples e a experiência mais significativa.",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Isso lembra um paradoxo discutido no existencialismo: liberdade demais também pode gerar angústia. Quanto mais possibilidades existem, mais difícil pode ser escolher, e maior parece o peso e a responsabilidade da decisão."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Talvez por isso tanta gente esteja voltando ao vinil, aos livros físicos e a experiências mais limitadas."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Porque, às vezes, ter menos opções torna a escolha mais simples e a experiência mais significativa."
+   }
+  ],
+  "acrescenta": "Liga o tema ao existencialismo: liberdade demais gera angústia e peso da decisão.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "fenomenologia"
+ ]
+}

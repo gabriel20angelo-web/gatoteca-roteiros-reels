@@ -1,0 +1,24 @@
+acervo.sqlite
+*.construindo
+*.pkl
+*.log
+*.lock
+__pycache__/
+referencias_reels/maquina/cache/*
+!referencias_reels/maquina/cache/.gitkeep
+referencias_reels/maquina/pautas/*
+!referencias_reels/maquina/pautas/.gitkeep
+referencias_reels/maquina/sorteios_populacoes/
+producao/roteiros/_vicio_1712/sorteios_populacoes/
+_trabalho_tmp/
+.env
+# registros de uso: cada computador faz o seu
+referencias_reels/maquina/sorteios.tsv
+referencias_reels/maquina/*_usados*.tsv
+referencias_reels/maquina/chamadas.tsv
+referencias_reels/maquina/historico_*.jsonl
+referencias_reels/acervo/registro/consultas.jsonl
+producao/roteiros/_vicio_1712/SORTEIOS.tsv
+producao/roteiros/_vicio_1712/sorteios_tema_log.tsv
+# pedido gerado pelo escrever.py --salvar-prompt
+prompt.txt

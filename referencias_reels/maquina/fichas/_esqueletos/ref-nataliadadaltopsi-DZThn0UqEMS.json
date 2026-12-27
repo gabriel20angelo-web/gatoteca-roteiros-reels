@@ -1,0 +1,88 @@
+{
+ "id": "ref-nataliadadaltopsi-DZThn0UqEMS",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "DZThn0UqEMS",
+ "url": "https://www.instagram.com/reel/DZThn0UqEMS/",
+ "data": "2026-06-07",
+ "duracao_s": 30.4,
+ "palavras": 82,
+ "visualizacoes": 44990,
+ "curtidas": 667,
+ "comentarios": 28,
+ "seguidores_perfil": 457000,
+ "razao": 1.059,
+ "alcance": 0.0984,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [],
+ "abordagens": [],
+ "formato": "LIS",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "DIST",
+   "ini": 0.0,
+   "fim": 64.6,
+   "texto": "Ciúme saudável, você comunica claramente o que você sentiu. Por exemplo, quando você fez X, eu me senti Y e gostaria de Z. Tem conversa, tem limite, tem confiança e tem respeito à individualidade. Já o ciúme tóxico, existe controle, invasão, paranoia, necessidade de posse. Aqui existe briga e muitos desgastes no relacionamento.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "CTA",
+   "ini": 64.6,
+   "fim": 100.0,
+   "texto": "Se você quer aprender a tornar o seu ciúme tóxico para o ciúme saudável, comenta ciúme aqui embaixo que eu vou te mandar uma mensagem no direct. E já...",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": "Nada / ciume saudavel / ciume toxico / comunicacao",
+ "gancho_fala": "Ciúme saudável, você comunica claramente o que você sentiu.",
+ "legenda": {
+  "texto": "Existem técnicas da psicologia para você acabar com o ciúme excessivo e vou te ensinar cada uma delas ⬇️\n\nMe segue e comenta ciúme que vou te enviar o acesso pra minha aula gratuita ✅ @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Me segue e comenta ciúme que vou te enviar o acesso pra minha aula gratuita ✅ @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

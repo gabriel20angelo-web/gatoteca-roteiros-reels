@@ -1,0 +1,136 @@
+{
+ "id": "ref-byrebeccalopez_-DfBZ2mGxdvK",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DfBZ2mGxdvK",
+ "url": "https://www.instagram.com/reel/DfBZ2mGxdvK/",
+ "data": "2026-10-27",
+ "duracao_s": 37.1,
+ "palavras": 138,
+ "visualizacoes": 1430,
+ "curtidas": 3,
+ "comentarios": 2,
+ "seguidores_perfil": 271,
+ "razao": 0.7425,
+ "alcance": 5.2768,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "LIM",
+ "temas": [
+  "limites",
+  "conversa-dificil-no-casal"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Convence quem evita brigas de que o conflito faz parte do amadurecimento e que evitá-lo só o empurra para depois.",
+ "tese": "Fugir do conflito não o resolve, só o adia; aceitar o desconforto de discordar dá espaço para a relação continuar.",
+ "crenca_contestada": "Que estar em conflito é ruim e significa que a relação vai mal.",
+ "virada": "Passa de 'conflito é algo ruim' para 'conflito é o meio de entender diferenças e amadurecer'.",
+ "exemplo_central": null,
+ "forma_central": "OPO-1 | Fugir parece resolver o conflito, mas só o deixa para depois.",
+ "conceitos": [
+  "evitação",
+  "tolerância-ao-desconforto"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 10.9,
+   "texto": "Por que você não tenta parar de fugir dos conflitos e ver o que acontece? Eu",
+   "resumo": "Provoca com a pergunta sobre parar de fugir dos conflitos para ver o que acontece.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "RESS",
+   "ini": 10.9,
+   "fim": 42.0,
+   "texto": "sei, você não gosta de brigas, você não gosta de discussões, mas nem sempre. Estar em conflito significa algo ruim, tá? As pessoas são diferentes. Pra gente tentar entender essas diferenças, aprender e amadurecer, a gente precisa às vezes bater de frente.",
+   "resumo": "Reconhece a aversão a brigas, mas diz que diferenças pedem confronto para gerar aprendizado.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 42.0,
+   "fim": 61.6,
+   "texto": "Quando você foge de um conflito achando que você tá resolvendo aquele conflito, você só tá deixando o conflito pra depois. Ainda tá ali, aquilo não desapareceu. Aprenda",
+   "resumo": "Explica que evitar o conflito só o adia, pois ele continua existindo.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "APLIC",
+   "ini": 61.6,
+   "fim": 85.5,
+   "texto": "a lidar com o desconforto de alguém não concordar com você. Eu aceito o conflito e entendo que isso não é algo ruim, isso não significa que a minha relação está ruim.",
+   "resumo": "Recomenda tolerar a discordância alheia e não ler o conflito como sinal de relação ruim.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 85.5,
+   "fim": 100.0,
+   "texto": "Fazer isso dá espaço pra relação continuar. Agora, quando eu fico fugindo disso, só uma metropolitividade de não dar certo.",
+   "resumo": "Conclui que enfrentar mantém a relação viva e que fugir aumenta a chance de ela falhar.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Por que você não tenta parar de fugir dos conflitos e ver o que acontece?",
+ "legenda": {
+  "texto": "uma discussão não vai matar você, parece que vai, mas não vai❤️ \n#psicologia#autoconhecimento#reflexão#explore",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "uma discussão não vai matar você, parece que vai, mas não vai❤️"
+   },
+   {
+    "b": "TAGS",
+    "texto": "#psicologia#autoconhecimento#reflexão#explore"
+   }
+  ],
+  "acrescenta": "Tranquiliza o medo central: a discussão parece fatal, mas não é.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

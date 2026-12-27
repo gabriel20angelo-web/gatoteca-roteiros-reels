@@ -1,0 +1,158 @@
+{
+ "id": "ref-rafaelcenson-DfiVtpAyzTb",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DfiVtpAyzTb",
+ "url": "https://www.instagram.com/reel/DfiVtpAyzTb/",
+ "data": "2026-11-09",
+ "duracao_s": 155.3,
+ "palavras": 532,
+ "visualizacoes": 51920,
+ "curtidas": 3367,
+ "comentarios": 455,
+ "seguidores_perfil": 192000,
+ "razao": 3.3471,
+ "alcance": 0.2704,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [],
+ "abordagens": [],
+ "formato": "HIS",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 1,
+  "sociedade_ideias": 3
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 1.5,
+   "texto": "Você prefere vender pra homem ou pra mulher?",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "PERS",
+   "ini": 1.5,
+   "fim": 24.1,
+   "texto": "Esse é o Rafael. O Rafael começou escrevendo pra homens. Ele escrevia campanhas do tipo domine o seu mercado em 30 dias ou seu dinheiro de volta. Botava números grandes, não auditados. Milhares de depoimentos, não auditados. Uma foto triunfante de braços cruzados com uma aura super saiyajin latejando como se o público estivesse diante do deus do dinheiro. Auditado, mas contra a sua vontade. O Lucas vê algo assim, gosta do resultado prometido, se convence pelas provas e compra. O problema é que na semana que vem aparece um concorrente com domine o seu mercado em 15 dias ou seu dinheiro de volta. Droga. O Lucas começa a achar que ele deveria ter esperado por essa versão mais rápida. Esse",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 24.1,
+   "fim": 28.6,
+   "texto": "é o mercado dupla car. Não basta o homem vencer. Ele precisa ter certeza de que não existe outro homem vencendo mais rápido. Então",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "PERS",
+   "ini": 28.6,
+   "fim": 42.3,
+   "texto": "o Rafael tenta usar a mesma campanha pra vender pra mulheres. Ele era muito ingênuo nessa época. Então a Letícia lê destrua seus concorrentes em 30 dias. Mas o que essas pessoas fizeram pra mim? Ela decide investigar. Entra no Instagram dele, vai nos comentários, manda o perfil pras amigas. Alguém conhece esse cara? Uma responde, nossa, achei ele meio arrogante. E lá se foi uma venda. Lá se foram várias vendas. Esse",
+   "resumo": "",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "CONC",
+   "ini": 42.3,
+   "fim": 51.9,
+   "texto": "é o mercado da lupa. Não basta encontrar um motivo pra comprar, ela quer saber se existe algum motivo pra se arrepender. Então se homens e mulheres são diferentes e compram de formas diferentes, quais são as diferenças que fazem a diferença na hora de criar uma estratégia de marketing? Isso",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "RESS",
+   "ini": 51.9,
+   "fim": 70.3,
+   "texto": "não significa que todo mundo age assim 100% das vezes. Mas só porque algo não é verdade o tempo todo pra todo mundo significa que é falso e que não funciona? Você já viu alguma floricultura fechar no dia das mães só porque há mães que não gostam de flores? Quase ninguém no marketing tem coragem de dizer isso em voz alta. Só que tem um detalhe. Todos eles usam essas mesmas técnicas. O que é muito esquisito, já que estamos numa época que celebra diferenças, mas não gosta de quando você aponta quais são essas diferenças.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 7,
+   "b": "ARG",
+   "ini": 70.3,
+   "fim": 78.0,
+   "texto": "Se você é empresário, isso é terrível, porque significa que se você não entender essas diferenças, você está perdendo vendas sem perceber. Enquanto você continuar fingindo que essas diferenças não existem, as pessoas vão continuar agindo como se você não existisse.",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "PUBLI",
+   "ini": 78.0,
+   "fim": 98.7,
+   "texto": "Por isso eu vou nivelar o jogo. Na quinta-feira 12 de novembro, eu vou dar uma aula aberta e gratuita às 7 horas da noite. Marketing pra ele e marketing pra ela. Vamos olhar anúncios, pesquisas, exemplos de vários nichos diferentes e eu vou mostrar como na minha experiência ao longo desses últimos anos, eu abordei produtos tanto pra homens quanto pra mulheres e quais foram as diferenças significativas nesse processo. Sem transformar tendências em regras, sem estereótipos, mas sem fingir que essas diferenças não existem. Eu não vou te dizer o que é certo ou o que é errado. Eu vou te mostrar como e por que funciona. O",
+   "resumo": "",
+   "funcao": "vender",
+   "registro": "comercial"
+  },
+  {
+   "ordem": 9,
+   "b": "CTA",
+   "ini": 98.7,
+   "fim": 100.0,
+   "texto": "link do grupo tá na bio.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Você prefere vender pra homem ou pra mulher?",
+ "legenda": {
+  "texto": "Comente “aula” se você quiser participar da primeira e”vez em que eu vou fazer uma aula aberta do Copycraft, a minha mentoria de marketing.\n\nNesta quinta-feira, **12 de novembro**, vou dar uma aula aberta e 100% gratuita sobre um assunto que pode mudar bastante a maneira como vocês criam anúncios e conteúdos:\n\n**MARKETING PARA ELE E MARKETING PARA ELA**\n\nHomens e mulheres podem valorizar coisas diferentes, interpretar a mesma mensagem de maneiras diferentes e encontrar motivos diferentes para comprar — ou desistir da compra.\n\nE isso muda muito mais do que a cor de um anúncio.\n\nNa aula, vamos descobrir:\n\nPor que o mesmo produto pode despertar desejos completamente diferentes em homens e mulheres.\n\nComo usar competição, status, segurança, confiança e pertencimento na comunicação.\n\nO que pesquisas e anúncios históricos revelam sobre a psicologia de compra.\n\nComo identificar quando sua copy está afastando clientes sem você perceber.\n\nComo criar **duas versões da mesma oferta** para testar no Instagram já no dia seguinte.\n\nSem transformar tendências em regras. Sem fingir que diferenças não existem. E sem aquela brilhante estratégia de vender para mulheres pintando tudo de rosa.\n\nVamos estudar campanhas reais, psicologia do consumo e, principalmente, **como transformar essas ideias em decisões melhores de marketing.**\n\nA ideia é que vocês saiam da aula enxergando oportunidades de venda que antes passavam despercebidas.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Comente “aula” se você quiser participar da primeira e”vez em que eu vou fazer uma aula aberta do Copycraft, a minha mentoria de marketing."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

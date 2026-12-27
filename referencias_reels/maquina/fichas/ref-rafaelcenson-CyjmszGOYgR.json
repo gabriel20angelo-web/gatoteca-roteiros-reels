@@ -1,0 +1,120 @@
+{
+ "id": "ref-rafaelcenson-CyjmszGOYgR",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "CyjmszGOYgR",
+ "url": "https://www.instagram.com/reel/CyjmszGOYgR/",
+ "data": "2023-10-18",
+ "duracao_s": 62.7,
+ "palavras": 177,
+ "visualizacoes": 2939,
+ "curtidas": 90,
+ "comentarios": 4,
+ "seguidores_perfil": 192000,
+ "razao": 0.1895,
+ "alcance": 0.0153,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "AUT",
+ "temas": [
+  "sindrome-do-impostor",
+  "autocobranca"
+ ],
+ "abordagens": [
+  "autoajuda"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Argumenta que o sentimento de impostor aparece em todo mundo que tenta melhorar, então é sinal de ambição e não de fraude.",
+ "tese": "Sentir-se impostor é universal e indica que você está no caminho da maestria.",
+ "crenca_contestada": "Que sentir-se impostor significa não ser bom o bastante.",
+ "virada": "Conclui que o desconforto é bom sinal: mostra que você quer algo da vida.",
+ "exemplo_central": "o ator lendo o roteiro de um papel que acabou de começar",
+ "forma_central": "OPO-1 | sentir-se impostor não é prova de fraude, é sinal de estar no caminho",
+ "conceitos": [
+  "síndrome-do-impostor",
+  "maestria"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 10.7,
+   "texto": "Não é normal se sentir impostor ao tentar atuar num papel cujo roteiro você acabou de começar a ler?",
+   "resumo": "Pergunta se não é natural sentir-se impostor num papel cujo roteiro mal começou a ser lido.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 10.7,
+   "fim": 82.5,
+   "texto": "Por isso, todos nós que queremos fazer algo um pouco melhor do que a maioria, vamos nos sentir como impostores pelo simples fato de que vamos sempre nos sentir um pouco abaixo dos nossos objetivos. Isso é universal e nunca vai desaparecer completamente. Se é universal, todos nós somos impostores. Se todo mundo é impostor, ninguém é impostor. Ou paramos com esse negócio ou enlouquecemos juntos. Qualquer tentativa de fazer qualquer coisa da vida vai provocar esse sentimento porque agora você decidiu o caminho da maestria de uma área da sua vida. E isso não é maravilhoso? A maioria das pessoas aceita as coisas como estão e nem se importa em melhorarem qualquer coisa muito além da parte material. E muitas vezes nenhum dinheiro pode motivá-las. Sentir-se",
+   "resumo": "Defende que quem busca fazer melhor sempre sentirá distância do objetivo, e que, sendo universal, o rótulo perde sentido.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "VIRA",
+   "ini": 82.5,
+   "fim": 100.0,
+   "texto": "como impostor é então um sinal de que você está no caminho certo, que você quer alguma coisa da vida. Que essa coisa difícil não deveria ser nenhum mistério.",
+   "resumo": "Fecha lendo o sentimento como sinal de caminho certo e de querer algo da vida.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / DaSindromedoImpostor / Nao é normal se sentir impostor ao / tentar atuar num papel cujo roteiro / vocé acabou de comecar a ler?",
+ "gancho_fala": "Não é normal se sentir impostor ao tentar atuar num papel cujo roteiro você acabou de começar a ler?",
+ "legenda": {
+  "texto": "Link na bio e nos stories.\n\nSinta-se obrigado a compartilhar.\n\n(Por favor).",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Link na bio e nos stories."
+   },
+   {
+    "b": "CTA",
+    "texto": "Sinta-se obrigado a compartilhar."
+   },
+   {
+    "b": "CTA",
+    "texto": "(Por favor)."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "Link na bio e nos stories."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

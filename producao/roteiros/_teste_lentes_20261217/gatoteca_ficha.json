@@ -1,0 +1,159 @@
+{
+ "id": "ger-20261217-4",
+ "origem": "gerado",
+ "linha": "gatoteca",
+ "status": "rascunho",
+ "sorteio_id": "20261217-113709-dc23-L01",
+ "sementes": [
+  "obr-retrato-de-dorian-gray",
+  "ref-nathsalgadopsi-DZLZq5uvUp6"
+ ],
+ "ponte": "Dá para tomar lado na cena em que o Dorian pede que o quadro envelheça no lugar dele: ou ele é um vaidoso, ou é alguém com tanto medo de sentir falta que prefere não deixar nada virar passado.",
+ "forma_central": "ESP-1 — o quadro que envelhece no lugar dele é o medo de sentir saudade, não o amor pela própria beleza",
+ "tese": "O pedido do Dorian não é vaidade, é recusa da saudade: quem não deixa nada passar também não deixa nada pesar. A dor de sentir falta é o que marca que algo foi vivido, e fugir dela esvazia o que se vive.",
+ "crenca_contestada": "O Retrato de Dorian Gray é um livro sobre vaidade.",
+ "em_uma_frase": "Partindo da cena do pedido diante do retrato, o Reel toma o lado de que o Dorian tem medo de sentir falta, e quem fala se reconhece no hábito de guardar tudo em foto.",
+ "formato": "EXP",
+ "formato_motivo": "O dossiê traz uma fonte identificável (a obra, com menções no acervo) e uma tese (a saudade dói porque o que passou foi bom). Não há trecho verbatim com fonte para REF nem crença comum do acervo para POL; a obra serve de caso para explicar um mecanismo só, do começo ao fim.",
+ "publico": "leigo",
+ "tema_macro": "SOC",
+ "temas": [
+  "arte-literatura-e-cinema",
+  "tempo-e-envelhecimento",
+  "luto-e-perda"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "autores": [],
+ "obras": [],
+ "gancho_tipo": "dentro_da_cena",
+ "gancho_fala": "Um rapaz de vinte anos olha o próprio retrato, que acabou de ficar pronto, e pede em voz alta que o quadro envelheça no lugar dele.",
+ "gancho_tela": "Ele não era vaidoso",
+ "virada": "Quem fala para de ler porque se reconhece: fotografa tudo para não perder, e entende que é o mesmo pedido do Dorian.",
+ "exemplo_central": "o retrato que muda e fica trancado no alto da casa enquanto o rosto do Dorian não muda",
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CENA",
+   "texto": "Um rapaz de vinte anos olha o próprio retrato, que acabou de ficar pronto, e pede em voz alta que o quadro envelheça no lugar dele. Diz que daria a alma por isso.",
+   "resumo": "Abre no pedido diante da pintura terminada.",
+   "ini": 0.0,
+   "fim": 8.2,
+   "funcao": "gancho dentro da cena",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "TESE",
+   "texto": "Quase todo mundo lê O Retrato de Dorian Gray, do Oscar Wilde, como um livro sobre vaidade. Eu tomo outro lado. Esse pedido não é de quem se acha bonito. É de quem tem pavor de sentir falta.",
+   "resumo": "Contesta a leitura da vaidade e toma posição.",
+   "ini": 8.2,
+   "fim": 17.7,
+   "funcao": "posição contra a leitura comum",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "texto": "Repara no que acontece pouco antes. O Lord Henry, amigo do pintor, passa a tarde dizendo ao Dorian que a juventude acaba e que um dia ele vai olhar para trás e sentir falta de tudo. O Dorian não ouve um elogio. Ouve uma ameaça.",
+   "resumo": "Mostra a conversa que planta o medo antes do pedido.",
+   "ini": 17.7,
+   "fim": 28.9,
+   "funcao": "mecanismo da ideia única",
+   "registro": "explicativo"
+  },
+  {
+   "ordem": 4,
+   "b": "MEC",
+   "texto": "E o desejo nasce dali: se nada em mim muda, nada vira passado. E o que não vira passado nunca vai me fazer falta.",
+   "resumo": "Explica a lógica do desejo como fuga da perda.",
+   "ini": 28.9,
+   "fim": 34.8,
+   "funcao": "mecanismo da ideia única",
+   "registro": "explicativo"
+  },
+  {
+   "ordem": 5,
+   "b": "EXEM",
+   "texto": "Sem contar o final: o livro mostra o preço. O quadro começa a mudar, e cada coisa ruim que ele faz aparece na tela, não no rosto. Ele cobre o retrato com um pano e tranca no quarto do alto da casa. O rosto fica igual por anos. Só que, sem marca nenhuma, nada do que ele vive parece pesar.",
+   "resumo": "O retrato escondido carrega as marcas que o rosto não carrega.",
+   "ini": 34.8,
+   "fim": 49.8,
+   "funcao": "exemplo da obra no meio",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 6,
+   "b": "VIRA",
+   "texto": "E aqui eu tive que parar de ler, porque me reconheci. Eu fotografo tudo. Viagem, jantar, a última tarde de alguma coisa. Por muito tempo achei que era carinho com a memória. Lendo o Dorian, entendi que às vezes é o mesmo pedido dele: guardar o momento numa imagem para não ter que perder.",
+   "resumo": "Quem fala se vê no hábito de registrar tudo para não perder.",
+   "ini": 49.8,
+   "fim": 63.2,
+   "funcao": "virada confessional no meio",
+   "registro": "confessional"
+  },
+  {
+   "ordem": 7,
+   "b": "ARG",
+   "texto": "A saudade dói porque o que passou foi bom. Essa dor é a prova de que valeu. Quem foge dela, como o Dorian, foge junto da prova de que viveu alguma coisa.",
+   "resumo": "Liga a dor da falta ao valor do que foi vivido.",
+   "ini": 63.2,
+   "fim": 71.1,
+   "funcao": "posição",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 8,
+   "b": "ARG",
+   "texto": "Por isso eu não acho que ele seja um vaidoso que se deu mal. Acho que ele quis amar a vida sem pagar o preço de ver a vida passar. E isso está bem mais perto da gente do que a vaidade.",
+   "resumo": "Fecha a posição: o problema é recusar a passagem do tempo.",
+   "ini": 71.1,
+   "fim": 81.6,
+   "funcao": "posição",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 9,
+   "b": "RESS",
+   "texto": "É uma leitura minha, não a única. Dá para defender a vaidade, e o Lord Henry tem muita responsabilidade nisso. É nesse ponto que o livro deixa você escolher um lado.",
+   "resumo": "Admite a leitura contrária e abre o debate.",
+   "ini": 81.6,
+   "fim": 89.3,
+   "funcao": "ressalva e abertura para debate",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 10,
+   "b": "APLIC",
+   "texto": "Se você for ler, repara na cena do pedido, logo no começo, e marca onde o Dorian sente medo, não orgulho. E da próxima vez que pegar o celular para guardar um momento, pergunta antes: eu quero lembrar disso, ou quero não perder?",
+   "resumo": "Gesto de leitura e gesto do dia a dia para testar a ideia.",
+   "ini": 89.3,
+   "fim": 100.0,
+   "funcao": "fecho com gesto prático",
+   "registro": "conversa direta"
+  }
+ ],
+ "fontes": [
+  {
+   "id": "obr-retrato-de-dorian-gray",
+   "verbatim": "O Retrato de Dorian Gray"
+  },
+  {
+   "id": "ref-nathsalgadopsi-DZLZq5uvUp6",
+   "verbatim": "A saudade é agridoce e dói porque o que passou foi bom, e ela não acompanha a velocidade das mudanças."
+  }
+ ],
+ "legenda": {
+  "palavra_chave_125": "Dorian Gray",
+  "pergunta_de_busca": "O Retrato de Dorian Gray é sobre vaidade?",
+  "cta": "Comenta RETRATO que eu te mando a cena do pedido.",
+  "texto": "O Retrato de Dorian Gray é sobre vaidade? É a leitura mais comum do livro do Oscar Wilde, e eu quero tomar outro lado.\n\nLogo no começo, o Dorian olha o retrato que o amigo pintor acabou de terminar e pede que o quadro envelheça no lugar dele. Diz que daria a alma por isso. Pouco antes, o Lord Henry passou a tarde lembrando a ele que a juventude acaba e que um dia ele vai sentir falta de tudo. O Dorian escuta isso como ameaça, e o pedido nasce dali: se nada nele muda, nada vira passado, e o que não vira passado nunca faz falta.\n\nO livro mostra o preço sem precisar do final. O quadro muda, o rosto não. As marcas do que ele faz vão para a tela, e a tela vai para um quarto trancado. Sem marca nenhuma, nada do que ele vive parece pesar.\n\nEu me reconheci nisso. Fotografo tudo, e por muito tempo achei que era carinho com a memória. Às vezes é o mesmo pedido do Dorian: guardar o momento numa imagem para não ter que perder. A saudade dói porque o que passou foi bom, e essa dor é a prova de que valeu. Quem foge dela foge junto da prova de que viveu alguma coisa.\n\nÉ uma leitura minha, não a única. Dá para defender a vaidade, e o Lord Henry tem muita responsabilidade no que acontece. É nesse ponto que o livro deixa cada leitor escolher um lado, e é uma boa conversa para um clube de leitura.\n\nO que perguntar no encontro: o Dorian quer ser admirado ou quer não perder? A culpa é dele ou de quem plantou o medo? Dá para amar a vida sem aceitar que ela passa? E qual foi o último momento que você fotografou só para não ter que deixar ir?\n\nSe você ainda não leu o livro, a cena do pedido está logo nos primeiros capítulos e não estraga nada do resto. Vale ler devagar e marcar a frase em que o medo aparece, porque ela muda a leitura de tudo o que vem depois. Se já leu, me conta de que lado você fica: vaidade ou medo de sentir falta? Os dois têm argumento no texto, e a discussão fica melhor quando cada um traz o trecho que sustenta a sua escolha.\n\nComenta RETRATO que eu te mando a cena do pedido."
+ },
+ "palavras": 402,
+ "duracao_s": 140.6,
+ "checagens": {},
+ "modelo": "claude-opus-5-5",
+ "tokens_entrada": 0,
+ "tokens_saida": 0
+}

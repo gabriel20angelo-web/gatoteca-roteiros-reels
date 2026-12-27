@@ -1,0 +1,104 @@
+{
+ "id": "ref-nathsalgadopsi-DHlPSxlR91r",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DHlPSxlR91r",
+ "url": "https://www.instagram.com/reel/DHlPSxlR91r/",
+ "data": "2025-03-24",
+ "duracao_s": 98.9,
+ "palavras": 242,
+ "visualizacoes": 8682,
+ "curtidas": 303,
+ "comentarios": 25,
+ "seguidores_perfil": 28000,
+ "razao": 0.7242,
+ "alcance": 0.3101,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "sentido-da-vida",
+  "desejo-e-escolhas",
+  "sociedade-e-cultura"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 1,
+  "sociedade_ideias": 4
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Lista conselhos contraditórios dados aos jovens para mostrar que falta direção própria, não pressa.",
+ "tese": "Estamos mais atentos ao relógio do que à bússola: seguimos prazos alheios sem saber a direção para onde vamos.",
+ "crenca_contestada": "Que existe um roteiro certo de coisas a fazer em cada fase da vida.",
+ "virada": "Depois da enxurrada de conselhos que se contradizem, aponta que o problema é viver no prazo dos outros, sem direção.",
+ "exemplo_central": "a enxurrada de conselhos contraditórios para jovens",
+ "forma_central": "SEN-2 | Viver no prazo alheio é como olhar o relógio sem consultar a bússola.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CREN",
+   "ini": 0.0,
+   "fim": 79.8,
+   "texto": "A gente escuta muito que, quando você é jovem, você deveria viajar, ver o mundo, experienciar novas culturas, fazer um mochilão, conhecer a Europa, fazer um intercâmbio, mas também fica mais em casa, junta o seu dinheiro, investe o seu dinheiro, estude enquanto eles dormem, se arrisca, empreenda. Mas não corre muito risco, estabilidade é importante. Curte a sua família, cuida dos seus amigos, conheça pessoas novas, faça networking, porque ter contatos é tudo. Mas também saia, viva, se divirta, enche a cara. A vida é uma só, a gente tem que criar memórias. Mas também não beba tanto, cuidado com os excessos, vai lá um livro, e se exercita, cuida da sua saúde, beba água, faça musculação, acorda mais cedo. Mas também não seja chato, ninguém gosta de gente radical, Trabalhe muito, perca noites de sono, mas também não tenha um burnout, vai fazer terapia. Corre atrás dos seus sonhos, só em alto, só embaixo. Pensa na sua aposentadoria, se case, sossegue. Mas não tão jovem, aproveita a sua liberdade. Mas também não tenha filhos tão tarde. Compre uma casa, ou então aluga, falando que vale mais a pena. Aproveita a flexibilidade. Acho",
+   "resumo": "Empilha conselhos opostos sobre viajar ou juntar dinheiro, viver ou se cuidar, casar ou aproveitar, que se anulam entre si.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 79.8,
+   "fim": 100.0,
+   "texto": "que a verdade é que muitas vezes estamos muito mais atentos ao relógio do que à bússola. Porque temos nos concentrado mais em fazer as coisas num prazo que não é nosso, do que em saber de fato a direção para onde estamos nos movendo. Então, vamos lá.",
+   "resumo": "Conclui que o foco está em cumprir prazos que não são nossos, em vez de definir a direção.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "A gente escuta muito que, quando você é jovem, você deveria viajar, ver o mundo, experienciar novas culturas, fazer um mochilão, conhecer a Europa, fazer um intercâmbio, mas também fica mais em casa, junta o seu dinheiro, investe o seu dinheiro, estude enquanto eles dormem, se arrisca, empreenda.",
+ "legenda": {
+  "texto": "Pra viver uma vida carregada de sentido precisamos ter clareza do que queremos.\nQue possamos fazer nossas escolhas baseados no que é de fato importante e valioso para nós. 🤎",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Pra viver uma vida carregada de sentido precisamos ter clareza do que queremos."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Que possamos fazer nossas escolhas baseados no que é de fato importante e valioso para nós. 🤎"
+   }
+  ],
+  "acrescenta": "Liga a ideia a uma vida com sentido, que exige clareza do que se quer e escolhas pelo que importa.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

@@ -1,0 +1,146 @@
+{
+ "id": "ref-nathsalgadopsi-DcPNO_ovBMu",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "DcPNO_ovBMu",
+ "url": "https://www.instagram.com/reel/DcPNO_ovBMu/",
+ "data": "2026-08-19",
+ "duracao_s": 118.1,
+ "palavras": 363,
+ "visualizacoes": 10163,
+ "curtidas": 483,
+ "comentarios": 52,
+ "seguidores_perfil": 28000,
+ "razao": 0.8477,
+ "alcance": 0.363,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "termino-e-separacao",
+  "amor-e-paixao",
+  "sofrimento-emocional"
+ ],
+ "abordagens": [
+  "contextuais"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Usando um trecho de música, a psicóloga explica que o fim de uma relação não apaga sua capacidade de amar e ilustra a flexibilidade psicológica.",
+ "tese": "A capacidade de amar vem de você, não do outro, e continua sua depois que a relação acaba.",
+ "crenca_contestada": "Que, acabado o relacionamento, a pessoa perdeu a capacidade de amar e nunca mais sentirá o mesmo.",
+ "virada": "Depois de ler a letra, liga o trecho ao conceito de flexibilidade psicológica.",
+ "exemplo_central": "o trecho da música do Sorriso Maroto",
+ "forma_central": "OPO-1 | o amor não pertencia ao outro, era seu e segue com você",
+ "conceitos": [
+  "flexibilidade-psicológica"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 18.2,
+   "texto": "A sua capacidade de amar essa pessoa não veio dela, veio de você. E essa pessoa, esse relacionamento, foi só uma oportunidade de você expressar e experienciar esse amor. Às vezes, quando o relacionamento acaba, a gente olha pra trás e pensa, cara, eu nunca mais vou sentir isso por ninguém. Mas, eu não trouxe psicologia hoje, eu trouxe sorriso maroto pra te ensinar o seguinte. Sem",
+   "resumo": "Afirma que o amor sentido vem de quem ama e que a relação só deu ocasião para expressá-lo.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "CIT",
+   "ini": 18.2,
+   "fim": 30.0,
+   "texto": "mágoa e seguirei em paz, mas não vou dizer, não amarei nunca mais, pois um coração é sempre capaz de amar. E sim, quem escreveu isso foi o Bruno, do sorriso maroto, mas poderia ter sido escrito por Stephen Hayes, Skinner, Freud.",
+   "resumo": "Lê um trecho de música sobre voltar a amar e brinca que poderia ser assinado por teóricos famosos.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CONC",
+   "ini": 30.0,
+   "fim": 43.0,
+   "texto": "Mas é um trecho muito bom pra gente entender o que é flexibilidade psicológica na prática. Que é, é possível reconhecer que algo foi muito bom, sem precisar transformar isso em algo que dure pra sempre. Inclusive a dor, porque ela também não vai durar pra sempre. Você",
+   "resumo": "Usa o trecho para definir flexibilidade psicológica como reconhecer o que foi bom sem exigir que dure para sempre.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "VALID",
+   "ini": 43.0,
+   "fim": 73.3,
+   "texto": "é um ser que ama. Você é um ser que cria vínculo. Se foi bom, se foi divertido, se foi lindo, é porque você é bom, você é divertido, você é lindo. E é possível você sentir tudo isso de novo em outras relações. Quando uma relação termina, a gente de fato perde muita coisa. Mas não necessariamente você perdeu a sua capacidade de amar. Porque essa capacidade não veio do outro, ela veio de você. Porque essa relação acabou não significa que você perdeu quem você era dentro dela. A pessoa que amava, que cuidava, que se entregava, que fazia planos, continua existindo. E essa pessoa é você. E",
+   "resumo": "Reforça que as qualidades vividas na relação são da própria pessoa e continuam existindo após o fim.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 5,
+   "b": "DIST",
+   "ini": 73.3,
+   "fim": 87.9,
+   "texto": "quando a gente tá falando de flexibilidade psicológica, não é sobre você se convencer de que essa relação não foi importante. Ou de que você não tá sentindo falta dessa pessoa. É você conseguir sustentar duas coisas ao mesmo tempo. Que é, isso foi muito importante pra mim, e ainda assim, acabou. Mas",
+   "resumo": "Esclarece que a flexibilidade não nega a importância nem a saudade, mas sustenta duas verdades juntas.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "SINT",
+   "ini": 87.9,
+   "fim": 100.0,
+   "texto": "o amor que você sentiu, continua sendo seu também. E aí quando você estiver lá no seu pagodinho, com a sua cervejinha e a outra mão aqui no coração cantando essa música. Eu espero que você lembre de mim, tá bom? E aí",
+   "resumo": "Encerra dizendo que o amor sentido segue pertencendo a quem sentiu, com uma imagem de pagode e música.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "a sua capacidade de / amaressapessoa / ndo veio dela, veio de / voce.",
+ "gancho_fala": "A sua capacidade de amar essa pessoa não veio dela, veio de você.",
+ "legenda": {
+  "texto": "Misturando música brasileira com psicóloga pra te dizer que sua capacidade de amar não vem do outro. Vem de você. 🫵❤️",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Misturando música brasileira com psicóloga pra te dizer que sua capacidade de amar não vem do outro. Vem de você. 🫵❤️"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "contextuais",
+  "analise-do-comportamento",
+  "psicanalise"
+ ]
+}

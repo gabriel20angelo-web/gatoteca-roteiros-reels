@@ -1,0 +1,168 @@
+{
+ "id": "ref-rafaelcenson-DbZHZ-xukjn",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "DbZHZ-xukjn",
+ "url": "https://www.instagram.com/reel/DbZHZ-xukjn/",
+ "data": "2026-07-29",
+ "duracao_s": 169.1,
+ "palavras": 533,
+ "visualizacoes": 9806,
+ "curtidas": 439,
+ "comentarios": 18,
+ "seguidores_perfil": 192000,
+ "razao": 0.6322,
+ "alcance": 0.0511,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "OUT",
+ "temas": [],
+ "abordagens": [],
+ "formato": "EXP",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 3
+ },
+ "publico": null,
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": null,
+ "tese": null,
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": null,
+ "forma_central": null,
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 1.9,
+   "texto": "Será que só você não sabe arrumar treta na internet? Toda",
+   "resumo": "",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 1.9,
+   "fim": 15.6,
+   "texto": "marca hoje tem um vilão. Leite vegetal ataca a indústria de laticínios. Os gurus de marketing atacam a universidade. E até a água ataca a indústria de plástico. Todo mundo do marketing quer te ensinar a ter alguém pra apontar o dedo. A ter o que nós chamamos de inimigo comum. Só que do jeito errado. Mas esse francês cabeçudo aqui sabe qual é o jeito certo de tacar pedra nos outros. René",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "CIT",
+   "ini": 15.6,
+   "fim": 18.4,
+   "texto": "Girard é um pensador francês que ensinou como um inimigo comum funciona de verdade. Porque",
+   "resumo": "",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "CONC",
+   "ini": 18.4,
+   "fim": 25.0,
+   "texto": "é o mecanismo social mais antigo que existe para unir um grupo. O bode expiatório. E nem todo bode é igual. Pra ser um bode eficaz você precisa ter três características ao mesmo tempo. A",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "ITEM",
+   "ini": 25.0,
+   "fim": 32.5,
+   "texto": "primeira, você precisa ter uma culpa genuína. As indústrias farmacêuticas são bons bodes porque elas de fato têm culpa. Porque há dezenas de casos documentados em que elas causaram mal para as pessoas. E às vezes até de propósito. A",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "ITEM",
+   "ini": 32.5,
+   "fim": 44.5,
+   "texto": "segunda característica de um bom bode é que ele precisa ter uma marca visível e reconhecível. que o destaque do grupo, por exemplo, os bancos digitais se posicionam contra os bancos tradicionais usando prédios enormes e executivos de ternos de NPC. Porque isso realmente é um traço que destaca visivelmente um do outro. Pra você não errar na hora de tacar uma pedra. E",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "ITEM",
+   "ini": 44.5,
+   "fim": 51.2,
+   "texto": "o traço menos óbvio e o mais importante, o bode precisa ser do mesmo setor. Mas diferente o suficiente pra quem está assistindo não se sentir acusado. Segura esse dedo nervoso aí e fica comigo.",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 8,
+   "b": "EXEM",
+   "ini": 51.2,
+   "fim": 91.4,
+   "texto": "Por exemplo, você pode ter um guru de marketing como inimigo comum porque ele fala a mesma língua, vende coisas no mesmo formato, usa as mesmas ferramentas e plataformas e é reconhecido até por quem o critica. É isso, na verdade, que torna tão eficaz uma comunicação anti-guru. Se ninguém pudesse apontar um único guru na multidão, não seria tão eficaz. Mas, ao mesmo tempo, ele está fora. Ele não é como nós porque ele não cumpre um critério de qualidade. Ele é raso e promete demais. Ou usa calça skinny. O critério pra se separar é sempre um critério de qualidade. Profundidade, em vez de hype. Estratégia, em vez de movimento cego. Receita, em vez de vaidade. Prática, em vez de teoria. Então, a acusação vai recair sobre a superficialidade dele. Sobre o excesso de promessas e não sobre vender cursos. Porque isso incluiria as pessoas que também vendem cursos, mas não querem se passar por gurus. E é por isso que as pessoas querem saber como é um guru. Porque assim elas podem se separar e se distinguir deles. É esse critério que faz o mecanismo funcionar sem parecer que o público está sendo acusado junto pra que ele fique do seu lado e não corra o risco de levar pedrada. Por",
+   "resumo": "",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 9,
+   "b": "SINT",
+   "ini": 91.4,
+   "fim": 98.9,
+   "texto": "isso, o melhor vilão de marketing não é alguém que não tem nada a ver com você. É um reflexo seu, mas com um defeito de qualidade. Encontrar esse defeito de qualidade é o que nós chamamos de posicionamento. Mas",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 10,
+   "b": "CTA",
+   "ini": 98.9,
+   "fim": 100.0,
+   "texto": "isso fica pra outro vídeo.",
+   "resumo": "",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Será que só você não sabe arrumar treta na internet?",
+ "legenda": {
+  "texto": "Nem toda campanha precisa de um inimigo comum, mas quando você precisa, culpar as coisas certas é meio caminho andado. \nComente seu nicho e o inimigo dele que eu dou uma dica para você — se você quiser, claro.",
+  "blocos": [
+   {
+    "b": "CTA",
+    "texto": "Nem toda campanha precisa de um inimigo comum, mas quando você precisa, culpar as coisas certas é meio caminho andado. \nComente seu nicho e o inimigo dele que eu dou uma dica para você — se você quiser, claro."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": null,
+ "vocab_versao": null,
+ "validado": null,
+ "abordagens_proposta": []
+}

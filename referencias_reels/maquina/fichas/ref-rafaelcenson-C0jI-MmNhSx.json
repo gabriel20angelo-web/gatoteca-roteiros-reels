@@ -1,0 +1,143 @@
+{
+ "id": "ref-rafaelcenson-C0jI-MmNhSx",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "rafaelcenson",
+ "codigo": "C0jI-MmNhSx",
+ "url": "https://www.instagram.com/reel/C0jI-MmNhSx/",
+ "data": "2023-12-07",
+ "duracao_s": 77.7,
+ "palavras": 220,
+ "visualizacoes": 1759,
+ "curtidas": 60,
+ "comentarios": 1,
+ "seguidores_perfil": 192000,
+ "razao": 0.1134,
+ "alcance": 0.0092,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "TEC",
+ "temas": [
+  "criacao-de-conteudo",
+  "escrita-e-oficio-do-conteudo",
+  "tecnologia-e-vida-digital",
+  "vicio-em-telas"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "POL",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 0,
+  "sociedade_ideias": 2
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "O criador argumenta que o jeito como você escreve seleciona quem te lê, e que material fácil e curto atrai gente desatenta.",
+ "tese": "Conteúdo em formato de lista e texto curtinho atrai o público que consome rápido; quem quer leitor atento precisa escrever para ele.",
+ "crenca_contestada": "Que conteúdo curto e fácil de ler é sempre melhor porque alcança mais gente.",
+ "virada": "Depois de conceder que listas alcançam mais pessoas, ele muda para a qualidade do público e termina dizendo que quer leitores atenciosos.",
+ "exemplo_central": "o carrossel passado às pressas no banheiro entre um Reels e outro",
+ "forma_central": "OPO-3 | Textos fáceis chegam a mais gente, mas o público que atraem é o de pior qualidade.",
+ "conceitos": [],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 2.7,
+   "texto": "Listas não atraem o melhor público.",
+   "resumo": "Abre afirmando que o formato em lista não traz o público mais valioso.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "RESS",
+   "ini": 2.7,
+   "fim": 12.7,
+   "texto": "Não necessariamente em quantidade, mas em qualidade. Porque com certeza ela vai chegar a mais pessoas porque é mais fácil de ler.",
+   "resumo": "Admite que o formato simples pode ampliar o alcance, mas desloca a discussão da quantidade para a qualidade de quem chega.",
+   "funcao": "explicar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 12.7,
+   "fim": 74.1,
+   "texto": "Mas não precisa ser um gênio para concluir que seu trabalho atrai o tipo de pessoa que ele merece. Se você está lendo meu texto até aqui, então ele é para você. Foi para esse tipo de leitor que eu escrevi. O pessoal do marketing parece não entender que a comunicação não acontece sozinha. Quando você decide fazer as coisas de um jeito e apresentá-las a um público, você vai selecioná-lo assim como eles te escolherão se for o caso. Você não precisa entender tudo do seu público para só então escrever para ele. Eles também precisam te entender. Se você só quer escrever coisas curtinhas e facinhas de ler, quem você espera atrair? Gente que vai ver suas aulas longas ou ler seu material de centenas de páginas? Eu acho que não. Você",
+   "resumo": "Defende que o estilo escolhido filtra a audiência, que autor e leitor precisam se entender, e que conteúdo leve só atrai consumo apressado.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "CENA",
+   "ini": 74.1,
+   "fim": 92.7,
+   "texto": "vai atrair gente que vai passar o seu carrossel rapidão enquanto está no banheiro entre um Reels e outro Story que ele nem leu. E é esse o contexto que você quer que seu trabalho seja consumido? Se for, ótimo.",
+   "resumo": "Ilustra com a imagem de alguém folheando um carrossel de passagem, sem ler, e pergunta se é esse o contexto desejado.",
+   "funcao": "prender",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 5,
+   "b": "ARG",
+   "ini": 92.7,
+   "fim": 100.0,
+   "texto": "Mas eu quero atrair pessoas inteligentes, leitores atenciosos com quem posso realmente saber... Tchau! Tchau! Tchau!",
+   "resumo": "Fecha declarando que prefere leitores inteligentes e atentos, despedindo-se com ironia de quem não se encaixa.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "RAFAELCENSON.SUBSTACK.COM / 9razoesparaodiarlistas / Listas nao atraem o melhor publico.",
+ "gancho_fala": "Listas não atraem o melhor público.",
+ "legenda": {
+  "texto": "3 motivos para você ler a nova edição da newsletter:\n\n1. É grátis.\n2. O link está na bio.\n3. Você vai discordar.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "3 motivos para você ler a nova edição da newsletter:"
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "1. É grátis."
+   },
+   {
+    "b": "CTA",
+    "texto": "2. O link está na bio."
+   },
+   {
+    "b": "CTA",
+    "texto": "3. Você vai discordar."
+   }
+  ],
+  "acrescenta": "Promove a newsletter em tom de humor, com link na bio, sem somar conteúdo ao argumento do vídeo.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": "2. O link está na bio."
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

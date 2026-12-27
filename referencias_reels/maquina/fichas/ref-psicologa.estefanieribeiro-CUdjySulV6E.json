@@ -1,0 +1,112 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-CUdjySulV6E",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "CUdjySulV6E",
+ "url": "https://www.instagram.com/reel/CUdjySulV6E/",
+ "data": "2021-09-30",
+ "duracao_s": 59.4,
+ "palavras": 170,
+ "visualizacoes": 12115,
+ "curtidas": 436,
+ "comentarios": 18,
+ "seguidores_perfil": 55000,
+ "razao": 0.5334,
+ "alcance": 0.2203,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "profissao-do-psicologo",
+  "etica-do-psicologo",
+  "tecnologia-e-vida-digital"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "RES",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga explica por que não responde a pedidos de conselhos nas redes sociais.",
+ "tese": "Dar conselhos não é papel da psicologia, nem na clínica nem em caixinhas de perguntas, e soluções rápidas são problemáticas.",
+ "crenca_contestada": "Que psicologia é dar conselhos e soluções rápidas.",
+ "virada": null,
+ "exemplo_central": "a caixinha de perguntas de conselhos",
+ "forma_central": "UNI | ",
+ "conceitos": [
+  "psicologia-fast-food"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ARG",
+   "ini": 0.0,
+   "fim": 24.7,
+   "texto": "Vou falar a minha visão, a minha percepção sobre isso. Primeiro de tudo, é que a gente vive lutando para desmitificar a ideia de que psicologia é dar conselhos. E aí o que muitas pessoas fazem? Abrem caixinha de perguntas escrito conselhos.",
+   "resumo": "Critica quem abre caixinha de conselhos, contrariando a luta por desmitificar a psicologia.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 24.7,
+   "fim": 70.0,
+   "texto": "Outra coisa é, nem no setting clínico, onde a gente conhece o contexto, o campo, o histórico daquela pessoa, a gente deve se colocar nesse lugar de dar conselhos e sugestões e dicas. Mas quem dirá aqui no Instagram, em que a pessoa narra através de alguns caracteres na caixinha de perguntas uma situação que está acontecendo com ela. Então eu acho bem difícil, uma situação bem delicada, a gente dar qualquer tipo de resposta para isso.",
+   "resumo": "Argumenta que nem na clínica se aconselha, menos ainda com poucos caracteres do Instagram.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 70.0,
+   "fim": 100.0,
+   "texto": "E por fim, tem essa questão que você trouxe aí, que é o das soluções rápidas, né? A gente tem visto, principalmente nas redes sociais, essa psicologia que a gente chama de psicologia fast food, que também é bastante problemática. Então tem várias discussões aí para a gente fazer sobre isso.",
+   "resumo": "Aponta a psicologia fast food como problema ligado às soluções rápidas.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Podeperguntar / Oquevoceachasobreas / caixinhasdeperguntaspara / contaremseusproblemas+ / eopsicologorespondercomo / uma solucao\"rapida\"? / A gente vive lutando pra / desmistificar a ideia de que a / psicologia é “dar conselhos\" e ai / o que algumas pessoas fazem? / Abrem uma caixinha de / perguntas escrita“conselhos' / umasolucao\"rapida\"?",
+ "gancho_fala": "Vou falar a minha visão, a minha percepção sobre isso.",
+ "legenda": {
+  "texto": "Pediram pra eu colocar nos reels, então tá aí 😊✨",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Pediram pra eu colocar nos reels, então tá aí 😊✨"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

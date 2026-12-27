@@ -1,0 +1,124 @@
+{
+ "id": "ref-psimyrelaferracini-DZxTLL8uN8h",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DZxTLL8uN8h",
+ "url": "https://www.instagram.com/reel/DZxTLL8uN8h/",
+ "data": "2026-06-19",
+ "duracao_s": 40.7,
+ "palavras": 105,
+ "visualizacoes": 80070,
+ "curtidas": 3247,
+ "comentarios": 7,
+ "seguidores_perfil": 55000,
+ "razao": 3.4322,
+ "alcance": 1.4558,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "conversa-dificil-no-casal",
+  "relacionamento-amoroso"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 2,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [
+  {
+   "slug": "elisama-santos",
+   "papel": "base",
+   "obra": "curso Conversas Corajosas",
+   "trecho": "reflexão a partir do curso “conversas corajosas” da Elisama Santos",
+   "nome": "Elisama Santos"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "Convida a checar se, numa discussão, queremos ouvir o outro ou só dizer como ele deveria ter agido.",
+ "tese": "Discutir sem estar disponível para ouvir o que o outro sente não adianta; às vezes é melhor reconhecer que não é hora.",
+ "crenca_contestada": "Que entrar na discussão para defender o que se sente já resolve o problema.",
+ "virada": null,
+ "exemplo_central": "a discussão em que só se quer dizer como o outro deveria ter agido",
+ "forma_central": "ESC-1 | Se você não está disponível para ouvir, a discussão não ajuda.",
+ "conceitos": [
+  "escuta-ativa",
+  "disponibilidade-emocional"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 22.9,
+   "texto": "Dentro dessa discussão você está disponível para ouvir o que o outro sente ou apenas querendo dizer como acredita que ele deveria ter agido. Se",
+   "resumo": "Pergunta se, na discussão, a pessoa está aberta a ouvir ou só a ditar como o outro devia agir.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "ARG",
+   "ini": 22.9,
+   "fim": 63.8,
+   "texto": "dentro dessa relação você entra nas discussões em relação a um problema ou uma situação apenas buscando defender o que você sente e acredita e não disponível para ouvir o que o outro pensa e sente, não vai adiantar de muita coisa.",
+   "resumo": "Sustenta que entrar na conversa apenas para defender a própria posição, sem escuta, rende pouco.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "APLIC",
+   "ini": 63.8,
+   "fim": 100.0,
+   "texto": "Às vezes é necessário reconhecer que uma discussão naquele momento não vai ser benéfica porque você não está disponível e muito menos interessada em ouvir esse outro. Está apenas querendo dizer como acredita que ele deveria ter agido.",
+   "resumo": "Conclui que às vezes cabe admitir que aquele não é o momento de discutir, por falta de disposição para ouvir.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "Dentro dessa / discussao voce",
+ "gancho_fala": "Dentro dessa discussão você está disponível para ouvir o que o outro sente ou apenas querendo dizer como acredita que ele deveria ter agido.",
+ "legenda": {
+  "texto": "reflexão a partir do curso “conversas corajosas” da Elisama Santos disponível na @casadosaber 💌 (10% com 🏷️MYRELAOFF)\n\n*publi",
+  "blocos": [
+   {
+    "b": "FONTE",
+    "texto": "reflexão a partir do curso “conversas corajosas” da Elisama Santos disponível na @casadosaber 💌 (10% com 🏷️MYRELAOFF)"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "*publi"
+   }
+  ],
+  "acrescenta": "Revela que a reflexão vem de um curso de Elisama Santos, com cupom de desconto, e marca como publicidade.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

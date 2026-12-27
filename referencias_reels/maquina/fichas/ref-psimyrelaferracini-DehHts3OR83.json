@@ -1,0 +1,154 @@
+{
+ "id": "ref-psimyrelaferracini-DehHts3OR83",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DehHts3OR83",
+ "url": "https://www.instagram.com/reel/DehHts3OR83/",
+ "data": "2026-10-15",
+ "duracao_s": 103.6,
+ "palavras": 209,
+ "visualizacoes": 20231,
+ "curtidas": 406,
+ "comentarios": 20,
+ "seguidores_perfil": 55000,
+ "razao": 0.8672,
+ "alcance": 0.3678,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "SOC",
+ "temas": [
+  "sociedade-e-cultura",
+  "classe-e-desigualdade",
+  "outros-assuntos"
+ ],
+ "abordagens": [
+  "filosofia-sociedade"
+ ],
+ "formato": "REF",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 0,
+  "sociedade_ideias": 5
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Lê uma definição de direito de Marilena Chauí e a usa para questionar em quem votamos e que sociedade queremos.",
+ "tese": "Direitos são universais, privilégios não; nossas escolhas políticas definem que sociedade construímos.",
+ "crenca_contestada": null,
+ "virada": null,
+ "exemplo_central": "a carência de água e comida como expressão do direito à vida",
+ "forma_central": "OPO-4 | Direito e privilégio parecem próximos, mas o direito é universal e o privilégio é particular.",
+ "conceitos": [
+  "direito",
+  "privilégio",
+  "universalidade"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "CIT",
+   "ini": 0.0,
+   "fim": 13.4,
+   "texto": "Um direito, ao contrário de necessidades, carências e interesses, não é particular e específico, mas sim geral e universal, válido para todos os indivíduos, grupos e classes sociais. Assim,",
+   "resumo": "Cita uma definição de direito como algo geral e universal, e não particular.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "EXEM",
+   "ini": 13.4,
+   "fim": 45.0,
+   "texto": "por exemplo, a carência de água ou de comida manifesta sob sua especificidade algo mais profundo e universal, o direito à vida. A carência de moradia e de transporte também manifesta algo mais profundo e universal, o direito a boas condições de vida. Da mesma maneira, o interesse, por exemplo, dos estudantes também exprime algo mais profundo, o direito à educação, o direito à informação. Mas",
+   "resumo": "Exemplifica como carências específicas expressam direitos mais profundos, como vida, moradia e educação.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "DIST",
+   "ini": 45.0,
+   "fim": 62.2,
+   "texto": "um direito não se difere apenas de necessidades, carências e interesses, ele se opõe fundamentalmente ao privilégio. Esse é sempre particular e jamais pode transformar-se em um direito sem deixar de ser um privilégio.",
+   "resumo": "Opõe direito a privilégio, que é sempre particular.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "PONTE",
+   "ini": 62.2,
+   "fim": 94.3,
+   "texto": "Esse é um trecho da fala da filósofa Marilena Schaui, presente no curso Pensar a Democracia e o Nascimento da Política, e essa definição traz a reflexão, principalmente no momento político atual que estamos vivendo, de que quando escolhemos representantes que não enxergam todas as pessoas como igualmente dignas de direitos e que fazem da discriminação e da manutenção dos próprios privilégios como parte dos seus discursos, que",
+   "resumo": "Liga a definição ao momento político e às escolhas de representantes que mantêm privilégios.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "REFL",
+   "ini": 94.3,
+   "fim": 100.0,
+   "texto": "sociedade estamos escolhendo construir? Porque direitos são universais, mas privilégios não.",
+   "resumo": "Fecha perguntando que sociedade se escolhe construir.",
+   "funcao": "fechar",
+   "registro": "emocional"
+  }
+ ],
+ "gancho_tela": "Umdireitoao / contrario de",
+ "gancho_fala": "Um direito, ao contrário de necessidades, carências e interesses, não é particular e específico, mas sim geral e universal, válido para todos os indivíduos, grupos e classes sociais.",
+ "legenda": {
+  "texto": "Direitos não são privilégios. E as nossas escolhas políticas dizem muito sobre qual sociedade queremos construir e para quem! \n\nO curso em que contém essa fala está disponível na @casadosaber, assim como outros que podem te acompanhar no estudo e aprofundamento sobre política:\n\n— Pensar a Democracia - O nascimento da política \n— Para entender a política brasileira \n— Política: que idioma é esse? \n\n10% de desconto com 🏷️MYRELAOFF",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "Direitos não são privilégios. E as nossas escolhas políticas dizem muito sobre qual sociedade queremos construir e para quem!"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "O curso em que contém essa fala está disponível na @casadosaber, assim como outros que podem te acompanhar no estudo e aprofundamento sobre política:"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "— Pensar a Democracia - O nascimento da política"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "— Para entender a política brasileira"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "— Política: que idioma é esse?"
+   },
+   {
+    "b": "PUBLI",
+    "texto": "10% de desconto com 🏷️MYRELAOFF"
+   }
+  ],
+  "acrescenta": "Amplia a mensagem política e indica cursos de política com cupom.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

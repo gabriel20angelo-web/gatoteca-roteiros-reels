@@ -1,0 +1,125 @@
+{
+ "id": "ref-nataliadadaltopsi-Dc7BiY_Kr9k",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nataliadadaltopsi",
+ "codigo": "Dc7BiY_Kr9k",
+ "url": "https://www.instagram.com/reel/Dc7BiY_Kr9k/",
+ "data": "2026-09-05",
+ "duracao_s": 45.4,
+ "palavras": 130,
+ "visualizacoes": 34136,
+ "curtidas": 448,
+ "comentarios": 3,
+ "seguidores_perfil": 457000,
+ "razao": 0.8035,
+ "alcance": 0.0747,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "ciume",
+  "relacionamento-amoroso",
+  "relacao-toxica",
+  "apego-e-dependencia-afetiva"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "QUI",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 4,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "O ciúme fala em primeira pessoa num quiz de sim ou não e só revela quem é no final.",
+ "tese": "O ciúme é um sentimento ligado ao medo de perder, não um transtorno, e vira problema quando leva ao controle.",
+ "crenca_contestada": "Que sentir ciúme é ter razão para desconfiar, ou é ser tóxico.",
+ "virada": "Revela no fim que quem respondia era o ciúme.",
+ "exemplo_central": "o ciúme falando em primeira pessoa",
+ "forma_central": "OPO-4 | Ciúme saudável e tóxico parecem iguais, mas o que muda é o controle.",
+ "conceitos": [
+  "ciúme",
+  "insegurança",
+  "controle"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "ENCEN",
+   "ini": 0.0,
+   "fim": 97.7,
+   "texto": "Eu sou um transtorno mental? Não. Eu sou um sentimento? Sim. Eu apareço quando a pessoa tá com medo de perder alguém importante? Sim, exatamente por aí. Eu tenho uma relação direta com a insegurança? Sim, bastante. Quando eu apareço em excesso, eu posso levar a comportamento de controle? Sim, esse é justamente o ponto de virada entre o saudável e o problemático. Se a pessoa não sente isso no relacionamento, é sinal de que ela não gosta da outra pessoa? Não necessariamente. Eu posso ser reforçado por experiências do passado, tipo traição? Sim, muito comum. Eu sou um dos sentimentos mais citados em terapia de casal? Sim. As pessoas costumam confundir minha versão saudável com minha versão tóxica? Sim, é uma das maiores confusões que existem. Eu",
+   "resumo": "Responde sim ou não sobre si mesmo: sentimento, medo de perder, insegurança, controle, passado de traição e confusão entre versões.",
+   "funcao": "prender",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 2,
+   "b": "VIRA",
+   "ini": 97.7,
+   "fim": 100.0,
+   "texto": "sou ciúme?",
+   "resumo": "Termina revelando que se trata do ciúme.",
+   "funcao": "virar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "TUME",
+ "gancho_fala": "Eu sou um transtorno mental?",
+ "legenda": {
+  "texto": "O ciúme é um dos sentimentos MAIS incompreendidos porque a gente confunde sentir ciúme com ter razão para desconfiar.\n\nO ciúme é um sentimento. Ele pode aparecer quando existe medo de perder alguém, de ser substituída, de não ser suficiente, de ser rejeitada ou de não ter controle sobre o que acontece na relação. E sentir isso não significa, automaticamente, que existe uma ameaça real.\n\nVocê pode sentir ciúme em um relacionamento seguro. Pode sentir medo mesmo quando não existe perigo. Pode ter pensamentos de traição mesmo quando seu parceiro não fez nada que justifique essa suspeita.\n\nPor isso, o sentimento merece ser acolhido, mas a interpretação precisa ser investigada.\n\nSentir ciúme não faz de você uma pessoa tóxica. Mas usar o ciúme para controlar, vigiar, invadir, acusar ou limitar o outro pode tornar a relação tóxica.\n\nTerapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "O ciúme é um dos sentimentos MAIS incompreendidos porque a gente confunde sentir ciúme com ter razão para desconfiar."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "O ciúme é um sentimento. Ele pode aparecer quando existe medo de perder alguém, de ser substituída, de não ser suficiente, de ser rejeitada ou de não ter controle sobre o que acontece na relação. E sentir isso não significa, automaticamente, que existe uma ameaça real."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Você pode sentir ciúme em um relacionamento seguro. Pode sentir medo mesmo quando não existe perigo. Pode ter pensamentos de traição mesmo quando seu parceiro não fez nada que justifique essa suspeita."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Por isso, o sentimento merece ser acolhido, mas a interpretação precisa ser investigada."
+   },
+   {
+    "b": "EXPANDE",
+    "texto": "Sentir ciúme não faz de você uma pessoa tóxica. Mas usar o ciúme para controlar, vigiar, invadir, acusar ou limitar o outro pode tornar a relação tóxica."
+   },
+   {
+    "b": "PUBLI",
+    "texto": "Terapia especializada em relacionamentos com meu time de confiança e valores variados na bio ✅ @nataliadadaltopsi"
+   }
+  ],
+  "acrescenta": "Separa sentir ciúme de ter motivo e de usá-lo para controlar, e diz que o sentimento merece acolhida mas a interpretação, investigação.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

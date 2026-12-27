@@ -1,0 +1,107 @@
+{
+ "id": "ref-psimyrelaferracini-Cbs3ON2g8Fc",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "Cbs3ON2g8Fc",
+ "url": "https://www.instagram.com/reel/Cbs3ON2g8Fc/",
+ "data": "2022-03-29",
+ "duracao_s": 33.7,
+ "palavras": 90,
+ "visualizacoes": 38360,
+ "curtidas": 1585,
+ "comentarios": 20,
+ "seguidores_perfil": 55000,
+ "razao": 1.6443,
+ "alcance": 0.6975,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "conversa-dificil-no-casal",
+  "limites"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "afirmacao_forte",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 3,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Diz que, num relacionamento, o parceiro só muda se ele mesmo vê o próprio comportamento como problema.",
+ "tese": "Em algumas situações o outro não vai mudar, porque não enxerga problema no que faz.",
+ "crenca_contestada": "Que o outro vai mudar se você mostrar que o comportamento dele é disfuncional.",
+ "virada": "Esclarece que a falta de mudança não é incapacidade, mas ausência de percepção de problema.",
+ "exemplo_central": null,
+ "forma_central": "ESC-1 | Se o outro vê problema no que faz, muda; se não vê, não muda.",
+ "conceitos": [
+  "comportamento-disfuncional"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 26.7,
+   "texto": "Uma das verdades mais difíceis de serem aceitas dentro de um relacionamento é que em algumas situações e comportamentos o outro não vai mudar. E",
+   "resumo": "Afirma que é difícil aceitar que o outro talvez não mude.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "MEC",
+   "ini": 26.7,
+   "fim": 71.1,
+   "texto": "não porque ele não pode, mas porque ele não enxerga problema naquilo que ele faz. Não importa se você enxerga o comportamento dele como algo disfuncional. Para que exista mudança, ele precisa enxergar o seu comportamento como algo disfuncional.",
+   "resumo": "Explica que o motivo é ele não ver problema, ainda que você veja.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "SINT",
+   "ini": 71.1,
+   "fim": 100.0,
+   "texto": "Aquela famosa e clichê frase ninguém muda pelo outro, ela é real. Não vai existir mudança se o outro não vê problema naquilo que ele faz.",
+   "resumo": "Retoma o clichê de que ninguém muda pelo outro e fecha a ideia.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "mais dificeis de serem aceitas",
+ "gancho_fala": "Uma das verdades mais difíceis de serem aceitas dentro de um relacionamento é que em algumas situações e comportamentos o outro não vai mudar.",
+ "legenda": {
+  "texto": "",
+  "blocos": [],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

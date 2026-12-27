@@ -1,0 +1,133 @@
+{
+ "id": "ref-nathsalgadopsi-Dbdo2dYOSAH",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "nathsalgadopsi",
+ "codigo": "Dbdo2dYOSAH",
+ "url": "https://www.instagram.com/reel/Dbdo2dYOSAH/",
+ "data": "2026-07-31",
+ "duracao_s": 143.1,
+ "palavras": 470,
+ "visualizacoes": 7649,
+ "curtidas": 334,
+ "comentarios": 35,
+ "seguidores_perfil": 28000,
+ "razao": 0.638,
+ "alcance": 0.2732,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "FAM",
+ "temas": [
+  "familia",
+  "sentido-da-vida",
+  "amor-e-paixao"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "HIS",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "argumentativo",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 1
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga conta que, ao ler uma carta do pai, percebeu que o que valoriza vem das pessoas que ama, e propõe que amar dá sentido à vida.",
+ "tese": "O que nos importa é reflexo do que importou antes a alguém que amamos, e amar é o nosso verdadeiro destino.",
+ "crenca_contestada": "Que precisamos descobrir um propósito ou missão para dar sentido à vida.",
+ "virada": "Deixa a busca por propósito e propõe que sentir amor profundo pelas coisas e pela vida já é o sentido.",
+ "exemplo_central": "a carta do pai sobre a viagem à Paraíba",
+ "forma_central": "LIG-1 | o que amamos hoje nasce do que foi importante para quem amamos antes",
+ "conceitos": [
+  "identificação",
+  "significado"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 3.6,
+   "texto": "Tudo o que importa para nós é um reflexo do que importa para alguém que nós amamos.",
+   "resumo": "Lança a ideia central de que nossos valores espelham os de quem amamos.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "RELATO",
+   "ini": 3.6,
+   "fim": 41.9,
+   "texto": "Ontem eu recebi do meu pai uma carta que ele fez aberta, assim, para os irmãos dele, sobre os pais dele. Os meus avós já são falecidos e eles vieram da Paraíba para o Rio de Janeiro, que foi onde eles construíram a família deles. E o meu pai nunca tinha ido para Paraíba e pela primeira vez ele foi, acompanhado da minha mãe. E ele se emocionou muito. Aí ele decidiu meio que registrar isso. Ele fez uma carta escrevendo mais ou menos sobre tudo o que ele estava pensando, tudo o que ele estava sentindo, como que estava sendo todo aquele processo. E aí me comoveu muito receber essa carta do meu pai, porque eu acabei vendo muito da minha sensibilidade e na sensibilidade dele. Aquela carta estava transbordando de tudo o que era importante para ele, de tudo o que era significativo. E eu vi muito do que era importante para mim no relato dele, de alguma maneira, sabe? Ele com 60 anos, eu com meus 29 e eu me identifiquei completamente com meu pai naquele relato.",
+   "resumo": "Narra o recebimento da carta do pai após a primeira viagem dele à terra dos avós e a identificação que isso despertou.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "PONTE",
+   "ini": 41.9,
+   "fim": 69.1,
+   "texto": "E aí eu acho muito bonito a gente pensar que tudo o que a gente é e tudo o que a gente ama, foi importante primeiro para alguém que a gente ama ou amou. As coisas que dão sentido à nossa vida, que trazem algum significado à nossa existência, ou tudo aquilo que a gente quer se aproximar, são reflexo de tudo aquilo que a gente já viveu, das pessoas que nós conhecemos, amamos, nos apaixonamos, ou consideramos importantes de alguma forma. E aí tudo isso vai constituindo quem nós somos. E é muito doido a gente pensar que de fato a gente é um conjunto, um museu de tudo aquilo que a gente já amou, viveu, experienciou e que é significativo para a gente de algum jeito.",
+   "resumo": "Generaliza o episódio, dizendo que somos uma coleção de tudo o que vivemos e amamos com outras pessoas.",
+   "funcao": "virar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 69.1,
+   "fim": 91.3,
+   "texto": "Eu acho muito interessante para a gente pensar como muitas das vezes a gente fica a vida toda querendo tentar achar um propósito, um sentido, uma missão para as nossas vidas. E eu penso cada vez mais como acho que amar é o nosso verdadeiro destino como pessoas, sabe? E quando eu digo amar, eu não digo nem só amar as pessoas ou ser apaixonada, mas é amar as coisas, amar a vida, amar as experiências, simplesmente sentir um profundo amor. Eu não consigo pensar nada que traga mais sentido para a nossa existência do que simplesmente sentir profundamente o que a gente sente. Um",
+   "resumo": "Questiona a busca por propósito e sugere que sentir amor profundo é o que dá sentido.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "SINT",
+   "ini": 91.3,
+   "fim": 100.0,
+   "texto": "agradecimento especial aos meus pais que estão curtindo muito João Pessoa e eu queria dizer que muito do que eu penso, sinto, amo, a maneira como eu existo é um reflexo do que é importante e valioso para vocês primeiro.",
+   "resumo": "Agradece aos pais e reconhece neles a origem do seu modo de sentir e existir.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": "Tudo que / importa para / nos é um reflexo / do que importa / para alguem / que amamos.",
+ "gancho_fala": "Tudo o que importa para nós é um reflexo do que importa para alguém que nós amamos.",
+ "legenda": {
+  "texto": "Tudo que importa pra nós é um reflexo do que é importante para alguém que amamos.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Tudo que importa pra nós é um reflexo do que é importante para alguém que amamos."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

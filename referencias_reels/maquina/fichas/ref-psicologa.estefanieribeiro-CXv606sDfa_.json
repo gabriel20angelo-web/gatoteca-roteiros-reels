@@ -1,0 +1,224 @@
+{
+ "id": "ref-psicologa.estefanieribeiro-CXv606sDfa_",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psicologa.estefanieribeiro",
+ "codigo": "CXv606sDfa_",
+ "url": "https://www.instagram.com/reel/CXv606sDfa_/",
+ "data": "2021-12-21",
+ "duracao_s": 737.8,
+ "palavras": 2036,
+ "visualizacoes": 4354,
+ "curtidas": 219,
+ "comentarios": 5,
+ "seguidores_perfil": 55000,
+ "razao": 0.1917,
+ "alcance": 0.0792,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "CLI",
+ "temas": [
+  "profissao-do-psicologo",
+  "divulgacao-do-psicologo",
+  "mudanca-de-vida"
+ ],
+ "abordagens": [
+  "gestalt"
+ ],
+ "formato": "RES",
+ "gancho_tipo": "referencia",
+ "registro_dominante": "narrativo",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 1
+ },
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "paulo-freire",
+   "papel": "citado",
+   "obra": "Pedagogia da Autonomia",
+   "trecho": "me reencontrei com o Paulo Freire. Li lá Pedagogia da Autonomia",
+   "nome": "Paulo Freire"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "A psicóloga conta como psicologia escolar e clínica conviveram em sua carreira e por que escolheu um foco no perfil.",
+ "tese": "Não houve transição da psicologia escolar para a clínica, as duas sempre andaram juntas, e nas redes é preciso focar um nicho sem abandonar o que se ama.",
+ "crenca_contestada": "Que é preciso escolher entre áreas e que houve uma transição de uma para outra.",
+ "virada": "Depois do relato, ela explica que o perfil precisou focar um tema porque o público a lia pelo que ela postava.",
+ "exemplo_central": "o perfil que atraía crianças enquanto ela já atendia adultos",
+ "forma_central": "OPO-4 | Área de atuação e nicho nas redes parecem a mesma coisa, mas são escolhas distintas.",
+ "conceitos": [
+  "nicho",
+  "psicologia-escolar-critica"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 3.0,
+   "texto": "Olá pessoas queridas, recebi uma mensagem no direct que eu achei tão interessante que eu acho que vale a pena falar um pouquinho sobre isso aqui em vídeo e explicar isso de uma forma um pouquinho mais extensa. Nessa mensagem a pessoa me pedia para falar um pouquinho sobre como foi a minha transição da psicologia escolar para a psicologia clínica. E",
+   "resumo": "Apresenta a pergunta recebida sobre a suposta transição.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "TESE",
+   "ini": 3.0,
+   "fim": 5.1,
+   "texto": "a primeira coisa que eu queria dizer é que não houve transição. As duas coisas elas sempre caminharam juntas na minha vida profissional. Vou explicar para vocês mais ou menos como que se deu isso na minha trajetória dentro da psicologia. Desde",
+   "resumo": "Nega que tenha havido transição.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 3,
+   "b": "RELATO",
+   "ini": 5.1,
+   "fim": 10.4,
+   "texto": "o começo da graduação, quando a gente começa a ter ali as disciplinas mais específicas de psicologia, eu sempre me interessei muito por aquelas que tinham a ver com desenvolvimento, com aprendizagem. Gostei muito de fazer disciplina de psicologia escolar. Então sempre foram disciplinas que me chamaram muito a atenção, que eu tinha muito prazer em estar estudando e lendo, aprendendo sobre aquilo. Nunca fui aquela pessoa que desde o início sabia o que queria e escolheu já de início o caminho que iria trilhar, que iria seguir. Então fui estudando tudo que aparecia ali para mim. Algumas coisas eu gostava e me identificava mais, outras menos. Já",
+   "resumo": "Conta o interesse por desenvolvimento e aprendizagem e a falta de rumo claro no início.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 4,
+   "b": "RELATO",
+   "ini": 10.4,
+   "fim": 15.2,
+   "texto": "contei para vocês também que quando eu tive que fazer o meu estágio obrigatório, que a gente precisou fazer o estágio obrigatório, eu não tive muitas opções porque eu era da segunda turma, a gente ainda não tinha um corpo docente muito completo, então não tive muitas opções. Ou era basicamente clínica, com psicoterapia, análise, e a rede pública de saúde. Então escolhi estagiar no SPA da universidade com psicoterapia pela abordagem estáltica lá no sétimo período. Do sétimo período para frente também, a gente precisava começar a pensar no nosso TCC, na nossa monografia e etc. E",
+   "resumo": "Relata a falta de opções de estágio e a escolha pela clínica gestáltica.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 5,
+   "b": "RELATO",
+   "ini": 15.2,
+   "fim": 20.0,
+   "texto": "eu fui uma pessoa que demorei muito tempo para escolher o meu tema, muito tempo mesmo. Eu fiquei, eu tinha escolhido um tema e não era muito bem aquilo que eu queria, e eu não sabia quem eu ia escolher para me orientar, eu não queria fazer em gestalt terapia, nenhum trabalho em gestalt. Naquela época, mais ou menos no sétimo período também, eu tive um reencontro, que eu não me lembro muito bem como isso aconteceu, eu acho que eu peguei um livro na biblioteca, mas eu sei que eu me reencontrei com o Paulo Freire. Por",
+   "resumo": "Descreve a demora em escolher o tema do TCC e o reencontro com Paulo Freire.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 6,
+   "b": "RELATO",
+   "ini": 20.0,
+   "fim": 32.3,
+   "texto": "que eu falo que eu me reencontrei? Porque no ensino médio eu tive uma disciplina de educação ambiental, em que o professor falava muito sobre educação ambiental pelo viés ali do Paulo Freire. Ele falava muito de Paulo Freire para a gente, e na época eu, adolescente, não tinha muito saco para ficar ouvindo sobre essas coisas, passei a odiar Paulo Freire, de tanto que a gente estudava Paulo Freire nessa disciplina. Então, eu tomei asco de Paulo Freire, e lá no finalzinho já da graduação, não me lembro muito bem como, eu me reencontrei com o Paulo Freire. Li lá Pedagogia da Autonomia, me encantei por aquilo, fiquei apaixonada, não parei de estudar mais. Na mesma época eu também estava muito interessada em aprender e entender um pouco mais sobre metodologias alternativas de ensino. Então, eu fui estudar um pouco mais sobre Escola da Ponte, fui conhecer o trabalho do professor José Pacheco, li também alguns livros, fiz um curso também com profissionais da Escola da Ponte, que estavam aplicando o método de ensino aqui no Brasil também na época. Então, eu passei a me encantar ali no final da graduação pela área da educação. E aí comecei a pensar, acho que seria interessante eu escrever o meu TCC sobre isso, sobre metodologias alternativas de ensino, alguma coisa assim nesse sentido. Mas não tinha muito quem me orientasse, né? Tinha até um professor que dava ali disciplina de Psicologia Escolar, mas não era tanto o foco da formação dele.",
+   "resumo": "Explica o desgosto antigo por Freire, o encantamento posterior e o interesse por metodologias alternativas.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 7,
+   "b": "RELATO",
+   "ini": 32.3,
+   "fim": 42.2,
+   "texto": "E aí, no final da graduação, acho que lá no meu oitavo período, já no nono, quase fechando, finalizando, e eu enrolando para escrever o TCC, eu conheci uma professora que tinha acabado de passar num concurso, que tinha formação em Psicologia Escolar e tinha vindo para dar essa disciplina. E aí eu falei, meu Deus, quero conhecer essa mulher, quero trabalhar com ela, quero colar nela, e aí eu perguntei a ela se eu poderia fazer novamente a disciplina de Psicologia Escolar, agora como ouvinte, para ter essa experiência dessa disciplina com ela. E assim eu fiz, iniciei essa disciplina, fiz de novo, passei a me apaixonar ainda mais, porque ela falava de uma forma muito interessante, ela levava o viés da Psicologia Escolar crítica, né, com um olhar ali mais social para todas essas questões, e eu me encantei, me encontrei, me apaixonei, e pedi para ela me orientar, então, na monografia no TCC. E esse trabalho de conclusão de curso, na UF, que é a universidade que eu me formei, a gente precisava escrever uma monografia sozinhos, né, era o trabalho de conclusão de curso, era essa monografia que a gente precisava escrever, a gente com a gente mesmo.",
+   "resumo": "Conta como achou uma orientadora de psicologia escolar crítica para o TCC.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 8,
+   "b": "RELATO",
+   "ini": 42.2,
+   "fim": 52.8,
+   "texto": "E ali eu comecei, então, a estudar sobre isso, li muitas coisas, fui escrevendo ali com ela, mudei o meu tema no fim das contas, eu falei sobre o aluno problema, né, que é o chamado aluno problema, entre muitas aspas, sobre a queixa escolar, com uma problematização ali, né, de quem era a culpa quando isso acontecia, porque a gente sempre vê esse movimento de tentar encontrar culpados para o fracasso escolar, e muitas vezes o culpado é o aluno, né, nunca é a estrutura social, as metodologias de ensino, é sempre um problema de aprendizagem, nunca de ensino ou de ensino-aprendizagem. Enfim, escrevi o meu TCC, apresentei o meu TCC em alguns eventos, em alguns simpósios e encontros, né, que tinham por aqui também, na área de educação, e me apaixonei, me encantei pela psicologia escolar. Finalizei a minha graduação, então, estagiando em psicologia clínica, com o meu TCC, minha monografia, minha pesquisa, voltada para psicologia escolar. Fiz um trabalho muito legal de levantamento de dados também no próprio SPA da universidade, foi um trabalho que eu gostei muito de fazer, muito de escrever. E ao final da graduação, os professores também falaram que eu tinha uma veia para a pesquisadora, que seria interessante se eu quisesse dar continuidade àquela pesquisa também. E",
+   "resumo": "Mostra o tema do TCC sobre queixa escolar e a culpabilização do aluno.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 9,
+   "b": "RELATO",
+   "ini": 52.8,
+   "fim": 65.4,
+   "texto": "aí eu fiquei super empolgada com aquilo, já tinha vontade de fazer, né, o mestrado também. Tentei o mestrado a primeira vez, não passei, fui clinicar depois que eu me formei, comecei a atender com sublocação, depois fui para o meu próprio espaço, continuei tentando o mestrado, não passei na segunda vez, tentei de novo, na terceira eu passei. Passei na terceira vez porque fui tentar fazer o mestrado em psicologia escolar, que era aquilo que eu realmente gostava e dominava. Então, eu fui muito bem na prova porque era um tema que eu sabia, né, completamente, que eu já tinha visto e estudado infinitamente para o meu TCC, no final da graduação e depois também. Então, passei no mestrado, gabaritei a prova, fui muito bem, depois de muitas tentativas, que as duas primeiras, a primeira foi indeferida a minha inscrição porque eu não tinha concluído ainda o curso, estava em vias de conclusão, a segunda eu fiz uma prova para uma professora que não trabalhava muito bem com psicologia escolar, então também não fui bem. E na terceira vez que eu tentei com essa professora que eu fiz o mestrado, fluiu, foi. Então, eu fiz o meu mestrado junto com os atendimentos clínicos, né, óbvio que eu atendia muito menos no início, estava começando também, né, fui trabalhando também toda a questão de agenda, como é que eu ia conciliar mestrado, né, com os estudos, mas no final das contas deu tudo certo. Então, conciliei minha pesquisa em psicologia escolar com os atendimentos clínicos. Outra",
+   "resumo": "Relata as tentativas de mestrado e a conciliação com a clínica.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 10,
+   "b": "RELATO",
+   "ini": 65.4,
+   "fim": 73.0,
+   "texto": "coisa também, antes de eu passar no mestrado, no primeiro semestre ali que eu estava formada, que eu comecei a clinicar, eu também consegui um trabalho em uma creche escola. Então, eu clinicava, trabalhava nessa creche escola. E aí, depois, quando eu passei para o mestrado, eu, obviamente, né, saí desse trabalho nessa creche escola e fui me dedicar, então, só o mestrado e a clínica, porque eu não ia dar conta de fazer as três coisas ao mesmo tempo. Mas essas duas coisas, elas sempre caminharam juntas, né. Na clínica, inicialmente, eu atendia crianças, porque eu atendia crianças no SPA da universidade, eu sempre gostei muito de atender crianças, mas quando eu entrei no mestrado também, eu percebi que aquilo estava me demandando muito, quem atende crianças sabe como é. Então, eu decidi também fechar a minha agenda para atendimentos infantis e focar só no público adulto, adolescente e adulto, né, infanto juvenil. E",
+   "resumo": "Descreve o trabalho em creche e o fechamento da agenda infantil.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 11,
+   "b": "RELATO",
+   "ini": 73.0,
+   "fim": 80.9,
+   "texto": "aí, uma das coisas que essa pessoa fala nessa mensagem é que ela percebeu aqui no meu perfil essa transição de uma psicologia mais escolar, uma psicologia mais infantil para um atendimento adulto e um foco também nessa questão, né, da gestão da clínica. Como que isso aconteceu também? Muito importante a gente pensar sobre isso, né, sobre a forma que a gente se coloca aqui. Porque eu falava muito inicialmente sobre isso, né, porque era o meu universo, era o que eu vivia, e eu acabava também atraindo esse público. A partir do momento que eu parei de atender crianças, eu precisava mudar a minha forma de me comunicar aqui, senão eu iria continuar atraindo crianças. Inclusive, ainda hoje, mesmo eu não postando mais sobre isso, eu não atendendo mais crianças, eu ainda recebo alguns encaminhamentos de pessoas que dessa época, né, fizeram essa imagem de mim, de uma profissional focada em psicologia escolar, que perdia crianças e etc. Então,",
+   "resumo": "Explica que o conteúdo postado atraía o público de antes e que precisou mudar a comunicação.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 12,
+   "b": "ARG",
+   "ini": 80.9,
+   "fim": 94.8,
+   "texto": "é por isso que eu sempre falo, se a gente não foca, se a gente não cria, vamos colocar assim, né, o nosso próprio nicho, as pessoas vão fazer isso por nós. Então, a gente precisa ter muito claro o que a gente quer comunicar e que tipo de público a gente quer atrair aqui. Então, eu comecei a fazer essa transição aqui no perfil. Desde 2018 também, eu já comecei a dar os cursos, né, falando um pouquinho sobre essa questão da prática clínica, da parte burocrática, porque eu sofri muito com isso quando eu fui abrir o meu próprio consultório. Então, eu também dava esses cursos de uma forma muito tímida, quase não falava sobre isso aqui, quase não trazia isso aqui. Só que isso, naturalmente, também foi crescendo, né? Conforme o meu perfil foi crescendo, eu percebi que as pessoas me procuravam mais para tirar essas dúvidas, me demandavam mais isso. Então, eu comecei também a focar mais nesse tema aqui nas redes sociais. Mais voltada para um atendimento adulto, para um público adulto, né, no caso, e também para psicólogos, para outros profissionais de psicologia. Então, as duas coisas, elas sempre caminharam juntas na minha vida, só que aqui nas redes sociais também, eu precisei focar em uma coisa. Imagina se eu estivesse falando de atendimento infantil, adulto, psicologia escolar, gestão da clínica, mestrado, vida acadêmica, ia virar uma bagunça, né? Então, eu precisei, em algum momento, entender e começar a focar em um determinado tema específico. E hoje é assim que o meu perfil é, isso que vocês veem aqui. Mas a psicologia escolar, ela sempre me acompanhou, sempre gostei de estudar, continuo gostando, amando muito ainda. Mas,",
+   "resumo": "Argumenta que, sem definir o nicho, outros o definem, e que focou no público adulto e em psicólogos.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 13,
+   "b": "SINT",
+   "ini": 94.8,
+   "fim": 100.0,
+   "texto": "é isso, tá? Queria explicar um pouquinho sobre isso para vocês, né, para vocês entenderem também que a gente não precisa escolher uma coisa ou outra, que quando a gente escolhe, por exemplo, um nicho, a gente não abandona aquelas coisas que a gente gosta, né? A gente pode deixar de falar sobre isso aqui, mas isso vai continuar fazendo sempre parte da nossa vida, tá certo? Espero que esse pequeno compartilhamento aí de vivência, de experiência, possa ter ajudado alguém, mesmo que minimamente, mesmo que assanar, né, alguma curiosidade, tá bom? Beijo para vocês, qualquer dúvida, deixem aí nos comentários. Tchau, tchau, tchau, tchau.",
+   "resumo": "Conclui que escolher nicho não obriga a abandonar o que se gosta.",
+   "funcao": "fechar",
+   "registro": "argumentativo"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Olá pessoas queridas, recebi uma mensagem no direct que eu achei tão interessante que eu acho que vale a pena falar um pouquinho sobre isso aqui em vídeo e explicar isso de uma forma um pouquinho mais extensa.",
+ "legenda": {
+  "texto": "Área de atuação x Nicho nas redes sociais. Nesse vídeo contei um pouquinho sobre minha relação com a Psicologia Escolar e com a Psicologia Clínica e como manejo isso em relação ao meu perfil aqui no Instagram.",
+  "blocos": [
+   {
+    "b": "ABRE",
+    "texto": "Área de atuação x Nicho nas redes sociais. Nesse vídeo contei um pouquinho sobre minha relação com a Psicologia Escolar e com a Psicologia Clínica e como manejo isso em relação ao meu perfil aqui no Instagram."
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "gestalt",
+  "tcc"
+ ]
+}

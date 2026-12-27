@@ -1,0 +1,153 @@
+{
+ "id": "ref-byrebeccalopez_-DeQCTpAO1zw",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "byrebeccalopez_",
+ "codigo": "DeQCTpAO1zw",
+ "url": "https://www.instagram.com/reel/DeQCTpAO1zw/",
+ "data": "2026-10-08",
+ "duracao_s": 65.9,
+ "palavras": 270,
+ "visualizacoes": 572,
+ "curtidas": 3,
+ "comentarios": 2,
+ "seguidores_perfil": 271,
+ "razao": 0.297,
+ "alcance": 2.1107,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "VID",
+ "temas": [
+  "sofrimento-emocional",
+  "autocobranca",
+  "mudanca-de-vida"
+ ],
+ "abordagens": [
+  "autoajuda"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "ordem_alerta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 3,
+  "psicologia": 1,
+  "sociedade_ideias": 3
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "A psicóloga defende que fazer algo só por prazer, sem retorno, protege a mente de viver só de obrigação e resultado.",
+ "tese": "Todo adulto precisa de um hobby inútil, sem recompensa, para baixar o estresse de uma mente focada só em produtividade.",
+ "crenca_contestada": "A crença de que fazer algo improdutivo é perda de tempo.",
+ "virada": null,
+ "exemplo_central": "pintar um quadro feio que ninguém vai ver",
+ "forma_central": "OPO-2 | A vida de obrigações e recompensas contra o prazer livre do hobby, que alivia o estresse.",
+ "conceitos": [
+  "produtividade",
+  "estresse"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "TESE",
+   "ini": 0.0,
+   "fim": 8.5,
+   "texto": "Você precisa ter um hobby, pelo amor de Deus. Sério, eu não tô falando isso como uma frase de efeito ou um conselho.",
+   "resumo": "Afirma com insistência que todo mundo precisa de um hobby, sem ser frase de efeito.",
+   "funcao": "prender",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 2,
+   "b": "PROM",
+   "ini": 8.5,
+   "fim": 12.2,
+   "texto": "Eu vou te explicar psicologicamente porque você precisa ter um.",
+   "resumo": "Anuncia que vai explicar a razão psicológica.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 3,
+   "b": "MEC",
+   "ini": 12.2,
+   "fim": 25.9,
+   "texto": "Ter um hobby na sua rotina é uma das únicas coisas, se não a única coisa que não está necessariamente ligada a obrigações. A vida adulta nos obriga a sempre fazer alguma coisa em troca de recompensa.",
+   "resumo": "Diz que o hobby é quase a única coisa sem obrigação numa vida adulta movida a recompensa.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 4,
+   "b": "EXEM",
+   "ini": 25.9,
+   "fim": 40.0,
+   "texto": "Você não trabalha só porque você ama trabalhar, você trabalha porque você precisa de dinheiro. Você não estuda somente porque você tem prazer, você estuda porque você quer um diploma. Tudo que você faz tem algo em troca.",
+   "resumo": "Dá exemplos de trabalho por dinheiro e estudo por diploma, em que tudo tem troco.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 5,
+   "b": "APLIC",
+   "ini": 40.0,
+   "fim": 60.0,
+   "texto": "Você precisa aprender a fazer alguma coisa que seja inútil, que não vai ser produtivo. Que nem vai te trazer conhecimento, que não vai te trazer dinheiro. Só prazer, só porque você gosta. Pra abaixar o teu nível de estresse porque o teu cérebro tá sempre, eu preciso fazer isso, eu preciso fazer aquilo.",
+   "resumo": "Pede algo inútil, só por prazer, para aliviar o estresse de uma mente sempre cobrada.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 6,
+   "b": "MEC",
+   "ini": 60.0,
+   "fim": 90.0,
+   "texto": "A mente já tá toda errada e toda bagunçada se você pensar, ah, é perda de tempo. É perda de tempo eu ler um livro que não vai me adquirir conhecimento. Perda de tempo eu pintar um quadro que vai ficar feio, eu não vou poder mostrar pra ninguém, eu não vou poder vender. Você pensa assim, significa que a tua mente tá só focada em produtividade o tempo todo, em resultados. E aí você vai ficar doente com o tempo.",
+   "resumo": "Argumenta que ver o hobby como perda de tempo revela foco só em resultado e risco de adoecer.",
+   "funcao": "explicar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 7,
+   "b": "APLIC",
+   "ini": 90.0,
+   "fim": 100.0,
+   "texto": "Então vai, vai procurar alguma coisa que você gosta de fazer, porque às vezes você ainda nem sabe o que você gosta. E vai, sem pressa. Respira.",
+   "resumo": "Incentiva a procurar algo de que goste, sem pressa.",
+   "funcao": "aplicar",
+   "registro": "didático"
+  }
+ ],
+ "gancho_tela": "VOCE / PRECISA / TER",
+ "gancho_fala": "Você precisa ter um hobby, pelo amor de Deus.",
+ "legenda": {
+  "texto": "vai procurar alguma coisaa #hobbie#curiosidade#psicologia#girls",
+  "blocos": [
+   {
+    "b": "TAGS",
+    "texto": "vai procurar alguma coisaa #hobbie#curiosidade#psicologia#girls"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

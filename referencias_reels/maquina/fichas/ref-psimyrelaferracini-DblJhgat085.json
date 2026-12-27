@@ -1,0 +1,123 @@
+{
+ "id": "ref-psimyrelaferracini-DblJhgat085",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "psimyrelaferracini",
+ "codigo": "DblJhgat085",
+ "url": "https://www.instagram.com/reel/DblJhgat085/",
+ "data": "2026-08-03",
+ "duracao_s": 31.5,
+ "palavras": 75,
+ "visualizacoes": 24120,
+ "curtidas": 3,
+ "comentarios": 3,
+ "seguidores_perfil": 55000,
+ "razao": 1.0339,
+ "alcance": 0.4385,
+ "status": null,
+ "veredito": null,
+ "tema_macro": "REL",
+ "temas": [
+  "relacionamento-amoroso",
+  "implorar-amor",
+  "conversa-dificil-no-casal"
+ ],
+ "abordagens": [
+  "sem-abordagem-clara"
+ ],
+ "formato": "CON",
+ "gancho_tipo": "pergunta",
+ "registro_dominante": "didático",
+ "notas": {
+  "qualidade_roteiro": 2,
+  "psicologia": 1,
+  "sociedade_ideias": 0
+ },
+ "publico": "leigo",
+ "autores": [],
+ "obras": [],
+ "em_uma_frase": "Valida quem já fez tudo pela relação e usa a imagem de um barco com um só remador para mostrar que depende dos dois.",
+ "tese": "Uma relação não se salva sozinha; o outro também precisa fazer a parte dele.",
+ "crenca_contestada": "Que dá para salvar o relacionamento sozinha, fazendo mais.",
+ "virada": null,
+ "exemplo_central": "o barco de dois lugares com um só remador",
+ "forma_central": "SEN-2 | Uma relação é como um barco de dois remos: com um só remando, não vai longe.",
+ "conceitos": [
+  "corresponsabilidade",
+  "esforço-unilateral"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PERG",
+   "ini": 0.0,
+   "fim": 17.3,
+   "texto": "O outro está tão empenhado quanto você a resolver os problemas dessa relação?",
+   "resumo": "Pergunta se o outro se empenha tanto quanto você em resolver os problemas.",
+   "funcao": "prender",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "VALID",
+   "ini": 17.3,
+   "fim": 49.3,
+   "texto": "Talvez você esteja sentindo constantemente que não sabe mais o que fazer para salvar esse relacionamento, porque você já fez tudo o que podia.",
+   "resumo": "Reconhece o cansaço de quem sente já ter feito tudo para salvar a relação.",
+   "funcao": "acolher",
+   "registro": "emocional"
+  },
+  {
+   "ordem": 3,
+   "b": "ARG",
+   "ini": 49.3,
+   "fim": 74.7,
+   "texto": "Agora cabe ao outro também fazer a parte dele. Não tem como salvar a relação de duas pessoas sozinha, assim",
+   "resumo": "Defende que agora é a vez do outro fazer a sua parte, pois sozinha não se salva uma relação a dois.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ANAL",
+   "ini": 74.7,
+   "fim": 100.0,
+   "texto": "como não conseguimos ir muito longe com o barco de dois lugares, onde apenas uma pessoa está remando.",
+   "resumo": "Fecha com a imagem do barco de duas pessoas com apenas uma remando.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  }
+ ],
+ "gancho_tela": "Ooutroesta",
+ "gancho_fala": "O outro está tão empenhado quanto você a resolver os problemas dessa relação?",
+ "legenda": {
+  "texto": "💭 um relação de duas pessoas não tem muitas possibilidade de mudança quando apenas uma pessoa deseja e se movimenta para que ela mude!",
+  "blocos": [
+   {
+    "b": "EXPANDE",
+    "texto": "💭 um relação de duas pessoas não tem muitas possibilidade de mudança quando apenas uma pessoa deseja e se movimenta para que ela mude!"
+   }
+  ],
+  "acrescenta": null,
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": []
+}

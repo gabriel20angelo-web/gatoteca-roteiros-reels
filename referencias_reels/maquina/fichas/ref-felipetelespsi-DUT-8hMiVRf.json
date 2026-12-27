@@ -1,0 +1,162 @@
+{
+ "id": "ref-felipetelespsi-DUT-8hMiVRf",
+ "origem": "referencia",
+ "linha": "—",
+ "perfil": "felipetelespsi",
+ "codigo": "DUT-8hMiVRf",
+ "url": "https://www.instagram.com/reel/DUT-8hMiVRf/",
+ "data": "2026-02-03",
+ "duracao_s": 100.1,
+ "palavras": 329,
+ "visualizacoes": 11197,
+ "curtidas": 328,
+ "comentarios": 51,
+ "seguidores_perfil": 24000,
+ "razao": 1.0921,
+ "alcance": 0.4665,
+ "status": null,
+ "veredito": null,
+ "tema_macro": null,
+ "temas": [
+  "lacan-e-conceitos-lacanianos",
+  "divulgacao-do-psicologo",
+  "inconsciente",
+  "tecnologia-e-vida-digital"
+ ],
+ "abordagens": [
+  "lacan"
+ ],
+ "formato": null,
+ "gancho_tipo": null,
+ "registro_dominante": "narrativo",
+ "notas": null,
+ "publico": "psicólogo",
+ "autores": [
+  {
+   "slug": "jacques-lacan",
+   "papel": "base",
+   "nome": "Jacques Lacan"
+  }
+ ],
+ "obras": [],
+ "em_uma_frase": "O psicanalista pergunta ao público se a moda de frases lacanianas prontas transforma a psicanálise em discurso que tenta convencer a pessoa a não sofrer.",
+ "tese": "Frases lacanianas de efeito, usadas como consolo em vídeos de Instagram, podem virar uma psicanálise de convencimento, que contradiz a teoria.",
+ "crenca_contestada": "Que máximas como 'desejo não tem objeto' e 'não há relação sexual' servem para convencer alguém a largar a pessoa ou o emprego a que está apegado.",
+ "virada": "Depois de descrever os vídeos de máximas, ele passa a criticar o efeito possível deles e compara com mandar alguém sonhar com um famoso.",
+ "exemplo_central": "as máximas lacanianas usadas como receita para o apego, e a ordem de sonhar com Pedro Pascal",
+ "forma_central": "OPO-4 | Uma teoria lacaniana bem fundamentada parece o mesmo que a frase de efeito que a resume, mas esta vira convencimento.",
+ "conceitos": [
+  "desejo-sem-objeto",
+  "inconsciente",
+  "psicanalise-convencionista"
+ ],
+ "blocos": [
+  {
+   "ordem": 1,
+   "b": "PROM",
+   "ini": 0.0,
+   "fim": 4.6,
+   "texto": "Tudo bom? Estava aqui pensando no negócio, na chuva, queria ver o que vocês acham. Estava",
+   "resumo": "Cumprimenta e anuncia que quer a opinião do público sobre algo que pensava.",
+   "funcao": "situar",
+   "registro": "didático"
+  },
+  {
+   "ordem": 2,
+   "b": "MOSTRA",
+   "ini": 4.6,
+   "fim": 10.3,
+   "texto": "vendo uns vídeos no Instagram, e como diz o Gregório do Viver, o Lacan tá na moda, né?",
+   "resumo": "Situa o tema nos vídeos de Instagram, em que Lacan estaria em alta.",
+   "funcao": "situar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 3,
+   "b": "CREN",
+   "ini": 10.3,
+   "fim": 51.1,
+   "texto": "E aí eu vejo vídeos assim do tipo, sei lá, uns clássicos do Lacan, né? Tipo, desejo não tem objeto, não é relação sexual, que são máximas realmente lacanianas e tal. Mas elas são usadas um pouco no vídeo, não tô dizendo que é esse intuito de quem gravou o vídeo, tá? mas ela pode passar uma ideia de, bom, já que desejo não ter objeto, já que não há relação sexual, esse vídeo aqui é pra você entender que você não tá gostando dessa pessoa, você não tá apegado a esse emprego, que você precisa se livrar disso, quando você fica mal, lembre-se que desejo não ter objeto, não há relação sexual, ah, mas o que é minha namorada, meu namorado, é, mas não há relação sexual, não tem o que fazer. E",
+   "resumo": "Descreve vídeos que usam máximas lacanianas como argumento para o espectador largar o que lhe causa apego, ressalvando que não é a intenção de quem grava.",
+   "funcao": "situar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 4,
+   "b": "ARG",
+   "ini": 51.1,
+   "fim": 69.0,
+   "texto": "aí, eu tô querendo realmente ouvir a opinião, aí faz a psicanálise lacaniana esbarrar num cultismo como se fosse passível de convencer, o que eu chamo de psicanálise convencionista. E aí a gente tira toda uma teoria de uma crítica lacaniana muito bem fundamentada e teorizada, seminário 2, 13, sobre uma relação do pensamento, uma relação do indivíduo. Enfim,",
+   "resumo": "Nomeia o risco de uma psicanálise que tenta convencer e lembra que a crítica lacaniana vem de teoria bem trabalhada.",
+   "funcao": "provar",
+   "registro": "argumentativo"
+  },
+  {
+   "ordem": 5,
+   "b": "ANAL",
+   "ini": 69.0,
+   "fim": 97.0,
+   "texto": "parece que é o que eu costumo dizer nas aulas, é como você virar para uma pessoa e dizer assim, bom, hoje você deve sonhar com tal coisa, hoje você deve sonhar com, sei lá, com Pedro Pascal, com Wagner Moura, com Marina Sena. A gente não decide isso, da mesma forma como a gente não controla o inconsciente. Só que esses vídeos não podem dar essa ideia Não estão criticando o vídeo em si Estou criticando se isso pode Esse aumento não pode causar isso Mas é só uma ideia O",
+   "resumo": "Compara com mandar alguém sonhar com determinado famoso, pois o inconsciente não se controla, e reforça que critica o efeito, não o vídeo.",
+   "funcao": "explicar",
+   "registro": "narrativo"
+  },
+  {
+   "ordem": 6,
+   "b": "CTA",
+   "ini": 97.0,
+   "fim": 100.0,
+   "texto": "que vocês acham? Se vocês acham alguma coisa Beijo",
+   "resumo": "Convida o público a opinar e se despede.",
+   "funcao": "fechar",
+   "registro": "comercial"
+  }
+ ],
+ "gancho_tela": null,
+ "gancho_fala": "Tudo bom?",
+ "legenda": {
+  "texto": "O QUE TU ACHA??\n\nLacan tá na moda como disse @gduvivier ??\n\nE isso é bom ou ruim para a psicanálise e para a saúde mental???\n\nO que tu pensa?",
+  "blocos": [
+   {
+    "b": "PERG",
+    "texto": "O QUE TU ACHA??"
+   },
+   {
+    "b": "PERG",
+    "texto": "Lacan tá na moda como disse @gduvivier ??"
+   },
+   {
+    "b": "PERG",
+    "texto": "E isso é bom ou ruim para a psicanálise e para a saúde mental???"
+   },
+   {
+    "b": "PERG",
+    "texto": "O que tu pensa?"
+   }
+  ],
+  "acrescenta": "Só reforça a pergunta, indagando se a moda é boa ou ruim para a psicanálise e a saúde mental.",
+  "palavra_chave_125": null,
+  "pergunta_de_busca": null,
+  "cta": null
+ },
+ "parecidas": [],
+ "mesma_forma": [],
+ "mesmo_autor": [],
+ "mesma_obra": [],
+ "conversa_com": [],
+ "gerou": [],
+ "veio_de": [],
+ "fichado_por": {
+  "modelo": "sonnet medium",
+  "data": "2026-12-11"
+ },
+ "vocab_versao": "2026-12-11",
+ "validado": {
+  "ok": true,
+  "falhas": 0
+ },
+ "abordagens_proposta": [
+  "lacan",
+  "psicanalise"
+ ]
+}
